@@ -1,0 +1,9 @@
+{'local': 14414, 'expanded': 214842, 'paths_with_header': 3080, 'all_realizations': 3139, 'counts': {'ring': 675, 'straight': 24, 'K4start': 25, 'K4grid': 3, 'mirror': 2, 'grid-mirror': 1}}
+{'w': '513', 'ring': 'OEZ', 'start': 'ZFX', 'plugs': 'BL CR DX ES GK HJ IW NY OU VZ', 'id': 411734, 'raw': 'DROLLBAHNDREILZGESSEFSSEQSULXRUHM-AUOPQN-DYN-G-BSQ', 'word_omitted': 7.4191, 'in_grid': True, 'shape': 'slope3', 'mirror': True}
+{'w': '154', 'ring': 'KKU', 'start': 'CPA', 'plugs': 'BT DL EV FZ GJ HR IO KP NX QW', 'id': 152912, 'raw': 'OROLLBAHNDREIUIQTDUITNVOFELRROTNG-YZOZIU-AYF-S-SCT', 'word_omitted': 1.8443, 'in_grid': False, 'shape': None, 'mirror': False}
+{'w': '314', 'ring': 'KUN', 'start': 'UNX', 'plugs': 'BN CV DS EJ FT GR IU LW PY QX', 'id': 200600, 'raw': 'NROLLBAHNDREISWLUDTKIUPTFZMTIKYNI-BPYSUU-AEO-O-XWJ', 'word_omitted': 1.5805, 'in_grid': False, 'shape': None, 'mirror': False}
+literal 1 {'raw': 'DROLLBAHNDREILZGESSEFSSEQSULXRUHM-AUOPQN-DYN-G-BSQ', 'score': 7.419, 'mode': 'literal'}
+offset 14060 {'raw': 'DROLLBAHNDREILZGESSEQSSEQSULXRUHM-AUOPQN-DYN-G-BSQ', 'score': 17.617, 'mode': 'offset', 'offset': 2, 'first': 21, 'last': 21}
+exchange 21 {'raw': 'DROLLBAHNDREILZGESSEFSSEQSULXRUHM-ANBNDT-DYN-B-KJX', 'score': 7.751, 'mode': 'exchange', 'groups': [8, 10]}
+permute 119 {'raw': 'DROLLBAHNDREILZGESSEFSSEQSULXRUHM-ANBNDT-OBM-Q-VBW', 'score': 7.751, 'mode': 'permute', 'press_groups': [6, 7, 10, 8, 9]}
+single 740 {'raw': 'DROLLBAHNDREILZGESSEFSSEQSNLRXRIT-DQBXAF-IBY-L-CLG', 'score': 9.993, 'mode': 'offset', 'offset': -3, 'first': 27, 'last': 50}

@@ -1,0 +1,25 @@
+2026-12-18T20:05:00+00:00 60 windows including negatives Namespace(tag='gt2', models='old,n-.17-.36-.15-.17-.08-28-.3', temps=[95, 118, 140, 157], modes=[0, 4, 6], n=52, reps=96, batch=32, steps=13800, threads=3, seed=517940, neg=0, until='2026-12-19T00:18:15+00:00', guided=True)
+2026-12-18T20:05:06+00:00 old 0 95 5.59 60 13.00 exact, 13.00 near, 14.67 any-near, 13.33 any-exact, 0.0123 rates, - above null p90
+2026-12-18T20:05:11+00:00 old 0 118 5.61 60 14.00 exact, 14.67 near, 15.00 any-near, 14.00 any-exact, 0.0161 rates, - above null p90
+2026-12-18T20:05:17+00:00 old 0 140 5.23 60 12.00 exact, 12.00 near, 13.33 any-near, 12.00 any-exact, 0.0135 rates, - above null p90
+2026-12-18T20:05:22+00:00 old 0 157 5.28 60 11.00 exact, 11.00 near, 13.67 any-near, 11.33 any-exact, 0.0137 rates, - above null p90
+2026-12-18T20:05:29+00:00 old 4 95 6.54 60 13.33 exact, 13.33 near, 15.33 any-near, 13.67 any-exact, 0.0175 rates, - above null p90
+2026-12-18T20:05:35+00:00 old 4 118 6.18 60 16.33 exact, 16.33 near, 17.67 any-near, 16.67 any-exact, 0.0278 rates, - above null p90
+2026-12-18T20:05:41+00:00 old 4 140 6.15 60 16.00 exact, 16.33 near, 18.00 any-near, 16.00 any-exact, 0.0250 rates, - above null p90
+2026-12-18T20:05:47+00:00 old 4 157 6.16 60 16.00 exact, 16.00 near, 18.00 any-near, 16.67 any-exact, 0.0205 rates, - above null p90
+2026-12-18T20:05:54+00:00 old 6 95 7.02 60 14.00 exact, 14.33 near, 17.33 any-near, 15.33 any-exact, 0.0187 rates, - above null p90
+2026-12-18T20:06:00+00:00 old 6 118 5.76 60 17.33 exact, 17.33 near, 19.33 any-near, 17.67 any-exact, 0.0299 rates, - above null p90
+2026-12-18T20:06:07+00:00 old 6 140 7.59 60 15.67 exact, 16.00 near, 17.33 any-near, 16.00 any-exact, 0.0326 rates, - above null p90
+2026-12-18T20:06:16+00:00 old 6 157 8.28 60 16.67 exact, 16.67 near, 19.33 any-near, 17.67 any-exact, 0.0316 rates, - above null p90
+2026-12-18T20:06:23+00:00 n-.17-.36-.15-.17-.08-28-.3 0 95 6.93 60 13.67 exact, 15.00 near, 16.00 any-near, 13.67 any-exact, 0.0167 rates, - above null p90
+2026-12-18T20:06:30+00:00 n-.17-.36-.15-.17-.08-28-.3 0 118 7.17 60 12.67 exact, 13.33 near, 14.33 any-near, 12.67 any-exact, 0.0127 rates, - above null p90
+2026-12-18T20:06:37+00:00 n-.17-.36-.15-.17-.08-28-.3 0 140 7.16 60 10.67 exact, 11.67 near, 12.67 any-near, 10.67 any-exact, 0.0106 rates, - above null p90
+2026-12-18T20:06:43+00:00 n-.17-.36-.15-.17-.08-28-.3 0 157 6.29 60 10.33 exact, 11.00 near, 12.00 any-near, 10.33 any-exact, 0.0087 rates, - above null p90
+2026-12-18T20:06:50+00:00 n-.17-.36-.15-.17-.08-28-.3 4 95 6.26 60 19.00 exact, 20.67 near, 22.00 any-near, 19.00 any-exact, 0.0297 rates, - above null p90
+2026-12-18T20:06:56+00:00 n-.17-.36-.15-.17-.08-28-.3 4 118 6.29 60 15.67 exact, 16.67 near, 18.33 any-near, 16.33 any-exact, 0.0226 rates, - above null p90
+2026-12-18T20:07:02+00:00 n-.17-.36-.15-.17-.08-28-.3 4 140 6.67 60 13.67 exact, 14.67 near, 15.00 any-near, 13.67 any-exact, 0.0172 rates, - above null p90
+2026-12-18T20:07:08+00:00 n-.17-.36-.15-.17-.08-28-.3 4 157 5.95 60 12.67 exact, 13.33 near, 14.67 any-near, 12.67 any-exact, 0.0149 rates, - above null p90
+2026-12-18T20:07:15+00:00 n-.17-.36-.15-.17-.08-28-.3 6 95 6.38 60 17.67 exact, 19.00 near, 20.00 any-near, 17.67 any-exact, 0.0344 rates, - above null p90
+2026-12-18T20:07:21+00:00 n-.17-.36-.15-.17-.08-28-.3 6 118 6.47 60 18.00 exact, 19.67 near, 21.00 any-near, 18.33 any-exact, 0.0260 rates, - above null p90
+2026-12-18T20:07:28+00:00 n-.17-.36-.15-.17-.08-28-.3 6 140 6.29 60 17.33 exact, 18.00 near, 19.33 any-near, 17.33 any-exact, 0.0259 rates, - above null p90
+2026-12-18T20:07:34+00:00 n-.17-.36-.15-.17-.08-28-.3 6 157 6.91 60 14.00 exact, 15.67 near, 16.67 any-near, 14.33 any-exact, 0.0231 rates, - above null p90

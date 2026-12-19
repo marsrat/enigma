@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\splei\.t3\scratch\2026-12-18-break-at-least-1-of-16f1a983\src\discontinuity.py", line 75, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "C:\Users\splei\.t3\scratch\2026-12-18-break-at-least-1-of-16f1a983\src\discontinuity.py", line 54, in main
+    z=scan('JBIYH',m['w'],m['ring'],m['st'],m['plug'],13,13,alg,'XYP')
+                   ~^^^^^
+KeyError: 'w'

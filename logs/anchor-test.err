@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\splei\.t3\scratch\2026-12-18-break-at-least-1-of-16f1a983\src\anchor.py", line 162, in <module>
+    if sys.argv[1]=='test':test()
+                           ^^^^^^
+  File "C:\Users\splei\.t3\scratch\2026-12-18-break-at-least-1-of-16f1a983\src\anchor.py", line 90, in test
+    assert ok,(lab,m['plug'],len(cand),choices)
+           ^^
+AssertionError: ('HXZKV', 'AV BG CH EN FU KO MS PX RY TW', 0, ('ABC', 'LTA', 'RTZ', 'TRE', 'TZU', 'WAS', 'WER'))

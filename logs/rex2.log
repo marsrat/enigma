@@ -1,0 +1,13 @@
+2026-12-18T20:14:38+00:00 60 windows including negatives Namespace(tag='rex2', models='n-.17-.36-.15-.17-.08-28-.3', temps=[96, 119], modes=[33, 65, 4129, 4161, 34, 66], n=52, reps=78, batch=26, steps=11000, threads=2, seed=23446, neg=0, until='2026-12-19T00:18:15+00:00')
+2026-12-18T20:14:44+00:00 n-.17-.36-.15-.17-.08-28-.3 33 96 5.58 60 11.00 exact, 13.00 near, 13.00 any-near, 11.00 any-exact, 0.0071 rates, - above null p90
+2026-12-18T20:14:49+00:00 n-.17-.36-.15-.17-.08-28-.3 33 119 5.34 60 8.33 exact, 9.67 near, 10.00 any-near, 8.33 any-exact, 0.0056 rates, - above null p90
+2026-12-18T20:14:55+00:00 n-.17-.36-.15-.17-.08-28-.3 65 96 5.63 60 9.33 exact, 11.00 near, 11.00 any-near, 9.33 any-exact, 0.0075 rates, - above null p90
+2026-12-18T20:15:01+00:00 n-.17-.36-.15-.17-.08-28-.3 65 119 6.04 60 7.00 exact, 8.00 near, 8.33 any-near, 7.00 any-exact, 0.0045 rates, - above null p90
+2026-12-18T20:15:08+00:00 n-.17-.36-.15-.17-.08-28-.3 4129 96 6.51 60 12.00 exact, 14.00 near, 14.33 any-near, 12.00 any-exact, 0.0103 rates, - above null p90
+2026-12-18T20:15:14+00:00 n-.17-.36-.15-.17-.08-28-.3 4129 119 6.55 60 13.00 exact, 13.67 near, 13.67 any-near, 13.00 any-exact, 0.0128 rates, - above null p90
+2026-12-18T20:15:21+00:00 n-.17-.36-.15-.17-.08-28-.3 4161 96 6.8 60 10.00 exact, 11.00 near, 11.33 any-near, 10.33 any-exact, 0.0137 rates, - above null p90
+2026-12-18T20:15:28+00:00 n-.17-.36-.15-.17-.08-28-.3 4161 119 7.25 60 14.33 exact, 15.00 near, 15.00 any-near, 14.33 any-exact, 0.0175 rates, - above null p90
+2026-12-18T20:15:35+00:00 n-.17-.36-.15-.17-.08-28-.3 34 96 6.34 60 8.33 exact, 9.33 near, 9.33 any-near, 8.33 any-exact, 0.0056 rates, - above null p90
+2026-12-18T20:15:40+00:00 n-.17-.36-.15-.17-.08-28-.3 34 119 5.56 60 10.00 exact, 11.00 near, 11.00 any-near, 10.00 any-exact, 0.0066 rates, - above null p90
+2026-12-18T20:15:46+00:00 n-.17-.36-.15-.17-.08-28-.3 66 96 6.09 60 8.33 exact, 9.00 near, 10.00 any-near, 8.33 any-exact, 0.0064 rates, - above null p90
+2026-12-18T20:15:53+00:00 n-.17-.36-.15-.17-.08-28-.3 66 119 6.5 60 8.33 exact, 10.00 near, 10.33 any-near, 8.33 any-exact, 0.0060 rates, - above null p90

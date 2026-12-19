@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\splei\.t3\scratch\2026-12-18-break-at-least-1-of-16f1a983\src\rolling.py", line 85, in <module>
+    scatter.go(a)
+  File "C:\Users\splei\.t3\scratch\2026-12-18-break-at-least-1-of-16f1a983\src\scatter.py", line 60, in go
+    tasks,families=candidates(ct,lines,a.seed,a.tries,a.edges)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\splei\.t3\scratch\2026-12-18-break-at-least-1-of-16f1a983\src\rolling.py", line 20, in roll
+    assert 0<=o<=len(ct)-n
+           ^^^^^^^^^^^^^^^
+AssertionError

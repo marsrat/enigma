@@ -1,0 +1,8 @@
+2026-12-18T20:46:08+00:00 {'target': 'AWTZK', 'tag': 'hbtest', 'orders': 'ALL', 'ref': 'B', 'ct': 'TBXVAKXKLZIPPCZIPUCCRXHRKQUTDEGMGIKGCWEKLQNUMCWSS', 'paths': 'physical', 'bench': True, 'steps': 11000, 'batch': 2048, 'nt': 160, 'reps': 10, 'tl': 1, 'temp': 107.0, 'end': 0.15, 'seed': 880012, 'keep': 10000, 'wu': 8, 'wb': 8, 'model': 'n-.17-.36-.15-.17-.08-28-.3', 'until': '2026-12-19T00:18:15+00:00', 'pause': 0, 'keys': 'all', 'ind': 'DUJ GEH', 'banned': '', 'unique': False, 'adjacent': None, 'trials': 5, 'rings': 'EXS,same,plus', 'radius': -1, 'minrad': 0, 'bonus': 232, 'period': 8, 'guide': 6, 'quad': 'q-.22-.36-.1-.24-.38-.38-25-.15'}
+grid 60 orders x 15625 starts x 3 rings = 2812500
+2026-12-18T20:46:10+00:00 NVIDIA GeForce RTX 2080 SUPER shared 45008 private 0 -DNT=160 -DREPS=10 -DLEN=49 -DTL=1 -DTABLE=local
+0.3228s, 34.19 Gchar/s, 443.3s sweep, exact header 1995, max 306089 target 305710 143 EXS ERT AL BY CW DR EP GN IK JT OQ UZ GXMAMXHNSEYYERUTENNNALAUSTSESVOCENXSPRAPXAIELABDK False
+0.3099s, 35.63 Gchar/s, 425.5s sweep, exact header 1989, max 306368 target 306368 143 EXS ERT AO BF CQ DH EW GJ KX NU PY RT WEBLEIBTROEMEINSBEWXAFRAGEXBISHEPNIQGEINGRTROWFTI True
+0.3268s, 33.78 Gchar/s, 448.8s sweep, exact header 1990, max 306089 target 305813 143 EXS ERT AM CW DR EP GN IK JT LU OQ YZ GSAUUXHNEIBBERSTEONNUMUYSTRESVORENXSPRUPSUIHAUZDK False
+0.3242s, 34.05 Gchar/s, 445.2s sweep, exact header 1993, max 306368 target 306368 143 EXS ERT AO BF CQ DH EW GJ KX NU PY RT WEBLEIBTROEMEINSBEWXAFRAGEXBISHEPNIQGEINGRTROWFTI True
+0.3208s, 34.41 Gchar/s, 440.5s sweep, exact header 1989, max 306368 target 306368 143 EXS ERT AO BF CQ DH EW GJ KX NU PY RT WEBLEIBTROEMEINSBEWXAFRAGEXBISHEPNIQGEINGRTROWFTI True

@@ -1,0 +1,411 @@
+{
+  "label": "JBIYH",
+  "order": "541",
+  "ring": "EXT",
+  "indicator": "BSB NTK",
+  "start": "TZU",
+  "plug": "AU BI CY ET FL HK MP NR OX QV",
+  "literal": "WEGENFXRNVJREQSTOERUNGTABESMELDUNGSOFORTDURQFUNKHQERHER",
+  "original": "NVYMIVLOGGKTDKKOYXWRDLBHRRZYPILVVXOGBEFXAXCWBNGILRWARXO",
+  "input_body": "NVYMIVLOGGKTDWMPSBIFZLPQSDEYGAKVVJZCYJUEOLUETLVWVUPQCVL",
+  "artificial_reset": "XYP",
+  "first": 13,
+  "last": 13,
+  "hypothesis": "Reset after the indicated number of presses, same day key. Not an accepted decryption.",
+  "by_length": [
+    {
+      "after": 13,
+      "expected_display": "TZH",
+      "unique_paths": 16926,
+      "top": {
+        "combined": {
+          "natural_rank": 17256,
+          "injected_rank": 1,
+          "best": [
+            {
+              "after": 13,
+              "score": 117.9294,
+              "expected": "TZH",
+              "tested": "XYP",
+              "raw": "QSTOERUNGTABESMELDUNGSOFORTDURQFUNKHQERHER"
+            },
+            {
+              "after": 13,
+              "score": 5.2555,
+              "expected": "TZH",
+              "tested": "LSV",
+              "raw": "SLODXWERDEXAVWDZBSLLIVIVRTWAOPTOUCQNASEUNQ"
+            },
+            {
+              "after": 13,
+              "score": 2.3542,
+              "expected": "TZH",
+              "tested": "JPB",
+              "raw": "MITWTVANXIOTPDOUGMNOWDQVLARCNRTBEIPJRSODEN"
+            },
+            {
+              "after": 13,
+              "score": 1.1198,
+              "expected": "TZH",
+              "tested": "TNP",
+              "raw": "HIBQINAOFZVQYTXCKMHQUNVEXJYSINDEELSSGOBSOZ"
+            }
+          ]
+        },
+        "language": {
+          "natural_rank": 17164,
+          "injected_rank": 1,
+          "best": [
+            {
+              "after": 13,
+              "score": 68.1719,
+              "expected": "TZH",
+              "tested": "XYP",
+              "raw": "QSTOERUNGTABESMELDUNGSOFORTDURQFUNKHQERHER"
+            },
+            {
+              "after": 13,
+              "score": 5.1444,
+              "expected": "TZH",
+              "tested": "LSV",
+              "raw": "SLODXWERDEXAVWDZBSLLIVIVRTWAOPTOUCQNASEUNQ"
+            },
+            {
+              "after": 13,
+              "score": 1.2202,
+              "expected": "TZH",
+              "tested": "TNP",
+              "raw": "HIBQINAOFZVQYTXCKMHQUNVEXJYSINDEELSSGOBSOZ"
+            },
+            {
+              "after": 13,
+              "score": 0.037,
+              "expected": "TZH",
+              "tested": "JPB",
+              "raw": "MITWTVANXIOTPDOUGMNOWDQVLARCNRTBEIPJRSODEN"
+            }
+          ]
+        },
+        "adjusted": {
+          "natural_rank": 15913,
+          "injected_rank": 1,
+          "best": [
+            {
+              "after": 13,
+              "score": 58.5382,
+              "expected": "TZH",
+              "tested": "XYP",
+              "raw": "QSTOERUNGTABESMELDUNGSOFORTDURQFUNKHQERHER"
+            },
+            {
+              "after": 13,
+              "score": 6.2716,
+              "expected": "TZH",
+              "tested": "MUQ",
+              "raw": "LPQCYASAKIWRJRFTEYMRENZNBVTSYAHDIEPQRITTOD"
+            },
+            {
+              "after": 13,
+              "score": 3.8278,
+              "expected": "TZH",
+              "tested": "MJX",
+              "raw": "RZEANWKPKAFVHLTWCONQZVIKIOKDDVASJAFYXQDMIF"
+            },
+            {
+              "after": 13,
+              "score": 3.8278,
+              "expected": "TZH",
+              "tested": "NKX",
+              "raw": "RZEANWKPKAFVHLTWCONQZVIKIOKDDVASJAFYXQDMIF"
+            }
+          ]
+        },
+        "word": {
+          "natural_rank": 5096,
+          "injected_rank": 1,
+          "best": [
+            {
+              "after": 13,
+              "score": 15.5176,
+              "expected": "TZH",
+              "tested": "XYP",
+              "raw": "QSTOERUNGTABESMELDUNGSOFORTDURQFUNKHQERHER"
+            },
+            {
+              "after": 13,
+              "score": 6.5744,
+              "expected": "TZH",
+              "tested": "LSV",
+              "raw": "SLODXWERDEXAVWDZBSLLIVIVRTWAOPTOUCQNASEUNQ"
+            },
+            {
+              "after": 13,
+              "score": 6.4904,
+              "expected": "TZH",
+              "tested": "IUL",
+              "raw": "AXDETDZJYRZHZFKTDAGDAIQIXSSZWWQPGLEAHIDBUB"
+            },
+            {
+              "after": 13,
+              "score": 6.48,
+              "expected": "TZH",
+              "tested": "VGU",
+              "raw": "DZDJGAEMOHVWVRUNMBFYPERNFCJUFHVIJIMMCVXYTJ"
+            }
+          ]
+        },
+        "quad": {
+          "natural_rank": 17140,
+          "injected_rank": 1,
+          "best": [
+            {
+              "after": 13,
+              "score": 63.529,
+              "expected": "TZH",
+              "tested": "XYP",
+              "raw": "QSTOERUNGTABESMELDUNGSOFORTDURQFUNKHQERHER"
+            },
+            {
+              "after": 13,
+              "score": -12.7962,
+              "expected": "TZH",
+              "tested": "LSV",
+              "raw": "SLODXWERDEXAVWDZBSLLIVIVRTWAOPTOUCQNASEUNQ"
+            },
+            {
+              "after": 13,
+              "score": -13.3392,
+              "expected": "TZH",
+              "tested": "NIT",
+              "raw": "SGZHXHXJEKMORRQKEGEBTTNOEJYKDSOUEGCHNEZNEN"
+            },
+            {
+              "after": 13,
+              "score": -14.4837,
+              "expected": "TZH",
+              "tested": "QAS",
+              "raw": "YWVKQLLJUCHERPMUXNWAABENNDXACABSIHTPOIDAQR"
+            }
+          ]
+        },
+        "cover": {
+          "natural_rank": 14714,
+          "injected_rank": 1,
+          "best": [
+            {
+              "after": 13,
+              "score": 59.9118,
+              "expected": "TZH",
+              "tested": "XYP",
+              "raw": "QSTOERUNGTABESMELDUNGSOFORTDURQFUNKHQERHER"
+            },
+            {
+              "after": 13,
+              "score": 20.1761,
+              "expected": "TZH",
+              "tested": "JPB",
+              "raw": "MITWTVANXIOTPDOUGMNOWDQVLARCNRTBEIPJRSODEN"
+            },
+            {
+              "after": 13,
+              "score": 19.3496,
+              "expected": "TZH",
+              "tested": "MUQ",
+              "raw": "LPQCYASAKIWRJRFTEYMRENZNBVTSYAHDIEPQRITTOD"
+            },
+            {
+              "after": 13,
+              "score": 18.2921,
+              "expected": "TZH",
+              "tested": "YKD",
+              "raw": "EPCARLIIAWOMLHKASPISWEWXLNIUSNPLBUIMQQJGPC"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "best": {
+    "combined": [
+      {
+        "after": 13,
+        "score": 117.9294,
+        "expected": "TZH",
+        "tested": "XYP",
+        "raw": "QSTOERUNGTABESMELDUNGSOFORTDURQFUNKHQERHER"
+      },
+      {
+        "after": 13,
+        "score": 5.2555,
+        "expected": "TZH",
+        "tested": "LSV",
+        "raw": "SLODXWERDEXAVWDZBSLLIVIVRTWAOPTOUCQNASEUNQ"
+      },
+      {
+        "after": 13,
+        "score": 2.3542,
+        "expected": "TZH",
+        "tested": "JPB",
+        "raw": "MITWTVANXIOTPDOUGMNOWDQVLARCNRTBEIPJRSODEN"
+      },
+      {
+        "after": 13,
+        "score": 1.1198,
+        "expected": "TZH",
+        "tested": "TNP",
+        "raw": "HIBQINAOFZVQYTXCKMHQUNVEXJYSINDEELSSGOBSOZ"
+      }
+    ],
+    "language": [
+      {
+        "after": 13,
+        "score": 68.1719,
+        "expected": "TZH",
+        "tested": "XYP",
+        "raw": "QSTOERUNGTABESMELDUNGSOFORTDURQFUNKHQERHER"
+      },
+      {
+        "after": 13,
+        "score": 5.1444,
+        "expected": "TZH",
+        "tested": "LSV",
+        "raw": "SLODXWERDEXAVWDZBSLLIVIVRTWAOPTOUCQNASEUNQ"
+      },
+      {
+        "after": 13,
+        "score": 1.2202,
+        "expected": "TZH",
+        "tested": "TNP",
+        "raw": "HIBQINAOFZVQYTXCKMHQUNVEXJYSINDEELSSGOBSOZ"
+      },
+      {
+        "after": 13,
+        "score": 0.037,
+        "expected": "TZH",
+        "tested": "JPB",
+        "raw": "MITWTVANXIOTPDOUGMNOWDQVLARCNRTBEIPJRSODEN"
+      }
+    ],
+    "adjusted": [
+      {
+        "after": 13,
+        "score": 58.5382,
+        "expected": "TZH",
+        "tested": "XYP",
+        "raw": "QSTOERUNGTABESMELDUNGSOFORTDURQFUNKHQERHER"
+      },
+      {
+        "after": 13,
+        "score": 6.2716,
+        "expected": "TZH",
+        "tested": "MUQ",
+        "raw": "LPQCYASAKIWRJRFTEYMRENZNBVTSYAHDIEPQRITTOD"
+      },
+      {
+        "after": 13,
+        "score": 3.8278,
+        "expected": "TZH",
+        "tested": "MJX",
+        "raw": "RZEANWKPKAFVHLTWCONQZVIKIOKDDVASJAFYXQDMIF"
+      },
+      {
+        "after": 13,
+        "score": 3.8278,
+        "expected": "TZH",
+        "tested": "NKX",
+        "raw": "RZEANWKPKAFVHLTWCONQZVIKIOKDDVASJAFYXQDMIF"
+      }
+    ],
+    "word": [
+      {
+        "after": 13,
+        "score": 15.5176,
+        "expected": "TZH",
+        "tested": "XYP",
+        "raw": "QSTOERUNGTABESMELDUNGSOFORTDURQFUNKHQERHER"
+      },
+      {
+        "after": 13,
+        "score": 6.5744,
+        "expected": "TZH",
+        "tested": "LSV",
+        "raw": "SLODXWERDEXAVWDZBSLLIVIVRTWAOPTOUCQNASEUNQ"
+      },
+      {
+        "after": 13,
+        "score": 6.4904,
+        "expected": "TZH",
+        "tested": "IUL",
+        "raw": "AXDETDZJYRZHZFKTDAGDAIQIXSSZWWQPGLEAHIDBUB"
+      },
+      {
+        "after": 13,
+        "score": 6.48,
+        "expected": "TZH",
+        "tested": "VGU",
+        "raw": "DZDJGAEMOHVWVRUNMBFYPERNFCJUFHVIJIMMCVXYTJ"
+      }
+    ],
+    "quad": [
+      {
+        "after": 13,
+        "score": 63.529,
+        "expected": "TZH",
+        "tested": "XYP",
+        "raw": "QSTOERUNGTABESMELDUNGSOFORTDURQFUNKHQERHER"
+      },
+      {
+        "after": 13,
+        "score": -12.7962,
+        "expected": "TZH",
+        "tested": "LSV",
+        "raw": "SLODXWERDEXAVWDZBSLLIVIVRTWAOPTOUCQNASEUNQ"
+      },
+      {
+        "after": 13,
+        "score": -13.3392,
+        "expected": "TZH",
+        "tested": "NIT",
+        "raw": "SGZHXHXJEKMORRQKEGEBTTNOEJYKDSOUEGCHNEZNEN"
+      },
+      {
+        "after": 13,
+        "score": -14.4837,
+        "expected": "TZH",
+        "tested": "QAS",
+        "raw": "YWVKQLLJUCHERPMUXNWAABENNDXACABSIHTPOIDAQR"
+      }
+    ],
+    "cover": [
+      {
+        "after": 13,
+        "score": 59.9118,
+        "expected": "TZH",
+        "tested": "XYP",
+        "raw": "QSTOERUNGTABESMELDUNGSOFORTDURQFUNKHQERHER"
+      },
+      {
+        "after": 13,
+        "score": 20.1761,
+        "expected": "TZH",
+        "tested": "JPB",
+        "raw": "MITWTVANXIOTPDOUGMNOWDQVLARCNRTBEIPJRSODEN"
+      },
+      {
+        "after": 13,
+        "score": 19.3496,
+        "expected": "TZH",
+        "tested": "MUQ",
+        "raw": "LPQCYASAKIWRJRFTEYMRENZNBVTSYAHDIEPQRITTOD"
+      },
+      {
+        "after": 13,
+        "score": 18.2921,
+        "expected": "TZH",
+        "tested": "YKD",
+        "raw": "EPCARLIIAWOMLHKASPISWEWXLNIUSNPLBUIMQQJGPC"
+      }
+    ]
+  },
+  "claimed_solution": false
+}

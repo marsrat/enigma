@@ -1,0 +1,11166 @@
+{
+ "source": "review.json",
+ "table": [
+  {
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "slots": 20,
+   "count": 2,
+   "readings": 2,
+   "nearest": 5,
+   "distances": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   "chosen": [
+    {
+     "order": "532",
+     "ring": "NVG",
+     "start": "TZU",
+     "board": "AW BC EJ GL HY IS KZ MQ NP TX",
+     "raw": "WOBLUIBZTAGENMULDUTG",
+     "physical": 114394,
+     "id": 162358,
+     "fits": [
+      {
+       "hyp": 0,
+       "bad": [
+        5,
+        8,
+        13,
+        15,
+        19
+       ]
+      },
+      {
+       "hyp": 6,
+       "bad": [
+        13,
+        15,
+        19
+       ]
+      }
+     ],
+     "free": "--------------------",
+     "free_lex": 0.0,
+     "error_model": {
+      "raw": "WOBLUIBZTAGENMULDUTG",
+      "correct": 15,
+      "wrong": 5,
+      "log_gain": -1.3464,
+      "edits": [
+       [
+        5,
+        "E",
+        "U",
+        "B",
+        "G",
+        2,
+        -0.152
+       ],
+       [
+        8,
+        "T",
+        "Z",
+        "G",
+        "R",
+        1,
+        0.512
+       ],
+       [
+        13,
+        "S",
+        "N",
+        "Q",
+        "P",
+        2,
+        -0.245
+       ],
+       [
+        15,
+        "E",
+        "U",
+        "G",
+        "K",
+        2,
+        -0.604
+       ],
+       [
+        19,
+        "N",
+        "T",
+        "Z",
+        "F",
+        3,
+        -0.858
+       ]
+      ],
+      "conditional_score": 35.7978
+     }
+    },
+    {
+     "order": "431",
+     "ring": "CVE",
+     "start": "SDF",
+     "board": "AK CZ EN FL GR IQ JU MV TW XY",
+     "raw": "WHBLSIBTTAGEMMELDUQQ",
+     "physical": 209712,
+     "id": 186785,
+     "fits": [
+      {
+       "hyp": 0,
+       "bad": [
+        2,
+        5,
+        13,
+        19,
+        20
+       ]
+      }
+     ],
+     "free": "--------------------",
+     "free_lex": 0.0,
+     "error_model": {
+      "raw": "WHBLSIBTTAGEMMELDUQQ",
+      "correct": 15,
+      "wrong": 5,
+      "log_gain": -0.435,
+      "edits": [
+       [
+        2,
+        "O",
+        "H",
+        "P",
+        "I",
+        2,
+        -0.419
+       ],
+       [
+        5,
+        "E",
+        "S",
+        "T",
+        "G",
+        2,
+        0.153
+       ],
+       [
+        13,
+        "S",
+        "M",
+        "J",
+        "P",
+        1,
+        0.918
+       ],
+       [
+        19,
+        "N",
+        "Q",
+        "K",
+        "F",
+        2,
+        -0.611
+       ],
+       [
+        20,
+        "G",
+        "Q",
+        "L",
+        "U",
+        2,
+        -0.477
+       ]
+      ],
+      "conditional_score": 36.7092
+     }
+    }
+   ]
+  },
+  {
+   "guess": "WOBLEIBT.....MELDUNG",
+   "slots": 15,
+   "count": 721,
+   "readings": 674,
+   "nearest": 2,
+   "distances": [
+    0,
+    0,
+    6,
+    668
+   ],
+   "chosen": [
+    {
+     "order": "431",
+     "ring": "SPQ",
+     "start": "ERT",
+     "board": "AP BT DY EO FV GI HX JK MN QS",
+     "raw": "WOBTLIBBFLAKMMELDUNG",
+     "physical": 23280,
+     "id": 342111,
+     "fits": [
+      {
+       "hyp": 1,
+       "bad": [
+        4,
+        5,
+        8
+       ]
+      }
+     ],
+     "free": "--------FLAKM-------",
+     "free_lex": 4.124883651733398,
+     "error_model": {
+      "raw": "WOBTLIBBFLAKMMELDUNG",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": -0.1053,
+      "edits": [
+       [
+        4,
+        "L",
+        "T",
+        "C",
+        "A",
+        2,
+        -0.455
+       ],
+       [
+        5,
+        "E",
+        "L",
+        "J",
+        "G",
+        2,
+        -0.19
+       ],
+       [
+        8,
+        "T",
+        "B",
+        "L",
+        "R",
+        1,
+        0.54
+       ]
+      ],
+      "conditional_score": 31.4679
+     }
+    },
+    {
+     "order": "415",
+     "ring": "AMN",
+     "start": "DEF",
+     "board": "AQ EL GO IK MT NV PR SU WY XZ",
+     "raw": "WWBMEIBLSMEEKMELDUNG",
+     "physical": 791297,
+     "id": 336458,
+     "fits": [
+      {
+       "hyp": 1,
+       "bad": [
+        2,
+        4,
+        8
+       ]
+      }
+     ],
+     "free": "--------SMEEK-------",
+     "free_lex": 3.648284435272217,
+     "error_model": {
+      "raw": "WWBMEIBLSMEEKMELDUNG",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": 1.8443,
+      "edits": [
+       [
+        2,
+        "O",
+        "W",
+        "S",
+        "I",
+        1,
+        0.386
+       ],
+       [
+        4,
+        "L",
+        "M",
+        "T",
+        "A",
+        1,
+        1.077
+       ],
+       [
+        8,
+        "T",
+        "L",
+        "N",
+        "R",
+        1,
+        0.382
+       ]
+      ],
+      "conditional_score": 33.4175
+     }
+    },
+    {
+     "order": "523",
+     "ring": "CSO",
+     "start": "GFD",
+     "board": "AF BU DV HX IL JK MT OQ PY RS",
+     "raw": "WCBLEIBTFLLDLGMLDUNG",
+     "physical": 438268,
+     "id": 301849,
+     "fits": [
+      {
+       "hyp": 1,
+       "bad": [
+        2,
+        14,
+        15
+       ]
+      }
+     ],
+     "free": "--------FLLDL-------",
+     "free_lex": 3.648284435272217,
+     "error_model": {
+      "raw": "WCBLEIBTFLLDLGMLDUNG",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": -0.1587,
+      "edits": [
+       [
+        2,
+        "O",
+        "C",
+        "B",
+        "I",
+        2,
+        -0.422
+       ],
+       [
+        14,
+        "M",
+        "G",
+        "L",
+        "N",
+        2,
+        -0.363
+       ],
+       [
+        15,
+        "E",
+        "M",
+        "Q",
+        "K",
+        1,
+        0.626
+       ]
+      ],
+      "conditional_score": 31.4145
+     }
+    },
+    {
+     "order": "523",
+     "ring": "CSO",
+     "start": "GFD",
+     "board": "AF BU CO DV HX IL JK MT PY RS",
+     "raw": "WOBLEIJTFILDLGMLDUNG",
+     "physical": 438268,
+     "id": 301849,
+     "fits": [
+      {
+       "hyp": 1,
+       "bad": [
+        7,
+        14,
+        15
+       ]
+      }
+     ],
+     "free": "--------FILDL-------",
+     "free_lex": 3.648284435272217,
+     "error_model": {
+      "raw": "WOBLEIJTFILDLGMLDUNG",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": -0.3244,
+      "edits": [
+       [
+        7,
+        "B",
+        "J",
+        "C",
+        "Q",
+        2,
+        -0.431
+       ],
+       [
+        14,
+        "M",
+        "G",
+        "L",
+        "N",
+        2,
+        -0.363
+       ],
+       [
+        15,
+        "E",
+        "M",
+        "C",
+        "K",
+        1,
+        0.47
+       ]
+      ],
+      "conditional_score": 31.2488
+     }
+    },
+    {
+     "order": "435",
+     "ring": "SCZ",
+     "start": "BGT",
+     "board": "AY BZ CF DX EJ GT MP NU OV RS",
+     "raw": "COBLEIFHUIAILMELDUNG",
+     "physical": 726649,
+     "id": 94088,
+     "fits": [
+      {
+       "hyp": 1,
+       "bad": [
+        1,
+        7,
+        8
+       ]
+      }
+     ],
+     "free": "--------UIAIL-------",
+     "free_lex": 3.648284435272217,
+     "error_model": {
+      "raw": "COBLEIFHUIAILMELDUNG",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": -1.8514,
+      "edits": [
+       [
+        1,
+        "W",
+        "C",
+        "J",
+        "Z",
+        3,
+        -0.82
+       ],
+       [
+        7,
+        "B",
+        "F",
+        "E",
+        "Q",
+        3,
+        -0.769
+       ],
+       [
+        8,
+        "T",
+        "H",
+        "V",
+        "R",
+        2,
+        -0.263
+       ]
+      ],
+      "conditional_score": 29.7219
+     }
+    },
+    {
+     "order": "435",
+     "ring": "SCZ",
+     "start": "BGT",
+     "board": "AY BZ DX EJ FW GT MP NU OV RS",
+     "raw": "WOBLEICHUIAILMELDUDG",
+     "physical": 726649,
+     "id": 94088,
+     "fits": [
+      {
+       "hyp": 1,
+       "bad": [
+        7,
+        8,
+        19
+       ]
+      }
+     ],
+     "free": "--------UIAIL-------",
+     "free_lex": 3.648284435272217,
+     "error_model": {
+      "raw": "WOBLEICHUIAILMELDUDG",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": -0.2115,
+      "edits": [
+       [
+        7,
+        "B",
+        "C",
+        "E",
+        "Q",
+        3,
+        -0.544
+       ],
+       [
+        8,
+        "T",
+        "H",
+        "V",
+        "R",
+        2,
+        -0.263
+       ],
+       [
+        19,
+        "N",
+        "D",
+        "C",
+        "F",
+        1,
+        0.595
+       ]
+      ],
+      "conditional_score": 31.3617
+     }
+    },
+    {
+     "order": "521",
+     "ring": "ZEG",
+     "start": "HJK",
+     "board": "BJ CF DY HI KM LX NT OR PU SZ",
+     "raw": "WOBLEHBTAQNASQELDMNG",
+     "physical": 264908,
+     "id": 93422,
+     "fits": [
+      {
+       "hyp": 1,
+       "bad": [
+        6,
+        14,
+        18
+       ]
+      }
+     ],
+     "free": "--------AQNAS-------",
+     "free_lex": 3.5815930366516113,
+     "error_model": {
+      "raw": "WOBLEHBTAQNASQELDMNG",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": -1.4931,
+      "edits": [
+       [
+        6,
+        "I",
+        "H",
+        "F",
+        "N",
+        2,
+        -0.186
+       ],
+       [
+        14,
+        "M",
+        "Q",
+        "V",
+        "N",
+        3,
+        -0.916
+       ],
+       [
+        18,
+        "U",
+        "M",
+        "Q",
+        "L",
+        2,
+        -0.391
+       ]
+      ],
+      "conditional_score": 30.0802
+     }
+    },
+    {
+     "order": "235",
+     "ring": "NCF",
+     "start": "DOR",
+     "board": "AL CH DP FG KT MS NY OR QU XZ",
+     "raw": "WOBLEDBIONRMDMELDUOG",
+     "physical": 1257329,
+     "id": 134172,
+     "fits": [
+      {
+       "hyp": 1,
+       "bad": [
+        6,
+        8,
+        19
+       ]
+      }
+     ],
+     "free": "--------ONRMD-------",
+     "free_lex": 3.648284435272217,
+     "error_model": {
+      "raw": "WOBLEDBIONRMDMELDUOG",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": -1.3895,
+      "edits": [
+       [
+        6,
+        "I",
+        "D",
+        "C",
+        "N",
+        2,
+        -0.49
+       ],
+       [
+        8,
+        "T",
+        "I",
+        "U",
+        "R",
+        2,
+        -0.577
+       ],
+       [
+        19,
+        "N",
+        "O",
+        "I",
+        "F",
+        2,
+        -0.323
+       ]
+      ],
+      "conditional_score": 30.1837
+     }
+    },
+    {
+     "order": "521",
+     "ring": "QGN",
+     "start": "EDC",
+     "board": "AZ BL CP DW FH GI JS KU MX VY",
+     "raw": "WOBLEIELOSAQTGELDUNG",
+     "physical": 640029,
+     "id": 607661,
+     "fits": [
+      {
+       "hyp": 1,
+       "bad": [
+        7,
+        8,
+        14
+       ]
+      }
+     ],
+     "free": "--------OSAQT-------",
+     "free_lex": 3.0972530841827393,
+     "error_model": {
+      "raw": "WOBLEIELOSAQTGELDUNG",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": -1.9655,
+      "edits": [
+       [
+        7,
+        "B",
+        "E",
+        "I",
+        "Q",
+        3,
+        -1.075
+       ],
+       [
+        8,
+        "T",
+        "L",
+        "H",
+        "R",
+        2,
+        -0.319
+       ],
+       [
+        14,
+        "M",
+        "G",
+        "J",
+        "N",
+        3,
+        -0.571
+       ]
+      ],
+      "conditional_score": 29.6077
+     }
+    },
+    {
+     "order": "231",
+     "ring": "SFA",
+     "start": "JHG",
+     "board": "AC BN DU EQ FS GI JR LP OY VW",
+     "raw": "WOBLEXBTCRSQGMGLTUNG",
+     "physical": 392626,
+     "id": 169734,
+     "fits": [
+      {
+       "hyp": 1,
+       "bad": [
+        6,
+        15,
+        17
+       ]
+      }
+     ],
+     "free": "--------CRSQG-------",
+     "free_lex": 3.0475106239318848,
+     "error_model": {
+      "raw": "WOBLEXBTCRSQGMGLTUNG",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": 0.7376,
+      "edits": [
+       [
+        6,
+        "I",
+        "X",
+        "E",
+        "N",
+        1,
+        1.008
+       ],
+       [
+        15,
+        "E",
+        "G",
+        "D",
+        "K",
+        1,
+        0.31
+       ],
+       [
+        17,
+        "D",
+        "T",
+        "K",
+        "R",
+        2,
+        -0.58
+       ]
+      ],
+      "conditional_score": 32.3109
+     }
+    },
+    {
+     "order": "521",
+     "ring": "AEK",
+     "start": "FDS",
+     "board": "AT BH CN DP ER FL GW IK QV SU",
+     "raw": "WOBLELBTYSCKKMELDJNI",
+     "physical": 439988,
+     "id": 337982,
+     "fits": [
+      {
+       "hyp": 1,
+       "bad": [
+        6,
+        18,
+        20
+       ]
+      }
+     ],
+     "free": "--------YSCKK-------",
+     "free_lex": 3.0475106239318848,
+     "error_model": {
+      "raw": "WOBLELBTYSCKKMELDJNI",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": -0.7751,
+      "edits": [
+       [
+        6,
+        "I",
+        "L",
+        "A",
+        "N",
+        2,
+        -0.516
+       ],
+       [
+        18,
+        "U",
+        "J",
+        "B",
+        "L",
+        2,
+        -0.174
+       ],
+       [
+        20,
+        "G",
+        "I",
+        "H",
+        "U",
+        2,
+        -0.085
+       ]
+      ],
+      "conditional_score": 30.7981
+     }
+    },
+    {
+     "order": "432",
+     "ring": "YCK",
+     "start": "XYZ",
+     "board": "AK BV CO EY FJ GN HT IM PZ UX",
+     "raw": "WOBLEEBTOHFRAMMLDQNG",
+     "physical": 810488,
+     "id": 87791,
+     "fits": [
+      {
+       "hyp": 1,
+       "bad": [
+        6,
+        15,
+        18
+       ]
+      }
+     ],
+     "free": "--------OHFRA-------",
+     "free_lex": 2.4497592449188232,
+     "error_model": {
+      "raw": "WOBLEEBTOHFRAMMLDQNG",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": -0.4836,
+      "edits": [
+       [
+        6,
+        "I",
+        "E",
+        "W",
+        "N",
+        2,
+        -0.55
+       ],
+       [
+        15,
+        "E",
+        "M",
+        "Q",
+        "K",
+        1,
+        0.626
+       ],
+       [
+        18,
+        "U",
+        "Q",
+        "A",
+        "L",
+        2,
+        -0.56
+       ]
+      ],
+      "conditional_score": 31.0896
+     }
+    },
+    {
+     "order": "413",
+     "ring": "QPO",
+     "start": "WUK",
+     "board": "CF DO GR HT IN JP KZ LV QW SU",
+     "raw": "WOBLIIBTUDZWZMELHUNG",
+     "physical": 973738,
+     "id": 179968,
+     "fits": [
+      {
+       "hyp": 1,
+       "bad": [
+        5,
+        17
+       ]
+      }
+     ],
+     "free": "--------UDZWZ-------",
+     "free_lex": -1.2109038829803467,
+     "error_model": {
+      "raw": "WOBLIIBTUDZWZMELHUNG",
+      "correct": 13,
+      "wrong": 2,
+      "log_gain": -0.6388,
+      "edits": [
+       [
+        5,
+        "E",
+        "I",
+        "J",
+        "G",
+        2,
+        -0.186
+       ],
+       [
+        17,
+        "D",
+        "H",
+        "O",
+        "R",
+        2,
+        -0.453
+       ]
+      ],
+      "conditional_score": 35.8879
+     }
+    },
+    {
+     "order": "542",
+     "ring": "OGE",
+     "start": "GBT",
+     "board": "AH DI EK FT GQ MZ NV PU RY SX",
+     "raw": "COBLEIBTSZWOKMEDDUNY",
+     "physical": 1608070,
+     "id": 188489,
+     "fits": [
+      {
+       "hyp": 1,
+       "bad": [
+        1,
+        16,
+        20
+       ]
+      }
+     ],
+     "free": "--------SZWOK-------",
+     "free_lex": 2.053874969482422,
+     "error_model": {
+      "raw": "COBLEIBTSZWOKMEDDUNY",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": 1.0146,
+      "edits": [
+       [
+        1,
+        "W",
+        "C",
+        "G",
+        "Z",
+        1,
+        0.44
+       ],
+       [
+        16,
+        "L",
+        "D",
+        "Y",
+        "X",
+        1,
+        0.838
+       ],
+       [
+        20,
+        "G",
+        "Y",
+        "E",
+        "U",
+        2,
+        -0.263
+       ]
+      ],
+      "conditional_score": 32.5878
+     }
+    },
+    {
+     "order": "521",
+     "ring": "QGN",
+     "start": "EDC",
+     "board": "AZ BL CP DW FH GI JV KU MX SY",
+     "raw": "WOBLEIELOVAQTGELDUNG",
+     "physical": 640029,
+     "id": 607661,
+     "fits": [
+      {
+       "hyp": 1,
+       "bad": [
+        7,
+        8,
+        14
+       ]
+      }
+     ],
+     "free": "--------OVAQT-------",
+     "free_lex": 2.023268461227417,
+     "error_model": {
+      "raw": "WOBLEIELOVAQTGELDUNG",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": -1.7075,
+      "edits": [
+       [
+        7,
+        "B",
+        "E",
+        "I",
+        "Q",
+        3,
+        -1.075
+       ],
+       [
+        8,
+        "T",
+        "L",
+        "H",
+        "R",
+        2,
+        -0.319
+       ],
+       [
+        14,
+        "M",
+        "G",
+        "Y",
+        "N",
+        2,
+        -0.313
+       ]
+      ],
+      "conditional_score": 29.8657
+     }
+    }
+   ]
+  },
+  {
+   "guess": "WOBLEIBT.......FRAGE",
+   "slots": 13,
+   "count": 491,
+   "readings": 442,
+   "nearest": 2,
+   "distances": [
+    0,
+    0,
+    442
+   ],
+   "chosen": [
+    {
+     "order": "512",
+     "ring": "CZV",
+     "start": "EID",
+     "board": "BS CJ DN EU FZ IY KW MQ OX RV",
+     "raw": "WOBGEIBTDUENMJUFLAGE",
+     "physical": 1598095,
+     "id": 1594,
+     "fits": [
+      {
+       "hyp": 2,
+       "bad": [
+        4,
+        17
+       ]
+      },
+      {
+       "hyp": 36,
+       "bad": [
+        4,
+        15,
+        17
+       ]
+      },
+      {
+       "hyp": 37,
+       "bad": [
+        4,
+        17,
+        20
+       ]
+      }
+     ],
+     "free": "--------DUENMJU-----",
+     "free_lex": 5.2658796310424805,
+     "error_model": {
+      "raw": "WOBGEIBTDUENMJUFLAGE",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": -0.317,
+      "edits": [
+       [
+        4,
+        "L",
+        "G",
+        "B",
+        "A",
+        3,
+        -0.848
+       ],
+       [
+        17,
+        "R",
+        "L",
+        "L",
+        "R",
+        1,
+        0.531
+       ]
+      ],
+      "conditional_score": 30.0186
+     }
+    },
+    {
+     "order": "512",
+     "ring": "CZV",
+     "start": "EID",
+     "board": "AL BS DN EU FZ IY KW MQ OX RV",
+     "raw": "WOBBEIBTDUENMCUFAAGE",
+     "physical": 1598095,
+     "id": 1594,
+     "fits": [
+      {
+       "hyp": 2,
+       "bad": [
+        4,
+        17
+       ]
+      },
+      {
+       "hyp": 36,
+       "bad": [
+        4,
+        15,
+        17
+       ]
+      },
+      {
+       "hyp": 37,
+       "bad": [
+        4,
+        17,
+        20
+       ]
+      }
+     ],
+     "free": "--------DUENMCU-----",
+     "free_lex": 5.2658796310424805,
+     "error_model": {
+      "raw": "WOBBEIBTDUENMCUFAAGE",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": -0.2018,
+      "edits": [
+       [
+        4,
+        "L",
+        "B",
+        "G",
+        "A",
+        2,
+        -0.6
+       ],
+       [
+        17,
+        "R",
+        "A",
+        "A",
+        "R",
+        1,
+        0.399
+       ]
+      ],
+      "conditional_score": 30.1338
+     }
+    },
+    {
+     "order": "215",
+     "ring": "NXE",
+     "start": "AFF",
+     "board": "BH CJ EO FR GV IK LQ NY SW XZ",
+     "raw": "WOBLEIBTECKOHEIFZAGF",
+     "physical": 1010720,
+     "id": 342941,
+     "fits": [
+      {
+       "hyp": 2,
+       "bad": [
+        17,
+        20
+       ]
+      },
+      {
+       "hyp": 36,
+       "bad": [
+        15,
+        17,
+        20
+       ]
+      },
+      {
+       "hyp": 37,
+       "bad": [
+        17,
+        20
+       ]
+      }
+     ],
+     "free": "--------ECKOHEI-----",
+     "free_lex": 4.342101097106934,
+     "error_model": {
+      "raw": "WOBLEIBTECKOHEIFZAGF",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": 0.1631,
+      "edits": [
+       [
+        17,
+        "R",
+        "Z",
+        "Z",
+        "R",
+        2,
+        0.363
+       ],
+       [
+        20,
+        "E",
+        "F",
+        "Z",
+        "U",
+        3,
+        -0.2
+       ]
+      ],
+      "conditional_score": 30.4986
+     }
+    },
+    {
+     "order": "125",
+     "ring": "GNP",
+     "start": "KLO",
+     "board": "AO BY CE DV FW GZ JK NU QT RS",
+     "raw": "WOBLEIBTFYNMEESFVHGE",
+     "physical": 857517,
+     "id": 179113,
+     "fits": [
+      {
+       "hyp": 2,
+       "bad": [
+        17,
+        18
+       ]
+      },
+      {
+       "hyp": 36,
+       "bad": [
+        15,
+        17,
+        18
+       ]
+      },
+      {
+       "hyp": 37,
+       "bad": [
+        17,
+        18,
+        20
+       ]
+      }
+     ],
+     "free": "--------FYNMEES-----",
+     "free_lex": 4.337893009185791,
+     "error_model": {
+      "raw": "WOBLEIBTFYNMEESFVHGE",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": -0.8804,
+      "edits": [
+       [
+        17,
+        "R",
+        "V",
+        "V",
+        "R",
+        2,
+        -0.291
+       ],
+       [
+        18,
+        "A",
+        "H",
+        "U",
+        "L",
+        2,
+        -0.589
+       ]
+      ],
+      "conditional_score": 29.4552
+     }
+    },
+    {
+     "order": "235",
+     "ring": "PCZ",
+     "start": "AFF",
+     "board": "AI BW CX DR JZ LU MP OY QV ST",
+     "raw": "WOBLEIETBHLENRIFKAGE",
+     "physical": 1009893,
+     "id": 341464,
+     "fits": [
+      {
+       "hyp": 2,
+       "bad": [
+        7,
+        17
+       ]
+      },
+      {
+       "hyp": 36,
+       "bad": [
+        7,
+        15,
+        17
+       ]
+      },
+      {
+       "hyp": 37,
+       "bad": [
+        7,
+        17,
+        20
+       ]
+      }
+     ],
+     "free": "--------BHLENRI-----",
+     "free_lex": 3.9086031913757324,
+     "error_model": {
+      "raw": "WOBLEIETBHLENRIFKAGE",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": 0.0252,
+      "edits": [
+       [
+        7,
+        "B",
+        "E",
+        "G",
+        "Q",
+        1,
+        0.66
+       ],
+       [
+        17,
+        "R",
+        "K",
+        "K",
+        "R",
+        2,
+        -0.635
+       ]
+      ],
+      "conditional_score": 30.3607
+     }
+    },
+    {
+     "order": "215",
+     "ring": "SCG",
+     "start": "DSA",
+     "board": "AC BP DY EU FQ GN HX IR JO MT",
+     "raw": "WOBLQIBTLAAMTXAFSAGE",
+     "physical": 463028,
+     "id": 341816,
+     "fits": [
+      {
+       "hyp": 2,
+       "bad": [
+        5,
+        17
+       ]
+      },
+      {
+       "hyp": 36,
+       "bad": [
+        5,
+        15,
+        17
+       ]
+      },
+      {
+       "hyp": 37,
+       "bad": [
+        5,
+        17,
+        20
+       ]
+      }
+     ],
+     "free": "--------LAAMTXA-----",
+     "free_lex": 2.9650163650512695,
+     "error_model": {
+      "raw": "WOBLQIBTLAAMTXAFSAGE",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": 0.872,
+      "edits": [
+       [
+        5,
+        "E",
+        "Q",
+        "D",
+        "G",
+        1,
+        0.315
+       ],
+       [
+        17,
+        "R",
+        "S",
+        "S",
+        "R",
+        1,
+        0.557
+       ]
+      ],
+      "conditional_score": 31.2076
+     }
+    },
+    {
+     "order": "235",
+     "ring": "PCZ",
+     "start": "AFF",
+     "board": "AI BW CX DT JZ LU MP OY QV RS",
+     "raw": "WOBLEIETBHLENTIFQAGE",
+     "physical": 1009893,
+     "id": 341464,
+     "fits": [
+      {
+       "hyp": 2,
+       "bad": [
+        7,
+        17
+       ]
+      },
+      {
+       "hyp": 36,
+       "bad": [
+        7,
+        15,
+        17
+       ]
+      },
+      {
+       "hyp": 37,
+       "bad": [
+        7,
+        17,
+        20
+       ]
+      }
+     ],
+     "free": "--------BHLENTI-----",
+     "free_lex": 3.3637521266937256,
+     "error_model": {
+      "raw": "WOBLEIETBHLENTIFQAGE",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": 0.5186,
+      "edits": [
+       [
+        7,
+        "B",
+        "E",
+        "G",
+        "Q",
+        1,
+        0.66
+       ],
+       [
+        17,
+        "R",
+        "Q",
+        "Q",
+        "R",
+        2,
+        -0.141
+       ]
+      ],
+      "conditional_score": 30.8541
+     }
+    },
+    {
+     "order": "215",
+     "ring": "SCG",
+     "start": "DSA",
+     "board": "AC BP DY FQ GN HX IR JO KS MT",
+     "raw": "WOBLQIBTNAAMTXPFKAGE",
+     "physical": 463028,
+     "id": 341816,
+     "fits": [
+      {
+       "hyp": 2,
+       "bad": [
+        5,
+        17
+       ]
+      },
+      {
+       "hyp": 36,
+       "bad": [
+        5,
+        15,
+        17
+       ]
+      },
+      {
+       "hyp": 37,
+       "bad": [
+        5,
+        17,
+        20
+       ]
+      }
+     ],
+     "free": "--------NAAMTXP-----",
+     "free_lex": 2.405457019805908,
+     "error_model": {
+      "raw": "WOBLQIBTNAAMTXPFKAGE",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": -0.3165,
+      "edits": [
+       [
+        5,
+        "E",
+        "Q",
+        "R",
+        "G",
+        1,
+        0.318
+       ],
+       [
+        17,
+        "R",
+        "K",
+        "K",
+        "R",
+        2,
+        -0.635
+       ]
+      ],
+      "conditional_score": 30.0191
+     }
+    },
+    {
+     "order": "215",
+     "ring": "NXE",
+     "start": "AFF",
+     "board": "BH EO FR GV IK JM LQ NY SW XZ",
+     "raw": "WOBLEIBTEMKOHEIFZAGF",
+     "physical": 1010720,
+     "id": 342941,
+     "fits": [
+      {
+       "hyp": 2,
+       "bad": [
+        17,
+        20
+       ]
+      },
+      {
+       "hyp": 36,
+       "bad": [
+        15,
+        17,
+        20
+       ]
+      },
+      {
+       "hyp": 37,
+       "bad": [
+        17,
+        20
+       ]
+      }
+     ],
+     "free": "--------EMKOHEI-----",
+     "free_lex": 1.9038019180297852,
+     "error_model": {
+      "raw": "WOBLEIBTEMKOHEIFZAGF",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": 0.1631,
+      "edits": [
+       [
+        17,
+        "R",
+        "Z",
+        "Z",
+        "R",
+        2,
+        0.363
+       ],
+       [
+        20,
+        "E",
+        "F",
+        "Z",
+        "U",
+        3,
+        -0.2
+       ]
+      ],
+      "conditional_score": 30.4986
+     }
+    },
+    {
+     "order": "125",
+     "ring": "GNP",
+     "start": "KLO",
+     "board": "AO BY CE DM FW GZ JK NU QT RS",
+     "raw": "WOBLEIBTFYNDEESFMHGE",
+     "physical": 857517,
+     "id": 179113,
+     "fits": [
+      {
+       "hyp": 2,
+       "bad": [
+        17,
+        18
+       ]
+      },
+      {
+       "hyp": 36,
+       "bad": [
+        15,
+        17,
+        18
+       ]
+      },
+      {
+       "hyp": 37,
+       "bad": [
+        17,
+        18,
+        20
+       ]
+      }
+     ],
+     "free": "--------FYNDEES-----",
+     "free_lex": 2.8079400062561035,
+     "error_model": {
+      "raw": "WOBLEIBTFYNDEESFMHGE",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": -1.0581,
+      "edits": [
+       [
+        17,
+        "R",
+        "M",
+        "M",
+        "R",
+        2,
+        -0.469
+       ],
+       [
+        18,
+        "A",
+        "H",
+        "U",
+        "L",
+        2,
+        -0.589
+       ]
+      ],
+      "conditional_score": 29.2775
+     }
+    },
+    {
+     "order": "215",
+     "ring": "NXE",
+     "start": "AFF",
+     "board": "BH EO FR GV IK JU LQ NY SW XZ",
+     "raw": "WOBLEIBTEUKOHEIFZAGP",
+     "physical": 1010720,
+     "id": 342941,
+     "fits": [
+      {
+       "hyp": 2,
+       "bad": [
+        17,
+        20
+       ]
+      },
+      {
+       "hyp": 36,
+       "bad": [
+        15,
+        17,
+        20
+       ]
+      },
+      {
+       "hyp": 37,
+       "bad": [
+        17,
+        20
+       ]
+      }
+     ],
+     "free": "--------EUKOHEI-----",
+     "free_lex": 1.9421746730804443,
+     "error_model": {
+      "raw": "WOBLEIBTEUKOHEIFZAGP",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": -0.0729,
+      "edits": [
+       [
+        17,
+        "R",
+        "Z",
+        "Z",
+        "R",
+        2,
+        0.363
+       ],
+       [
+        20,
+        "E",
+        "P",
+        "Z",
+        "U",
+        3,
+        -0.436
+       ]
+      ],
+      "conditional_score": 30.2627
+     }
+    },
+    {
+     "order": "145",
+     "ring": "VZY",
+     "start": "HGF",
+     "board": "AN DQ EK FR GI HY JO LZ MP TX",
+     "raw": "WOSLEIBTBGEFOIEFNAGE",
+     "physical": 407656,
+     "id": 342245,
+     "fits": [
+      {
+       "hyp": 2,
+       "bad": [
+        3,
+        17
+       ]
+      },
+      {
+       "hyp": 36,
+       "bad": [
+        3,
+        15,
+        17
+       ]
+      },
+      {
+       "hyp": 37,
+       "bad": [
+        3,
+        17,
+        20
+       ]
+      }
+     ],
+     "free": "--------BGEFOIE-----",
+     "free_lex": 1.9181243181228638,
+     "error_model": {
+      "raw": "WOSLEIBTBGEFOIEFNAGE",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": 0.0422,
+      "edits": [
+       [
+        3,
+        "B",
+        "S",
+        "Z",
+        "X",
+        2,
+        -0.343
+       ],
+       [
+        17,
+        "R",
+        "N",
+        "N",
+        "R",
+        1,
+        0.385
+       ]
+      ],
+      "conditional_score": 30.3777
+     }
+    },
+    {
+     "order": "142",
+     "ring": "QCT",
+     "start": "XYZ",
+     "board": "AE CQ DT FJ IW LU MN OP RS VZ",
+     "raw": "WABLEIBTFXSIQGUFYAGE",
+     "physical": 815887,
+     "id": 75614,
+     "fits": [
+      {
+       "hyp": 2,
+       "bad": [
+        2,
+        17
+       ]
+      },
+      {
+       "hyp": 36,
+       "bad": [
+        2,
+        15,
+        17
+       ]
+      },
+      {
+       "hyp": 37,
+       "bad": [
+        2,
+        17,
+        20
+       ]
+      }
+     ],
+     "free": "--------FXSIQGU-----",
+     "free_lex": 1.5501781702041626,
+     "error_model": {
+      "raw": "WABLEIBTFXSIQGUFYAGE",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": -1.3199,
+      "edits": [
+       [
+        2,
+        "O",
+        "A",
+        "Q",
+        "I",
+        3,
+        -1.011
+       ],
+       [
+        17,
+        "R",
+        "Y",
+        "Y",
+        "R",
+        2,
+        -0.309
+       ]
+      ],
+      "conditional_score": 29.0157
+     }
+    },
+    {
+     "order": "521",
+     "ring": "AYV",
+     "start": "GUT",
+     "board": "BJ FT HU IV LP MN OY QW RS XZ",
+     "raw": "WOBLEIBTXSEQUXLFNABE",
+     "physical": 861281,
+     "id": 338596,
+     "fits": [
+      {
+       "hyp": 2,
+       "bad": [
+        17,
+        19
+       ]
+      },
+      {
+       "hyp": 36,
+       "bad": [
+        15,
+        17,
+        19
+       ]
+      },
+      {
+       "hyp": 37,
+       "bad": [
+        17,
+        19,
+        20
+       ]
+      }
+     ],
+     "free": "--------XSEQUXL-----",
+     "free_lex": 1.6341698169708252,
+     "error_model": {
+      "raw": "WOBLEIBTXSEQUXLFNABE",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": 0.1581,
+      "edits": [
+       [
+        17,
+        "R",
+        "N",
+        "N",
+        "R",
+        1,
+        0.385
+       ],
+       [
+        19,
+        "G",
+        "B",
+        "X",
+        "F",
+        2,
+        -0.227
+       ]
+      ],
+      "conditional_score": 30.4936
+     }
+    },
+    {
+     "order": "215",
+     "ring": "NXE",
+     "start": "AFF",
+     "board": "BH DJ EO FR GV IK LQ NY SW XZ",
+     "raw": "WOBLEIBTEDKOHEIFZAGF",
+     "physical": 1010720,
+     "id": 342941,
+     "fits": [
+      {
+       "hyp": 2,
+       "bad": [
+        17,
+        20
+       ]
+      },
+      {
+       "hyp": 36,
+       "bad": [
+        15,
+        17,
+        20
+       ]
+      },
+      {
+       "hyp": 37,
+       "bad": [
+        17,
+        20
+       ]
+      }
+     ],
+     "free": "--------EDKOHEI-----",
+     "free_lex": 1.401572346687317,
+     "error_model": {
+      "raw": "WOBLEIBTEDKOHEIFZAGF",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": 0.1631,
+      "edits": [
+       [
+        17,
+        "R",
+        "Z",
+        "Z",
+        "R",
+        2,
+        0.363
+       ],
+       [
+        20,
+        "E",
+        "F",
+        "Z",
+        "U",
+        3,
+        -0.2
+       ]
+      ],
+      "conditional_score": 30.4986
+     }
+    }
+   ]
+  },
+  {
+   "guess": "........TAGESMELDUNG",
+   "slots": 12,
+   "count": 73527,
+   "readings": 69198,
+   "nearest": 0,
+   "distances": [
+    2,
+    502,
+    68694
+   ],
+   "chosen": [
+    {
+     "order": "215",
+     "ring": "OTA",
+     "start": "DFG",
+     "board": "AM BG CD FV KN LP OY QR TZ WX",
+     "raw": "KKORPHAUTAGESMELDUQS",
+     "physical": 219206,
+     "id": 326826,
+     "fits": [
+      {
+       "hyp": 3,
+       "bad": [
+        19,
+        20
+       ]
+      }
+     ],
+     "free": "KKORPHAU------------",
+     "free_lex": 8.166364669799805,
+     "error_model": {
+      "raw": "KKORPHAUTAGESMELDUQS",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": -0.3359,
+      "edits": [
+       [
+        19,
+        "N",
+        "Q",
+        "V",
+        "F",
+        2,
+        -0.075
+       ],
+       [
+        20,
+        "G",
+        "S",
+        "E",
+        "U",
+        2,
+        -0.261
+       ]
+      ],
+      "conditional_score": 26.904
+     }
+    },
+    {
+     "order": "241",
+     "ring": "QZE",
+     "start": "ROT",
+     "board": "AI BF CS DE GU HR JY KX NV TW",
+     "raw": "GFIOHARDTAGESMEODUNG",
+     "physical": 1658952,
+     "id": 335025,
+     "fits": [
+      {
+       "hyp": 3,
+       "bad": [
+        16
+       ]
+      },
+      {
+       "hyp": 6,
+       "bad": [
+        1,
+        2,
+        16
+       ]
+      }
+     ],
+     "free": "GFIOHARD------------",
+     "free_lex": 4.3152971267700195,
+     "error_model": {
+      "raw": "GFIOHARDTAGESMEODUNG",
+      "correct": 11,
+      "wrong": 1,
+      "log_gain": -0.9241,
+      "edits": [
+       [
+        16,
+        "L",
+        "O",
+        "R",
+        "X",
+        3,
+        -0.924
+       ]
+      ],
+      "conditional_score": 31.2694
+     }
+    },
+    {
+     "order": "241",
+     "ring": "QZE",
+     "start": "ROT",
+     "board": "AI BF CS DE GU HR JZ KX NV TW",
+     "raw": "YFIOHARDTAGESMEODUNG",
+     "physical": 1658952,
+     "id": 335025,
+     "fits": [
+      {
+       "hyp": 3,
+       "bad": [
+        16
+       ]
+      },
+      {
+       "hyp": 6,
+       "bad": [
+        1,
+        2,
+        16
+       ]
+      }
+     ],
+     "free": "YFIOHARD------------",
+     "free_lex": 3.670682430267334,
+     "error_model": {
+      "raw": "YFIOHARDTAGESMEODUNG",
+      "correct": 11,
+      "wrong": 1,
+      "log_gain": -0.9241,
+      "edits": [
+       [
+        16,
+        "L",
+        "O",
+        "R",
+        "X",
+        3,
+        -0.924
+       ]
+      ],
+      "conditional_score": 31.2694
+     }
+    },
+    {
+     "order": "241",
+     "ring": "QZE",
+     "start": "ROT",
+     "board": "AI BF CS DE GU HR KX NV TW YZ",
+     "raw": "JFIOHARDTAGESMEODUNG",
+     "physical": 1658952,
+     "id": 335025,
+     "fits": [
+      {
+       "hyp": 3,
+       "bad": [
+        16
+       ]
+      },
+      {
+       "hyp": 6,
+       "bad": [
+        1,
+        2,
+        16
+       ]
+      }
+     ],
+     "free": "JFIOHARD------------",
+     "free_lex": 3.3929121494293213,
+     "error_model": {
+      "raw": "JFIOHARDTAGESMEODUNG",
+      "correct": 11,
+      "wrong": 1,
+      "log_gain": -0.9241,
+      "edits": [
+       [
+        16,
+        "L",
+        "O",
+        "R",
+        "X",
+        3,
+        -0.924
+       ]
+      ],
+      "conditional_score": 31.2694
+     }
+    },
+    {
+     "order": "213",
+     "ring": "MXT",
+     "start": "GHJ",
+     "board": "AQ BP CL DN EZ GU IR JK MY ST",
+     "raw": "ENOYRDLYTLGESMELDUNE",
+     "physical": 255613,
+     "id": 207132,
+     "fits": [
+      {
+       "hyp": 3,
+       "bad": [
+        10,
+        20
+       ]
+      }
+     ],
+     "free": "ENOYRDLY------------",
+     "free_lex": 7.103094100952148,
+     "error_model": {
+      "raw": "ENOYRDLYTLGESMELDUNE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": -0.4273,
+      "edits": [
+       [
+        10,
+        "A",
+        "L",
+        "P",
+        "O",
+        2,
+        -0.342
+       ],
+       [
+        20,
+        "G",
+        "E",
+        "H",
+        "U",
+        2,
+        -0.085
+       ]
+      ],
+      "conditional_score": 26.8127
+     }
+    },
+    {
+     "order": "421",
+     "ring": "KQV",
+     "start": "OIU",
+     "board": "AN BY DV EI FQ GK HS MO PX UW",
+     "raw": "FOWGOPODTAGECMELDUNP",
+     "physical": 485633,
+     "id": 337141,
+     "fits": [
+      {
+       "hyp": 3,
+       "bad": [
+        13,
+        20
+       ]
+      },
+      {
+       "hyp": 6,
+       "bad": [
+        1,
+        13,
+        20
+       ]
+      }
+     ],
+     "free": "FOWGOPOD------------",
+     "free_lex": 7.227479934692383,
+     "error_model": {
+      "raw": "FOWGOPODTAGECMELDUNP",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 0.1968,
+      "edits": [
+       [
+        13,
+        "S",
+        "C",
+        "F",
+        "P",
+        1,
+        0.579
+       ],
+       [
+        20,
+        "G",
+        "P",
+        "O",
+        "U",
+        2,
+        -0.382
+       ]
+      ],
+      "conditional_score": 27.4368
+     }
+    },
+    {
+     "order": "421",
+     "ring": "KQV",
+     "start": "OIU",
+     "board": "AN BY CS DV EI FQ GK MO PX UW",
+     "raw": "FOWGOPODTAOESMELDUNP",
+     "physical": 485633,
+     "id": 337141,
+     "fits": [
+      {
+       "hyp": 3,
+       "bad": [
+        11,
+        20
+       ]
+      },
+      {
+       "hyp": 6,
+       "bad": [
+        1,
+        11,
+        20
+       ]
+      }
+     ],
+     "free": "FOWGOPOD------------",
+     "free_lex": 7.227479934692383,
+     "error_model": {
+      "raw": "FOWGOPODTAOESMELDUNP",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": -0.8673,
+      "edits": [
+       [
+        11,
+        "G",
+        "O",
+        "C",
+        "H",
+        2,
+        -0.485
+       ],
+       [
+        20,
+        "G",
+        "P",
+        "O",
+        "U",
+        2,
+        -0.382
+       ]
+      ],
+      "conditional_score": 26.3727
+     }
+    },
+    {
+     "order": "235",
+     "ring": "QYA",
+     "start": "EDC",
+     "board": "AW BH DE GO IP KZ LY MV NQ SX",
+     "raw": "LENORDEDTAGEFMELFUNG",
+     "physical": 639548,
+     "id": 343540,
+     "fits": [
+      {
+       "hyp": 3,
+       "bad": [
+        13,
+        17
+       ]
+      }
+     ],
+     "free": "LENORDED------------",
+     "free_lex": 6.261767864227295,
+     "error_model": {
+      "raw": "LENORDEDTAGEFMELFUNG",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": -0.7411,
+      "edits": [
+       [
+        13,
+        "S",
+        "F",
+        "Q",
+        "P",
+        2,
+        -0.221
+       ],
+       [
+        17,
+        "D",
+        "F",
+        "X",
+        "R",
+        3,
+        -0.52
+       ]
+      ],
+      "conditional_score": 26.4989
+     }
+    },
+    {
+     "order": "521",
+     "ring": "XNZ",
+     "start": "WUK",
+     "board": "AS BJ DO EI FN HQ MX PV TU WZ",
+     "raw": "VOLKEMPFTAGESMELDIBG",
+     "physical": 969047,
+     "id": 104973,
+     "fits": [
+      {
+       "hyp": 3,
+       "bad": [
+        18,
+        19
+       ]
+      },
+      {
+       "hyp": 6,
+       "bad": [
+        1,
+        18,
+        19
+       ]
+      }
+     ],
+     "free": "VOLKEMPF------------",
+     "free_lex": 6.529540538787842,
+     "error_model": {
+      "raw": "VOLKEMPFTAGESMELDIBG",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 0.5638,
+      "edits": [
+       [
+        18,
+        "U",
+        "I",
+        "K",
+        "L",
+        2,
+        0.036
+       ],
+       [
+        19,
+        "N",
+        "B",
+        "U",
+        "F",
+        1,
+        0.528
+       ]
+      ],
+      "conditional_score": 27.8037
+     }
+    },
+    {
+     "order": "415",
+     "ring": "XMV",
+     "start": "RTZ",
+     "board": "AI CG DP EM FH JQ NX OT SY UW",
+     "raw": "XAQTULUDTPGENMELDUNG",
+     "physical": 90277,
+     "id": 347676,
+     "fits": [
+      {
+       "hyp": 3,
+       "bad": [
+        10,
+        13
+       ]
+      }
+     ],
+     "free": "XAQTULUD------------",
+     "free_lex": 5.889115333557129,
+     "error_model": {
+      "raw": "XAQTULUDTPGENMELDUNG",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 1.0173,
+      "edits": [
+       [
+        10,
+        "A",
+        "P",
+        "G",
+        "O",
+        1,
+        0.455
+       ],
+       [
+        13,
+        "S",
+        "N",
+        "F",
+        "P",
+        1,
+        0.562
+       ]
+      ],
+      "conditional_score": 28.2572
+     }
+    },
+    {
+     "order": "542",
+     "ring": "VOS",
+     "start": "UJM",
+     "board": "AD BW GU HM JQ KR LT NV OZ SX",
+     "raw": "PFRZARASTAGESMEGDUUG",
+     "physical": 689164,
+     "id": 299384,
+     "fits": [
+      {
+       "hyp": 3,
+       "bad": [
+        16,
+        19
+       ]
+      }
+     ],
+     "free": "PFRZARAS------------",
+     "free_lex": 5.909123420715332,
+     "error_model": {
+      "raw": "PFRZARASTAGESMEGDUUG",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 0.0469,
+      "edits": [
+       [
+        16,
+        "L",
+        "G",
+        "F",
+        "X",
+        2,
+        -0.382
+       ],
+       [
+        19,
+        "N",
+        "U",
+        "R",
+        "F",
+        1,
+        0.429
+       ]
+      ],
+      "conditional_score": 27.2869
+     }
+    },
+    {
+     "order": "145",
+     "ring": "YKE",
+     "start": "ERT",
+     "board": "AQ BY CU FN GR HM KV LP TW XZ",
+     "raw": "URFRHALTDAGESMELDUXG",
+     "physical": 19366,
+     "id": 92133,
+     "fits": [
+      {
+       "hyp": 3,
+       "bad": [
+        9,
+        19
+       ]
+      }
+     ],
+     "free": "URFRHALT------------",
+     "free_lex": 5.776130199432373,
+     "error_model": {
+      "raw": "URFRHALTDAGESMELDUXG",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": -0.4404,
+      "edits": [
+       [
+        9,
+        "T",
+        "D",
+        "U",
+        "K",
+        1,
+        0.428
+       ],
+       [
+        19,
+        "N",
+        "X",
+        "Z",
+        "F",
+        3,
+        -0.869
+       ]
+      ],
+      "conditional_score": 26.7996
+     }
+    },
+    {
+     "order": "432",
+     "ring": "PFY",
+     "start": "TRE",
+     "board": "AD BK CU EH GS IN LZ MW RX TY",
+     "raw": "PEWEITEITAGEOMCLDUNG",
+     "physical": 78288,
+     "id": 336992,
+     "fits": [
+      {
+       "hyp": 3,
+       "bad": [
+        13,
+        15
+       ]
+      }
+     ],
+     "free": "PEWEITEI------------",
+     "free_lex": 5.618448257446289,
+     "error_model": {
+      "raw": "PEWEITEITAGEOMCLDUNG",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 0.5051,
+      "edits": [
+       [
+        13,
+        "S",
+        "O",
+        "A",
+        "P",
+        2,
+        -0.259
+       ],
+       [
+        15,
+        "E",
+        "C",
+        "O",
+        "K",
+        1,
+        0.764
+       ]
+      ],
+      "conditional_score": 27.7451
+     }
+    },
+    {
+     "order": "435",
+     "ring": "KEN",
+     "start": "JRP",
+     "board": "AP BF CH DO EU IN JS KY LT VX",
+     "raw": "INIQTXDHTAGESOFLDUNG",
+     "physical": 1487785,
+     "id": 175424,
+     "fits": [
+      {
+       "hyp": 3,
+       "bad": [
+        14,
+        15
+       ]
+      }
+     ],
+     "free": "INIQTXDH------------",
+     "free_lex": 5.273325443267822,
+     "error_model": {
+      "raw": "INIQTXDHTAGESOFLDUNG",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 0.9222,
+      "edits": [
+       [
+        14,
+        "M",
+        "O",
+        "G",
+        "N",
+        1,
+        0.397
+       ],
+       [
+        15,
+        "E",
+        "F",
+        "N",
+        "K",
+        1,
+        0.525
+       ]
+      ],
+      "conditional_score": 28.1622
+     }
+    },
+    {
+     "order": "521",
+     "ring": "CZP",
+     "start": "UZT",
+     "board": "AC BP DU ER GX HQ JT KM NZ SW",
+     "raw": "RUGERANFTAGESEELAUNG",
+     "physical": 525965,
+     "id": 346116,
+     "fits": [
+      {
+       "hyp": 3,
+       "bad": [
+        14,
+        17
+       ]
+      }
+     ],
+     "free": "RUGERANF------------",
+     "free_lex": 5.497745990753174,
+     "error_model": {
+      "raw": "RUGERANFTAGESEELAUNG",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 0.2978,
+      "edits": [
+       [
+        14,
+        "M",
+        "E",
+        "L",
+        "N",
+        2,
+        -0.373
+       ],
+       [
+        17,
+        "D",
+        "A",
+        "I",
+        "R",
+        1,
+        0.671
+       ]
+      ],
+      "conditional_score": 27.5378
+     }
+    }
+   ]
+  },
+  {
+   "guess": ".......ZAHLENMELDUNG",
+   "slots": 13,
+   "count": 3393,
+   "readings": 3043,
+   "nearest": 1,
+   "distances": [
+    0,
+    12,
+    3031
+   ],
+   "chosen": [
+    {
+     "order": "245",
+     "ring": "ZNP",
+     "start": "EZS",
+     "board": "AC EV FZ GH JP KN LX OW QY SU",
+     "raw": "OROSSZTZAHXENMELDUNF",
+     "physical": 1284073,
+     "id": 109151,
+     "fits": [
+      {
+       "hyp": 4,
+       "bad": [
+        11,
+        20
+       ]
+      }
+     ],
+     "free": "OROSSZT-------------",
+     "free_lex": 5.811144828796387,
+     "error_model": {
+      "raw": "OROSSZTZAHXENMELDUNF",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": -0.401,
+      "edits": [
+       [
+        11,
+        "L",
+        "X",
+        "P",
+        "H",
+        2,
+        -0.436
+       ],
+       [
+        20,
+        "G",
+        "F",
+        "Y",
+        "U",
+        2,
+        0.035
+       ]
+      ],
+      "conditional_score": 29.9346
+     }
+    },
+    {
+     "order": "423",
+     "ring": "EFK",
+     "start": "ERT",
+     "board": "AX CO DW EF IQ JK MN PY RU SZ",
+     "raw": "VBWILEEZAHLENMELDANG",
+     "physical": 33010,
+     "id": 17897,
+     "fits": [
+      {
+       "hyp": 4,
+       "bad": [
+        18
+       ]
+      },
+      {
+       "hyp": 5,
+       "bad": [
+        1,
+        2,
+        18
+       ]
+      }
+     ],
+     "free": "VBWILEE-------------",
+     "free_lex": 1.601125717163086,
+     "error_model": {
+      "raw": "VBWILEEZAHLENMELDANG",
+      "correct": 12,
+      "wrong": 1,
+      "log_gain": -0.9432,
+      "edits": [
+       [
+        18,
+        "U",
+        "A",
+        "E",
+        "L",
+        3,
+        -0.943
+       ]
+      ],
+      "conditional_score": 34.3458
+     }
+    },
+    {
+     "order": "245",
+     "ring": "XTE",
+     "start": "ERT",
+     "board": "AR BH DE FG IS KX LU MQ NP OZ",
+     "raw": "RCSPEKTDAHLHNMELDUNG",
+     "physical": 19808,
+     "id": 93251,
+     "fits": [
+      {
+       "hyp": 4,
+       "bad": [
+        8,
+        12
+       ]
+      }
+     ],
+     "free": "RCSPEKT-------------",
+     "free_lex": 5.409996032714844,
+     "error_model": {
+      "raw": "RCSPEKTDAHLHNMELDUNG",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": -0.7544,
+      "edits": [
+       [
+        8,
+        "Z",
+        "D",
+        "B",
+        "R",
+        2,
+        -0.408
+       ],
+       [
+        12,
+        "E",
+        "H",
+        "G",
+        "B",
+        2,
+        -0.347
+       ]
+      ],
+      "conditional_score": 29.5811
+     }
+    },
+    {
+     "order": "425",
+     "ring": "QAS",
+     "start": "BGO",
+     "board": "AY BV CO DI HJ KZ LW NS PR TU",
+     "raw": "LVIELEUZAHLEWMELDULG",
+     "physical": 1166784,
+     "id": 183374,
+     "fits": [
+      {
+       "hyp": 4,
+       "bad": [
+        13,
+        19
+       ]
+      }
+     ],
+     "free": "LVIELEU-------------",
+     "free_lex": 4.47313928604126,
+     "error_model": {
+      "raw": "LVIELEUZAHLEWMELDULG",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": 0.6989,
+      "edits": [
+       [
+        13,
+        "N",
+        "W",
+        "R",
+        "P",
+        1,
+        0.279
+       ],
+       [
+        19,
+        "N",
+        "L",
+        "U",
+        "F",
+        1,
+        0.42
+       ]
+      ],
+      "conditional_score": 31.0344
+     }
+    },
+    {
+     "order": "523",
+     "ring": "YEM",
+     "start": "WAS",
+     "board": "AU CX DY ET FO GK IQ MW NP RS",
+     "raw": "PORTISPZAHLENMELDJNC",
+     "physical": 54666,
+     "id": 51954,
+     "fits": [
+      {
+       "hyp": 4,
+       "bad": [
+        18,
+        20
+       ]
+      },
+      {
+       "hyp": 5,
+       "bad": [
+        1,
+        18,
+        20
+       ]
+      }
+     ],
+     "free": "PORTISP-------------",
+     "free_lex": 4.337893009185791,
+     "error_model": {
+      "raw": "PORTISPZAHLENMELDJNC",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": -0.2134,
+      "edits": [
+       [
+        18,
+        "U",
+        "J",
+        "F",
+        "L",
+        2,
+        -0.183
+       ],
+       [
+        20,
+        "G",
+        "C",
+        "N",
+        "U",
+        2,
+        -0.031
+       ]
+      ],
+      "conditional_score": 30.1222
+     }
+    },
+    {
+     "order": "425",
+     "ring": "FNQ",
+     "start": "WAS",
+     "board": "BR CU DJ FO GV HM IQ LN SX WY",
+     "raw": "ERERHSTZAHLEUMEPDUNG",
+     "physical": 67272,
+     "id": 117288,
+     "fits": [
+      {
+       "hyp": 4,
+       "bad": [
+        13,
+        16
+       ]
+      }
+     ],
+     "free": "ERERHST-------------",
+     "free_lex": 3.0215258598327637,
+     "error_model": {
+      "raw": "ERERHSTZAHLEUMEPDUNG",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": 0.3327,
+      "edits": [
+       [
+        13,
+        "N",
+        "U",
+        "C",
+        "P",
+        2,
+        -0.449
+       ],
+       [
+        16,
+        "L",
+        "P",
+        "V",
+        "X",
+        1,
+        0.782
+       ]
+      ],
+      "conditional_score": 30.6683
+     }
+    },
+    {
+     "order": "531",
+     "ring": "CKN",
+     "start": "RTZ",
+     "board": "AK BI CR DT EO GJ HX NY PW QU",
+     "raw": "AZURXTOHAHLENMALDUNG",
+     "physical": 104533,
+     "id": 291602,
+     "fits": [
+      {
+       "hyp": 4,
+       "bad": [
+        8,
+        15
+       ]
+      }
+     ],
+     "free": "AZURXTO-------------",
+     "free_lex": 2.818885087966919,
+     "error_model": {
+      "raw": "AZURXTOHAHLENMALDUNG",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": 0.1145,
+      "edits": [
+       [
+        8,
+        "Z",
+        "H",
+        "C",
+        "R",
+        1,
+        0.595
+       ],
+       [
+        15,
+        "E",
+        "A",
+        "W",
+        "K",
+        2,
+        -0.481
+       ]
+      ],
+      "conditional_score": 30.45
+     }
+    },
+    {
+     "order": "243",
+     "ring": "PYO",
+     "start": "ZTR",
+     "board": "AU BO CH DR EZ FW GJ IL NV QX",
+     "raw": "ESCHCUSFAWLENMELDUNG",
+     "physical": 534780,
+     "id": 60037,
+     "fits": [
+      {
+       "hyp": 4,
+       "bad": [
+        8,
+        10
+       ]
+      }
+     ],
+     "free": "ESCHCUS-------------",
+     "free_lex": 3.184288740158081,
+     "error_model": {
+      "raw": "ESCHCUSFAWLENMELDUNG",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": -1.1179,
+      "edits": [
+       [
+        8,
+        "Z",
+        "F",
+        "J",
+        "R",
+        2,
+        -0.174
+       ],
+       [
+        10,
+        "H",
+        "W",
+        "E",
+        "O",
+        3,
+        -0.944
+       ]
+      ],
+      "conditional_score": 29.2177
+     }
+    },
+    {
+     "order": "512",
+     "ring": "XQC",
+     "start": "YXC",
+     "board": "BH CY EL FQ GN IS JU KT MR WZ",
+     "raw": "EXSRDESZAHYENJELDUNG",
+     "physical": 283528,
+     "id": 18434,
+     "fits": [
+      {
+       "hyp": 4,
+       "bad": [
+        11,
+        14
+       ]
+      }
+     ],
+     "free": "EXSRDES-------------",
+     "free_lex": 3.072754383087158,
+     "error_model": {
+      "raw": "EXSRDESZAHYENJELDUNG",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": -0.7187,
+      "edits": [
+       [
+        11,
+        "L",
+        "Y",
+        "T",
+        "H",
+        4,
+        -1.143
+       ],
+       [
+        14,
+        "M",
+        "J",
+        "D",
+        "N",
+        1,
+        0.425
+       ]
+      ],
+      "conditional_score": 29.6169
+     }
+    },
+    {
+     "order": "145",
+     "ring": "NVP",
+     "start": "BGT",
+     "board": "CX DW EK FT GM HO JV LQ PU YZ",
+     "raw": "IXARMGCZAHLENMELDURG",
+     "physical": 729545,
+     "id": 97634,
+     "fits": [
+      {
+       "hyp": 4,
+       "bad": [
+        19
+       ]
+      },
+      {
+       "hyp": 5,
+       "bad": [
+        1,
+        2,
+        19
+       ]
+      }
+     ],
+     "free": "IXARMGC-------------",
+     "free_lex": -1.0644075870513916,
+     "error_model": {
+      "raw": "IXARMGCZAHLENMELDURG",
+      "correct": 12,
+      "wrong": 1,
+      "log_gain": -0.3065,
+      "edits": [
+       [
+        19,
+        "N",
+        "R",
+        "Y",
+        "F",
+        2,
+        -0.306
+       ]
+      ],
+      "conditional_score": 34.9826
+     }
+    },
+    {
+     "order": "513",
+     "ring": "XFO",
+     "start": "TOG",
+     "board": "AP BX CT DM EH GO IN KL RZ SU",
+     "raw": "MNPZUGEZAHLENMELQVNG",
+     "physical": 1426242,
+     "id": 261188,
+     "fits": [
+      {
+       "hyp": 4,
+       "bad": [
+        17,
+        18
+       ]
+      }
+     ],
+     "free": "MNPZUGE-------------",
+     "free_lex": 2.8682546615600586,
+     "error_model": {
+      "raw": "MNPZUGEZAHLENMELQVNG",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": 0.0012,
+      "edits": [
+       [
+        17,
+        "D",
+        "Q",
+        "B",
+        "R",
+        2,
+        -0.416
+       ],
+       [
+        18,
+        "U",
+        "V",
+        "J",
+        "L",
+        2,
+        0.417
+       ]
+      ],
+      "conditional_score": 30.3368
+     }
+    },
+    {
+     "order": "512",
+     "ring": "XQC",
+     "start": "YXC",
+     "board": "BH CY EL FQ GN JU KT MR SV WZ",
+     "raw": "EAIRDEIZAHYENJELDUNG",
+     "physical": 283528,
+     "id": 18434,
+     "fits": [
+      {
+       "hyp": 4,
+       "bad": [
+        11,
+        14
+       ]
+      }
+     ],
+     "free": "EAIRDEI-------------",
+     "free_lex": 2.347482681274414,
+     "error_model": {
+      "raw": "EAIRDEIZAHYENJELDUNG",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": -0.7187,
+      "edits": [
+       [
+        11,
+        "L",
+        "Y",
+        "T",
+        "H",
+        4,
+        -1.143
+       ],
+       [
+        14,
+        "M",
+        "J",
+        "D",
+        "N",
+        1,
+        0.425
+       ]
+      ],
+      "conditional_score": 29.6169
+     }
+    },
+    {
+     "order": "423",
+     "ring": "EFK",
+     "start": "ERT",
+     "board": "AX CO DW EF IQ JK MN PY RU VZ",
+     "raw": "SBWILEESAHLENMELDANG",
+     "physical": 33010,
+     "id": 17897,
+     "fits": [
+      {
+       "hyp": 4,
+       "bad": [
+        8,
+        18
+       ]
+      }
+     ],
+     "free": "SBWILEE-------------",
+     "free_lex": 2.708282947540283,
+     "error_model": {
+      "raw": "SBWILEESAHLENMELDANG",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": -0.5179,
+      "edits": [
+       [
+        8,
+        "Z",
+        "S",
+        "W",
+        "R",
+        1,
+        0.425
+       ],
+       [
+        18,
+        "U",
+        "A",
+        "E",
+        "L",
+        3,
+        -0.943
+       ]
+      ],
+      "conditional_score": 29.8177
+     }
+    },
+    {
+     "order": "423",
+     "ring": "EFK",
+     "start": "ERT",
+     "board": "AX DW EF IQ JK MN OV PY RU SZ",
+     "raw": "OBWILEEZAWLENMELDANG",
+     "physical": 33010,
+     "id": 17897,
+     "fits": [
+      {
+       "hyp": 4,
+       "bad": [
+        10,
+        18
+       ]
+      }
+     ],
+     "free": "OBWILEE-------------",
+     "free_lex": 2.439833164215088,
+     "error_model": {
+      "raw": "OBWILEEZAWLENMELDANG",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": -1.4404,
+      "edits": [
+       [
+        10,
+        "H",
+        "W",
+        "C",
+        "O",
+        2,
+        -0.497
+       ],
+       [
+        18,
+        "U",
+        "A",
+        "E",
+        "L",
+        3,
+        -0.943
+       ]
+      ],
+      "conditional_score": 28.8952
+     }
+    },
+    {
+     "order": "243",
+     "ring": "QMK",
+     "start": "RWD",
+     "board": "AP CK FQ GZ HT IV JY LW MO NR",
+     "raw": "QCIBEFIZAVLELMELDUNG",
+     "physical": 1044124,
+     "id": 299747,
+     "fits": [
+      {
+       "hyp": 4,
+       "bad": [
+        10,
+        13
+       ]
+      }
+     ],
+     "free": "QCIBEFI-------------",
+     "free_lex": 2.452535390853882,
+     "error_model": {
+      "raw": "QCIBEFIZAVLELMELDUNG",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": -1.431,
+      "edits": [
+       [
+        10,
+        "H",
+        "V",
+        "U",
+        "O",
+        2,
+        -0.495
+       ],
+       [
+        13,
+        "N",
+        "L",
+        "K",
+        "P",
+        3,
+        -0.936
+       ]
+      ],
+      "conditional_score": 28.9045
+     }
+    }
+   ]
+  },
+  {
+   "guess": "WO.....ZAHLENMELDUNG",
+   "slots": 15,
+   "count": 721,
+   "readings": 651,
+   "nearest": 2,
+   "distances": [
+    0,
+    0,
+    11,
+    640
+   ],
+   "chosen": [
+    {
+     "order": "512",
+     "ring": "XCK",
+     "start": "EPS",
+     "board": "BI CY DF EJ GP HM LT NS OZ QR",
+     "raw": "WONPOLIZAHQENMELJUNQ",
+     "physical": 1268140,
+     "id": 567510,
+     "fits": [
+      {
+       "hyp": 5,
+       "bad": [
+        11,
+        17,
+        20
+       ]
+      }
+     ],
+     "free": "--NPOLI-------------",
+     "free_lex": 5.645140171051025,
+     "error_model": {
+      "raw": "WONPOLIZAHQENMELJUNQ",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": -2.1721,
+      "edits": [
+       [
+        11,
+        "L",
+        "Q",
+        "O",
+        "H",
+        4,
+        -1.261
+       ],
+       [
+        17,
+        "D",
+        "J",
+        "M",
+        "R",
+        2,
+        -0.47
+       ],
+       [
+        20,
+        "G",
+        "Q",
+        "M",
+        "U",
+        2,
+        -0.441
+       ]
+      ],
+      "conditional_score": 29.4011
+     }
+    },
+    {
+     "order": "423",
+     "ring": "EFK",
+     "start": "ERT",
+     "board": "AX CO DW EF IQ JK MN PY RU SZ",
+     "raw": "VBWILEEZAHLENMELDANG",
+     "physical": 33010,
+     "id": 17897,
+     "fits": [
+      {
+       "hyp": 4,
+       "bad": [
+        18
+       ]
+      },
+      {
+       "hyp": 5,
+       "bad": [
+        1,
+        2,
+        18
+       ]
+      }
+     ],
+     "free": "--WILEE-------------",
+     "free_lex": 3.648284435272217,
+     "error_model": {
+      "raw": "VBWILEEZAHLENMELDANG",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": -2.1332,
+      "edits": [
+       [
+        1,
+        "W",
+        "V",
+        "A",
+        "Z",
+        3,
+        -0.624
+       ],
+       [
+        2,
+        "O",
+        "B",
+        "G",
+        "I",
+        2,
+        -0.566
+       ],
+       [
+        18,
+        "U",
+        "A",
+        "E",
+        "L",
+        3,
+        -0.943
+       ]
+      ],
+      "conditional_score": 29.4401
+     }
+    },
+    {
+     "order": "431",
+     "ring": "VOC",
+     "start": "UJM",
+     "board": "AX BF DP GO IZ KY LW NU QR TV",
+     "raw": "WOSLTXFZAMLENMELDUNN",
+     "physical": 689180,
+     "id": 70184,
+     "fits": [
+      {
+       "hyp": 4,
+       "bad": [
+        10,
+        20
+       ]
+      },
+      {
+       "hyp": 5,
+       "bad": [
+        10,
+        20
+       ]
+      }
+     ],
+     "free": "--SLTXF-------------",
+     "free_lex": -1.1583962440490723,
+     "error_model": {
+      "raw": "WOSLTXFZAMLENMELDUNN",
+      "correct": 13,
+      "wrong": 2,
+      "log_gain": 0.7785,
+      "edits": [
+       [
+        10,
+        "H",
+        "M",
+        "K",
+        "O",
+        1,
+        0.443
+       ],
+       [
+        20,
+        "G",
+        "N",
+        "K",
+        "U",
+        1,
+        0.335
+       ]
+      ],
+      "conditional_score": 37.3052
+     }
+    },
+    {
+     "order": "421",
+     "ring": "GAS",
+     "start": "BGO",
+     "board": "AV CE DX FN HS IZ JW LY MQ PT",
+     "raw": "WKLNIMSZAHLENLELDONG",
+     "physical": 1173544,
+     "id": 31950,
+     "fits": [
+      {
+       "hyp": 4,
+       "bad": [
+        14,
+        18
+       ]
+      },
+      {
+       "hyp": 5,
+       "bad": [
+        2,
+        14,
+        18
+       ]
+      }
+     ],
+     "free": "--LNIMS-------------",
+     "free_lex": 3.0475106239318848,
+     "error_model": {
+      "raw": "WKLNIMSZAHLENLELDONG",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": -0.5807,
+      "edits": [
+       [
+        2,
+        "O",
+        "K",
+        "B",
+        "I",
+        2,
+        0.019
+       ],
+       [
+        14,
+        "M",
+        "L",
+        "A",
+        "N",
+        2,
+        -0.039
+       ],
+       [
+        18,
+        "U",
+        "O",
+        "G",
+        "L",
+        2,
+        -0.561
+       ]
+      ],
+      "conditional_score": 30.9926
+     }
+    },
+    {
+     "order": "423",
+     "ring": "YQN",
+     "start": "CVB",
+     "board": "AL BD ER FY GP HW JX KU OQ ST",
+     "raw": "WOOKIEWPAHBWNMELDUNG",
+     "physical": 317993,
+     "id": 336792,
+     "fits": [
+      {
+       "hyp": 5,
+       "bad": [
+        8,
+        11,
+        12
+       ]
+      }
+     ],
+     "free": "--OKIEW-------------",
+     "free_lex": 3.0475106239318848,
+     "error_model": {
+      "raw": "WOOKIEWPAHBWNMELDUNG",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": 0.349,
+      "edits": [
+       [
+        8,
+        "Z",
+        "P",
+        "S",
+        "R",
+        1,
+        0.45
+       ],
+       [
+        11,
+        "L",
+        "B",
+        "S",
+        "H",
+        1,
+        0.39
+       ],
+       [
+        12,
+        "E",
+        "W",
+        "P",
+        "B",
+        3,
+        -0.491
+       ]
+      ],
+      "conditional_score": 31.9222
+     }
+    },
+    {
+     "order": "243",
+     "ring": "ZCF",
+     "start": "TOG",
+     "board": "AM BP DR EX FG HU IV KZ LO QY",
+     "raw": "WOVKOLAGZHLENMEEDUNG",
+     "physical": 1424977,
+     "id": 259897,
+     "fits": [
+      {
+       "hyp": 5,
+       "bad": [
+        8,
+        9,
+        16
+       ]
+      }
+     ],
+     "free": "--VKOLA-------------",
+     "free_lex": 2.8533544540405273,
+     "error_model": {
+      "raw": "WOVKOLAGZHLENMEEDUNG",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": -1.3045,
+      "edits": [
+       [
+        8,
+        "Z",
+        "G",
+        "X",
+        "R",
+        3,
+        -0.574
+       ],
+       [
+        9,
+        "A",
+        "Z",
+        "W",
+        "K",
+        2,
+        -0.345
+       ],
+       [
+        16,
+        "L",
+        "E",
+        "F",
+        "X",
+        2,
+        -0.386
+       ]
+      ],
+      "conditional_score": 30.2688
+     }
+    },
+    {
+     "order": "243",
+     "ring": "ZCF",
+     "start": "TOG",
+     "board": "AM BP CS EX FG HU IV KZ LO QY",
+     "raw": "WOVKOLAMZHLENMEEDUNG",
+     "physical": 1424977,
+     "id": 259897,
+     "fits": [
+      {
+       "hyp": 5,
+       "bad": [
+        8,
+        9,
+        16
+       ]
+      }
+     ],
+     "free": "--VKOLA-------------",
+     "free_lex": 2.8533544540405273,
+     "error_model": {
+      "raw": "WOVKOLAMZHLENMEEDUNG",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": -1.6909,
+      "edits": [
+       [
+        8,
+        "Z",
+        "M",
+        "X",
+        "R",
+        3,
+        -0.96
+       ],
+       [
+        9,
+        "A",
+        "Z",
+        "W",
+        "K",
+        2,
+        -0.345
+       ],
+       [
+        16,
+        "L",
+        "E",
+        "F",
+        "X",
+        2,
+        -0.386
+       ]
+      ],
+      "conditional_score": 29.8824
+     }
+    },
+    {
+     "order": "245",
+     "ring": "NXM",
+     "start": "XYZ",
+     "board": "BQ CZ DG EN FH IJ LO MP RU VW",
+     "raw": "WOAUFZIZYDLENMEYDUNG",
+     "physical": 817376,
+     "id": 340769,
+     "fits": [
+      {
+       "hyp": 5,
+       "bad": [
+        9,
+        10,
+        16
+       ]
+      }
+     ],
+     "free": "--AUFZI-------------",
+     "free_lex": 2.4065935611724854,
+     "error_model": {
+      "raw": "WOAUFZIZYDLENMEYDUNG",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": -0.5768,
+      "edits": [
+       [
+        9,
+        "A",
+        "Y",
+        "O",
+        "K",
+        1,
+        0.837
+       ],
+       [
+        10,
+        "H",
+        "D",
+        "S",
+        "O",
+        3,
+        -1.028
+       ],
+       [
+        16,
+        "L",
+        "Y",
+        "F",
+        "X",
+        2,
+        -0.386
+       ]
+      ],
+      "conditional_score": 30.9964
+     }
+    },
+    {
+     "order": "542",
+     "ring": "PVO",
+     "start": "NML",
+     "board": "AP BO CU DE FG HT IK JZ LV NR",
+     "raw": "WOILERBZAWLEDLELDUNG",
+     "physical": 376674,
+     "id": 333057,
+     "fits": [
+      {
+       "hyp": 5,
+       "bad": [
+        10,
+        13,
+        14
+       ]
+      }
+     ],
+     "free": "--ILERB-------------",
+     "free_lex": 2.082089424133301,
+     "error_model": {
+      "raw": "WOILERBZAWLEDLELDUNG",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": -0.6924,
+      "edits": [
+       [
+        10,
+        "H",
+        "W",
+        "T",
+        "O",
+        2,
+        0.179
+       ],
+       [
+        13,
+        "N",
+        "D",
+        "E",
+        "P",
+        3,
+        -0.93
+       ],
+       [
+        14,
+        "M",
+        "L",
+        "Q",
+        "N",
+        2,
+        0.058
+       ]
+      ],
+      "conditional_score": 30.8808
+     }
+    },
+    {
+     "order": "431",
+     "ring": "VOC",
+     "start": "UJM",
+     "board": "AX BF DP GO IZ KY LW NU QR ST",
+     "raw": "WOTLVXFZAMLENMELDUNN",
+     "physical": 689180,
+     "id": 70184,
+     "fits": [
+      {
+       "hyp": 4,
+       "bad": [
+        10,
+        20
+       ]
+      },
+      {
+       "hyp": 5,
+       "bad": [
+        10,
+        20
+       ]
+      }
+     ],
+     "free": "--TLVXF-------------",
+     "free_lex": -2.056654214859009,
+     "error_model": {
+      "raw": "WOTLVXFZAMLENMELDUNN",
+      "correct": 13,
+      "wrong": 2,
+      "log_gain": 0.7785,
+      "edits": [
+       [
+        10,
+        "H",
+        "M",
+        "K",
+        "O",
+        1,
+        0.443
+       ],
+       [
+        20,
+        "G",
+        "N",
+        "K",
+        "U",
+        1,
+        0.335
+       ]
+      ],
+      "conditional_score": 37.3052
+     }
+    },
+    {
+     "order": "243",
+     "ring": "KQF",
+     "start": "RHK",
+     "board": "AS BU CE DO GT IK JV LQ MY NZ",
+     "raw": "WOLHKEHHAHLKNMELDUNG",
+     "physical": 1399601,
+     "id": 180939,
+     "fits": [
+      {
+       "hyp": 4,
+       "bad": [
+        8,
+        12
+       ]
+      },
+      {
+       "hyp": 5,
+       "bad": [
+        8,
+        12
+       ]
+      }
+     ],
+     "free": "--LHKEH-------------",
+     "free_lex": -2.338792324066162,
+     "error_model": {
+      "raw": "WOLHKEHHAHLKNMELDUNG",
+      "correct": 13,
+      "wrong": 2,
+      "log_gain": 1.1627,
+      "edits": [
+       [
+        8,
+        "Z",
+        "H",
+        "W",
+        "R",
+        1,
+        0.539
+       ],
+       [
+        12,
+        "E",
+        "K",
+        "D",
+        "B",
+        1,
+        0.624
+       ]
+      ],
+      "conditional_score": 37.6894
+     }
+    },
+    {
+     "order": "431",
+     "ring": "VOC",
+     "start": "UJM",
+     "board": "AX BF CT DP GO IZ KY LW NU QR",
+     "raw": "WOSLVXFZAMLENMELDUNN",
+     "physical": 689180,
+     "id": 70184,
+     "fits": [
+      {
+       "hyp": 4,
+       "bad": [
+        10,
+        20
+       ]
+      },
+      {
+       "hyp": 5,
+       "bad": [
+        10,
+        20
+       ]
+      }
+     ],
+     "free": "--SLVXF-------------",
+     "free_lex": -2.0351178646087646,
+     "error_model": {
+      "raw": "WOSLVXFZAMLENMELDUNN",
+      "correct": 13,
+      "wrong": 2,
+      "log_gain": 0.7785,
+      "edits": [
+       [
+        10,
+        "H",
+        "M",
+        "K",
+        "O",
+        1,
+        0.443
+       ],
+       [
+        20,
+        "G",
+        "N",
+        "K",
+        "U",
+        1,
+        0.335
+       ]
+      ],
+      "conditional_score": 37.3052
+     }
+    },
+    {
+     "order": "145",
+     "ring": "AKO",
+     "start": "KFK",
+     "board": "AW BY CL DF GX HI JU OQ RZ SV",
+     "raw": "WOEQSPBZOULENMELDWNG",
+     "physical": 949532,
+     "id": 253392,
+     "fits": [
+      {
+       "hyp": 5,
+       "bad": [
+        9,
+        10,
+        18
+       ]
+      }
+     ],
+     "free": "--EQSPB-------------",
+     "free_lex": 1.5523674488067627,
+     "error_model": {
+      "raw": "WOEQSPBZOULENMELDWNG",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": 0.521,
+      "edits": [
+       [
+        9,
+        "A",
+        "O",
+        "C",
+        "K",
+        1,
+        0.47
+       ],
+       [
+        10,
+        "H",
+        "U",
+        "G",
+        "O",
+        1,
+        0.426
+       ],
+       [
+        18,
+        "U",
+        "W",
+        "F",
+        "L",
+        2,
+        -0.375
+       ]
+      ],
+      "conditional_score": 32.0942
+     }
+    },
+    {
+     "order": "431",
+     "ring": "VOC",
+     "start": "UJM",
+     "board": "AX BF CV DP GO IZ KY LW NU QR",
+     "raw": "WOSLCXFZAMLENMELDUNN",
+     "physical": 689180,
+     "id": 70184,
+     "fits": [
+      {
+       "hyp": 4,
+       "bad": [
+        10,
+        20
+       ]
+      },
+      {
+       "hyp": 5,
+       "bad": [
+        10,
+        20
+       ]
+      }
+     ],
+     "free": "--SLCXF-------------",
+     "free_lex": -2.437725067138672,
+     "error_model": {
+      "raw": "WOSLCXFZAMLENMELDUNN",
+      "correct": 13,
+      "wrong": 2,
+      "log_gain": 0.7785,
+      "edits": [
+       [
+        10,
+        "H",
+        "M",
+        "K",
+        "O",
+        1,
+        0.443
+       ],
+       [
+        20,
+        "G",
+        "N",
+        "K",
+        "U",
+        1,
+        0.335
+       ]
+      ],
+      "conditional_score": 37.3052
+     }
+    },
+    {
+     "order": "431",
+     "ring": "VOC",
+     "start": "UJM",
+     "board": "AX BF DP GO IZ KY LW NU QR SV",
+     "raw": "WOVLSXFZAMLENMELDUNN",
+     "physical": 689180,
+     "id": 70184,
+     "fits": [
+      {
+       "hyp": 4,
+       "bad": [
+        10,
+        20
+       ]
+      },
+      {
+       "hyp": 5,
+       "bad": [
+        10,
+        20
+       ]
+      }
+     ],
+     "free": "--VLSXF-------------",
+     "free_lex": -2.348816156387329,
+     "error_model": {
+      "raw": "WOVLSXFZAMLENMELDUNN",
+      "correct": 13,
+      "wrong": 2,
+      "log_gain": 0.7785,
+      "edits": [
+       [
+        10,
+        "H",
+        "M",
+        "K",
+        "O",
+        1,
+        0.443
+       ],
+       [
+        20,
+        "G",
+        "N",
+        "K",
+        "U",
+        1,
+        0.335
+       ]
+      ],
+      "conditional_score": 37.3052
+     }
+    }
+   ]
+  },
+  {
+   "guess": "WO......TAGESMELDUNG",
+   "slots": 14,
+   "count": 14607,
+   "readings": 13994,
+   "nearest": 1,
+   "distances": [
+    0,
+    1,
+    96,
+    13897
+   ],
+   "chosen": [
+    {
+     "order": "243",
+     "ring": "SPG",
+     "start": "RHL",
+     "board": "CV DO EP FH GZ IL KW MT NY QX",
+     "raw": "WONMARSQTAIEORELDUNG",
+     "physical": 1411794,
+     "id": 175557,
+     "fits": [
+      {
+       "hyp": 6,
+       "bad": [
+        11,
+        13,
+        14
+       ]
+      }
+     ],
+     "free": "--NMARSQ------------",
+     "free_lex": 8.107120513916016,
+     "error_model": {
+      "raw": "WONMARSQTAIEORELDUNG",
+      "correct": 11,
+      "wrong": 3,
+      "log_gain": -0.7302,
+      "edits": [
+       [
+        11,
+        "G",
+        "I",
+        "R",
+        "H",
+        2,
+        -0.564
+       ],
+       [
+        13,
+        "S",
+        "O",
+        "L",
+        "P",
+        1,
+        0.756
+       ],
+       [
+        14,
+        "M",
+        "R",
+        "V",
+        "N",
+        3,
+        -0.922
+       ]
+      ],
+      "conditional_score": 27.7475
+     }
+    },
+    {
+     "order": "241",
+     "ring": "NSY",
+     "start": "BER",
+     "board": "AY BS CU DT EW FL GX HQ KM OV",
+     "raw": "WOQUERZBTARUSMELHUNG",
+     "physical": 1081134,
+     "id": 343739,
+     "fits": [
+      {
+       "hyp": 6,
+       "bad": [
+        11,
+        12,
+        17
+       ]
+      }
+     ],
+     "free": "--QUERZB------------",
+     "free_lex": 6.732027530670166,
+     "error_model": {
+      "raw": "WOQUERZBTARUSMELHUNG",
+      "correct": 11,
+      "wrong": 3,
+      "log_gain": 1.2041,
+      "edits": [
+       [
+        11,
+        "G",
+        "R",
+        "Z",
+        "H",
+        2,
+        -0.077
+       ],
+       [
+        12,
+        "E",
+        "U",
+        "D",
+        "B",
+        1,
+        0.624
+       ],
+       [
+        17,
+        "D",
+        "H",
+        "I",
+        "R",
+        1,
+        0.657
+       ]
+      ],
+      "conditional_score": 29.6817
+     }
+    },
+    {
+     "order": "241",
+     "ring": "NSY",
+     "start": "BER",
+     "board": "AY BS CU DQ EW FL GX HT KM OV",
+     "raw": "WOTUERDBQAKUSMELDUNG",
+     "physical": 1081134,
+     "id": 343739,
+     "fits": [
+      {
+       "hyp": 6,
+       "bad": [
+        9,
+        11,
+        12
+       ]
+      }
+     ],
+     "free": "--TUERDB------------",
+     "free_lex": 6.732027530670166,
+     "error_model": {
+      "raw": "WOTUERDBQAKUSMELDUNG",
+      "correct": 11,
+      "wrong": 3,
+      "log_gain": 1.3051,
+      "edits": [
+       [
+        9,
+        "T",
+        "Q",
+        "N",
+        "K",
+        1,
+        0.423
+       ],
+       [
+        11,
+        "G",
+        "K",
+        "Z",
+        "H",
+        2,
+        -0.103
+       ],
+       [
+        12,
+        "E",
+        "U",
+        "H",
+        "B",
+        1,
+        0.985
+       ]
+      ],
+      "conditional_score": 29.7827
+     }
+    },
+    {
+     "order": "241",
+     "ring": "QZE",
+     "start": "ROT",
+     "board": "AI BF CS DE GU HR JZ KX NV TW",
+     "raw": "YFIOHARDTAGESMEODUNG",
+     "physical": 1658952,
+     "id": 335025,
+     "fits": [
+      {
+       "hyp": 3,
+       "bad": [
+        16
+       ]
+      },
+      {
+       "hyp": 6,
+       "bad": [
+        1,
+        2,
+        16
+       ]
+      }
+     ],
+     "free": "--IOHARD------------",
+     "free_lex": 6.744113445281982,
+     "error_model": {
+      "raw": "YFIOHARDTAGESMEODUNG",
+      "correct": 11,
+      "wrong": 3,
+      "log_gain": 0.3316,
+      "edits": [
+       [
+        1,
+        "W",
+        "Y",
+        "B",
+        "Z",
+        1,
+        0.652
+       ],
+       [
+        2,
+        "O",
+        "F",
+        "R",
+        "I",
+        1,
+        0.603
+       ],
+       [
+        16,
+        "L",
+        "O",
+        "R",
+        "X",
+        3,
+        -0.924
+       ]
+      ],
+      "conditional_score": 28.8092
+     }
+    },
+    {
+     "order": "241",
+     "ring": "QZE",
+     "start": "ROT",
+     "board": "AI BF CS DE GU HR JY KX NV TW",
+     "raw": "GFIOHARDTAGESMEODUNG",
+     "physical": 1658952,
+     "id": 335025,
+     "fits": [
+      {
+       "hyp": 3,
+       "bad": [
+        16
+       ]
+      },
+      {
+       "hyp": 6,
+       "bad": [
+        1,
+        2,
+        16
+       ]
+      }
+     ],
+     "free": "--IOHARD------------",
+     "free_lex": 6.744113445281982,
+     "error_model": {
+      "raw": "GFIOHARDTAGESMEODUNG",
+      "correct": 11,
+      "wrong": 3,
+      "log_gain": 0.2952,
+      "edits": [
+       [
+        1,
+        "W",
+        "G",
+        "B",
+        "Z",
+        1,
+        0.616
+       ],
+       [
+        2,
+        "O",
+        "F",
+        "R",
+        "I",
+        1,
+        0.603
+       ],
+       [
+        16,
+        "L",
+        "O",
+        "R",
+        "X",
+        3,
+        -0.924
+       ]
+      ],
+      "conditional_score": 28.7728
+     }
+    },
+    {
+     "order": "241",
+     "ring": "QZE",
+     "start": "ROT",
+     "board": "AI BF CS DE GU HR KX NV TW YZ",
+     "raw": "JFIOHARDTAGESMEODUNG",
+     "physical": 1658952,
+     "id": 335025,
+     "fits": [
+      {
+       "hyp": 3,
+       "bad": [
+        16
+       ]
+      },
+      {
+       "hyp": 6,
+       "bad": [
+        1,
+        2,
+        16
+       ]
+      }
+     ],
+     "free": "--IOHARD------------",
+     "free_lex": 6.744113445281982,
+     "error_model": {
+      "raw": "JFIOHARDTAGESMEODUNG",
+      "correct": 11,
+      "wrong": 3,
+      "log_gain": 0.2948,
+      "edits": [
+       [
+        1,
+        "W",
+        "J",
+        "B",
+        "Z",
+        1,
+        0.616
+       ],
+       [
+        2,
+        "O",
+        "F",
+        "R",
+        "I",
+        1,
+        0.603
+       ],
+       [
+        16,
+        "L",
+        "O",
+        "R",
+        "X",
+        3,
+        -0.924
+       ]
+      ],
+      "conditional_score": 28.7724
+     }
+    },
+    {
+     "order": "215",
+     "ring": "PVA",
+     "start": "QAY",
+     "board": "AI CX EQ FG HW JL MN OV RZ UY",
+     "raw": "WAIVKULETAGESMENDUNA",
+     "physical": 605150,
+     "id": 830,
+     "fits": [
+      {
+       "hyp": 3,
+       "bad": [
+        16,
+        20
+       ]
+      },
+      {
+       "hyp": 6,
+       "bad": [
+        2,
+        16,
+        20
+       ]
+      }
+     ],
+     "free": "--IVKULE------------",
+     "free_lex": 6.131253719329834,
+     "error_model": {
+      "raw": "WAIVKULETAGESMENDUNA",
+      "correct": 11,
+      "wrong": 3,
+      "log_gain": -0.2243,
+      "edits": [
+       [
+        2,
+        "O",
+        "A",
+        "L",
+        "I",
+        2,
+        -0.428
+       ],
+       [
+        16,
+        "L",
+        "N",
+        "Q",
+        "X",
+        1,
+        0.679
+       ],
+       [
+        20,
+        "G",
+        "A",
+        "L",
+        "U",
+        2,
+        -0.476
+       ]
+      ],
+      "conditional_score": 28.2533
+     }
+    },
+    {
+     "order": "421",
+     "ring": "KQV",
+     "start": "OIU",
+     "board": "AN BY DV EI FQ GK HS MO PX UW",
+     "raw": "FOWGOPODTAGECMELDUNP",
+     "physical": 485633,
+     "id": 337141,
+     "fits": [
+      {
+       "hyp": 3,
+       "bad": [
+        13,
+        20
+       ]
+      },
+      {
+       "hyp": 6,
+       "bad": [
+        1,
+        13,
+        20
+       ]
+      }
+     ],
+     "free": "--WGOPOD------------",
+     "free_lex": 5.937097549438477,
+     "error_model": {
+      "raw": "FOWGOPODTAGECMELDUNP",
+      "correct": 11,
+      "wrong": 3,
+      "log_gain": -0.4151,
+      "edits": [
+       [
+        1,
+        "W",
+        "F",
+        "K",
+        "Z",
+        2,
+        -0.612
+       ],
+       [
+        13,
+        "S",
+        "C",
+        "F",
+        "P",
+        1,
+        0.579
+       ],
+       [
+        20,
+        "G",
+        "P",
+        "O",
+        "U",
+        2,
+        -0.382
+       ]
+      ],
+      "conditional_score": 28.0626
+     }
+    },
+    {
+     "order": "421",
+     "ring": "KQV",
+     "start": "OIU",
+     "board": "AN BY CS DV EI FQ GK MO PX UW",
+     "raw": "FOWGOPODTAOESMELDUNP",
+     "physical": 485633,
+     "id": 337141,
+     "fits": [
+      {
+       "hyp": 3,
+       "bad": [
+        11,
+        20
+       ]
+      },
+      {
+       "hyp": 6,
+       "bad": [
+        1,
+        11,
+        20
+       ]
+      }
+     ],
+     "free": "--WGOPOD------------",
+     "free_lex": 5.937097549438477,
+     "error_model": {
+      "raw": "FOWGOPODTAOESMELDUNP",
+      "correct": 11,
+      "wrong": 3,
+      "log_gain": -1.4792,
+      "edits": [
+       [
+        1,
+        "W",
+        "F",
+        "K",
+        "Z",
+        2,
+        -0.612
+       ],
+       [
+        11,
+        "G",
+        "O",
+        "C",
+        "H",
+        2,
+        -0.485
+       ],
+       [
+        20,
+        "G",
+        "P",
+        "O",
+        "U",
+        2,
+        -0.382
+       ]
+      ],
+      "conditional_score": 26.9984
+     }
+    },
+    {
+     "order": "245",
+     "ring": "GAZ",
+     "start": "GRA",
+     "board": "AU BL CF DX GM KV OR PY QW SZ",
+     "raw": "WORSQVLUTAGEFMEADUNG",
+     "physical": 1507481,
+     "id": 334387,
+     "fits": [
+      {
+       "hyp": 3,
+       "bad": [
+        13,
+        16
+       ]
+      },
+      {
+       "hyp": 6,
+       "bad": [
+        13,
+        16
+       ]
+      }
+     ],
+     "free": "--RSQVLU------------",
+     "free_lex": 1.2541499137878418,
+     "error_model": {
+      "raw": "WORSQVLUTAGEFMEADUNG",
+      "correct": 12,
+      "wrong": 2,
+      "log_gain": -0.8139,
+      "edits": [
+       [
+        13,
+        "S",
+        "F",
+        "Y",
+        "P",
+        2,
+        0.034
+       ],
+       [
+        16,
+        "L",
+        "A",
+        "P",
+        "X",
+        3,
+        -0.848
+       ]
+      ],
+      "conditional_score": 32.6172
+     }
+    },
+    {
+     "order": "213",
+     "ring": "YZX",
+     "start": "HGF",
+     "board": "BD CF ER GQ HL IJ KO MV NZ TW",
+     "raw": "WOYLLUPXJAGESMELTUNG",
+     "physical": 405629,
+     "id": 269914,
+     "fits": [
+      {
+       "hyp": 3,
+       "bad": [
+        9,
+        17
+       ]
+      },
+      {
+       "hyp": 6,
+       "bad": [
+        9,
+        17
+       ]
+      }
+     ],
+     "free": "--YLLUPX------------",
+     "free_lex": 1.2541499137878418,
+     "error_model": {
+      "raw": "WOYLLUPXJAGESMELTUNG",
+      "correct": 12,
+      "wrong": 2,
+      "log_gain": -1.4007,
+      "edits": [
+       [
+        9,
+        "T",
+        "J",
+        "P",
+        "K",
+        3,
+        -0.977
+       ],
+       [
+        17,
+        "D",
+        "T",
+        "M",
+        "R",
+        2,
+        -0.424
+       ]
+      ],
+      "conditional_score": 32.0304
+     }
+    },
+    {
+     "order": "241",
+     "ring": "XMO",
+     "start": "GBT",
+     "board": "AD BS CZ EF GT HO IX JK MR NW",
+     "raw": "MOARSQXZTAGESBELDUQG",
+     "physical": 1601820,
+     "id": 340423,
+     "fits": [
+      {
+       "hyp": 3,
+       "bad": [
+        14,
+        19
+       ]
+      },
+      {
+       "hyp": 6,
+       "bad": [
+        1,
+        14,
+        19
+       ]
+      }
+     ],
+     "free": "--ARSQXZ------------",
+     "free_lex": 4.4489922523498535,
+     "error_model": {
+      "raw": "MOARSQXZTAGESBELDUQG",
+      "correct": 11,
+      "wrong": 3,
+      "log_gain": 0.253,
+      "edits": [
+       [
+        1,
+        "W",
+        "M",
+        "Q",
+        "Z",
+        1,
+        0.626
+       ],
+       [
+        14,
+        "M",
+        "B",
+        "D",
+        "N",
+        1,
+        0.297
+       ],
+       [
+        19,
+        "N",
+        "Q",
+        "E",
+        "F",
+        3,
+        -0.67
+       ]
+      ],
+      "conditional_score": 28.7307
+     }
+    },
+    {
+     "order": "513",
+     "ring": "SPK",
+     "start": "HNM",
+     "board": "AH BN CO EL FW GT IJ MY SU VX",
+     "raw": "WOUENFTCTAGESMELSUXY",
+     "physical": 937238,
+     "id": 151374,
+     "fits": [
+      {
+       "hyp": 6,
+       "bad": [
+        17,
+        19,
+        20
+       ]
+      }
+     ],
+     "free": "--UENFTC------------",
+     "free_lex": 4.559629440307617,
+     "error_model": {
+      "raw": "WOUENFTCTAGESMELSUXY",
+      "correct": 11,
+      "wrong": 3,
+      "log_gain": 1.3705,
+      "edits": [
+       [
+        17,
+        "D",
+        "S",
+        "Z",
+        "R",
+        2,
+        0.462
+       ],
+       [
+        19,
+        "N",
+        "X",
+        "C",
+        "F",
+        1,
+        0.595
+       ],
+       [
+        20,
+        "G",
+        "Y",
+        "K",
+        "U",
+        1,
+        0.314
+       ]
+      ],
+      "conditional_score": 29.8482
+     }
+    },
+    {
+     "order": "213",
+     "ring": "MVC",
+     "start": "CVB",
+     "board": "AC BT DK EX HO LR MQ NZ PW SV",
+     "raw": "FOMLFEHLTHGESEELDUNG",
+     "physical": 325986,
+     "id": 344785,
+     "fits": [
+      {
+       "hyp": 3,
+       "bad": [
+        10,
+        14
+       ]
+      },
+      {
+       "hyp": 6,
+       "bad": [
+        1,
+        10,
+        14
+       ]
+      }
+     ],
+     "free": "--MLFEHL------------",
+     "free_lex": 4.5080976486206055,
+     "error_model": {
+      "raw": "FOMLFEHLTHGESEELDUNG",
+      "correct": 11,
+      "wrong": 3,
+      "log_gain": 0.4399,
+      "edits": [
+       [
+        1,
+        "W",
+        "F",
+        "B",
+        "Z",
+        1,
+        0.619
+       ],
+       [
+        10,
+        "A",
+        "H",
+        "C",
+        "O",
+        2,
+        -0.497
+       ],
+       [
+        14,
+        "M",
+        "E",
+        "K",
+        "N",
+        1,
+        0.318
+       ]
+      ],
+      "conditional_score": 28.9176
+     }
+    },
+    {
+     "order": "241",
+     "ring": "XMO",
+     "start": "GBT",
+     "board": "AD BS EF GT HO IX JK MR NW VZ",
+     "raw": "JOARSQXCTAGESBELDUQG",
+     "physical": 1601820,
+     "id": 340423,
+     "fits": [
+      {
+       "hyp": 3,
+       "bad": [
+        14,
+        19
+       ]
+      },
+      {
+       "hyp": 6,
+       "bad": [
+        1,
+        14,
+        19
+       ]
+      }
+     ],
+     "free": "--ARSQXC------------",
+     "free_lex": 4.090648174285889,
+     "error_model": {
+      "raw": "JOARSQXCTAGESBELDUQG",
+      "correct": 11,
+      "wrong": 3,
+      "log_gain": 0.253,
+      "edits": [
+       [
+        1,
+        "W",
+        "J",
+        "Q",
+        "Z",
+        1,
+        0.626
+       ],
+       [
+        14,
+        "M",
+        "B",
+        "D",
+        "N",
+        1,
+        0.297
+       ],
+       [
+        19,
+        "N",
+        "Q",
+        "E",
+        "F",
+        3,
+        -0.67
+       ]
+      ],
+      "conditional_score": 28.7307
+     }
+    }
+   ]
+  },
+  {
+   "guess": "ROEMXEINSXBERTA.....",
+   "slots": 15,
+   "count": 1191,
+   "readings": 1087,
+   "nearest": 2,
+   "distances": [
+    0,
+    0,
+    9,
+    1078
+   ],
+   "chosen": [
+    {
+     "order": "213",
+     "ring": "QVA",
+     "start": "DSA",
+     "board": "AJ BG CQ DP EZ FI HO KM LV NS",
+     "raw": "RLEMXEINSWBELTAFFELS",
+     "physical": 463866,
+     "id": 343330,
+     "fits": [
+      {
+       "hyp": 28,
+       "bad": [
+        2,
+        10,
+        13
+       ]
+      }
+     ],
+     "free": "---------------FFELS",
+     "free_lex": 4.598879337310791,
+     "error_model": {
+      "raw": "RLEMXEINSWBELTAFFELS",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": -0.4667,
+      "edits": [
+       [
+        2,
+        "O",
+        "L",
+        "Y",
+        "I",
+        3,
+        -0.721
+       ],
+       [
+        10,
+        "X",
+        "W",
+        "K",
+        "O",
+        1,
+        0.517
+       ],
+       [
+        13,
+        "R",
+        "L",
+        "A",
+        "P",
+        2,
+        -0.263
+       ]
+      ],
+      "conditional_score": 31.1065
+     }
+    },
+    {
+     "order": "213",
+     "ring": "QVA",
+     "start": "DSA",
+     "board": "AJ BG CQ EZ FI HO KM LV NS WY",
+     "raw": "RLEMXEINSYBEETAFFELS",
+     "physical": 463866,
+     "id": 343330,
+     "fits": [
+      {
+       "hyp": 28,
+       "bad": [
+        2,
+        10,
+        13
+       ]
+      }
+     ],
+     "free": "---------------FFELS",
+     "free_lex": 4.598879337310791,
+     "error_model": {
+      "raw": "RLEMXEINSYBEETAFFELS",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": 0.2007,
+      "edits": [
+       [
+        2,
+        "O",
+        "L",
+        "W",
+        "I",
+        2,
+        -0.451
+       ],
+       [
+        10,
+        "X",
+        "Y",
+        "K",
+        "O",
+        1,
+        0.644
+       ],
+       [
+        13,
+        "R",
+        "E",
+        "A",
+        "P",
+        2,
+        0.008
+       ]
+      ],
+      "conditional_score": 31.774
+     }
+    },
+    {
+     "order": "213",
+     "ring": "QVA",
+     "start": "DSA",
+     "board": "AJ BG CQ EZ FI HO KM LV NS UY",
+     "raw": "RLEMXEINSWBEETAFFELG",
+     "physical": 463866,
+     "id": 343330,
+     "fits": [
+      {
+       "hyp": 28,
+       "bad": [
+        2,
+        10,
+        13
+       ]
+      }
+     ],
+     "free": "---------------FFELG",
+     "free_lex": 4.345668792724609,
+     "error_model": {
+      "raw": "RLEMXEINSWBEETAFFELG",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": 1.3161,
+      "edits": [
+       [
+        2,
+        "O",
+        "L",
+        "U",
+        "I",
+        1,
+        0.791
+       ],
+       [
+        10,
+        "X",
+        "W",
+        "K",
+        "O",
+        1,
+        0.517
+       ],
+       [
+        13,
+        "R",
+        "E",
+        "A",
+        "P",
+        2,
+        0.008
+       ]
+      ],
+      "conditional_score": 32.8893
+     }
+    },
+    {
+     "order": "435",
+     "ring": "CVY",
+     "start": "DOR",
+     "board": "AX BL CO DE FZ HV IY KM PU RW",
+     "raw": "ROEOXGINSNBERTAUARTD",
+     "physical": 1264252,
+     "id": 124221,
+     "fits": [
+      {
+       "hyp": 28,
+       "bad": [
+        4,
+        6,
+        10
+       ]
+      }
+     ],
+     "free": "---------------UARTD",
+     "free_lex": 4.203578472137451,
+     "error_model": {
+      "raw": "ROEOXGINSNBERTAUARTD",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": -0.5281,
+      "edits": [
+       [
+        4,
+        "M",
+        "O",
+        "R",
+        "A",
+        1,
+        0.312
+       ],
+       [
+        6,
+        "E",
+        "G",
+        "O",
+        "N",
+        2,
+        -0.296
+       ],
+       [
+        10,
+        "X",
+        "N",
+        "U",
+        "O",
+        2,
+        -0.544
+       ]
+      ],
+      "conditional_score": 31.0451
+     }
+    },
+    {
+     "order": "213",
+     "ring": "QVA",
+     "start": "DSA",
+     "board": "AJ BG CQ EZ FI HO KM LV NS UW",
+     "raw": "RLEMXEINSUBEETAFFELR",
+     "physical": 463866,
+     "id": 343330,
+     "fits": [
+      {
+       "hyp": 28,
+       "bad": [
+        2,
+        10,
+        13
+       ]
+      }
+     ],
+     "free": "---------------FFELR",
+     "free_lex": 4.379257678985596,
+     "error_model": {
+      "raw": "RLEMXEINSUBEETAFFELR",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": -0.2821,
+      "edits": [
+       [
+        2,
+        "O",
+        "L",
+        "Y",
+        "I",
+        3,
+        -0.721
+       ],
+       [
+        10,
+        "X",
+        "U",
+        "K",
+        "O",
+        1,
+        0.431
+       ],
+       [
+        13,
+        "R",
+        "E",
+        "A",
+        "P",
+        2,
+        0.008
+       ]
+      ],
+      "conditional_score": 31.2912
+     }
+    },
+    {
+     "order": "521",
+     "ring": "VZN",
+     "start": "ABC",
+     "board": "AL BX CW DU EQ GS IY JK PR TV",
+     "raw": "RQIMPEINSXBERTADSENL",
+     "physical": 3419,
+     "id": 231935,
+     "fits": [
+      {
+       "hyp": 28,
+       "bad": [
+        2,
+        3,
+        5
+       ]
+      }
+     ],
+     "free": "---------------DSENL",
+     "free_lex": 4.108421325683594,
+     "error_model": {
+      "raw": "RQIMPEINSXBERTADSENL",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": -0.131,
+      "edits": [
+       [
+        2,
+        "O",
+        "Q",
+        "U",
+        "I",
+        1,
+        0.78
+       ],
+       [
+        3,
+        "E",
+        "I",
+        "O",
+        "X",
+        2,
+        -0.466
+       ],
+       [
+        5,
+        "X",
+        "P",
+        "L",
+        "G",
+        2,
+        -0.446
+       ]
+      ],
+      "conditional_score": 31.4422
+     }
+    },
+    {
+     "order": "213",
+     "ring": "QVA",
+     "start": "DSA",
+     "board": "AJ BG DP EZ FL HO KM NS QW UV",
+     "raw": "RWEMXEINSQBEUTAIIDEN",
+     "physical": 463866,
+     "id": 343330,
+     "fits": [
+      {
+       "hyp": 28,
+       "bad": [
+        2,
+        10,
+        13
+       ]
+      }
+     ],
+     "free": "---------------IIDEN",
+     "free_lex": 2.238393545150757,
+     "error_model": {
+      "raw": "RWEMXEINSQBEUTAIIDEN",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": -0.68,
+      "edits": [
+       [
+        2,
+        "O",
+        "W",
+        "Y",
+        "I",
+        3,
+        -0.862
+       ],
+       [
+        10,
+        "X",
+        "Q",
+        "K",
+        "O",
+        1,
+        0.426
+       ],
+       [
+        13,
+        "R",
+        "U",
+        "A",
+        "P",
+        2,
+        -0.244
+       ]
+      ],
+      "conditional_score": 30.8932
+     }
+    },
+    {
+     "order": "213",
+     "ring": "QVA",
+     "start": "DSA",
+     "board": "AJ BG CQ EZ FI HO KM LY NS UV",
+     "raw": "RUEMXEINSWBEETAFFMUN",
+     "physical": 463866,
+     "id": 343330,
+     "fits": [
+      {
+       "hyp": 28,
+       "bad": [
+        2,
+        10,
+        13
+       ]
+      }
+     ],
+     "free": "---------------FFMUN",
+     "free_lex": 1.9794045686721802,
+     "error_model": {
+      "raw": "RUEMXEINSWBEETAFFMUN",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": 0.174,
+      "edits": [
+       [
+        2,
+        "O",
+        "U",
+        "L",
+        "I",
+        2,
+        -0.351
+       ],
+       [
+        10,
+        "X",
+        "W",
+        "K",
+        "O",
+        1,
+        0.517
+       ],
+       [
+        13,
+        "R",
+        "E",
+        "A",
+        "P",
+        2,
+        0.008
+       ]
+      ],
+      "conditional_score": 31.7473
+     }
+    },
+    {
+     "order": "213",
+     "ring": "QVA",
+     "start": "DSA",
+     "board": "AJ BG DP EZ FL HO KM NS QW VY",
+     "raw": "RWEMXEINSQBEYTAIIDES",
+     "physical": 463866,
+     "id": 343330,
+     "fits": [
+      {
+       "hyp": 28,
+       "bad": [
+        2,
+        10,
+        13
+       ]
+      }
+     ],
+     "free": "---------------IIDES",
+     "free_lex": 2.166738748550415,
+     "error_model": {
+      "raw": "RWEMXEINSQBEYTAIIDES",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": 0.1821,
+      "edits": [
+       [
+        2,
+        "O",
+        "W",
+        "V",
+        "I",
+        2,
+        0.014
+       ],
+       [
+        10,
+        "X",
+        "Q",
+        "K",
+        "O",
+        1,
+        0.426
+       ],
+       [
+        13,
+        "R",
+        "Y",
+        "A",
+        "P",
+        2,
+        -0.258
+       ]
+      ],
+      "conditional_score": 31.7553
+     }
+    },
+    {
+     "order": "213",
+     "ring": "QVA",
+     "start": "DSA",
+     "board": "AJ BG CY DP EZ FL HO KM NS QW",
+     "raw": "RWEMXEINSQBEVTAIIDES",
+     "physical": 463866,
+     "id": 343330,
+     "fits": [
+      {
+       "hyp": 28,
+       "bad": [
+        2,
+        10,
+        13
+       ]
+      }
+     ],
+     "free": "---------------IIDES",
+     "free_lex": 2.166738748550415,
+     "error_model": {
+      "raw": "RWEMXEINSQBEVTAIIDES",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": -0.3093,
+      "edits": [
+       [
+        2,
+        "O",
+        "W",
+        "C",
+        "I",
+        2,
+        -0.497
+       ],
+       [
+        10,
+        "X",
+        "Q",
+        "K",
+        "O",
+        1,
+        0.426
+       ],
+       [
+        13,
+        "R",
+        "V",
+        "A",
+        "P",
+        2,
+        -0.238
+       ]
+      ],
+      "conditional_score": 31.2639
+     }
+    },
+    {
+     "order": "213",
+     "ring": "QVA",
+     "start": "DSA",
+     "board": "AJ BG CV DP EZ FL HO KM NS QW",
+     "raw": "RWEMXEINSQBECTAIIDES",
+     "physical": 463866,
+     "id": 343330,
+     "fits": [
+      {
+       "hyp": 28,
+       "bad": [
+        2,
+        10,
+        13
+       ]
+      }
+     ],
+     "free": "---------------IIDES",
+     "free_lex": 2.166738748550415,
+     "error_model": {
+      "raw": "RWEMXEINSQBECTAIIDES",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": -0.6656,
+      "edits": [
+       [
+        2,
+        "O",
+        "W",
+        "Y",
+        "I",
+        3,
+        -0.862
+       ],
+       [
+        10,
+        "X",
+        "Q",
+        "K",
+        "O",
+        1,
+        0.426
+       ],
+       [
+        13,
+        "R",
+        "C",
+        "A",
+        "P",
+        2,
+        -0.23
+       ]
+      ],
+      "conditional_score": 30.9076
+     }
+    },
+    {
+     "order": "421",
+     "ring": "NXE",
+     "start": "QWE",
+     "board": "AD BN CO EZ GS HU JX LV PT RY",
+     "raw": "ROEMXEINGQBKRTAEEIRD",
+     "physical": 131920,
+     "id": 196014,
+     "fits": [
+      {
+       "hyp": 28,
+       "bad": [
+        9,
+        10,
+        12
+       ]
+      }
+     ],
+     "free": "---------------EEIRD",
+     "free_lex": 1.8182742595672607,
+     "error_model": {
+      "raw": "ROEMXEINGQBKRTAEEIRD",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": -2.0216,
+      "edits": [
+       [
+        9,
+        "S",
+        "G",
+        "R",
+        "K",
+        2,
+        -0.654
+       ],
+       [
+        10,
+        "X",
+        "Q",
+        "I",
+        "O",
+        3,
+        -0.473
+       ],
+       [
+        12,
+        "E",
+        "K",
+        "T",
+        "B",
+        3,
+        -0.895
+       ]
+      ],
+      "conditional_score": 29.5517
+     }
+    },
+    {
+     "order": "523",
+     "ring": "CYP",
+     "start": "DFG",
+     "board": "AG BH CE DV IQ JN KP LU OS YZ",
+     "raw": "ROEMXETNSCBERTIICHOK",
+     "physical": 227199,
+     "id": 246939,
+     "fits": [
+      {
+       "hyp": 28,
+       "bad": [
+        7,
+        10,
+        15
+       ]
+      }
+     ],
+     "free": "---------------ICHOK",
+     "free_lex": 1.7327172756195068,
+     "error_model": {
+      "raw": "ROEMXETNSCBERTIICHOK",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": -0.2402,
+      "edits": [
+       [
+        7,
+        "I",
+        "T",
+        "D",
+        "Q",
+        2,
+        -0.635
+       ],
+       [
+        10,
+        "X",
+        "C",
+        "M",
+        "O",
+        1,
+        0.659
+       ],
+       [
+        15,
+        "A",
+        "I",
+        "E",
+        "K",
+        2,
+        -0.264
+       ]
+      ],
+      "conditional_score": 31.333
+     }
+    },
+    {
+     "order": "123",
+     "ring": "NFY",
+     "start": "CRU",
+     "board": "BR CV DS EY HK IZ JX NQ OW PT",
+     "raw": "ROEQXKINSXBIRTAUERJR",
+     "physical": 1222080,
+     "id": 10474,
+     "fits": [
+      {
+       "hyp": 28,
+       "bad": [
+        4,
+        6,
+        12
+       ]
+      }
+     ],
+     "free": "---------------UERJR",
+     "free_lex": 1.7482504844665527,
+     "error_model": {
+      "raw": "ROEQXKINSXBIRTAUERJR",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": -0.6112,
+      "edits": [
+       [
+        4,
+        "M",
+        "Q",
+        "W",
+        "A",
+        1,
+        0.546
+       ],
+       [
+        6,
+        "E",
+        "K",
+        "B",
+        "N",
+        2,
+        -0.084
+       ],
+       [
+        12,
+        "E",
+        "I",
+        "W",
+        "B",
+        3,
+        -1.073
+       ]
+      ],
+      "conditional_score": 30.9621
+     }
+    },
+    {
+     "order": "431",
+     "ring": "QPX",
+     "start": "ALP",
+     "board": "AJ BV CL DS EQ FX GU KT NW OZ",
+     "raw": "KOEMWEINSXBECTAOWOEG",
+     "physical": 1448281,
+     "id": 7350,
+     "fits": [
+      {
+       "hyp": 28,
+       "bad": [
+        1,
+        5,
+        13
+       ]
+      }
+     ],
+     "free": "---------------OWOEG",
+     "free_lex": 1.4553791284561157,
+     "error_model": {
+      "raw": "KOEMWEINSXBECTAOWOEG",
+      "correct": 12,
+      "wrong": 3,
+      "log_gain": -0.3423,
+      "edits": [
+       [
+        1,
+        "R",
+        "K",
+        "P",
+        "Z",
+        2,
+        -0.436
+       ],
+       [
+        5,
+        "X",
+        "W",
+        "O",
+        "G",
+        1,
+        0.608
+       ],
+       [
+        13,
+        "R",
+        "C",
+        "N",
+        "P",
+        2,
+        -0.514
+       ]
+      ],
+      "conditional_score": 31.2309
+     }
+    }
+   ]
+  },
+  {
+   "guess": "WOBLEIBTROEMEINS....",
+   "slots": 16,
+   "count": 6,
+   "readings": 6,
+   "nearest": 3,
+   "distances": [
+    0,
+    0,
+    0,
+    6
+   ],
+   "chosen": [
+    {
+     "order": "132",
+     "ring": "VKA",
+     "start": "SEE",
+     "board": "AJ BF CH DT EW GS KU MP OY RV",
+     "raw": "WOBLEIBTRLEFEILSVNXX",
+     "physical": 882596,
+     "id": 350042,
+     "fits": [
+      {
+       "hyp": 30,
+       "bad": [
+        10,
+        12,
+        15
+       ]
+      }
+     ],
+     "free": "----------------VNXX",
+     "free_lex": -0.9227539300918579,
+     "error_model": {
+      "raw": "WOBLEIBTRLEFEILSVNXX",
+      "correct": 13,
+      "wrong": 3,
+      "log_gain": -2.1604,
+      "edits": [
+       [
+        10,
+        "O",
+        "L",
+        "L",
+        "O",
+        3,
+        -0.758
+       ],
+       [
+        12,
+        "M",
+        "F",
+        "R",
+        "B",
+        2,
+        -0.647
+       ],
+       [
+        15,
+        "N",
+        "L",
+        "H",
+        "K",
+        3,
+        -0.755
+       ]
+      ],
+      "conditional_score": 32.5084
+     }
+    },
+    {
+     "order": "543",
+     "ring": "PKQ",
+     "start": "EWQ",
+     "board": "AE CR DI FM GU HK JQ NV SX WY",
+     "raw": "WOBLEIBTRLEMBINILNYR",
+     "physical": 570294,
+     "id": 80756,
+     "fits": [
+      {
+       "hyp": 30,
+       "bad": [
+        10,
+        13,
+        16
+       ]
+      }
+     ],
+     "free": "----------------LNYR",
+     "free_lex": -1.9375731945037842,
+     "error_model": {
+      "raw": "WOBLEIBTRLEMBINILNYR",
+      "correct": 13,
+      "wrong": 3,
+      "log_gain": -1.4797,
+      "edits": [
+       [
+        10,
+        "O",
+        "L",
+        "L",
+        "O",
+        3,
+        -0.758
+       ],
+       [
+        13,
+        "E",
+        "B",
+        "Q",
+        "P",
+        2,
+        -0.23
+       ],
+       [
+        16,
+        "S",
+        "I",
+        "L",
+        "X",
+        2,
+        -0.492
+       ]
+      ],
+      "conditional_score": 33.1891
+     }
+    },
+    {
+     "order": "521",
+     "ring": "MFQ",
+     "start": "GRA",
+     "board": "CW DF EQ GS HO JN LZ PV TX UY",
+     "raw": "WOBLEIBTNNEMEINVZHXD",
+     "physical": 1503980,
+     "id": 277482,
+     "fits": [
+      {
+       "hyp": 30,
+       "bad": [
+        9,
+        10,
+        16
+       ]
+      }
+     ],
+     "free": "----------------ZHXD",
+     "free_lex": -2.0975587368011475,
+     "error_model": {
+      "raw": "WOBLEIBTNNEMEINVZHXD",
+      "correct": 13,
+      "wrong": 3,
+      "log_gain": -0.9723,
+      "edits": [
+       [
+        9,
+        "R",
+        "N",
+        "E",
+        "K",
+        2,
+        -0.258
+       ],
+       [
+        10,
+        "O",
+        "N",
+        "N",
+        "O",
+        2,
+        -0.269
+       ],
+       [
+        16,
+        "S",
+        "V",
+        "M",
+        "X",
+        2,
+        -0.445
+       ]
+      ],
+      "conditional_score": 33.6965
+     }
+    },
+    {
+     "order": "415",
+     "ring": "TNK",
+     "start": "QAY",
+     "board": "AS BE CG IO JZ KL MQ NR PY WX",
+     "raw": "WOULEIBTRGEXEINSCAKK",
+     "physical": 602670,
+     "id": 15900,
+     "fits": [
+      {
+       "hyp": 30,
+       "bad": [
+        3,
+        10,
+        12
+       ]
+      }
+     ],
+     "free": "----------------CAKK",
+     "free_lex": -3.451322078704834,
+     "error_model": {
+      "raw": "WOULEIBTRGEXEINSCAKK",
+      "correct": 13,
+      "wrong": 3,
+      "log_gain": -1.3934,
+      "edits": [
+       [
+        3,
+        "B",
+        "U",
+        "E",
+        "X",
+        3,
+        -0.833
+       ],
+       [
+        10,
+        "O",
+        "G",
+        "G",
+        "O",
+        1,
+        0.335
+       ],
+       [
+        12,
+        "M",
+        "X",
+        "T",
+        "B",
+        3,
+        -0.896
+       ]
+      ],
+      "conditional_score": 33.2754
+     }
+    },
+    {
+     "order": "521",
+     "ring": "MFQ",
+     "start": "GRA",
+     "board": "CW DU EQ FY GS HO JN LZ PV TX",
+     "raw": "WOBLEIBTNNEMEINVZHDW",
+     "physical": 1503980,
+     "id": 277482,
+     "fits": [
+      {
+       "hyp": 30,
+       "bad": [
+        9,
+        10,
+        16
+       ]
+      }
+     ],
+     "free": "----------------ZHDW",
+     "free_lex": -3.5410633087158203,
+     "error_model": {
+      "raw": "WOBLEIBTNNEMEINVZHDW",
+      "correct": 13,
+      "wrong": 3,
+      "log_gain": -0.9723,
+      "edits": [
+       [
+        9,
+        "R",
+        "N",
+        "E",
+        "K",
+        2,
+        -0.258
+       ],
+       [
+        10,
+        "O",
+        "N",
+        "N",
+        "O",
+        2,
+        -0.269
+       ],
+       [
+        16,
+        "S",
+        "V",
+        "M",
+        "X",
+        2,
+        -0.445
+       ]
+      ],
+      "conditional_score": 33.6965
+     }
+    },
+    {
+     "order": "521",
+     "ring": "MFQ",
+     "start": "GRA",
+     "board": "CW DY EQ FU GS HO JN LZ PV TX",
+     "raw": "WOBLEIBTNNEMEINVZHDD",
+     "physical": 1503980,
+     "id": 277482,
+     "fits": [
+      {
+       "hyp": 30,
+       "bad": [
+        9,
+        10,
+        16
+       ]
+      }
+     ],
+     "free": "----------------ZHDD",
+     "free_lex": -3.46077823638916,
+     "error_model": {
+      "raw": "WOBLEIBTNNEMEINVZHDD",
+      "correct": 13,
+      "wrong": 3,
+      "log_gain": -0.9723,
+      "edits": [
+       [
+        9,
+        "R",
+        "N",
+        "E",
+        "K",
+        2,
+        -0.258
+       ],
+       [
+        10,
+        "O",
+        "N",
+        "N",
+        "O",
+        2,
+        -0.269
+       ],
+       [
+        16,
+        "S",
+        "V",
+        "M",
+        "X",
+        2,
+        -0.445
+       ]
+      ],
+      "conditional_score": 33.6965
+     }
+    }
+   ]
+  },
+  {
+   "guess": "WOBLEIBTQUELLE......",
+   "slots": 14,
+   "count": 15411,
+   "readings": 13122,
+   "nearest": 1,
+   "distances": [
+    0,
+    1,
+    123,
+    12998
+   ],
+   "chosen": [
+    {
+     "order": "532",
+     "ring": "NYZ",
+     "start": "ROT",
+     "board": "AH BD CN FR GL IM OZ PT QX WY",
+     "raw": "WOBLEIBBQMELLESIEPIN",
+     "physical": 1660985,
+     "id": 178900,
+     "fits": [
+      {
+       "hyp": 32,
+       "bad": [
+        8,
+        10
+       ]
+      }
+     ],
+     "free": "--------------SIEPIN",
+     "free_lex": 3.3855602741241455,
+     "error_model": {
+      "raw": "WOBLEIBBQMELLESIEPIN",
+      "correct": 12,
+      "wrong": 2,
+      "log_gain": -0.5956,
+      "edits": [
+       [
+        8,
+        "T",
+        "B",
+        "Z",
+        "R",
+        2,
+        0.356
+       ],
+       [
+        10,
+        "U",
+        "M",
+        "F",
+        "O",
+        3,
+        -0.951
+       ]
+      ],
+      "conditional_score": 32.8355
+     }
+    },
+    {
+     "order": "243",
+     "ring": "YCP",
+     "start": "BRZ",
+     "board": "AM BF CD GY IJ KN LS OV QR TU",
+     "raw": "WOBLEIBGTUELLLHRITTE",
+     "physical": 1197155,
+     "id": 336372,
+     "fits": [
+      {
+       "hyp": 32,
+       "bad": [
+        8,
+        9,
+        14
+       ]
+      }
+     ],
+     "free": "--------------HRITTE",
+     "free_lex": 6.813846588134766,
+     "error_model": {
+      "raw": "WOBLEIBGTUELLLHRITTE",
+      "correct": 11,
+      "wrong": 3,
+      "log_gain": -0.0428,
+      "edits": [
+       [
+        8,
+        "T",
+        "G",
+        "E",
+        "R",
+        2,
+        0.499
+       ],
+       [
+        9,
+        "Q",
+        "T",
+        "I",
+        "K",
+        2,
+        -0.181
+       ],
+       [
+        14,
+        "E",
+        "L",
+        "O",
+        "N",
+        2,
+        -0.36
+       ]
+      ],
+      "conditional_score": 28.4349
+     }
+    },
+    {
+     "order": "513",
+     "ring": "NEK",
+     "start": "BOK",
+     "board": "BM CK DO EW FT GZ HS IR JQ NV",
+     "raw": "WOHLNIGTQUELLENISZIG",
+     "physical": 1186968,
+     "id": 185484,
+     "fits": [
+      {
+       "hyp": 32,
+       "bad": [
+        3,
+        5,
+        7
+       ]
+      }
+     ],
+     "free": "--------------NISZIG",
+     "free_lex": 6.732027530670166,
+     "error_model": {
+      "raw": "WOHLNIGTQUELLENISZIG",
+      "correct": 11,
+      "wrong": 3,
+      "log_gain": -1.2737,
+      "edits": [
+       [
+        3,
+        "B",
+        "H",
+        "L",
+        "X",
+        2,
+        -0.227
+       ],
+       [
+        5,
+        "E",
+        "N",
+        "U",
+        "G",
+        3,
+        -0.999
+       ],
+       [
+        7,
+        "B",
+        "G",
+        "A",
+        "Q",
+        2,
+        -0.047
+       ]
+      ],
+      "conditional_score": 27.204
+     }
+    },
+    {
+     "order": "532",
+     "ring": "OXY",
+     "start": "ABZ",
+     "board": "AV BU DJ ES GY HZ KO MN PR WX",
+     "raw": "WOBIEIBTQXELHEIJGEND",
+     "physical": 1133056,
+     "id": 78521,
+     "fits": [
+      {
+       "hyp": 32,
+       "bad": [
+        4,
+        10,
+        13
+       ]
+      }
+     ],
+     "free": "--------------IJGEND",
+     "free_lex": 6.742440223693848,
+     "error_model": {
+      "raw": "WOBIEIBTQXELHEIJGEND",
+      "correct": 11,
+      "wrong": 3,
+      "log_gain": -1.6017,
+      "edits": [
+       [
+        4,
+        "L",
+        "I",
+        "O",
+        "A",
+        2,
+        -0.405
+       ],
+       [
+        10,
+        "U",
+        "X",
+        "V",
+        "O",
+        3,
+        -0.97
+       ],
+       [
+        13,
+        "L",
+        "H",
+        "Q",
+        "P",
+        2,
+        -0.227
+       ]
+      ],
+      "conditional_score": 26.8759
+     }
+    },
+    {
+     "order": "245",
+     "ring": "YTX",
+     "start": "BEY",
+     "board": "AJ ET FW GM HY IU KP LO QZ VX",
+     "raw": "WOBLEIBTQBULLVOLONNV",
+     "physical": 1513073,
+     "id": 2315,
+     "fits": [
+      {
+       "hyp": 32,
+       "bad": [
+        10,
+        11,
+        14
+       ]
+      }
+     ],
+     "free": "--------------OLONNV",
+     "free_lex": 6.732027530670166,
+     "error_model": {
+      "raw": "WOBLEIBTQBULLVOLONNV",
+      "correct": 11,
+      "wrong": 3,
+      "log_gain": -0.1507,
+      "edits": [
+       [
+        10,
+        "U",
+        "B",
+        "T",
+        "O",
+        2,
+        0.193
+       ],
+       [
+        11,
+        "E",
+        "U",
+        "Q",
+        "H",
+        3,
+        -1.01
+       ],
+       [
+        14,
+        "E",
+        "V",
+        "I",
+        "N",
+        1,
+        0.666
+       ]
+      ],
+      "conditional_score": 28.3269
+     }
+    },
+    {
+     "order": "243",
+     "ring": "AXF",
+     "start": "SEE",
+     "board": "AG BI CL DZ FJ HQ MY NV OT PR",
+     "raw": "WOBIEWVTQUELLEVEHIER",
+     "physical": 878899,
+     "id": 293591,
+     "fits": [
+      {
+       "hyp": 32,
+       "bad": [
+        4,
+        6,
+        7
+       ]
+      }
+     ],
+     "free": "--------------VEHIER",
+     "free_lex": 5.7674665451049805,
+     "error_model": {
+      "raw": "WOBIEWVTQUELLEVEHIER",
+      "correct": 11,
+      "wrong": 3,
+      "log_gain": 0.2352,
+      "edits": [
+       [
+        4,
+        "L",
+        "I",
+        "T",
+        "A",
+        1,
+        0.865
+       ],
+       [
+        6,
+        "I",
+        "W",
+        "X",
+        "N",
+        2,
+        -0.486
+       ],
+       [
+        7,
+        "B",
+        "V",
+        "M",
+        "Q",
+        2,
+        -0.144
+       ]
+      ],
+      "conditional_score": 28.7129
+     }
+    },
+    {
+     "order": "213",
+     "ring": "OVC",
+     "start": "FDS",
+     "board": "AR BT CL DN EQ FJ GW IZ OY UX",
+     "raw": "WOBLEIBTRUZKLENRDORA",
+     "physical": 447666,
+     "id": 46868,
+     "fits": [
+      {
+       "hyp": 32,
+       "bad": [
+        9,
+        11,
+        12
+       ]
+      }
+     ],
+     "free": "--------------NRDORA",
+     "free_lex": 5.354429721832275,
+     "error_model": {
+      "raw": "WOBLEIBTRUZKLENRDORA",
+      "correct": 11,
+      "wrong": 3,
+      "log_gain": -0.1386,
+      "edits": [
+       [
+        9,
+        "Q",
+        "R",
+        "H",
+        "K",
+        3,
+        -0.61
+       ],
+       [
+        11,
+        "E",
+        "Z",
+        "F",
+        "H",
+        1,
+        0.587
+       ],
+       [
+        12,
+        "L",
+        "K",
+        "E",
+        "B",
+        3,
+        -0.116
+       ]
+      ],
+      "conditional_score": 28.339
+     }
+    },
+    {
+     "order": "241",
+     "ring": "SXK",
+     "start": "WSX",
+     "board": "DE FT GZ HX IO JL KU MP QY SV",
+     "raw": "WOBLEIBTQUULIEURGXTD",
+     "physical": 620662,
+     "id": 319631,
+     "fits": [
+      {
+       "hyp": 32,
+       "bad": [
+        11,
+        13
+       ]
+      }
+     ],
+     "free": "--------------URGXTD",
+     "free_lex": 1.5398519039154053,
+     "error_model": {
+      "raw": "WOBLEIBTQUULIEURGXTD",
+      "correct": 12,
+      "wrong": 2,
+      "log_gain": 0.3547,
+      "edits": [
+       [
+        11,
+        "E",
+        "U",
+        "V",
+        "H",
+        1,
+        0.779
+       ],
+       [
+        13,
+        "L",
+        "I",
+        "C",
+        "P",
+        2,
+        -0.424
+       ]
+      ],
+      "conditional_score": 33.7858
+     }
+    },
+    {
+     "order": "432",
+     "ring": "VAZ",
+     "start": "GRA",
+     "board": "AL BW DX FJ IV KQ MP NU SZ TY",
+     "raw": "WOMLEJBEQUELLERACHTV",
+     "physical": 1497341,
+     "id": 60607,
+     "fits": [
+      {
+       "hyp": 32,
+       "bad": [
+        3,
+        6,
+        8
+       ]
+      }
+     ],
+     "free": "--------------RACHTV",
+     "free_lex": 4.690069675445557,
+     "error_model": {
+      "raw": "WOMLEJBEQUELLERACHTV",
+      "correct": 11,
+      "wrong": 3,
+      "log_gain": -1.3087,
+      "edits": [
+       [
+        3,
+        "B",
+        "M",
+        "J",
+        "X",
+        3,
+        -0.85
+       ],
+       [
+        6,
+        "I",
+        "J",
+        "A",
+        "N",
+        2,
+        -0.103
+       ],
+       [
+        8,
+        "T",
+        "E",
+        "D",
+        "R",
+        2,
+        -0.356
+       ]
+      ],
+      "conditional_score": 27.1689
+     }
+    },
+    {
+     "order": "432",
+     "ring": "VAZ",
+     "start": "GRA",
+     "board": "AL BW DX FY IV JT KQ MP NU SZ",
+     "raw": "WOMLEYBEQUELLERACHTV",
+     "physical": 1497341,
+     "id": 60607,
+     "fits": [
+      {
+       "hyp": 32,
+       "bad": [
+        3,
+        6,
+        8
+       ]
+      }
+     ],
+     "free": "--------------RACHTV",
+     "free_lex": 4.690069675445557,
+     "error_model": {
+      "raw": "WOMLEYBEQUELLERACHTV",
+      "correct": 11,
+      "wrong": 3,
+      "log_gain": -0.1462,
+      "edits": [
+       [
+        3,
+        "B",
+        "M",
+        "Y",
+        "X",
+        1,
+        0.849
+       ],
+       [
+        6,
+        "I",
+        "Y",
+        "A",
+        "N",
+        2,
+        -0.567
+       ],
+       [
+        8,
+        "T",
+        "E",
+        "M",
+        "R",
+        2,
+        -0.429
+       ]
+      ],
+      "conditional_score": 28.3315
+     }
+    },
+    {
+     "order": "432",
+     "ring": "VAZ",
+     "start": "GRA",
+     "board": "AL BW DY FX IV JT KQ MP NU SZ",
+     "raw": "WOBLEXBEQUELLERRCHQV",
+     "physical": 1497341,
+     "id": 60607,
+     "fits": [
+      {
+       "hyp": 32,
+       "bad": [
+        6,
+        8
+       ]
+      }
+     ],
+     "free": "--------------RRCHQV",
+     "free_lex": 1.0599937438964844,
+     "error_model": {
+      "raw": "WOBLEXBEQUELLERRCHQV",
+      "correct": 12,
+      "wrong": 2,
+      "log_gain": -0.9955,
+      "edits": [
+       [
+        6,
+        "I",
+        "X",
+        "A",
+        "N",
+        2,
+        -0.567
+       ],
+       [
+        8,
+        "T",
+        "E",
+        "M",
+        "R",
+        2,
+        -0.429
+       ]
+      ],
+      "conditional_score": 32.4356
+     }
+    },
+    {
+     "order": "215",
+     "ring": "MKV",
+     "start": "GLA",
+     "board": "AX BQ DR EK FN GO IT JP LY UZ",
+     "raw": "WYBNEIBTQUEELETIONZX",
+     "physical": 1626877,
+     "id": 347495,
+     "fits": [
+      {
+       "hyp": 32,
+       "bad": [
+        2,
+        4,
+        12
+       ]
+      }
+     ],
+     "free": "--------------TIONZX",
+     "free_lex": 4.7415666580200195,
+     "error_model": {
+      "raw": "WYBNEIBTQUEELETIONZX",
+      "correct": 11,
+      "wrong": 3,
+      "log_gain": -0.3491,
+      "edits": [
+       [
+        2,
+        "O",
+        "Y",
+        "B",
+        "I",
+        2,
+        -0.422
+       ],
+       [
+        4,
+        "L",
+        "N",
+        "G",
+        "A",
+        2,
+        -0.454
+       ],
+       [
+        12,
+        "L",
+        "E",
+        "C",
+        "B",
+        1,
+        0.527
+       ]
+      ],
+      "conditional_score": 28.1285
+     }
+    },
+    {
+     "order": "541",
+     "ring": "NOS",
+     "start": "BRZ",
+     "board": "AI BO CU DY EG JT KQ MW SX VZ",
+     "raw": "WOKLEYATQUELLEPPNORD",
+     "physical": 1204276,
+     "id": 290765,
+     "fits": [
+      {
+       "hyp": 32,
+       "bad": [
+        3,
+        6,
+        7
+       ]
+      }
+     ],
+     "free": "--------------PPNORD",
+     "free_lex": 4.534012794494629,
+     "error_model": {
+      "raw": "WOKLEYATQUELLEPPNORD",
+      "correct": 11,
+      "wrong": 3,
+      "log_gain": -1.6255,
+      "edits": [
+       [
+        3,
+        "B",
+        "K",
+        "F",
+        "X",
+        2,
+        -0.377
+       ],
+       [
+        6,
+        "I",
+        "Y",
+        "A",
+        "N",
+        2,
+        -0.567
+       ],
+       [
+        7,
+        "B",
+        "A",
+        "F",
+        "Q",
+        3,
+        -0.681
+       ]
+      ],
+      "conditional_score": 26.8522
+     }
+    },
+    {
+     "order": "431",
+     "ring": "TZM",
+     "start": "ASD",
+     "board": "AE BO CL DF GU IS JW MN PX QR",
+     "raw": "WOBLEJBTQUELLEBHOGPF",
+     "physical": 180532,
+     "id": 216155,
+     "fits": [
+      {
+       "hyp": 32,
+       "bad": [
+        6
+       ]
+      }
+     ],
+     "free": "--------------BHOGPF",
+     "free_lex": -3.0125350952148438,
+     "error_model": {
+      "raw": "WOBLEJBTQUELLEBHOGPF",
+      "correct": 13,
+      "wrong": 1,
+      "log_gain": 0.5679,
+      "edits": [
+       [
+        6,
+        "I",
+        "J",
+        "G",
+        "N",
+        1,
+        0.568
+       ]
+      ],
+      "conditional_score": 38.9525
+     }
+    },
+    {
+     "order": "231",
+     "ring": "TSF",
+     "start": "BER",
+     "board": "AO BF CI EX GU HL MY NQ RV SZ",
+     "raw": "WOBLJPBTQUELMETABENX",
+     "physical": 1077097,
+     "id": 339676,
+     "fits": [
+      {
+       "hyp": 32,
+       "bad": [
+        5,
+        6,
+        13
+       ]
+      }
+     ],
+     "free": "--------------TABENX",
+     "free_lex": 3.9488043785095215,
+     "error_model": {
+      "raw": "WOBLJPBTQUELMETABENX",
+      "correct": 11,
+      "wrong": 3,
+      "log_gain": 0.1328,
+      "edits": [
+       [
+        5,
+        "E",
+        "J",
+        "Z",
+        "G",
+        1,
+        0.777
+       ],
+       [
+        6,
+        "I",
+        "P",
+        "V",
+        "N",
+        3,
+        -0.925
+       ],
+       [
+        13,
+        "L",
+        "M",
+        "H",
+        "P",
+        2,
+        0.28
+       ]
+      ],
+      "conditional_score": 28.6104
+     }
+    }
+   ]
+  },
+  {
+   "guess": "......MELDUNG..FRAGE",
+   "slots": 12,
+   "count": 12808,
+   "readings": 11349,
+   "nearest": 1,
+   "distances": [
+    0,
+    45,
+    11304
+   ],
+   "chosen": [
+    {
+     "order": "231",
+     "ring": "EKP",
+     "start": "SAU",
+     "board": "AR BO EP FG JS KQ MT UW VZ XY",
+     "raw": "XVZUMEMELDUNGEQFXAGE",
+     "physical": 911675,
+     "id": 343829,
+     "fits": [
+      {
+       "hyp": 33,
+       "bad": [
+        17
+       ]
+      }
+     ],
+     "free": "XVZUME-------EQ-----",
+     "free_lex": 2.5794782638549805,
+     "error_model": {
+      "raw": "XVZUMEMELDUNGEQFXAGE",
+      "correct": 11,
+      "wrong": 1,
+      "log_gain": -0.9298,
+      "edits": [
+       [
+        17,
+        "R",
+        "X",
+        "X",
+        "R",
+        3,
+        -0.93
+       ]
+      ],
+      "conditional_score": 31.2636
+     }
+    },
+    {
+     "order": "523",
+     "ring": "ANO",
+     "start": "DFG",
+     "board": "AD BG EY FK HZ IT JQ LS MN OX",
+     "raw": "FUNKAXIELDUNGLLFJAGE",
+     "physical": 211262,
+     "id": 248578,
+     "fits": [
+      {
+       "hyp": 33,
+       "bad": [
+        7,
+        17
+       ]
+      }
+     ],
+     "free": "FUNKAX-------LL-----",
+     "free_lex": 6.249835014343262,
+     "error_model": {
+      "raw": "FUNKAXIELDUNGLLFJAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 0.0816,
+      "edits": [
+       [
+        7,
+        "M",
+        "I",
+        "K",
+        "Q",
+        1,
+        0.305
+       ],
+       [
+        17,
+        "R",
+        "J",
+        "J",
+        "R",
+        2,
+        -0.223
+       ]
+      ],
+      "conditional_score": 27.3216
+     }
+    },
+    {
+     "order": "523",
+     "ring": "ANO",
+     "start": "DFG",
+     "board": "AD BG EY FK HZ IT LS MN OX QW",
+     "raw": "FUNKAXVELDUNGLLFWAGE",
+     "physical": 211262,
+     "id": 248578,
+     "fits": [
+      {
+       "hyp": 33,
+       "bad": [
+        7,
+        17
+       ]
+      }
+     ],
+     "free": "FUNKAX-------LL-----",
+     "free_lex": 6.249835014343262,
+     "error_model": {
+      "raw": "FUNKAXVELDUNGLLFWAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 0.7258,
+      "edits": [
+       [
+        7,
+        "M",
+        "V",
+        "K",
+        "Q",
+        1,
+        0.283
+       ],
+       [
+        17,
+        "R",
+        "W",
+        "W",
+        "R",
+        1,
+        0.443
+       ]
+      ],
+      "conditional_score": 27.9658
+     }
+    },
+    {
+     "order": "523",
+     "ring": "ANO",
+     "start": "DFG",
+     "board": "AD BG CW EY FK HZ IT LS MN OX",
+     "raw": "FUNKAXLELDUNGLLFQAGE",
+     "physical": 211262,
+     "id": 248578,
+     "fits": [
+      {
+       "hyp": 33,
+       "bad": [
+        7,
+        17
+       ]
+      }
+     ],
+     "free": "FUNKAX-------LL-----",
+     "free_lex": 6.249835014343262,
+     "error_model": {
+      "raw": "FUNKAXLELDUNGLLFQAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 0.4,
+      "edits": [
+       [
+        7,
+        "M",
+        "L",
+        "K",
+        "Q",
+        1,
+        0.541
+       ],
+       [
+        17,
+        "R",
+        "Q",
+        "Q",
+        "R",
+        2,
+        -0.141
+       ]
+      ],
+      "conditional_score": 27.64
+     }
+    },
+    {
+     "order": "523",
+     "ring": "ANO",
+     "start": "DFG",
+     "board": "AD BG CQ EY FK HZ IT LS MN OX",
+     "raw": "FUNKAXEELDUNGLLFCAGE",
+     "physical": 211262,
+     "id": 248578,
+     "fits": [
+      {
+       "hyp": 33,
+       "bad": [
+        7,
+        17
+       ]
+      }
+     ],
+     "free": "FUNKAX-------LL-----",
+     "free_lex": 6.249835014343262,
+     "error_model": {
+      "raw": "FUNKAXEELDUNGLLFCAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 0.7848,
+      "edits": [
+       [
+        7,
+        "M",
+        "E",
+        "K",
+        "Q",
+        1,
+        0.281
+       ],
+       [
+        17,
+        "R",
+        "C",
+        "C",
+        "R",
+        1,
+        0.504
+       ]
+      ],
+      "conditional_score": 28.0248
+     }
+    },
+    {
+     "order": "523",
+     "ring": "ANO",
+     "start": "DFG",
+     "board": "AD BG EY FK HZ IT LS MN OX QV",
+     "raw": "FUNKAXWELDUNGLLFVAGE",
+     "physical": 211262,
+     "id": 248578,
+     "fits": [
+      {
+       "hyp": 33,
+       "bad": [
+        7,
+        17
+       ]
+      }
+     ],
+     "free": "FUNKAX-------LL-----",
+     "free_lex": 6.249835014343262,
+     "error_model": {
+      "raw": "FUNKAXWELDUNGLLFVAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": -0.0103,
+      "edits": [
+       [
+        7,
+        "M",
+        "W",
+        "K",
+        "Q",
+        1,
+        0.281
+       ],
+       [
+        17,
+        "R",
+        "V",
+        "V",
+        "R",
+        2,
+        -0.291
+       ]
+      ],
+      "conditional_score": 27.2297
+     }
+    },
+    {
+     "order": "143",
+     "ring": "EAO",
+     "start": "SIE",
+     "board": "AO BF CN HR IZ JK MT PW SU VX",
+     "raw": "NOERBLMELFUNGCRFSAGE",
+     "physical": 1543996,
+     "id": 660000,
+     "fits": [
+      {
+       "hyp": 33,
+       "bad": [
+        10,
+        17
+       ]
+      }
+     ],
+     "free": "NOERBL-------CR-----",
+     "free_lex": 6.392983436584473,
+     "error_model": {
+      "raw": "NOERBLMELFUNGCRFSAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 0.3633,
+      "edits": [
+       [
+        10,
+        "D",
+        "F",
+        "C",
+        "O",
+        2,
+        -0.193
+       ],
+       [
+        17,
+        "R",
+        "S",
+        "S",
+        "R",
+        1,
+        0.557
+       ]
+      ],
+      "conditional_score": 27.6033
+     }
+    },
+    {
+     "order": "415",
+     "ring": "AET",
+     "start": "CRU",
+     "board": "AQ BE CG DT FS IZ JK LM PV WY",
+     "raw": "UWFRAGMALDUNGSSFKAGE",
+     "physical": 1213323,
+     "id": 71995,
+     "fits": [
+      {
+       "hyp": 33,
+       "bad": [
+        8,
+        17
+       ]
+      }
+     ],
+     "free": "UWFRAG-------SS-----",
+     "free_lex": 5.3038763999938965,
+     "error_model": {
+      "raw": "UWFRAGMALDUNGSSFKAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": -1.1392,
+      "edits": [
+       [
+        8,
+        "E",
+        "A",
+        "U",
+        "R",
+        2,
+        -0.504
+       ],
+       [
+        17,
+        "R",
+        "K",
+        "K",
+        "R",
+        2,
+        -0.635
+       ]
+      ],
+      "conditional_score": 26.1008
+     }
+    },
+    {
+     "order": "231",
+     "ring": "EKP",
+     "start": "SAU",
+     "board": "AR BO EP FG IY JS KQ MT UW VZ",
+     "raw": "IRAUMEMELDUNGEQTIAGE",
+     "physical": 911675,
+     "id": 343829,
+     "fits": [
+      {
+       "hyp": 33,
+       "bad": [
+        16,
+        17
+       ]
+      }
+     ],
+     "free": "IRAUME-------EQ-----",
+     "free_lex": 4.89305305480957,
+     "error_model": {
+      "raw": "IRAUMEMELDUNGEQTIAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 0.3159,
+      "edits": [
+       [
+        16,
+        "F",
+        "T",
+        "I",
+        "X",
+        2,
+        -0.339
+       ],
+       [
+        17,
+        "R",
+        "I",
+        "I",
+        "R",
+        1,
+        0.654
+       ]
+      ],
+      "conditional_score": 27.5559
+     }
+    },
+    {
+     "order": "541",
+     "ring": "KXV",
+     "start": "DOR",
+     "board": "AD BV CE GJ IQ KZ LY NT OP WX",
+     "raw": "YEINSXMTLDUNGOZFSAGE",
+     "physical": 1258795,
+     "id": 347252,
+     "fits": [
+      {
+       "hyp": 33,
+       "bad": [
+        8,
+        17
+       ]
+      }
+     ],
+     "free": "YEINSX-------OZ-----",
+     "free_lex": 4.88736629486084,
+     "error_model": {
+      "raw": "YEINSXMTLDUNGOZFSAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 1.2149,
+      "edits": [
+       [
+        8,
+        "E",
+        "T",
+        "F",
+        "R",
+        1,
+        0.658
+       ],
+       [
+        17,
+        "R",
+        "S",
+        "S",
+        "R",
+        1,
+        0.557
+       ]
+      ],
+      "conditional_score": 28.4548
+     }
+    },
+    {
+     "order": "415",
+     "ring": "AET",
+     "start": "CRU",
+     "board": "AQ BE CG DT FS IY JK LM PV WZ",
+     "raw": "LWFRAGMALDUNGSSFKAGE",
+     "physical": 1213323,
+     "id": 71995,
+     "fits": [
+      {
+       "hyp": 33,
+       "bad": [
+        8,
+        17
+       ]
+      }
+     ],
+     "free": "LWFRAG-------SS-----",
+     "free_lex": 5.105020999908447,
+     "error_model": {
+      "raw": "LWFRAGMALDUNGSSFKAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": -1.1392,
+      "edits": [
+       [
+        8,
+        "E",
+        "A",
+        "U",
+        "R",
+        2,
+        -0.504
+       ],
+       [
+        17,
+        "R",
+        "K",
+        "K",
+        "R",
+        2,
+        -0.635
+       ]
+      ],
+      "conditional_score": 26.1008
+     }
+    },
+    {
+     "order": "415",
+     "ring": "AET",
+     "start": "CRU",
+     "board": "AQ BE CG DT FS IW JK LM PV YZ",
+     "raw": "CLFRAGMALDUNGSSFKAGE",
+     "physical": 1213323,
+     "id": 71995,
+     "fits": [
+      {
+       "hyp": 33,
+       "bad": [
+        8,
+        17
+       ]
+      }
+     ],
+     "free": "CLFRAG-------SS-----",
+     "free_lex": 4.778156757354736,
+     "error_model": {
+      "raw": "CLFRAGMALDUNGSSFKAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": -1.1392,
+      "edits": [
+       [
+        8,
+        "E",
+        "A",
+        "U",
+        "R",
+        2,
+        -0.504
+       ],
+       [
+        17,
+        "R",
+        "K",
+        "K",
+        "R",
+        2,
+        -0.635
+       ]
+      ],
+      "conditional_score": 26.1008
+     }
+    },
+    {
+     "order": "231",
+     "ring": "EKP",
+     "start": "SAU",
+     "board": "AR BO CZ EP FG IY JS KQ MT UW",
+     "raw": "BRAUMEMELDUNGEQTIAGE",
+     "physical": 911675,
+     "id": 343829,
+     "fits": [
+      {
+       "hyp": 33,
+       "bad": [
+        16,
+        17
+       ]
+      }
+     ],
+     "free": "BRAUME-------EQ-----",
+     "free_lex": 4.170632362365723,
+     "error_model": {
+      "raw": "BRAUMEMELDUNGEQTIAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 0.3159,
+      "edits": [
+       [
+        16,
+        "F",
+        "T",
+        "I",
+        "X",
+        2,
+        -0.339
+       ],
+       [
+        17,
+        "R",
+        "I",
+        "I",
+        "R",
+        1,
+        0.654
+       ]
+      ],
+      "conditional_score": 27.5559
+     }
+    },
+    {
+     "order": "523",
+     "ring": "YME",
+     "start": "SIL",
+     "board": "AK BM DO FY HX IJ LU NT QS RW",
+     "raw": "UVSRSOMELDUNGERFPAUE",
+     "physical": 1636306,
+     "id": 172283,
+     "fits": [
+      {
+       "hyp": 33,
+       "bad": [
+        17,
+        19
+       ]
+      }
+     ],
+     "free": "UVSRSO-------ER-----",
+     "free_lex": 4.627401828765869,
+     "error_model": {
+      "raw": "UVSRSOMELDUNGERFPAUE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 0.0663,
+      "edits": [
+       [
+        17,
+        "R",
+        "P",
+        "P",
+        "R",
+        1,
+        0.596
+       ],
+       [
+        19,
+        "G",
+        "U",
+        "N",
+        "F",
+        2,
+        -0.53
+       ]
+      ],
+      "conditional_score": 27.3063
+     }
+    },
+    {
+     "order": "541",
+     "ring": "ANG",
+     "start": "UIO",
+     "board": "AV BG CH DP FW IO LU MN RT XZ",
+     "raw": "ORDURAMELDUNGWNFZAGE",
+     "physical": 140966,
+     "id": 400746,
+     "fits": [
+      {
+       "hyp": 33,
+       "bad": [
+        17
+       ]
+      }
+     ],
+     "free": "ORDURA-------WN-----",
+     "free_lex": 0.11664819717407227,
+     "error_model": {
+      "raw": "ORDURAMELDUNGWNFZAGE",
+      "correct": 11,
+      "wrong": 1,
+      "log_gain": 0.3634,
+      "edits": [
+       [
+        17,
+        "R",
+        "Z",
+        "Z",
+        "R",
+        2,
+        0.363
+       ]
+      ],
+      "conditional_score": 32.5568
+     }
+    }
+   ]
+  },
+  {
+   "guess": ".....MELDUNG...FRAGE",
+   "slots": 12,
+   "count": 12708,
+   "readings": 11508,
+   "nearest": 1,
+   "distances": [
+    0,
+    40,
+    11468
+   ],
+   "chosen": [
+    {
+     "order": "125",
+     "ring": "FGO",
+     "start": "XCV",
+     "board": "AO BV CT EH GW IQ KU LY MX SZ",
+     "raw": "BAHNRMNLDUNGDESFSAGE",
+     "physical": 313520,
+     "id": 65475,
+     "fits": [
+      {
+       "hyp": 34,
+       "bad": [
+        7,
+        17
+       ]
+      }
+     ],
+     "free": "BAHNR-------DES-----",
+     "free_lex": 8.421915054321289,
+     "error_model": {
+      "raw": "BAHNRMNLDUNGDESFSAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 0.021,
+      "edits": [
+       [
+        7,
+        "E",
+        "N",
+        "R",
+        "Q",
+        2,
+        -0.536
+       ],
+       [
+        17,
+        "R",
+        "S",
+        "S",
+        "R",
+        1,
+        0.557
+       ]
+      ],
+      "conditional_score": 27.261
+     }
+    },
+    {
+     "order": "213",
+     "ring": "QYK",
+     "start": "DEF",
+     "board": "AB CH FJ GY KR LV MQ NT PW SZ",
+     "raw": "MARCHMELDUNMHLEFHAGE",
+     "physical": 797748,
+     "id": 272605,
+     "fits": [
+      {
+       "hyp": 34,
+       "bad": [
+        12,
+        17
+       ]
+      }
+     ],
+     "free": "MARCH-------HLE-----",
+     "free_lex": 6.369534492492676,
+     "error_model": {
+      "raw": "MARCHMELDUNMHLEFHAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": -0.5009,
+      "edits": [
+       [
+        12,
+        "G",
+        "M",
+        "N",
+        "B",
+        2,
+        -0.189
+       ],
+       [
+        17,
+        "R",
+        "H",
+        "H",
+        "R",
+        2,
+        -0.312
+       ]
+      ],
+      "conditional_score": 26.7391
+     }
+    },
+    {
+     "order": "423",
+     "ring": "KVX",
+     "start": "ERT",
+     "board": "AX BI CL DQ FY HK JV PS RW TZ",
+     "raw": "YEUERMELDUVGSQRFAAGE",
+     "physical": 28525,
+     "id": 31690,
+     "fits": [
+      {
+       "hyp": 34,
+       "bad": [
+        11,
+        17
+       ]
+      }
+     ],
+     "free": "YEUER-------SQR-----",
+     "free_lex": 5.763794898986816,
+     "error_model": {
+      "raw": "YEUERMELDUVGSQRFAAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": -0.0438,
+      "edits": [
+       [
+        11,
+        "N",
+        "V",
+        "X",
+        "H",
+        2,
+        -0.442
+       ],
+       [
+        17,
+        "R",
+        "A",
+        "A",
+        "R",
+        1,
+        0.399
+       ]
+      ],
+      "conditional_score": 27.1962
+     }
+    },
+    {
+     "order": "213",
+     "ring": "QYK",
+     "start": "DEF",
+     "board": "AB CH FJ GY IZ KR LV MQ NT PW",
+     "raw": "PSRCHMELDUNMHLEFHAGE",
+     "physical": 797748,
+     "id": 272605,
+     "fits": [
+      {
+       "hyp": 34,
+       "bad": [
+        12,
+        17
+       ]
+      }
+     ],
+     "free": "PSRCH-------HLE-----",
+     "free_lex": 5.567771911621094,
+     "error_model": {
+      "raw": "PSRCHMELDUNMHLEFHAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": -0.5009,
+      "edits": [
+       [
+        12,
+        "G",
+        "M",
+        "N",
+        "B",
+        2,
+        -0.189
+       ],
+       [
+        17,
+        "R",
+        "H",
+        "H",
+        "R",
+        2,
+        -0.312
+       ]
+      ],
+      "conditional_score": 26.7391
+     }
+    },
+    {
+     "order": "412",
+     "ring": "VGP",
+     "start": "ASD",
+     "board": "AV BS CH DI EO JX KL MT NQ PZ",
+     "raw": "JULNUMELDUNGIGUTKAGE",
+     "physical": 179671,
+     "id": 3706,
+     "fits": [
+      {
+       "hyp": 34,
+       "bad": [
+        16,
+        17
+       ]
+      }
+     ],
+     "free": "JULNU-------IGU-----",
+     "free_lex": 5.405412673950195,
+     "error_model": {
+      "raw": "JULNUMELDUNGIGUTKAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": -1.2256,
+      "edits": [
+       [
+        16,
+        "F",
+        "T",
+        "E",
+        "X",
+        3,
+        -0.591
+       ],
+       [
+        17,
+        "R",
+        "K",
+        "K",
+        "R",
+        2,
+        -0.635
+       ]
+      ],
+      "conditional_score": 26.0144
+     }
+    },
+    {
+     "order": "542",
+     "ring": "CZA",
+     "start": "RWD",
+     "board": "AD BP CW EY GS IU JX KZ LO RV",
+     "raw": "PJVILMELDUNGMEMFBAGE",
+     "physical": 1053234,
+     "id": 10741,
+     "fits": [
+      {
+       "hyp": 34,
+       "bad": [
+        17
+       ]
+      }
+     ],
+     "free": "PJVIL-------MEM-----",
+     "free_lex": 1.6254477500915527,
+     "error_model": {
+      "raw": "PJVILMELDUNGMEMFBAGE",
+      "correct": 11,
+      "wrong": 1,
+      "log_gain": -0.4155,
+      "edits": [
+       [
+        17,
+        "R",
+        "B",
+        "B",
+        "R",
+        2,
+        -0.415
+       ]
+      ],
+      "conditional_score": 31.778
+     }
+    },
+    {
+     "order": "542",
+     "ring": "YGT",
+     "start": "NML",
+     "board": "AR BZ CH DE FV IO JN LP QU TY",
+     "raw": "THGRUMELDUNGRCHFAAYE",
+     "physical": 370975,
+     "id": 326682,
+     "fits": [
+      {
+       "hyp": 34,
+       "bad": [
+        17,
+        19
+       ]
+      }
+     ],
+     "free": "THGRU-------RCH-----",
+     "free_lex": 4.641615867614746,
+     "error_model": {
+      "raw": "THGRUMELDUNGRCHFAAYE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 0.7733,
+      "edits": [
+       [
+        17,
+        "R",
+        "A",
+        "A",
+        "R",
+        1,
+        0.399
+       ],
+       [
+        19,
+        "G",
+        "Y",
+        "U",
+        "F",
+        1,
+        0.375
+       ]
+      ],
+      "conditional_score": 28.0133
+     }
+    },
+    {
+     "order": "143",
+     "ring": "EYQ",
+     "start": "WAS",
+     "board": "AJ BC DV FW HK LT MR NO QS UZ",
+     "raw": "EFLIBMLLDUNGSTWFPAGE",
+     "physical": 67662,
+     "id": 47374,
+     "fits": [
+      {
+       "hyp": 34,
+       "bad": [
+        7,
+        17
+       ]
+      }
+     ],
+     "free": "EFLIB-------STW-----",
+     "free_lex": 4.609531879425049,
+     "error_model": {
+      "raw": "EFLIBMLLDUNGSTWFPAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 0.1007,
+      "edits": [
+       [
+        7,
+        "E",
+        "L",
+        "C",
+        "Q",
+        2,
+        -0.496
+       ],
+       [
+        17,
+        "R",
+        "P",
+        "P",
+        "R",
+        1,
+        0.596
+       ]
+      ],
+      "conditional_score": 27.3407
+     }
+    },
+    {
+     "order": "542",
+     "ring": "YGT",
+     "start": "NML",
+     "board": "AR BZ CH DE FV IO JN LP QU SY",
+     "raw": "SHGRUMELDUNGRCHFAATE",
+     "physical": 370975,
+     "id": 326682,
+     "fits": [
+      {
+       "hyp": 34,
+       "bad": [
+        17,
+        19
+       ]
+      }
+     ],
+     "free": "SHGRU-------RCH-----",
+     "free_lex": 4.665755271911621,
+     "error_model": {
+      "raw": "SHGRUMELDUNGRCHFAATE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 0.8616,
+      "edits": [
+       [
+        17,
+        "R",
+        "A",
+        "A",
+        "R",
+        1,
+        0.399
+       ],
+       [
+        19,
+        "G",
+        "T",
+        "U",
+        "F",
+        1,
+        0.463
+       ]
+      ],
+      "conditional_score": 28.1016
+     }
+    },
+    {
+     "order": "132",
+     "ring": "YGP",
+     "start": "AFF",
+     "board": "AU ES FL GZ HV JK MO NR QW TY",
+     "raw": "DUOSTMELDUNGGIMYNAGE",
+     "physical": 1003715,
+     "id": 335962,
+     "fits": [
+      {
+       "hyp": 34,
+       "bad": [
+        16,
+        17
+       ]
+      }
+     ],
+     "free": "DUOST-------GIM-----",
+     "free_lex": 4.51025390625,
+     "error_model": {
+      "raw": "DUOSTMELDUNGGIMYNAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 1.0886,
+      "edits": [
+       [
+        16,
+        "F",
+        "Y",
+        "K",
+        "X",
+        1,
+        0.704
+       ],
+       [
+        17,
+        "R",
+        "N",
+        "N",
+        "R",
+        1,
+        0.385
+       ]
+      ],
+      "conditional_score": 28.3285
+     }
+    },
+    {
+     "order": "132",
+     "ring": "STP",
+     "start": "GRA",
+     "board": "AY BM CR DE HW IS JO KX LT PQ",
+     "raw": "WTBERMELDUNGEIBMNAGE",
+     "physical": 1499561,
+     "id": 62827,
+     "fits": [
+      {
+       "hyp": 34,
+       "bad": [
+        16,
+        17
+       ]
+      }
+     ],
+     "free": "WTBER-------EIB-----",
+     "free_lex": 4.227972030639648,
+     "error_model": {
+      "raw": "WTBERMELDUNGEIBMNAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 0.0804,
+      "edits": [
+       [
+        16,
+        "F",
+        "M",
+        "S",
+        "X",
+        2,
+        -0.305
+       ],
+       [
+        17,
+        "R",
+        "N",
+        "N",
+        "R",
+        1,
+        0.385
+       ]
+      ],
+      "conditional_score": 27.3204
+     }
+    },
+    {
+     "order": "425",
+     "ring": "SNQ",
+     "start": "SIL",
+     "board": "AB CQ FH GJ LP MW NS OV TZ UY",
+     "raw": "RKANAMOLDUNGURQFHAGE",
+     "physical": 1640324,
+     "id": 229055,
+     "fits": [
+      {
+       "hyp": 34,
+       "bad": [
+        7,
+        17
+       ]
+      }
+     ],
+     "free": "RKANA-------URQ-----",
+     "free_lex": 4.069734573364258,
+     "error_model": {
+      "raw": "RKANAMOLDUNGURQFHAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": -0.9068,
+      "edits": [
+       [
+        7,
+        "E",
+        "O",
+        "U",
+        "Q",
+        2,
+        -0.595
+       ],
+       [
+        17,
+        "R",
+        "H",
+        "H",
+        "R",
+        2,
+        -0.312
+       ]
+      ],
+      "conditional_score": 26.3332
+     }
+    },
+    {
+     "order": "413",
+     "ring": "FGX",
+     "start": "SIL",
+     "board": "AQ BW CJ DE FR GV IP LY NO SZ",
+     "raw": "WOKELMEUDUNGUHNFTAGE",
+     "physical": 1649287,
+     "id": 167038,
+     "fits": [
+      {
+       "hyp": 34,
+       "bad": [
+        8,
+        17
+       ]
+      }
+     ],
+     "free": "WOKEL-------UHN-----",
+     "free_lex": 4.390888214111328,
+     "error_model": {
+      "raw": "WOKELMEUDUNGUHNFTAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 0.8709,
+      "edits": [
+       [
+        8,
+        "L",
+        "U",
+        "P",
+        "R",
+        1,
+        0.578
+       ],
+       [
+        17,
+        "R",
+        "T",
+        "T",
+        "R",
+        2,
+        0.293
+       ]
+      ],
+      "conditional_score": 28.1109
+     }
+    },
+    {
+     "order": "413",
+     "ring": "FGX",
+     "start": "SIL",
+     "board": "AQ BW CT DE FR GV IP LY NO SZ",
+     "raw": "WOKELMEUDUNGUHNFCAGE",
+     "physical": 1649287,
+     "id": 167038,
+     "fits": [
+      {
+       "hyp": 34,
+       "bad": [
+        8,
+        17
+       ]
+      }
+     ],
+     "free": "WOKEL-------UHN-----",
+     "free_lex": 4.390888214111328,
+     "error_model": {
+      "raw": "WOKELMEUDUNGUHNFCAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 1.0822,
+      "edits": [
+       [
+        8,
+        "L",
+        "U",
+        "P",
+        "R",
+        1,
+        0.578
+       ],
+       [
+        17,
+        "R",
+        "C",
+        "C",
+        "R",
+        1,
+        0.504
+       ]
+      ],
+      "conditional_score": 28.3221
+     }
+    },
+    {
+     "order": "413",
+     "ring": "FGX",
+     "start": "SIL",
+     "board": "AQ BW DE FR GV IP JT LY NO SZ",
+     "raw": "WOKELMEUDUNGUHNFJAGE",
+     "physical": 1649287,
+     "id": 167038,
+     "fits": [
+      {
+       "hyp": 34,
+       "bad": [
+        8,
+        17
+       ]
+      }
+     ],
+     "free": "WOKEL-------UHN-----",
+     "free_lex": 4.390888214111328,
+     "error_model": {
+      "raw": "WOKELMEUDUNGUHNFJAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 0.3548,
+      "edits": [
+       [
+        8,
+        "L",
+        "U",
+        "P",
+        "R",
+        1,
+        0.578
+       ],
+       [
+        17,
+        "R",
+        "J",
+        "J",
+        "R",
+        2,
+        -0.223
+       ]
+      ],
+      "conditional_score": 27.5948
+     }
+    }
+   ]
+  },
+  {
+   "guess": "....MELDUNG....FRAGE",
+   "slots": 12,
+   "count": 13210,
+   "readings": 12048,
+   "nearest": 1,
+   "distances": [
+    0,
+    34,
+    12014
+   ],
+   "chosen": [
+    {
+     "order": "125",
+     "ring": "AZP",
+     "start": "KFU",
+     "board": "AC BI DG FV HR KS LQ OP UW XZ",
+     "raw": "DABEMELDVNGSTUEFDAGE",
+     "physical": 1089749,
+     "id": 77225,
+     "fits": [
+      {
+       "hyp": 35,
+       "bad": [
+        9,
+        17
+       ]
+      }
+     ],
+     "free": "DABE-------STUE-----",
+     "free_lex": 6.656505107879639,
+     "error_model": {
+      "raw": "DABEMELDVNGSTUEFDAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": -0.5723,
+      "edits": [
+       [
+        9,
+        "U",
+        "V",
+        "R",
+        "K",
+        2,
+        -0.42
+       ],
+       [
+        17,
+        "R",
+        "D",
+        "D",
+        "R",
+        2,
+        -0.153
+       ]
+      ],
+      "conditional_score": 26.6677
+     }
+    },
+    {
+     "order": "523",
+     "ring": "NTS",
+     "start": "SAU",
+     "board": "AB CM ET GX HO JP KW LN QY RU",
+     "raw": "DLMXMELDUKGAUSGFUAGE",
+     "physical": 905354,
+     "id": 3564,
+     "fits": [
+      {
+       "hyp": 35,
+       "bad": [
+        10,
+        17
+       ]
+      }
+     ],
+     "free": "DLMX-------AUSG-----",
+     "free_lex": 4.851435661315918,
+     "error_model": {
+      "raw": "DLMXMELDUKGAUSGFUAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 0.4143,
+      "edits": [
+       [
+        10,
+        "N",
+        "K",
+        "Q",
+        "O",
+        1,
+        0.969
+       ],
+       [
+        17,
+        "R",
+        "U",
+        "U",
+        "R",
+        2,
+        -0.555
+       ]
+      ],
+      "conditional_score": 27.6543
+     }
+    },
+    {
+     "order": "241",
+     "ring": "KYX",
+     "start": "UHF",
+     "board": "AF BT DL EX GY HQ IU KS MZ PV",
+     "raw": "GEWOMELDUNGTXIOWOAGE",
+     "physical": 1065431,
+     "id": 182762,
+     "fits": [
+      {
+       "hyp": 35,
+       "bad": [
+        16,
+        17
+       ]
+      }
+     ],
+     "free": "GEWO-------TXIO-----",
+     "free_lex": 4.460026264190674,
+     "error_model": {
+      "raw": "GEWOMELDUNGTXIOWOAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 0.2607,
+      "edits": [
+       [
+        16,
+        "F",
+        "W",
+        "K",
+        "X",
+        1,
+        0.704
+       ],
+       [
+        17,
+        "R",
+        "O",
+        "O",
+        "R",
+        2,
+        -0.443
+       ]
+      ],
+      "conditional_score": 27.5007
+     }
+    },
+    {
+     "order": "231",
+     "ring": "GVZ",
+     "start": "FDS",
+     "board": "BX CN FU GH JK LQ MS PY RW VZ",
+     "raw": "MKUEMELDXNGREITFUAGE",
+     "physical": 453051,
+     "id": 351071,
+     "fits": [
+      {
+       "hyp": 35,
+       "bad": [
+        9,
+        17
+       ]
+      }
+     ],
+     "free": "MKUE-------REIT-----",
+     "free_lex": 4.281555652618408,
+     "error_model": {
+      "raw": "MKUEMELDXNGREITFUAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 0.1879,
+      "edits": [
+       [
+        9,
+        "U",
+        "X",
+        "O",
+        "K",
+        1,
+        0.743
+       ],
+       [
+        17,
+        "R",
+        "U",
+        "U",
+        "R",
+        2,
+        -0.555
+       ]
+      ],
+      "conditional_score": 27.4278
+     }
+    },
+    {
+     "order": "135",
+     "ring": "XSM",
+     "start": "MXK",
+     "board": "AO CX DM EL FT HW IR KQ NZ PU",
+     "raw": "RAENMELDUNGTRCSFQAGE",
+     "physical": 1373178,
+     "id": 256358,
+     "fits": [
+      {
+       "hyp": 35,
+       "bad": [
+        17
+       ]
+      }
+     ],
+     "free": "RAEN-------TRCS-----",
+     "free_lex": 0.04488515853881836,
+     "error_model": {
+      "raw": "RAENMELDUNGTRCSFQAGE",
+      "correct": 11,
+      "wrong": 1,
+      "log_gain": -0.1413,
+      "edits": [
+       [
+        17,
+        "R",
+        "Q",
+        "Q",
+        "R",
+        2,
+        -0.141
+       ]
+      ],
+      "conditional_score": 32.0522
+     }
+    },
+    {
+     "order": "521",
+     "ring": "YCO",
+     "start": "SAU",
+     "board": "AY BV CW DE FL GR HP JO KT SU",
+     "raw": "TJMIMELDUNGIEBEIAAGE",
+     "physical": 898364,
+     "id": 348094,
+     "fits": [
+      {
+       "hyp": 35,
+       "bad": [
+        16,
+        17
+       ]
+      }
+     ],
+     "free": "TJMI-------IEBE-----",
+     "free_lex": 3.878530979156494,
+     "error_model": {
+      "raw": "TJMIMELDUNGIEBEIAAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": -0.0526,
+      "edits": [
+       [
+        16,
+        "F",
+        "I",
+        "M",
+        "X",
+        2,
+        -0.451
+       ],
+       [
+        17,
+        "R",
+        "A",
+        "A",
+        "R",
+        1,
+        0.399
+       ]
+      ],
+      "conditional_score": 27.1873
+     }
+    },
+    {
+     "order": "521",
+     "ring": "YCO",
+     "start": "SAU",
+     "board": "AY BV DE FL GR HP JO KT MX SU",
+     "raw": "TJMIXELDUNGIEBEFAAGE",
+     "physical": 898364,
+     "id": 348094,
+     "fits": [
+      {
+       "hyp": 35,
+       "bad": [
+        5,
+        17
+       ]
+      }
+     ],
+     "free": "TJMI-------IEBE-----",
+     "free_lex": 3.878530979156494,
+     "error_model": {
+      "raw": "TJMIXELDUNGIEBEFAAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 0.81,
+      "edits": [
+       [
+        5,
+        "M",
+        "X",
+        "N",
+        "G",
+        1,
+        0.411
+       ],
+       [
+        17,
+        "R",
+        "A",
+        "A",
+        "R",
+        1,
+        0.399
+       ]
+      ],
+      "conditional_score": 28.05
+     }
+    },
+    {
+     "order": "521",
+     "ring": "YCO",
+     "start": "SAU",
+     "board": "AY BV DE FL GR HP JO KT SU XZ",
+     "raw": "DJVIMELDUNGIEBEAAAGE",
+     "physical": 898364,
+     "id": 348094,
+     "fits": [
+      {
+       "hyp": 35,
+       "bad": [
+        16,
+        17
+       ]
+      }
+     ],
+     "free": "DJVI-------IEBE-----",
+     "free_lex": 3.5712504386901855,
+     "error_model": {
+      "raw": "DJVIMELDUNGIEBEAAAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": -0.0677,
+      "edits": [
+       [
+        16,
+        "F",
+        "A",
+        "M",
+        "X",
+        2,
+        -0.466
+       ],
+       [
+        17,
+        "R",
+        "A",
+        "A",
+        "R",
+        1,
+        0.399
+       ]
+      ],
+      "conditional_score": 27.1723
+     }
+    },
+    {
+     "order": "512",
+     "ring": "PCS",
+     "start": "EPS",
+     "board": "AZ BQ CL EY FW HU IM KO PS RT",
+     "raw": "OMPOMELDUNGNTERFEAEE",
+     "physical": 1273540,
+     "id": 572910,
+     "fits": [
+      {
+       "hyp": 35,
+       "bad": [
+        17,
+        19
+       ]
+      }
+     ],
+     "free": "OMPO-------NTER-----",
+     "free_lex": 3.5549182891845703,
+     "error_model": {
+      "raw": "OMPOMELDUNGNTERFEAEE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": -0.2363,
+      "edits": [
+       [
+        17,
+        "R",
+        "E",
+        "E",
+        "R",
+        2,
+        0.531
+       ],
+       [
+        19,
+        "G",
+        "E",
+        "Z",
+        "F",
+        3,
+        -0.768
+       ]
+      ],
+      "conditional_score": 27.0036
+     }
+    },
+    {
+     "order": "543",
+     "ring": "PNQ",
+     "start": "MNL",
+     "board": "AD BG CM ES HJ LT PY QW RU VZ",
+     "raw": "TBEIMELZUNGIGEDFMAGE",
+     "physical": 359304,
+     "id": 173753,
+     "fits": [
+      {
+       "hyp": 35,
+       "bad": [
+        8,
+        17
+       ]
+      }
+     ],
+     "free": "TBEI-------IGED-----",
+     "free_lex": 3.8493285179138184,
+     "error_model": {
+      "raw": "TBEIMELZUNGIGEDFMAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 0.067,
+      "edits": [
+       [
+        8,
+        "D",
+        "Z",
+        "L",
+        "R",
+        1,
+        0.536
+       ],
+       [
+        17,
+        "R",
+        "M",
+        "M",
+        "R",
+        2,
+        -0.469
+       ]
+      ],
+      "conditional_score": 27.307
+     }
+    },
+    {
+     "order": "521",
+     "ring": "YCO",
+     "start": "SAU",
+     "board": "AY BV CX DE FL GR HP JO KT SU",
+     "raw": "TJFIMELDUNGIEBESAAGE",
+     "physical": 898364,
+     "id": 348094,
+     "fits": [
+      {
+       "hyp": 35,
+       "bad": [
+        16,
+        17
+       ]
+      }
+     ],
+     "free": "TJFI-------IEBE-----",
+     "free_lex": 3.7450366020202637,
+     "error_model": {
+      "raw": "TJFIMELDUNGIEBESAAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": -0.0424,
+      "edits": [
+       [
+        16,
+        "F",
+        "S",
+        "M",
+        "X",
+        2,
+        -0.441
+       ],
+       [
+        17,
+        "R",
+        "A",
+        "A",
+        "R",
+        1,
+        0.399
+       ]
+      ],
+      "conditional_score": 27.1976
+     }
+    },
+    {
+     "order": "413",
+     "ring": "XZM",
+     "start": "OIU",
+     "board": "BJ DK ER FZ HY IM LQ OW PS TU",
+     "raw": "NGRUMELDUNGSEBDLTAGE",
+     "physical": 476620,
+     "id": 11734,
+     "fits": [
+      {
+       "hyp": 35,
+       "bad": [
+        16,
+        17
+       ]
+      }
+     ],
+     "free": "NGRU-------SEBD-----",
+     "free_lex": 3.72916316986084,
+     "error_model": {
+      "raw": "NGRUMELDUNGSEBDLTAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": -0.3095,
+      "edits": [
+       [
+        16,
+        "F",
+        "L",
+        "G",
+        "X",
+        2,
+        -0.602
+       ],
+       [
+        17,
+        "R",
+        "T",
+        "T",
+        "R",
+        2,
+        0.293
+       ]
+      ],
+      "conditional_score": 26.9305
+     }
+    },
+    {
+     "order": "521",
+     "ring": "YCO",
+     "start": "SAU",
+     "board": "AY BV DE FL GR HP JO KT SU WX",
+     "raw": "TJGIMELDUNGIEBEEAAGE",
+     "physical": 898364,
+     "id": 348094,
+     "fits": [
+      {
+       "hyp": 35,
+       "bad": [
+        16,
+        17
+       ]
+      }
+     ],
+     "free": "TJGI-------IEBE-----",
+     "free_lex": 3.648160934448242,
+     "error_model": {
+      "raw": "TJGIMELDUNGIEBEEAAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 0.1616,
+      "edits": [
+       [
+        16,
+        "F",
+        "E",
+        "M",
+        "X",
+        2,
+        -0.237
+       ],
+       [
+        17,
+        "R",
+        "A",
+        "A",
+        "R",
+        1,
+        0.399
+       ]
+      ],
+      "conditional_score": 27.4016
+     }
+    },
+    {
+     "order": "512",
+     "ring": "PCS",
+     "start": "EPS",
+     "board": "AF BQ CL EY HU IM KO PS RT VX",
+     "raw": "KMLKMELDUNGNTERFEZGE",
+     "physical": 1273540,
+     "id": 572910,
+     "fits": [
+      {
+       "hyp": 35,
+       "bad": [
+        17,
+        18
+       ]
+      }
+     ],
+     "free": "KMLK-------NTER-----",
+     "free_lex": 3.780674934387207,
+     "error_model": {
+      "raw": "KMLKMELDUNGNTERFEZGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 0.9039,
+      "edits": [
+       [
+        17,
+        "R",
+        "E",
+        "E",
+        "R",
+        2,
+        0.531
+       ],
+       [
+        18,
+        "A",
+        "Z",
+        "D",
+        "L",
+        1,
+        0.373
+       ]
+      ],
+      "conditional_score": 28.1439
+     }
+    },
+    {
+     "order": "231",
+     "ring": "GVZ",
+     "start": "FDS",
+     "board": "BX CN DZ FU GH IW KV LQ MS PY",
+     "raw": "LQUEMELDNNGIEWOFOAGE",
+     "physical": 453051,
+     "id": 351071,
+     "fits": [
+      {
+       "hyp": 35,
+       "bad": [
+        9,
+        17
+       ]
+      }
+     ],
+     "free": "LQUE-------IEWO-----",
+     "free_lex": 3.3490097522735596,
+     "error_model": {
+      "raw": "LQUEMELDNNGIEWOFOAGE",
+      "correct": 10,
+      "wrong": 2,
+      "log_gain": 0.307,
+      "edits": [
+       [
+        9,
+        "U",
+        "N",
+        "O",
+        "K",
+        1,
+        0.75
+       ],
+       [
+        17,
+        "R",
+        "O",
+        "O",
+        "R",
+        2,
+        -0.443
+       ]
+      ],
+      "conditional_score": 27.547
+     }
+    }
+   ]
+  },
+  {
+   "guess": "WOBLEIB.......XFRAGE",
+   "slots": 13,
+   "count": 71669,
+   "readings": 60962,
+   "nearest": 1,
+   "distances": [
+    0,
+    3,
+    465,
+    60494
+   ],
+   "chosen": [
+    {
+     "order": "435",
+     "ring": "EQP",
+     "start": "ERT",
+     "board": "AP EL FW GX HM JU KN OS RZ TY",
+     "raw": "WOBLEICXGDUENAXBLAGE",
+     "physical": 32719,
+     "id": 87910,
+     "fits": [
+      {
+       "hyp": 36,
+       "bad": [
+        7,
+        16,
+        17
+       ]
+      }
+     ],
+     "free": "-------XGDUENA------",
+     "free_lex": 8.554224967956543,
+     "error_model": {
+      "raw": "WOBLEICXGDUENAXBLAGE",
+      "correct": 10,
+      "wrong": 3,
+      "log_gain": 0.1611,
+      "edits": [
+       [
+        7,
+        "B",
+        "C",
+        "P",
+        "Q",
+        2,
+        -0.073
+       ],
+       [
+        16,
+        "F",
+        "B",
+        "Z",
+        "X",
+        2,
+        -0.298
+       ],
+       [
+        17,
+        "R",
+        "L",
+        "L",
+        "R",
+        1,
+        0.531
+       ]
+      ],
+      "conditional_score": 25.5432
+     }
+    },
+    {
+     "order": "125",
+     "ring": "VAY",
+     "start": "WSX",
+     "board": "AE CQ FV GK IR JO MX NP TZ WY",
+     "raw": "WOBLEIBLEIQTSOXDCAGF",
+     "physical": 618542,
+     "id": 18745,
+     "fits": [
+      {
+       "hyp": 36,
+       "bad": [
+        16,
+        17,
+        20
+       ]
+      }
+     ],
+     "free": "-------LEIQTSO------",
+     "free_lex": 7.203956604003906,
+     "error_model": {
+      "raw": "WOBLEIBLEIQTSOXDCAGF",
+      "correct": 10,
+      "wrong": 3,
+      "log_gain": 0.186,
+      "edits": [
+       [
+        16,
+        "F",
+        "D",
+        "P",
+        "X",
+        3,
+        -0.441
+       ],
+       [
+        17,
+        "R",
+        "C",
+        "C",
+        "R",
+        1,
+        0.504
+       ],
+       [
+        20,
+        "E",
+        "F",
+        "J",
+        "U",
+        2,
+        0.123
+       ]
+      ],
+      "conditional_score": 25.5681
+     }
+    },
+    {
+     "order": "125",
+     "ring": "VAY",
+     "start": "WSX",
+     "board": "AE CQ DF GK IR JO MX NP TZ WY",
+     "raw": "WOBLEIBLEIQTSOXFCABV",
+     "physical": 618542,
+     "id": 18745,
+     "fits": [
+      {
+       "hyp": 36,
+       "bad": [
+        17,
+        19,
+        20
+       ]
+      }
+     ],
+     "free": "-------LEIQTSO------",
+     "free_lex": 7.203956604003906,
+     "error_model": {
+      "raw": "WOBLEIBLEIQTSOXFCABV",
+      "correct": 10,
+      "wrong": 3,
+      "log_gain": 0.5118,
+      "edits": [
+       [
+        17,
+        "R",
+        "C",
+        "C",
+        "R",
+        1,
+        0.504
+       ],
+       [
+        19,
+        "G",
+        "B",
+        "V",
+        "F",
+        2,
+        0.05
+       ],
+       [
+        20,
+        "E",
+        "V",
+        "J",
+        "U",
+        2,
+        -0.042
+       ]
+      ],
+      "conditional_score": 25.8939
+     }
+    },
+    {
+     "order": "132",
+     "ring": "SMP",
+     "start": "UJM",
+     "board": "AY BC DX EJ FS IR KT MP NQ OW",
+     "raw": "WOWLUIBNORDREUXFSAGE",
+     "physical": 691247,
+     "id": 300765,
+     "fits": [
+      {
+       "hyp": 36,
+       "bad": [
+        3,
+        5,
+        17
+       ]
+      }
+     ],
+     "free": "-------NORDREU------",
+     "free_lex": 6.556202411651611,
+     "error_model": {
+      "raw": "WOWLUIBNORDREUXFSAGE",
+      "correct": 10,
+      "wrong": 3,
+      "log_gain": 0.6209,
+      "edits": [
+       [
+        3,
+        "B",
+        "W",
+        "D",
+        "X",
+        1,
+        0.385
+       ],
+       [
+        5,
+        "E",
+        "U",
+        "Y",
+        "G",
+        2,
+        -0.321
+       ],
+       [
+        17,
+        "R",
+        "S",
+        "S",
+        "R",
+        1,
+        0.557
+       ]
+      ],
+      "conditional_score": 26.003
+     }
+    },
+    {
+     "order": "132",
+     "ring": "CET",
+     "start": "RWD",
+     "board": "AD BF CU ER HM IX NY OZ QS VW",
+     "raw": "WEBLOIBVONICHTXFDAGE",
+     "physical": 1053787,
+     "id": 10618,
+     "fits": [
+      {
+       "hyp": 36,
+       "bad": [
+        2,
+        5,
+        17
+       ]
+      }
+     ],
+     "free": "-------VONICHT------",
+     "free_lex": 6.383695602416992,
+     "error_model": {
+      "raw": "WEBLOIBVONICHTXFDAGE",
+      "correct": 10,
+      "wrong": 3,
+      "log_gain": 0.4251,
+      "edits": [
+       [
+        2,
+        "O",
+        "E",
+        "H",
+        "I",
+        2,
+        -0.199
+       ],
+       [
+        5,
+        "E",
+        "O",
+        "Z",
+        "G",
+        1,
+        0.777
+       ],
+       [
+        17,
+        "R",
+        "D",
+        "D",
+        "R",
+        2,
+        -0.153
+       ]
+      ],
+      "conditional_score": 25.8071
+     }
+    },
+    {
+     "order": "521",
+     "ring": "QAK",
+     "start": "DEF",
+     "board": "AQ BW DS ET FG HI JK LU OV XY",
+     "raw": "VOKLEIBNUNEIGEXFMAGE",
+     "physical": 797696,
+     "id": 185375,
+     "fits": [
+      {
+       "hyp": 36,
+       "bad": [
+        1,
+        3,
+        17
+       ]
+      }
+     ],
+     "free": "-------NUNEIGE------",
+     "free_lex": 6.324775218963623,
+     "error_model": {
+      "raw": "VOKLEIBNUNEIGEXFMAGE",
+      "correct": 10,
+      "wrong": 3,
+      "log_gain": 0.4298,
+      "edits": [
+       [
+        1,
+        "W",
+        "V",
+        "G",
+        "Z",
+        1,
+        0.521
+       ],
+       [
+        3,
+        "B",
+        "K",
+        "U",
+        "X",
+        1,
+        0.378
+       ],
+       [
+        17,
+        "R",
+        "M",
+        "M",
+        "R",
+        2,
+        -0.469
+       ]
+      ],
+      "conditional_score": 25.8119
+     }
+    },
+    {
+     "order": "142",
+     "ring": "MPG",
+     "start": "UJM",
+     "board": "BE CT DU FR GX HP IL KO NZ QV",
+     "raw": "WOBLEFBUBITZGRXFZPGE",
+     "physical": 695234,
+     "id": 305428,
+     "fits": [
+      {
+       "hyp": 36,
+       "bad": [
+        6,
+        17,
+        18
+       ]
+      }
+     ],
+     "free": "-------UBITZGR------",
+     "free_lex": 6.277148246765137,
+     "error_model": {
+      "raw": "WOBLEFBUBITZGRXFZPGE",
+      "correct": 10,
+      "wrong": 3,
+      "log_gain": 1.3653,
+      "edits": [
+       [
+        6,
+        "I",
+        "F",
+        "M",
+        "N",
+        1,
+        1.11
+       ],
+       [
+        17,
+        "R",
+        "Z",
+        "Z",
+        "R",
+        2,
+        0.363
+       ],
+       [
+        18,
+        "A",
+        "P",
+        "M",
+        "L",
+        3,
+        -0.108
+       ]
+      ],
+      "conditional_score": 26.7474
+     }
+    },
+    {
+     "order": "235",
+     "ring": "FVN",
+     "start": "BOI",
+     "board": "AG BF DH EW IR KQ LY NO PV UX",
+     "raw": "WUBLWIBIEDRIWGXFSAGE",
+     "physical": 998595,
+     "id": 296603,
+     "fits": [
+      {
+       "hyp": 36,
+       "bad": [
+        2,
+        5,
+        17
+       ]
+      }
+     ],
+     "free": "-------IEDRIWG------",
+     "free_lex": 6.534438133239746,
+     "error_model": {
+      "raw": "WUBLWIBIEDRIWGXFSAGE",
+      "correct": 10,
+      "wrong": 3,
+      "log_gain": 1.3915,
+      "edits": [
+       [
+        2,
+        "O",
+        "U",
+        "N",
+        "I",
+        1,
+        0.635
+       ],
+       [
+        5,
+        "E",
+        "W",
+        "T",
+        "G",
+        2,
+        0.2
+       ],
+       [
+        17,
+        "R",
+        "S",
+        "S",
+        "R",
+        1,
+        0.557
+       ]
+      ],
+      "conditional_score": 26.7736
+     }
+    },
+    {
+     "order": "521",
+     "ring": "VZN",
+     "start": "EZS",
+     "board": "AE BO DS GN HL IK JP MR UV YZ",
+     "raw": "NOBLTIBHICKTELXFGAGE",
+     "physical": 1286467,
+     "id": 340033,
+     "fits": [
+      {
+       "hyp": 36,
+       "bad": [
+        1,
+        5,
+        17
+       ]
+      }
+     ],
+     "free": "-------HICKTEL------",
+     "free_lex": 6.497403144836426,
+     "error_model": {
+      "raw": "NOBLTIBHICKTELXFGAGE",
+      "correct": 10,
+      "wrong": 3,
+      "log_gain": -0.2667,
+      "edits": [
+       [
+        1,
+        "W",
+        "N",
+        "I",
+        "Z",
+        2,
+        -0.494
+       ],
+       [
+        5,
+        "E",
+        "T",
+        "J",
+        "G",
+        2,
+        -0.158
+       ],
+       [
+        17,
+        "R",
+        "G",
+        "G",
+        "R",
+        1,
+        0.386
+       ]
+      ],
+      "conditional_score": 25.1154
+     }
+    },
+    {
+     "order": "235",
+     "ring": "PCZ",
+     "start": "AFF",
+     "board": "AI BW CX HS JZ LU MP OY QT RV",
+     "raw": "WOBLEISEBSQENDIFHAGE",
+     "physical": 1009893,
+     "id": 341464,
+     "fits": [
+      {
+       "hyp": 36,
+       "bad": [
+        7,
+        15,
+        17
+       ]
+      }
+     ],
+     "free": "-------EBSQEND------",
+     "free_lex": 6.093021392822266,
+     "error_model": {
+      "raw": "WOBLEISEBSQENDIFHAGE",
+      "correct": 10,
+      "wrong": 3,
+      "log_gain": 0.6168,
+      "edits": [
+       [
+        7,
+        "B",
+        "S",
+        "G",
+        "Q",
+        1,
+        0.653
+       ],
+       [
+        15,
+        "X",
+        "I",
+        "D",
+        "K",
+        1,
+        0.275
+       ],
+       [
+        17,
+        "R",
+        "H",
+        "H",
+        "R",
+        2,
+        -0.312
+       ]
+      ],
+      "conditional_score": 25.9989
+     }
+    },
+    {
+     "order": "413",
+     "ring": "QMC",
+     "start": "ASD",
+     "board": "AF BI DN EU GW HP KT LY MZ SV",
+     "raw": "WOBZEIBTNANNTOXFBAGH",
+     "physical": 182908,
+     "id": 305709,
+     "fits": [
+      {
+       "hyp": 36,
+       "bad": [
+        4,
+        17,
+        20
+       ]
+      },
+      {
+       "hyp": 37,
+       "bad": [
+        4,
+        17,
+        20
+       ]
+      }
+     ],
+     "free": "-------TNANNTO------",
+     "free_lex": 5.978947162628174,
+     "error_model": {
+      "raw": "WOBZEIBTNANNTOXFBAGH",
+      "correct": 10,
+      "wrong": 3,
+      "log_gain": -1.4394,
+      "edits": [
+       [
+        4,
+        "L",
+        "Z",
+        "G",
+        "A",
+        2,
+        -0.608
+       ],
+       [
+        17,
+        "R",
+        "B",
+        "B",
+        "R",
+        2,
+        -0.415
+       ],
+       [
+        20,
+        "E",
+        "H",
+        "P",
+        "U",
+        2,
+        -0.416
+       ]
+      ],
+      "conditional_score": 23.9426
+     }
+    },
+    {
+     "order": "513",
+     "ring": "PAC",
+     "start": "ERT",
+     "board": "BU CZ DP EF GR HO IQ MX NV ST",
+     "raw": "WOBLEIBAHSUFKLXFAAGF",
+     "physical": 25036,
+     "id": 28175,
+     "fits": [
+      {
+       "hyp": 36,
+       "bad": [
+        17,
+        20
+       ]
+      },
+      {
+       "hyp": 37,
+       "bad": [
+        8,
+        17,
+        20
+       ]
+      }
+     ],
+     "free": "-------AHSUFKL------",
+     "free_lex": 2.1323280334472656,
+     "error_model": {
+      "raw": "WOBLEIBAHSUFKLXFAAGF",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": 0.9092,
+      "edits": [
+       [
+        17,
+        "R",
+        "A",
+        "A",
+        "R",
+        1,
+        0.399
+       ],
+       [
+        20,
+        "E",
+        "F",
+        "S",
+        "U",
+        1,
+        0.511
+       ]
+      ],
+      "conditional_score": 31.2448
+     }
+    },
+    {
+     "order": "235",
+     "ring": "MYA",
+     "start": "ZTR",
+     "board": "AX BU DG ER HS IL KO NZ PW QV",
+     "raw": "WOBLEIBDTCNOQKXFAAYE",
+     "physical": 536796,
+     "id": 132383,
+     "fits": [
+      {
+       "hyp": 36,
+       "bad": [
+        17,
+        19
+       ]
+      }
+     ],
+     "free": "-------DTCNOQK------",
+     "free_lex": 2.0694527626037598,
+     "error_model": {
+      "raw": "WOBLEIBDTCNOQKXFAAYE",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": -0.1604,
+      "edits": [
+       [
+        17,
+        "R",
+        "A",
+        "A",
+        "R",
+        1,
+        0.399
+       ],
+       [
+        19,
+        "G",
+        "Y",
+        "A",
+        "F",
+        2,
+        -0.559
+       ]
+      ],
+      "conditional_score": 30.1752
+     }
+    },
+    {
+     "order": "412",
+     "ring": "ECS",
+     "start": "RAS",
+     "board": "BT CO DN EH FM GI JU KL PW QS",
+     "raw": "WOBBEIJUCIERZIXFPAGE",
+     "physical": 1474312,
+     "id": 202748,
+     "fits": [
+      {
+       "hyp": 36,
+       "bad": [
+        4,
+        7,
+        17
+       ]
+      }
+     ],
+     "free": "-------UCIERZI------",
+     "free_lex": 5.81998872756958,
+     "error_model": {
+      "raw": "WOBBEIJUCIERZIXFPAGE",
+      "correct": 10,
+      "wrong": 3,
+      "log_gain": 0.8314,
+      "edits": [
+       [
+        4,
+        "L",
+        "B",
+        "O",
+        "A",
+        2,
+        -0.462
+       ],
+       [
+        7,
+        "B",
+        "J",
+        "Z",
+        "Q",
+        1,
+        0.697
+       ],
+       [
+        17,
+        "R",
+        "P",
+        "P",
+        "R",
+        1,
+        0.596
+       ]
+      ],
+      "conditional_score": 26.2135
+     }
+    },
+    {
+     "order": "123",
+     "ring": "MVO",
+     "start": "FUT",
+     "board": "BH CF DN EV GW IU JL KX MR PS",
+     "raw": "WWBLEIBSGLVIERXKVAGE",
+     "physical": 1310230,
+     "id": 31075,
+     "fits": [
+      {
+       "hyp": 36,
+       "bad": [
+        2,
+        16,
+        17
+       ]
+      }
+     ],
+     "free": "-------SGLVIER------",
+     "free_lex": 5.314672470092773,
+     "error_model": {
+      "raw": "WWBLEIBSGLVIERXKVAGE",
+      "correct": 10,
+      "wrong": 3,
+      "log_gain": 0.9045,
+      "edits": [
+       [
+        2,
+        "O",
+        "W",
+        "R",
+        "I",
+        1,
+        0.603
+       ],
+       [
+        16,
+        "F",
+        "K",
+        "B",
+        "X",
+        1,
+        0.592
+       ],
+       [
+        17,
+        "R",
+        "V",
+        "V",
+        "R",
+        2,
+        -0.291
+       ]
+      ],
+      "conditional_score": 26.2866
+     }
+    }
+   ]
+  },
+  {
+   "guess": "WOBLEIBT.......FRAGX",
+   "slots": 13,
+   "count": 73379,
+   "readings": 64588,
+   "nearest": 1,
+   "distances": [
+    0,
+    2,
+    450,
+    64136
+   ],
+   "chosen": [
+    {
+     "order": "142",
+     "ring": "YQO",
+     "start": "ROT",
+     "board": "AL BP EV GN HT IS KO MW QY XZ",
+     "raw": "WOBLEXBTATSTOFFFYMGX",
+     "physical": 1653768,
+     "id": 189233,
+     "fits": [
+      {
+       "hyp": 37,
+       "bad": [
+        6,
+        17,
+        18
+       ]
+      }
+     ],
+     "free": "--------ATSTOFF-----",
+     "free_lex": 9.749080657958984,
+     "error_model": {
+      "raw": "WOBLEXBTATSTOFFFYMGX",
+      "correct": 10,
+      "wrong": 3,
+      "log_gain": -1.1807,
+      "edits": [
+       [
+        6,
+        "I",
+        "X",
+        "U",
+        "N",
+        2,
+        0.003
+       ],
+       [
+        17,
+        "R",
+        "Y",
+        "Y",
+        "R",
+        2,
+        -0.309
+       ],
+       [
+        18,
+        "A",
+        "M",
+        "O",
+        "L",
+        3,
+        -0.874
+       ]
+      ],
+      "conditional_score": 24.2014
+     }
+    },
+    {
+     "order": "142",
+     "ring": "YQO",
+     "start": "ROT",
+     "board": "BP CJ EV GN HT IS KO MW QY XZ",
+     "raw": "WOBLEXBTLTSTOFFFYOGX",
+     "physical": 1653768,
+     "id": 189233,
+     "fits": [
+      {
+       "hyp": 37,
+       "bad": [
+        6,
+        17,
+        18
+       ]
+      }
+     ],
+     "free": "--------LTSTOFF-----",
+     "free_lex": 9.749080657958984,
+     "error_model": {
+      "raw": "WOBLEXBTLTSTOFFFYOGX",
+      "correct": 10,
+      "wrong": 3,
+      "log_gain": -0.6375,
+      "edits": [
+       [
+        6,
+        "I",
+        "X",
+        "U",
+        "N",
+        2,
+        0.003
+       ],
+       [
+        17,
+        "R",
+        "Y",
+        "Y",
+        "R",
+        2,
+        -0.309
+       ],
+       [
+        18,
+        "A",
+        "O",
+        "M",
+        "L",
+        3,
+        -0.331
+       ]
+      ],
+      "conditional_score": 24.7445
+     }
+    },
+    {
+     "order": "435",
+     "ring": "NMO",
+     "start": "BGO",
+     "board": "AQ BM CR DJ EZ GT HK NP OW UV",
+     "raw": "WOBLJIBTFUNGSTEFQBGX",
+     "physical": 1169180,
+     "id": 185744,
+     "fits": [
+      {
+       "hyp": 37,
+       "bad": [
+        5,
+        17,
+        18
+       ]
+      }
+     ],
+     "free": "--------FUNGSTE-----",
+     "free_lex": 9.214998245239258,
+     "error_model": {
+      "raw": "WOBLJIBTFUNGSTEFQBGX",
+      "correct": 10,
+      "wrong": 3,
+      "log_gain": -0.9821,
+      "edits": [
+       [
+        5,
+        "E",
+        "J",
+        "S",
+        "G",
+        2,
+        -0.537
+       ],
+       [
+        17,
+        "R",
+        "Q",
+        "Q",
+        "R",
+        2,
+        -0.141
+       ],
+       [
+        18,
+        "A",
+        "B",
+        "I",
+        "L",
+        2,
+        -0.304
+       ]
+      ],
+      "conditional_score": 24.4
+     }
+    },
+    {
+     "order": "435",
+     "ring": "NMO",
+     "start": "BGO",
+     "board": "AQ BM CR DY EZ GT HK NP OW UV",
+     "raw": "WOBLYIBTFUNGSTEFQBGX",
+     "physical": 1169180,
+     "id": 185744,
+     "fits": [
+      {
+       "hyp": 37,
+       "bad": [
+        5,
+        17,
+        18
+       ]
+      }
+     ],
+     "free": "--------FUNGSTE-----",
+     "free_lex": 9.214998245239258,
+     "error_model": {
+      "raw": "WOBLYIBTFUNGSTEFQBGX",
+      "correct": 10,
+      "wrong": 3,
+      "log_gain": -0.9566,
+      "edits": [
+       [
+        5,
+        "E",
+        "Y",
+        "S",
+        "G",
+        2,
+        -0.512
+       ],
+       [
+        17,
+        "R",
+        "Q",
+        "Q",
+        "R",
+        2,
+        -0.141
+       ],
+       [
+        18,
+        "A",
+        "B",
+        "I",
+        "L",
+        2,
+        -0.304
+       ]
+      ],
+      "conditional_score": 24.4255
+     }
+    },
+    {
+     "order": "435",
+     "ring": "NMO",
+     "start": "BGO",
+     "board": "AQ BM CR EZ GT HK JY NP OW UV",
+     "raw": "WOBLDIBTFUNGSTEFQBGX",
+     "physical": 1169180,
+     "id": 185744,
+     "fits": [
+      {
+       "hyp": 37,
+       "bad": [
+        5,
+        17,
+        18
+       ]
+      }
+     ],
+     "free": "--------FUNGSTE-----",
+     "free_lex": 9.214998245239258,
+     "error_model": {
+      "raw": "WOBLDIBTFUNGSTEFQBGX",
+      "correct": 10,
+      "wrong": 3,
+      "log_gain": -0.5451,
+      "edits": [
+       [
+        5,
+        "E",
+        "D",
+        "S",
+        "G",
+        2,
+        -0.1
+       ],
+       [
+        17,
+        "R",
+        "Q",
+        "Q",
+        "R",
+        2,
+        -0.141
+       ],
+       [
+        18,
+        "A",
+        "B",
+        "I",
+        "L",
+        2,
+        -0.304
+       ]
+      ],
+      "conditional_score": 24.8369
+     }
+    },
+    {
+     "order": "215",
+     "ring": "NXE",
+     "start": "AFF",
+     "board": "BH CJ EO FR GV IK LQ NY SW XZ",
+     "raw": "WOBLEIBTECKOHEIFZAGF",
+     "physical": 1010720,
+     "id": 342941,
+     "fits": [
+      {
+       "hyp": 2,
+       "bad": [
+        17,
+        20
+       ]
+      },
+      {
+       "hyp": 36,
+       "bad": [
+        15,
+        17,
+        20
+       ]
+      },
+      {
+       "hyp": 37,
+       "bad": [
+        17,
+        20
+       ]
+      }
+     ],
+     "free": "--------ECKOHEI-----",
+     "free_lex": 4.342101097106934,
+     "error_model": {
+      "raw": "WOBLEIBTECKOHEIFZAGF",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": 1.2983,
+      "edits": [
+       [
+        17,
+        "R",
+        "Z",
+        "Z",
+        "R",
+        2,
+        0.363
+       ],
+       [
+        20,
+        "X",
+        "F",
+        "V",
+        "U",
+        1,
+        0.935
+       ]
+      ],
+      "conditional_score": 31.6338
+     }
+    },
+    {
+     "order": "413",
+     "ring": "QMC",
+     "start": "ASD",
+     "board": "AF BI DN EU GW HP KT LY MZ SV",
+     "raw": "WOBZEIBTNANNTOXFBAGH",
+     "physical": 182908,
+     "id": 305709,
+     "fits": [
+      {
+       "hyp": 36,
+       "bad": [
+        4,
+        17,
+        20
+       ]
+      },
+      {
+       "hyp": 37,
+       "bad": [
+        4,
+        17,
+        20
+       ]
+      }
+     ],
+     "free": "--------NANNTOX-----",
+     "free_lex": 7.9273786544799805,
+     "error_model": {
+      "raw": "WOBZEIBTNANNTOXFBAGH",
+      "correct": 10,
+      "wrong": 3,
+      "log_gain": -0.2287,
+      "edits": [
+       [
+        4,
+        "L",
+        "Z",
+        "G",
+        "A",
+        2,
+        -0.608
+       ],
+       [
+        17,
+        "R",
+        "B",
+        "B",
+        "R",
+        2,
+        -0.415
+       ],
+       [
+        20,
+        "X",
+        "H",
+        "I",
+        "U",
+        1,
+        0.795
+       ]
+      ],
+      "conditional_score": 25.1534
+     }
+    },
+    {
+     "order": "413",
+     "ring": "KFN",
+     "start": "WER",
+     "board": "AL BD CP FI KW MT NZ OU QY SV",
+     "raw": "WOBLEFBTAFUNKSVFBAGD",
+     "physical": 46527,
+     "id": 61494,
+     "fits": [
+      {
+       "hyp": 37,
+       "bad": [
+        6,
+        17,
+        20
+       ]
+      }
+     ],
+     "free": "--------AFUNKSV-----",
+     "free_lex": 6.979770660400391,
+     "error_model": {
+      "raw": "WOBLEFBTAFUNKSVFBAGD",
+      "correct": 10,
+      "wrong": 3,
+      "log_gain": 0.5371,
+      "edits": [
+       [
+        6,
+        "I",
+        "F",
+        "H",
+        "N",
+        3,
+        -0.038
+       ],
+       [
+        17,
+        "R",
+        "B",
+        "B",
+        "R",
+        2,
+        -0.415
+       ],
+       [
+        20,
+        "X",
+        "D",
+        "V",
+        "U",
+        1,
+        0.99
+       ]
+      ],
+      "conditional_score": 25.9192
+     }
+    },
+    {
+     "order": "413",
+     "ring": "YSO",
+     "start": "DIE",
+     "board": "AT BK CU DF EP GX HV LN QW SY",
+     "raw": "WOBJEIVTHISKEYEFKAGX",
+     "physical": 1565836,
+     "id": 285028,
+     "fits": [
+      {
+       "hyp": 37,
+       "bad": [
+        4,
+        7,
+        17
+       ]
+      }
+     ],
+     "free": "--------HISKEYE-----",
+     "free_lex": 6.985799789428711,
+     "error_model": {
+      "raw": "WOBJEIVTHISKEYEFKAGX",
+      "correct": 10,
+      "wrong": 3,
+      "log_gain": -0.4577,
+      "edits": [
+       [
+        4,
+        "L",
+        "J",
+        "Q",
+        "A",
+        2,
+        0.169
+       ],
+       [
+        7,
+        "B",
+        "V",
+        "P",
+        "Q",
+        2,
+        0.008
+       ],
+       [
+        17,
+        "R",
+        "K",
+        "K",
+        "R",
+        2,
+        -0.635
+       ]
+      ],
+      "conditional_score": 24.9244
+     }
+    },
+    {
+     "order": "432",
+     "ring": "XMF",
+     "start": "NML",
+     "board": "AD BR CQ EX FS GN HJ IW KO LM",
+     "raw": "KOBLEIBTNVERWMNFKASX",
+     "physical": 371509,
+     "id": 327190,
+     "fits": [
+      {
+       "hyp": 37,
+       "bad": [
+        1,
+        17,
+        19
+       ]
+      }
+     ],
+     "free": "--------NVERWMN-----",
+     "free_lex": 6.9058661460876465,
+     "error_model": {
+      "raw": "KOBLEIBTNVERWMNFKASX",
+      "correct": 10,
+      "wrong": 3,
+      "log_gain": -1.2818,
+      "edits": [
+       [
+        1,
+        "W",
+        "K",
+        "H",
+        "Z",
+        2,
+        -0.135
+       ],
+       [
+        17,
+        "R",
+        "K",
+        "K",
+        "R",
+        2,
+        -0.635
+       ],
+       [
+        19,
+        "G",
+        "S",
+        "T",
+        "F",
+        3,
+        -0.512
+       ]
+      ],
+      "conditional_score": 24.1002
+     }
+    },
+    {
+     "order": "432",
+     "ring": "FAS",
+     "start": "SIL",
+     "board": "BH CT FM GI KU LQ NP OW RX SV",
+     "raw": "YOJLEIBTRFUTKSPFMAGX",
+     "physical": 1648772,
+     "id": 325383,
+     "fits": [
+      {
+       "hyp": 37,
+       "bad": [
+        1,
+        3,
+        17
+       ]
+      }
+     ],
+     "free": "--------RFUTKSP-----",
+     "free_lex": 7.073111534118652,
+     "error_model": {
+      "raw": "YOJLEIBTRFUTKSPFMAGX",
+      "correct": 10,
+      "wrong": 3,
+      "log_gain": -1.7769,
+      "edits": [
+       [
+        1,
+        "W",
+        "Y",
+        "V",
+        "Z",
+        3,
+        -0.786
+       ],
+       [
+        3,
+        "B",
+        "J",
+        "N",
+        "X",
+        2,
+        -0.522
+       ],
+       [
+        17,
+        "R",
+        "M",
+        "M",
+        "R",
+        2,
+        -0.469
+       ]
+      ],
+      "conditional_score": 23.6052
+     }
+    },
+    {
+     "order": "541",
+     "ring": "XES",
+     "start": "OFF",
+     "board": "AG BJ CN FK HL MO PS QX RW TZ",
+     "raw": "WGBLMIBTURENZENFYAGX",
+     "physical": 1022016,
+     "id": 187291,
+     "fits": [
+      {
+       "hyp": 37,
+       "bad": [
+        2,
+        5,
+        17
+       ]
+      }
+     ],
+     "free": "--------URENZEN-----",
+     "free_lex": 6.572112083435059,
+     "error_model": {
+      "raw": "WGBLMIBTURENZENFYAGX",
+      "correct": 10,
+      "wrong": 3,
+      "log_gain": -1.2793,
+      "edits": [
+       [
+        2,
+        "O",
+        "G",
+        "C",
+        "I",
+        2,
+        -0.494
+       ],
+       [
+        5,
+        "E",
+        "M",
+        "X",
+        "G",
+        2,
+        -0.476
+       ],
+       [
+        17,
+        "R",
+        "Y",
+        "Y",
+        "R",
+        2,
+        -0.309
+       ]
+      ],
+      "conditional_score": 24.1028
+     }
+    },
+    {
+     "order": "541",
+     "ring": "XES",
+     "start": "OFF",
+     "board": "AG BJ CN FK HL MO PS QX RZ TW",
+     "raw": "WGBLMIBTUTENWENFGAGX",
+     "physical": 1022016,
+     "id": 187291,
+     "fits": [
+      {
+       "hyp": 37,
+       "bad": [
+        2,
+        5,
+        17
+       ]
+      }
+     ],
+     "free": "--------UTENWEN-----",
+     "free_lex": 6.473897933959961,
+     "error_model": {
+      "raw": "WGBLMIBTUTENWENFGAGX",
+      "correct": 10,
+      "wrong": 3,
+      "log_gain": -0.5846,
+      "edits": [
+       [
+        2,
+        "O",
+        "G",
+        "C",
+        "I",
+        2,
+        -0.494
+       ],
+       [
+        5,
+        "E",
+        "M",
+        "X",
+        "G",
+        2,
+        -0.476
+       ],
+       [
+        17,
+        "R",
+        "G",
+        "G",
+        "R",
+        1,
+        0.386
+       ]
+      ],
+      "conditional_score": 24.7974
+     }
+    },
+    {
+     "order": "215",
+     "ring": "NXE",
+     "start": "AFF",
+     "board": "BH EO FR GV IK JM LQ NY SW XZ",
+     "raw": "WOBLEIBTEMKOHEIFZAGF",
+     "physical": 1010720,
+     "id": 342941,
+     "fits": [
+      {
+       "hyp": 2,
+       "bad": [
+        17,
+        20
+       ]
+      },
+      {
+       "hyp": 36,
+       "bad": [
+        15,
+        17,
+        20
+       ]
+      },
+      {
+       "hyp": 37,
+       "bad": [
+        17,
+        20
+       ]
+      }
+     ],
+     "free": "--------EMKOHEI-----",
+     "free_lex": 1.9038019180297852,
+     "error_model": {
+      "raw": "WOBLEIBTEMKOHEIFZAGF",
+      "correct": 11,
+      "wrong": 2,
+      "log_gain": 1.2983,
+      "edits": [
+       [
+        17,
+        "R",
+        "Z",
+        "Z",
+        "R",
+        2,
+        0.363
+       ],
+       [
+        20,
+        "X",
+        "F",
+        "V",
+        "U",
+        1,
+        0.935
+       ]
+      ],
+      "conditional_score": 31.6338
+     }
+    },
+    {
+     "order": "423",
+     "ring": "QSK",
+     "start": "WUK",
+     "board": "AI BT CF DH EZ GW LO PV QU RX",
+     "raw": "AOBLEIBTVSEQSXNFXAGC",
+     "physical": 973664,
+     "id": 179868,
+     "fits": [
+      {
+       "hyp": 37,
+       "bad": [
+        1,
+        17,
+        20
+       ]
+      }
+     ],
+     "free": "--------VSEQSXN-----",
+     "free_lex": 6.045372009277344,
+     "error_model": {
+      "raw": "AOBLEIBTVSEQSXNFXAGC",
+      "correct": 10,
+      "wrong": 3,
+      "log_gain": -1.095,
+      "edits": [
+       [
+        1,
+        "W",
+        "A",
+        "X",
+        "Z",
+        2,
+        -0.176
+       ],
+       [
+        17,
+        "R",
+        "X",
+        "X",
+        "R",
+        3,
+        -0.93
+       ],
+       [
+        20,
+        "X",
+        "C",
+        "E",
+        "U",
+        2,
+        0.011
+       ]
+      ],
+      "conditional_score": 24.2871
+     }
+    }
+   ]
+  }
+ ]
+}

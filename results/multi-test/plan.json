@@ -1,0 +1,897 @@
+{
+ "target": "NZGRZ",
+ "ct": "ANRXAHTUWLDZWRZKHBFWBDOMWEOFMPGUOGB",
+ "ind": "ALO XGF",
+ "choices": [
+  "BOI",
+  "OPQ",
+  "ERT"
+ ],
+ "banned": "",
+ "unique": true,
+ "nrings": 15600,
+ "orders": [
+  "521"
+ ],
+ "ref": "B",
+ "edges": 10,
+ "seed": 615160,
+ "source": "multitest.txt",
+ "input": "1 2 WOBLEIBTTAGESMELDUNG\n1 2 WOBLEIBTTAGESMALDUNZ\n1 2 WOZLEIBTTAGESMELDUNG\n1 3 WOBLEIBT.....MELDUNG\n",
+ "hypotheses": [
+  {
+   "full": "WOBLEIBTTAGESMELDUNG...............",
+   "at": 1,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "t": 2,
+   "known": 20,
+   "forced": 0,
+   "masks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "coverage": 190
+  },
+  {
+   "full": "WOBLEIBTTAGESMALDUNZ...............",
+   "at": 1,
+   "guess": "WOBLEIBTTAGESMALDUNZ",
+   "t": 2,
+   "known": 20,
+   "forced": 0,
+   "masks": [
+    2,
+    5,
+    6,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "coverage": 190
+  },
+  {
+   "full": "WOZLEIBTTAGESMELDUNG...............",
+   "at": 1,
+   "guess": "WOZLEIBTTAGESMELDUNG",
+   "t": 2,
+   "known": 20,
+   "forced": 0,
+   "masks": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    9,
+    17,
+    18,
+    19
+   ],
+   "coverage": 190
+  },
+  {
+   "full": "WOBLEIBT.....MELDUNG...............",
+   "at": 1,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "t": 3,
+   "known": 15,
+   "forced": 0,
+   "masks": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89
+   ],
+   "coverage": 455
+  }
+ ],
+ "tasks": [
+  {
+   "mask": "..BL..BT...E.M.LDU.G...............",
+   "cycle": 3,
+   "gain": 45,
+   "owners": [
+    0
+   ]
+  },
+  {
+   "mask": "....E...TAGESME.D..G...............",
+   "cycle": 2,
+   "gain": 39,
+   "owners": [
+    0,
+    2
+   ]
+  },
+  {
+   "mask": ".OB.EIBTT....M...UN................",
+   "cycle": 3,
+   "gain": 32,
+   "owners": [
+    0,
+    1
+   ]
+  },
+  {
+   "mask": ".O.L.I..TA.ES.EL..N................",
+   "cycle": 2,
+   "gain": 27,
+   "owners": [
+    0,
+    2
+   ]
+  },
+  {
+   "mask": "...LEI.T..G...EL.UNG...............",
+   "cycle": 0,
+   "gain": 17,
+   "owners": [
+    0,
+    2
+   ]
+  },
+  {
+   "mask": "W..LE.BT.AG.S..LD..................",
+   "cycle": 0,
+   "gain": 13,
+   "owners": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "mask": "WO....B..AG.SM..DUN................",
+   "cycle": 0,
+   "gain": 8,
+   "owners": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "mask": ".OB.E...T.GE..ELD..G...............",
+   "cycle": 2,
+   "gain": 5,
+   "owners": [
+    0
+   ]
+  },
+  {
+   "mask": ".OBL....TA.ES.E..U.G...............",
+   "cycle": 2,
+   "gain": 3,
+   "owners": [
+    0
+   ]
+  },
+  {
+   "mask": "WO.LE..T.A.....L.UNG...............",
+   "cycle": 0,
+   "gain": 1,
+   "owners": [
+    0,
+    2
+   ]
+  },
+  {
+   "mask": "..B....TTA.E.MALD..Z...............",
+   "cycle": 0,
+   "gain": 30,
+   "owners": [
+    1
+   ]
+  },
+  {
+   "mask": ".O..EI..T.GES.A..UN................",
+   "cycle": 3,
+   "gain": 19,
+   "owners": [
+    1
+   ]
+  },
+  {
+   "mask": ".OBL.I....G.S.AL..NZ...............",
+   "cycle": 0,
+   "gain": 11,
+   "owners": [
+    1
+   ]
+  },
+  {
+   "mask": "W.BLE.B.TA.E.....U.Z...............",
+   "cycle": 4,
+   "gain": 11,
+   "owners": [
+    1
+   ]
+  },
+  {
+   "mask": "W..L.I.......MALDUNZ...............",
+   "cycle": 3,
+   "gain": 5,
+   "owners": [
+    1
+   ]
+  },
+  {
+   "mask": "WO..E.B.T.GES.A....Z...............",
+   "cycle": 3,
+   "gain": 3,
+   "owners": [
+    1
+   ]
+  },
+  {
+   "mask": "WO..E..T..GESM..D..Z...............",
+   "cycle": 4,
+   "gain": 1,
+   "owners": [
+    1
+   ]
+  },
+  {
+   "mask": "..ZL.IBTT.GE.M..D..................",
+   "cycle": 0,
+   "gain": 14,
+   "owners": [
+    2
+   ]
+  },
+  {
+   "mask": "..Z.EIB..A.E..E..UNG...............",
+   "cycle": 2,
+   "gain": 9,
+   "owners": [
+    2
+   ]
+  },
+  {
+   "mask": ".OZ...B....ESMEL.U.G...............",
+   "cycle": 2,
+   "gain": 6,
+   "owners": [
+    2
+   ]
+  },
+  {
+   "mask": "...LEIBT.....MELDU.................",
+   "cycle": 3,
+   "gain": 10,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "..B...BT.....MELDUNG...............",
+   "cycle": 3,
+   "gain": 10,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "..BLEI.T......EL.UNG...............",
+   "cycle": 0,
+   "gain": 10,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "..BLEIB......ME.D.NG...............",
+   "cycle": 0,
+   "gain": 10,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "..BL.IBT.....M.LDUN................",
+   "cycle": 3,
+   "gain": 8,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": ".O..EIBT.......LDUNG...............",
+   "cycle": 3,
+   "gain": 10,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": ".O.L.I.......MELDUNG...............",
+   "cycle": 0,
+   "gain": 10,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": ".O.LE.BT.....ME..UNG...............",
+   "cycle": 3,
+   "gain": 10,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": ".O.LEI.T.....MELD..G...............",
+   "cycle": 0,
+   "gain": 8,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": ".OB.EI.T.....MELD.N................",
+   "cycle": 0,
+   "gain": 9,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": ".OB.EIB......M.LDU.G...............",
+   "cycle": 0,
+   "gain": 9,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": ".OB.EIBT.....M...UNG...............",
+   "cycle": 3,
+   "gain": 8,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": ".OBL.IBT......E.DU.G...............",
+   "cycle": 3,
+   "gain": 10,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": ".OBL.IBT.....MEL..N................",
+   "cycle": 0,
+   "gain": 8,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": ".OBLE..T.......LDUNG...............",
+   "cycle": 0,
+   "gain": 8,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": ".OBLE.B.......ELDUN................",
+   "cycle": 0,
+   "gain": 9,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": ".OBLE.BT.....MEL...G...............",
+   "cycle": 0,
+   "gain": 7,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": ".OBLEI.......ME..UNG...............",
+   "cycle": 0,
+   "gain": 6,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": ".OBLEIBT........D.NG...............",
+   "cycle": 0,
+   "gain": 6,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": ".OB.E.BT.....ME.DUN................",
+   "cycle": 3,
+   "gain": 5,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "W...EIBT.....MEL..NG...............",
+   "cycle": 0,
+   "gain": 10,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "W..L.IBT......ELD.NG...............",
+   "cycle": 0,
+   "gain": 9,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "W..LE.BT.....M..DUNG...............",
+   "cycle": 3,
+   "gain": 9,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "W..LEI.......M.LDUNG...............",
+   "cycle": 0,
+   "gain": 8,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "W.B.EI.T.....ME.DU.G...............",
+   "cycle": 0,
+   "gain": 10,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "W.B.EIB.......ELDUN................",
+   "cycle": 0,
+   "gain": 9,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "W.B.EIBT.....M.LD..G...............",
+   "cycle": 0,
+   "gain": 7,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "W.BL...T.....MELD.NG...............",
+   "cycle": 0,
+   "gain": 8,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "W.BL..B......MELDU.G...............",
+   "cycle": 0,
+   "gain": 9,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "W.BL..BT.....ME..UNG...............",
+   "cycle": 3,
+   "gain": 7,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "W.BLE.BT.......LDU.G...............",
+   "cycle": 3,
+   "gain": 6,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "W.BLE.BT.....M.L.UN................",
+   "cycle": 3,
+   "gain": 7,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "W.BLEI.T.....ME.D.N................",
+   "cycle": 0,
+   "gain": 6,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "W.BLEIB......ME..U.G...............",
+   "cycle": 0,
+   "gain": 5,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "W.BLEIBT......E..UN................",
+   "cycle": 3,
+   "gain": 5,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WO...IBT.....MELDU.................",
+   "cycle": 3,
+   "gain": 9,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WO..E.B......MELD.NG...............",
+   "cycle": 0,
+   "gain": 9,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WO..EI.T......E.DUNG...............",
+   "cycle": 0,
+   "gain": 8,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WO.L..BT......ELDUN................",
+   "cycle": 3,
+   "gain": 7,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WO.L.IBT.....M..DU.G...............",
+   "cycle": 3,
+   "gain": 7,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WO.L.IBT.......L.UNG...............",
+   "cycle": 3,
+   "gain": 7,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WO.LE..T.....MEL.U.G...............",
+   "cycle": 0,
+   "gain": 7,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WO.LEI.......MELD.N................",
+   "cycle": 0,
+   "gain": 6,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WO.LEIB.......ELD..G...............",
+   "cycle": 0,
+   "gain": 7,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WO.L.IB......ME.DUN................",
+   "cycle": 0,
+   "gain": 6,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WO..EI.......MEL.UNG...............",
+   "cycle": 0,
+   "gain": 4,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WO.LEI.T.....M.L..NG...............",
+   "cycle": 0,
+   "gain": 5,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WO.LEIBT.....M..DU.................",
+   "cycle": 3,
+   "gain": 4,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WO.LE.BT.....ME.D..G...............",
+   "cycle": 0,
+   "gain": 4,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WO.LEIBT.....M.L.U.................",
+   "cycle": 3,
+   "gain": 3,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WOB..I.T.....M..DUNG...............",
+   "cycle": 0,
+   "gain": 7,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WOB..IB.......EL.UNG...............",
+   "cycle": 0,
+   "gain": 7,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WOB...BT.....M.LD.NG...............",
+   "cycle": 0,
+   "gain": 5,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WOB.E..T.....MEL.UN................",
+   "cycle": 0,
+   "gain": 5,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WOB.E.BT......EL.U.G...............",
+   "cycle": 3,
+   "gain": 6,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WOB.E.B.......E.DUNG...............",
+   "cycle": 0,
+   "gain": 4,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WOB.EIBT......ELD..................",
+   "cycle": 0,
+   "gain": 4,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WOB.EIB........LDUN................",
+   "cycle": 0,
+   "gain": 4,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WOB.E.BT.....ME...NG...............",
+   "cycle": 0,
+   "gain": 2,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WOBL.I.T.......LDUN................",
+   "cycle": 0,
+   "gain": 4,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WOBL.I.T......EL.U.G...............",
+   "cycle": 0,
+   "gain": 4,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WOBL.IB......M.LD.N................",
+   "cycle": 0,
+   "gain": 4,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WOBL.IBT.....ME....G...............",
+   "cycle": 0,
+   "gain": 2,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WOBLE.........ELD.NG...............",
+   "cycle": 0,
+   "gain": 4,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WOBLE........M..DUNG...............",
+   "cycle": 0,
+   "gain": 3,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WOBLE.B......MEL.U.................",
+   "cycle": 0,
+   "gain": 4,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WOBLE.B......MEL..N................",
+   "cycle": 0,
+   "gain": 2,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WOBLEI.......M.LDU.................",
+   "cycle": 0,
+   "gain": 3,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": ".OBLEIB......M.L..NG...............",
+   "cycle": 0,
+   "gain": 1,
+   "owners": [
+    3
+   ]
+  },
+  {
+   "mask": "WO.LEIBT......EL..N................",
+   "cycle": 0,
+   "gain": 1,
+   "owners": [
+    3
+   ]
+  }
+ ]
+}

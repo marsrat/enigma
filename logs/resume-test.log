@@ -1,0 +1,14 @@
+lx11 LXACA 37/392 uncompleted 37-391
+Original launch 2026-12-18T22:40:55.5903360Z log lx11
+& '.\.venv\Scripts\python.exe' -u 'src/drop.py' 'LXACA' 'lx11' 'lx-lost.txt' '--threads' '3' '--until' '2026-12-19T00:18:15+00:00'
+r-town RXPSB 1240/3665 uncompleted 1240-3664
+Original launch 2026-12-18T22:11:10.6861958Z log r-town
+& '.\.venv\Scripts\python.exe' -u 'src/rolling.py' 'RXPSB' 'r-town' 'r-town.txt' '--threads' '3' '--until' '2026-12-19T00:18:15+00:00'
+e3 EHSTQ 50/60 uncompleted 514,521,523,524,531,532,534,541,542,543
+Original launch 2026-12-18T22:14:58.2940890Z log e3
+& '.\.venv\Scripts\python.exe' -u 'src/lanes.py' 'EHSTQ' 'e3' '--reps' '16' '--nt' '256' '--steps' '10800' '--temp' '108' '--batch' '4096' '--guide' '3206' '--seed' '220641' '--keep' '110000' '--model' 'n-.17-.36-.15-.17-.08-28-.3' '--until' '2026-12-19T00:18:15+00:00'
+k-roll KLJBO 1629/1629 uncompleted none
+All input work units have a checkpoint. Check the review stage separately.
+lx7 LXACA 0/23169 uncompleted 0-23168
+Original launch 2026-12-18T20:20:33.0495677Z log lx7-plan
+& '.\.venv\Scripts\python.exe' -u 'src/shortform.py' 'lx7' '--until' '2026-12-19T00:18:15+00:00'

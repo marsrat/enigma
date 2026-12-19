@@ -1,0 +1,29 @@
+{
+  "target": "XFEDT",
+  "tag": "xf1",
+  "orders": "ALL",
+  "ref": "B",
+  "ct": "ZYOQHTSAFRLQCHZURCWOILRXGMCBFZKAPYDUMHVCATDPSEAKYSZEGFKGINXWRNQVOIDFANGLRXNUHGTVFCNEXBPWYMZFBXOAU",
+  "paths": "no",
+  "crop": null,
+  "bench": false,
+  "steps": 4450,
+  "batch": 576,
+  "nc": 0,
+  "reps": 4,
+  "tl": 1,
+  "temp": 128.0,
+  "end": 0.15,
+  "seed": 93042,
+  "keep": 15000,
+  "wu": 8,
+  "wb": 8,
+  "until": "2026-12-19T00:18:15+00:00",
+  "pause": 0,
+  "src": {
+    "search.py": "8cae3be22c97b6bbc66edb3d33d40d63be32613878552c195a17638bcc787506",
+    "paths.py": "be4b6dc51c4251c83831735fc76ae4e1eb55028355d94e18d84366e4d7213d3e",
+    "stripe.cl": "53f67495563d7c3d50f4eb32131a9d03537cc60d3053ddd11cdce75851b20453",
+    "stripe.py": "0735770098d6a5e85a2c4a47ffde592df683dafb25738269a2f3867c88229b7b"
+  }
+}

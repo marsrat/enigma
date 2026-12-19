@@ -1,0 +1,26 @@
+{
+  "hyp": "WOBLEIBTMELDUNGFRAGE",
+  "normalized": 34,
+  "counts": {
+    "all": {
+      "combinations": 12480,
+      "distinct_second_groups": 8381,
+      "fraction": 0.47684342284934,
+      "observed_matches": 0
+    },
+    "ring": {
+      "combinations": 2265,
+      "distinct_second_groups": 1999,
+      "fraction": 0.11373463814292217,
+      "observed_matches": 0
+    },
+    "ring+wheel": {
+      "combinations": 1530,
+      "distinct_second_groups": 1451,
+      "fraction": 0.08255575785161584,
+      "observed_matches": 0
+    }
+  },
+  "approx_expectation": 0.9674247431845346,
+  "candidates": []
+}

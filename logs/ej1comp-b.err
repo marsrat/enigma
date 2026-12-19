@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "C:\Users\splei\.t3\scratch\2026-12-18-break-at-least-1-of-16f1a983\src\consensus.py", line 79, in <module>
+    main(p.parse_args())
+  File "C:\Users\splei\.t3\scratch\2026-12-18-break-at-least-1-of-16f1a983\src\consensus.py", line 66, in main
+    for j,x in enumerate(sorted(v,reverse=True)[:70]):
+                         ^^^^^^^^^^^^^^^^^^^^^^
+TypeError: '<' not supported between instances of 'list' and 'tuple'

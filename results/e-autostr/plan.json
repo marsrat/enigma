@@ -1,0 +1,6884 @@
+{
+ "target": "EHSTQ",
+ "ref": "B",
+ "orders": "ALL",
+ "ind": "EFT BEU",
+ "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+ "seed": 22061725,
+ "tries": "partition-v1",
+ "edges": 14,
+ "lines": [
+  "# EHSTQ at 52 letters. Follow-up to ALAGENOMMEN, with the complete signature.",
+  "1 10 3 AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+  "1 9 3 AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+  "1 9 3 AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+  "1 10 3 AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX"
+ ],
+ "tasks": [
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "..TOS.....ENB.....E.EI...OG.L.....M............X.I..",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    1,
+    2,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "............B...C.E....I.O.O....N...E...QTX.A.Z..IV.",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "AU.O..HN.R....E...AR.O....GEN..M.............VX.O.M",
+   "edges": 18,
+   "loop": 4,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....B...B.....E..I.R...AL...I.G...G.N...E.X.Q.....V.",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    2,
+    5,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "......R..Z...R..CK.............E...M.NX.Q.XP....D.VX",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....S.R..Z..B............O.....E..M.E...QTX.A.Z..IV.",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    5,
+    6,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "A..O.AHN.R....E...AR.O...A.E.O.........A.Z...V.RO..",
+   "edges": 18,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "AUTO.......E.K......I.G..A...O........M.......PZDI.X",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    3,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".UTO...A.Z.N...E...BE....................TXP.....IVX",
+   "edges": 15,
+   "loop": 4,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    4,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "...O...A....B.UE.K......ROG..A.....M..X..TX....XD.V.",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    2,
+    4,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "........B.UE.K...I..I..A......M.ENXAQT....X.I......",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    0,
+    6,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U......B.......E.....GA.A....G....E.O.M.NX.Q..ZD...",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    3,
+    4,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A........Z.......K.....R.....A......ENX.Q.XP..Z.D.VX",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    4,
+    6,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A....T....E..R.....BE.......L.G..O..EN.AQ..PA.Z..I..",
+   "edges": 17,
+   "loop": 6,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    0,
+    1,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "..T.BA......CK..E...I....A...O...N.A.TPA.Z..I..R.E.",
+   "edges": 18,
+   "loop": 7,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TO.AHN.RU.........IO....AR....L..........A.TP..I..",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    1,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "AU.....A.......E...B.I.R.OG..A....M.E....T....ZX....",
+   "edges": 15,
+   "loop": 4,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    2,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "...O...A......UECKE....IR.GO.A..N..M..X........XD...",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    2,
+    4,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "...O...NB.UE.K....A.IO.....E..M..N.AQT......I...O..",
+   "edges": 17,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    0,
+    2,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TO..H..R.E.K......IO.......O..L.....M....A..P..I.X",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    6,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "..TO.......N..U.....EI..IOGA....N.M.........A..X.I..",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    2,
+    7,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....S.R..Z..B...C.E....I.O.O...EN.M......TX.......V.",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    5,
+    7,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "AU....H..R....EB...R..G.L.G.N..M........N..D.VX...M",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    4,
+    5,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....B......ECK.B.IAR.........O.A.AG...M.E..........X",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    2,
+    7,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....T...Z....U.......A.I..A..G.NO.....A..XPA.....VX",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    3,
+    4,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "...O...A....B..E.K.......OG..A......E...QTX.A.Z..IV.",
+   "edges": 16,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    4,
+    6,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "A.....H..R...KEB...RI.G.L........N.A.T..N..DIV.....",
+   "edges": 17,
+   "loop": 4,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    0,
+    5,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....B.H..R..C..B.IAR.O.........ALAG.....E..A........",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    2,
+    6,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U.....A.Z.....E...B.I...OG.......M......TXP...X..VX",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "...O.T.A..E...UE.K.BE...R.G..AG....M..X....P...XD...",
+   "edges": 18,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": ".UTOB..N....C...E.A..O....GEN..M......P.......X.OEM",
+   "edges": 18,
+   "loop": 5,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....A.NB.U.....E......A..AR..G....E.O.M.NX.QT......",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    1,
+    4,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....S.....E.B....KE..I...OG.L.....M..NX.Q......XD...",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    1,
+    2,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".UT..T....EN..U....BEIA.R.....G....M..X....P...XD..X",
+   "edges": 18,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "...O...N.......B.IA..OGAL..E....E.X.....N.XD....O..",
+   "edges": 16,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    2,
+    7,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....B...B...C..B.IAR...A......GA.AG.....E.X.Q.......",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    2,
+    7,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "..TOS.....ENB....KE.E.......L........NX.Q.......DI..",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    1,
+    6,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....S.R..Z......C.E....I...O...EN.M.E...Q...A.Z..I..",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": ".....A.........B.I....GALA...O..E.X....ANZXD...R...",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    3,
+    7,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U....H..R..C..B..A..OG..A.....ALA.........A...ZD...",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    3,
+    6,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....S....ZE.B.....E..I...OG.L.....M.......XP...X..VX",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".UT..T....EN.......BEIA.......G.....E...Q..PA.Z..I.X",
+   "edges": 17,
+   "loop": 5,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    1,
+    3,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": ".............K.B.I..I.GAL.......ENXA.T..N.XDI......",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    0,
+    7,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "........B.....E.E......AL...I.G....ENO.M.NX.Q.....V.",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    4,
+    5,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U.....A.Z....UE...B....I..A....N........TXPA.....VX",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    4,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A..O...A.....R.ECKE....I..GOLA..NO...N.A............",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    0,
+    4,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "..T.B...B.UEC...EI.....A......M.E.X.Q.P...X......E.",
+   "edges": 16,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    1,
+    6,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TOB...........EI.RI.............GE.O.MEN....P..I..",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A....TR......R..C.....AR.....AGE.O.ME..A......Z.....",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    3,
+    5,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".UT.STR..ZEN.......BEIA.......GE..M........P.......X",
+   "edges": 17,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    1,
+    3,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "A..O..HN.R....EB..AR.OG.L..E............N..D.V..O..",
+   "edges": 17,
+   "loop": 6,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    2,
+    5,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....BAHN.RU......I.R.O....AR....L.G.....E..A.T......",
+   "edges": 16,
+   "loop": 5,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    1,
+    2,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U...T.A......UE...B..A.I..A..G.NO.....A.T..A.......",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    3,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "...OSTRA.ZE....E.K.BE.....G..AGE..M........P........",
+   "edges": 17,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    1,
+    4,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "A..O..HNBRUE..E...AR.O.....E..M.....Q........V..O..",
+   "edges": 17,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    2,
+    5,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "........B..ECK.B..A....A.....OGA.A....M...X.Q......X",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....ST....E.B.....E..IA..OG.L.G..OM....A.......X....",
+   "edges": 15,
+   "loop": 5,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "...OS.RA.Z..B..E.K.......OG..A.E..M......TX.......V.",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    4,
+    5,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "A.T.B.H..R..CKE.E..RI............N.A.TP.....IV...E.",
+   "edges": 18,
+   "loop": 4,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    0,
+    1,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....BA.N..U.C..B.IAR......AR...A.AG.....E....T......",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    1,
+    2,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".UTO..RA...N.R.EC..BE..........E...M.....T.......I..",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    5,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".UT........N....C.E..IAI...O....N...E...Q...A.Z..I.X",
+   "edges": 16,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    3,
+    6,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": ".....A..B.UE...B......G.LA...OM.....Q..ANZ.D...R...",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    3,
+    6,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....AHN.RUE.K.......O....AR.O..L.....M....A.T.....X",
+   "edges": 16,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    1,
+    6,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "..TO.T...Z.N........E.A.......G..O.....A..XP.....IVX",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    3,
+    4,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A..O.T.A..E..R.E.K.BE.....G.LAG..O...N.A...P........",
+   "edges": 18,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "A....AH..R....E..I.R...A.A...O..E.X....A.ZX..V.R...",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    3,
+    5,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....B.H..R.E.K...I.R.O.......O..L.G...M.E..A.......X",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    2,
+    6,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "AU...T.A.......E...B..AR.....AG..O..E..A.T....Z.....",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    3,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....T....E.B.U....BE...RO....G....M..X..TXP...XD.V.",
+   "edges": 17,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    1,
+    2,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "A.....H.BRUE.KE....RI.........M..N.AQT......IV.....",
+   "edges": 17,
+   "loop": 4,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    0,
+    5,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TO..H..R....E.....IO..L...I...L...N......A..P..IV.",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    5,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "AU..S..A..E.B..E..EB...R....LA......E....T....Z.....",
+   "edges": 15,
+   "loop": 4,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    1,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A...S.R..Z..BR...........O..L..E.OM..N.A.TX.......V.",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    0,
+    5,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "A.TOB.HN.R..C.E.E.AR.O.....E..........P......V..OE.",
+   "edges": 18,
+   "loop": 4,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    1,
+    2,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....B...B.......EI.R...A......G...GE.O.MENX.Q.......",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    2,
+    4,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "..TO.T.....N.....K..E.A.......G..O...NXAQ.......DI..",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    3,
+    6,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "AUT.S.R..Z.N.R.......IA.....L..E.OM..N.A...........X",
+   "edges": 17,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    0,
+    3,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": ".U.O...N.....K....A.IO....GEN..M.N.A.T......I.X.O.M",
+   "edges": 18,
+   "loop": 7,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TO.......E.K..E...I........O.....E.OMM.N....P..I.X",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    4,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "......R..Z...RU.C.......I..A...EN..M......XPA.....VX",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    4,
+    5,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....STR..ZE.B......BE....O....GE..M......TXP......V.",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    1,
+    5,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": ".U...........K...I..I..A..G.N..MENXA.T....X.I.X...M",
+   "edges": 17,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    0,
+    4,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "......H..R..C.EB..A..O..L...I..ALA..N......A......V.",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.....R......RU.C......RI..A.A.EN..ME.......A.Z.....",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    5,
+    8,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "...O...A.......ECKE....I..GO.A..N...E...Q...A.Z..I..",
+   "edges": 16,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    4,
+    6,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "...O...NB.UE.....IA..O.A...E..M.E.X.Q.....X.....O..",
+   "edges": 16,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    2,
+    6,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "........B...C.EB..A....AL...I.GA.A..N.....X.Q.....V.",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    5,
+    7,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.....R......R..CK.....R.....A.E...MENX.Q.....Z.D...",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    5,
+    6,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A...........BRU.........RO..L....O.M.NXA.TX....XD.V.",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    0,
+    2,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "AU....H.BRUE..E....R......G.N.MM....Q........VX...M",
+   "edges": 17,
+   "loop": 4,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U.........E.K..E.....G..A...O.....E.OMM.N.....ZD..X",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    3,
+    4,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".UTO...A...N...E.K.BE................NX.QT......DI..",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    6,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A...........BR...........O..L....O..EN.AQTX.A.Z..IV.",
+   "edges": 16,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    0,
+    6,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "........B.UE.K.B....I.G.L.....M..N.AQT..N..DI......",
+   "edges": 16,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    0,
+    6,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....BA.NB.U......I.R...A..AR..G...G.....E.X.QT......",
+   "edges": 16,
+   "loop": 4,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    1,
+    2,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "..TO.......N..U..K..E...I..A....N....NX.Q...A...DI..",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A...S.R..Z...R..............L..E.OM.EN.AQ...A.Z..I..",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    0,
+    5,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "A..O..HN.R...KE...ARIO.....E.....N.A.T......IV..O..",
+   "edges": 18,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    0,
+    2,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....A.N..U.C..BE.A.......AR...A.A.E.O.M.N...T......",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    1,
+    4,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A...S.....E.B.....E..I.R.OG.LA....M.E.........ZX....",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    1,
+    2,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A............RU.........R...L....O.MENXAQ...A.ZXDI..",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    0,
+    2,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "..T.B.......CK.BE...I.G.L........N.A.TP.N..DI....E.",
+   "edges": 17,
+   "loop": 5,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    0,
+    1,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U..B......E.K...I.R..G..A...O....G...M.E......ZD..X",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    2,
+    3,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....S.R..ZE.BR..C.E.........L..E...M......XP......VX",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    1,
+    4,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....STR..ZE.....C.EBE..I...O..GEN.M........P........",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    1,
+    5,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "..TOB..N....CK..E.A.IO.....E.....N.A.TP.....I...OE.",
+   "edges": 18,
+   "loop": 5,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U..BA.N..U......I.R..G..AAR......G.....E....T.ZD...",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....TR......R..CK....A.......GE.O.M.NXAQ.......D...",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    3,
+    5,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A...STR..ZE..R.....BE.......L.GE.OM..N.A...P........",
+   "edges": 17,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    0,
+    1,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "..T.B.......CK..EI..I..A........ENXA.TP...X.I....E.",
+   "edges": 17,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    0,
+    1,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....AHN.RU.C..B..A..O....AR...ALA.........A.T......",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    1,
+    6,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A...S....ZE.B.....E....R....LA......E.....XP..Z...VX",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    1,
+    4,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....T....E.....C.EBE..I...O..G.N...E...Q..PA.Z..I..",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    1,
+    6,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "...O.A.N.....K....A.IO...A.E.O...N.A.T.A.Z..I..RO..",
+   "edges": 18,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "......H.BR....E......O.AL...I.G.L...N.....XAQ.....V.",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    5,
+    6,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....TR......RU.C.....A.I..A..GENO.M...A....A.......",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    3,
+    5,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "............B.U.........RO.........ME.X.QTX.A.ZXDIV.",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    2,
+    6,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": ".....A..B.UE.....I.....A.A...OM.E.X.Q..A.ZX....R...",
+   "edges": 16,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    3,
+    6,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U............E.E.....G.LA..I......ENO.M.N.....ZD.V.",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "......R..Z...R..C....I...OG....E..MM......XP...X..VX",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".UT........NB........IA..O..........E...QTX.A.Z..IVX",
+   "edges": 16,
+   "loop": 4,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    3,
+    6,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": ".U...........K.B....I.G.L.G.N..M.N.A.T..N..DI.X...M",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    0,
+    4,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U...A.NB.U...........GA.AAR..G...........X.QT.ZD...",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    1,
+    3,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U..S.RA..E.BR.EC.EB........L..E...M.....T..........",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    1,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....S.R..Z..B.U.........RO.....E..MM..X..TX....XD.V.",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    2,
+    5,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": ".U.O...N.........IA..O.A..GEN..ME.X.......X...X.O.M",
+   "edges": 17,
+   "loop": 7,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    2,
+    4,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TO.A.N..U...E.....I...L.ARI.......N........TP..IV.",
+   "edges": 17,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    1,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U.....A......UE.K.B....I..A....N....NX.QT..A...D...",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    6,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".UTOS.RA.Z.N...E.K...IA...G..A.E..M................X",
+   "edges": 17,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "..T.BA......C...EI.....A.A...O..E.X...PA.ZX....R.E.",
+   "edges": 17,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    1,
+    3,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "...........E.KE.E.......L...IO.....ENOMM.N........VX",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    4,
+    5,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U..S..A..E.B.UE..EB....I..AL...N........T..A.......",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    1,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....S.R..Z....U.C.E....IR..O...EN.MM..X........XD...",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    2,
+    5,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "A.T.BAH..R..C.E.E..R.....A...O........PA.Z...V.R.E.",
+   "edges": 18,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    1,
+    3,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....BA.N..U.....EI.R......AR......GE.O.MEN...T......",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "......R......R..CK...I...OG....E..MM.NX.Q......XD...",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    2,
+    5,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".UT........NB...C.E..IAI.O.O....N........TX.......VX",
+   "edges": 16,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    3,
+    7,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "AU....H..R...KE....RI.....G.N..M.N.A.T......IVX...M",
+   "edges": 18,
+   "loop": 4,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    0,
+    4,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U..B...B........I.R..GA.A....G...G.....E.X.Q..ZD...",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    2,
+    3,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U....RA.....R.ECK.B...........E...M.NX.QT......D...",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    5,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A....T....E..RU....BE...R...L.G..O.M.NXA...P...XD...",
+   "edges": 18,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": ".U...A...........I.....A.AG.NO.ME.X....A.ZX...XR..M",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    3,
+    4,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....BA.N..U...E..I.R....L.ARI.....G.N...E....T....V.",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    1,
+    2,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A................K...I.R.OG..A....M.ENX.Q.....ZXD...",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    2,
+    6,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "...O.T.A..E.B..E.K.BE....OG..AG..........TXP......V.",
+   "edges": 17,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    1,
+    4,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "..TOB..N....C...EIA..O.A...E....E.X...P...X.....OE.",
+   "edges": 17,
+   "loop": 5,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    1,
+    2,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U..B.........E..I.R..G.LA..I.....G.N...E......ZD.V.",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.............U..K.....RI..A.A..N...ENX.Q...A.Z.D...",
+   "edges": 15,
+   "loop": 5,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    6,
+    8,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "............B.U.C.E....IRO.O....N..M..X..TX....XD.V.",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    2,
+    7,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "A.....H..R....EB.I.R..GAL.......E.X.....N.XD.V.....",
+   "edges": 16,
+   "loop": 4,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    5,
+    7,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TOB...B........I.RI..A......G...G.....E.X.Q.P..I..",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    2,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TO.......N.....K..E..R.....A......ENX.Q.....Z.DI..",
+   "edges": 15,
+   "loop": 7,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    6,
+    7,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".UTO...A...NB..E.K...IA..OG..A...........TX.......VX",
+   "edges": 17,
+   "loop": 5,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    3,
+    4,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": ".U......B.UE.K......I.....G.N.MM.N.AQT......I.X...M",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    0,
+    4,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....B.H..R......EI.R.O..........L.GE.O.MEN.A........",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TOS.....ENB.....E.E..R....LA......E.........Z..I..",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    1,
+    7,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".UTO...A...N..UE.K...IA.R.G..A.....M..X........XD..X",
+   "edges": 18,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": ".UT.BA......C...E........AG.NO.M......PA.Z....XR.EM",
+   "edges": 18,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TO........C.EB..A.I...L...I..A.A..N.........P..IV.",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    5,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....TR..Z...R..C.....A.......GE.O.M...A..XP......VX",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A............RU.C.E....IR..OL...NO.M.NXA.......XD...",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    0,
+    2,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "..TOB..N....C..BE.A..OG.L..E..........P.N..D....OE.",
+   "edges": 17,
+   "loop": 5,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    1,
+    2,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TOB......E.K...I.RI........O....G...M.E.....P..I.X",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    2,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....S.....E.B.U...E..I..IOGAL...N.M.........A..X....",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    1,
+    2,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A..O...A.....RUE.K......R.G.LA...O.M.NXA.......XD...",
+   "edges": 18,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "A.....H..R...KE..I.RI..A........ENXA.T....X.IV.....",
+   "edges": 17,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    0,
+    5,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TO........C..BE.A.I..........A.A.E.O.M.N....P..I..",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    4,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A...ST....E.B.....E...AR....LAG..O..E..A......Z.....",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    1,
+    3,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".UT........N..U.C.E..IAIR..O....N..M..X........XD..X",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    2,
+    3,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": ".U.O...NB.UE......A..O....GEN.MM....Q.........X.O.M",
+   "edges": 17,
+   "loop": 6,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "AUTO.A.N..U.........I.G..AAR.................TPZDI..",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U..S..A..E.B..E.KEB........L........NX.QT......D...",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    1,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "AUT........N.RU......IA.R...L....O.M.NXA.......XD..X",
+   "edges": 18,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "..T.B...B.UEC..BE.....G.L.....M.....Q.P.N..D.....E.",
+   "edges": 16,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    1,
+    6,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....B.H.BR.......I.R.O.A......G.L.G.....E.XAQ.......",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    2,
+    6,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U..ST.A..E.B..E..EB..A.....L.G..O.....A.T..........",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".UTO.T.A..EN...E.K.BEIA...G..AG............P.......X",
+   "edges": 18,
+   "loop": 5,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "A..O..HN.R....E..IAR.O.A...E....E.X.......X..V..O..",
+   "edges": 17,
+   "loop": 4,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    2,
+    5,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....A.N..UE.KE.........L.ARIO......N.M......T....VX",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    1,
+    5,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.............U......I.RIOGA.A..N.M.E.......A.ZX....",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    2,
+    8,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....STR..ZE...U....BE...R.....GE..MM..X....P...XD...",
+   "edges": 17,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    1,
+    2,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "A....AH..R...KE....RI....A...O...N.A.T.A.Z..IV.R...",
+   "edges": 18,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    0,
+    3,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TO.......ECK.B..A.I........O.A.A....M.......P..I.X",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    7,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....T........U..K....A.I..A..G.NO...NXAQ...A...D...",
+   "edges": 15,
+   "loop": 4,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    3,
+    6,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A...S.R..Z...RU.........R...L..E.OMM.NXA.......XD...",
+   "edges": 17,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    0,
+    2,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "...O.A.N.......B..A..OG.LA.E.O.........ANZ.D...RO..",
+   "edges": 17,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    2,
+    3,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....B.H..R....E..I.R.O..L...I...L.G.N...E..A......V.",
+   "edges": 15,
+   "loop": 4,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    2,
+    5,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A....T...........K....AR.....AG..O..ENXAQ.....Z.D...",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    3,
+    6,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "..............U.C.E....IR..O....N..ME.X.Q...A.ZXDI..",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    2,
+    6,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "A....AH..R....EB...R..G.LA...O.........ANZ.D.V.R...",
+   "edges": 17,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....A.NB.UE.K.........A..AR.OG.......M...X.QT.....X",
+   "edges": 16,
+   "loop": 5,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    1,
+    8,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "AU.....A......UE...B...RI..A.A..N...E....T..A.Z.....",
+   "edges": 15,
+   "loop": 7,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    8,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....T....E.B...C.EBE..I.O.O..G.N........TXP......V.",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    1,
+    7,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "..TOB..NB.UEC...E.A..O.....E..M.....Q.P.........OE.",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    1,
+    2,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "AUTO....B...........I.GA.A....G...........X.Q.PZDI..",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    3,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U....RA.....R.EC..B.I...OG....E..MM.....T.....X....",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    2,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....T....E...U....BE...R.....G....ME.X.Q..PA.ZXDI..",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    1,
+    2,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "A....AH.BRUE..E....R.....A...OM.....Q..A.Z...V.R...",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    3,
+    5,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U...A.N..U.....E.....G..AAR.......E.O.M.N...T.ZD...",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".UTO.T.A...N...E...BE.A.......G..O.....A.T.......I..",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    3,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "...O...A......UE.K......R.G..A.....ME.X.Q...A.ZXDI..",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": ".....A..B.UE.K......I....A...OM..N.AQT.A.Z..I..R...",
+   "edges": 17,
+   "loop": 5,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    0,
+    3,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "......H..R.ECK.B..A..O.......O.ALA....M....A.......X",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    6,
+    7,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".UTO...A...N...E...BEI...OG.......M......T.....X.I..",
+   "edges": 15,
+   "loop": 7,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    2,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "...O...A....B..ECKE....I.OGO.A..N........TX.......V.",
+   "edges": 16,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    4,
+    7,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "A.....H.BRUE..EB...R..G.L.....M.....Q...N..D.V.....",
+   "edges": 16,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "........B..E.KE........AL...IOG.....N.M...X.Q.....VX",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    5,
+    8,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "..TOS.R...ENBR..C.E.E.......L..E...M.............I..",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    1,
+    5,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "...OS.RA.Z....UE.K......R.G..A.E..MM..X........XD...",
+   "edges": 17,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": ".U...A..B.UE.............AG.NOMM....Q..A.Z....XR..M",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    3,
+    4,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TO....B.......E...I..A......G....E.O.M.NX.Q.P..I..",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    4,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....ST...ZE.B.....E...A.....L.G..O.....A..XP......VX",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "...OS.RA.Z.....E.K........G..A.E..M.E...Q...A.Z..I..",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": ".....A.......K...I..I..A.A...O..ENXA.T.A.ZX.I..R...",
+   "edges": 17,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    0,
+    3,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TOBA.N..U......I.RI.....AR......G.....E....TP..I..",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....T...........K...IA..OG...G..OM..NXAQ......XD...",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    2,
+    3,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".UT........NB.U......IA.RO.........M..X..TX....XD.VX",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    2,
+    3,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "A.T.B.H.BRUEC.E.E..R..........M.....Q.P......V...E.",
+   "edges": 17,
+   "loop": 4,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    1,
+    5,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "......H..R.E.K..E....O.......O..L..E.OMM.N.A.......X",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    4,
+    6,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "AU....RA.....R.EC..B...R.....A.E...ME....T....Z.....",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    5,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A..O...A....BR.E.K.......OG.LA...O...N.A.TX.......V.",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    0,
+    4,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "...O.A.NB.UE......A..O...A.E.OM.....Q..A.Z.....RO..",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    2,
+    3,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U...A.N..UE.K........G..AAR.O........M......T.ZD..X",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    1,
+    3,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A....T...............IAR.OG..AG..OM.E..A......ZX....",
+   "edges": 15,
+   "loop": 4,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    2,
+    3,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".UT.S.R..Z.N..U......IA.R......E..MM..X........XD..X",
+   "edges": 17,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": ".UT.B.......C...EI.....A..G.N..ME.X...P...X...X..EM",
+   "edges": 17,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    1,
+    4,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....A.N..U...E.E.......L.ARI......ENO.M.N...T....V.",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    1,
+    4,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....T...Z...........IA..OG...G..OM....A..XP...X..VX",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A....T....E.BR.....BE....O..L.G..O...N.A.TXP......V.",
+   "edges": 17,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    0,
+    1,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "AU...AH..R....E....R.....AG.NO.M.......A.Z...VXR..M",
+   "edges": 18,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....A.NB.U.C..B..A....A..AR..GA.A........X.QT......",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    1,
+    7,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "AU.....A.......E.K.B...R.....A......ENX.QT....Z.D...",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    6,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".UT.S.R..Z.N.........IA........E..M.E...Q...A.Z..I.X",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    3,
+    5,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "...O.A.N.........IA..O.A.A.E.O..E.X....A.ZX....RO..",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    2,
+    3,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U.........ECK.B..A...G..A...O.A.A....M........ZD..X",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    3,
+    7,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....S.R...E.BR..C.E..I...OG.L..E..MM...........X....",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    1,
+    2,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A..O...A.....R.E.K........G.LA...O..EN.AQ...A.Z..I..",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    0,
+    4,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": ".U......B.UE.....I.....A..G.N.MME.X.Q.....X...X...M",
+   "edges": 16,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    4,
+    6,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....A.NB.U...E........AL.ARI.G.....N.....X.QT....V.",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    1,
+    5,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "..TO..R..Z.N.R..C...E..........E...M......XP.....IVX",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    4,
+    5,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "...OS.RA.Z.....ECKE....I..GO.A.EN.M.................",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    4,
+    5,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": ".UT.B.......C..BE.....G.L.G.N..M......P.N..D..X..EM",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    1,
+    4,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "...........ECK.BE.A..........O.A.A.E.OMM.N.........X",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    4,
+    7,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A....T...Z............AR.....AG..O..E..A..XP..Z...VX",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    3,
+    4,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A....T....E..R..C.EBE..I...OL.G.NO...N.A...P........",
+   "edges": 17,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    0,
+    1,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "AU....H..R....E..I.R...A..G.N..ME.X.......X..VX...M",
+   "edges": 17,
+   "loop": 4,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    4,
+    5,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TO..........E.E...I...L...I......ENO.M.N....P..IV.",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    4,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U.....A......UE...B.I..IOGA....N.M......T..A..X....",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    2,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "AUT..T....EN.R.....BEIA.....L.G..O...N.A...P.......X",
+   "edges": 18,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": ".U...A.......K......I....AG.NO.M.N.A.T.A.Z..I.XR..M",
+   "edges": 18,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U......B...C..B..A...GA.A....GA.A........X.Q..ZD...",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    3,
+    7,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....TR......R..C....IA..OG...GE.OMM...A.......X....",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....T....E.B......BE....O....G.....E...QTXPA.Z..IV.",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    1,
+    6,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "A.T.B.H..R..C.E.EI.R...A........E.X...P...X..V...E.",
+   "edges": 17,
+   "loop": 4,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    1,
+    5,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U..........C..BE.A...G..A.....A.A.E.O.M.N.....ZD...",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    3,
+    4,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".UTOS..A..ENB..E..EBE.......L............T.......I..",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    1,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "AUTO...A...N.R.E.K...IA...G.LA...O...N.A...........X",
+   "edges": 18,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": ".....A.......K.B....I.G.LA...O...N.A.T.ANZ.DI..R...",
+   "edges": 17,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    0,
+    3,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TO..H.BR..........IO.A......G.L.........XAQ.P..I..",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    6,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A...S.....E.B....KE....R....LA......ENX.Q.....Z.D...",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    1,
+    6,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".UT..T....ENB......BEIA..O....G..........TXP......VX",
+   "edges": 17,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    1,
+    3,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": ".U...A.........B......G.LAG.NO.M.......ANZ.D..XR..M",
+   "edges": 17,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    3,
+    4,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "......H..R.E.KE......O..L...IO..L...N.M....A......VX",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    5,
+    6,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "..TO.....Z.N........EI...OG.......M.......XP...X.IVX",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    2,
+    4,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A...S.R..Z...R..C.E....I...OL..ENOM..N.A............",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    0,
+    5,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "...O...N.....K...IA.IO.A...E....ENXA.T....X.I...O..",
+   "edges": 17,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    0,
+    2,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TOB.......C..B.IARI..........A.AG.....E.....P..I..",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    2,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U...TRA.....R.EC..B..A.......GE.O.M...A.T..........",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    3,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".UT..T....EN....C.EBEIAI...O..G.N..........P.......X",
+   "edges": 17,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    1,
+    3,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "..T.B.......C..BEI....GAL.......E.X...P.N.XD.....E.",
+   "edges": 16,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    1,
+    7,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....BA.N..UE.K...I.R......AR.O....G...M.E....T.....X",
+   "edges": 16,
+   "loop": 5,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    1,
+    2,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A....T........U.......ARI..A.AG.NO..E..A....A.Z.....",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    3,
+    8,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".UT.S.R..Z.NB........IA..O.....E..M......TX.......VX",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    3,
+    5,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": ".U......B.UE...B......G.L.G.N.MM....Q...N..D..X...M",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    4,
+    6,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "AUTO..........E.....I.G.LA..I.......N.........PZDIV.",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    3,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U.....A.Z.....E.K.B.................NX.QTXP....D.VX",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    4,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".UT.S.R..Z.N....C.E..IAI...O...EN.M................X",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "..T.B...B.UECK..E...I.........M..N.AQTP.....I....E.",
+   "edges": 17,
+   "loop": 5,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    0,
+    1,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....B...B..E.K...I.R...A.....OG...G...M.E.X.Q......X",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    2,
+    8,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TO.......N........EI.R.OG..A....M.E.........ZX.I..",
+   "edges": 15,
+   "loop": 10,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    2,
+    7,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".UTO...A...N...ECKE..IAI..GO.A..N..................X",
+   "edges": 17,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    3,
+    4,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "........B.UE...B.I....GAL.....M.E.X.Q...N.XD.......",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U..B.H..R.......I.R.OG..A......L.G.....E..A...ZD...",
+   "edges": 15,
+   "loop": 6,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    2,
+    3,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....STR...E.BR..C.E...A.....L.GE.O.M...A............",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    1,
+    3,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "...O.T.A..E....ECKEBE..I..GO.AG.N..........P........",
+   "edges": 17,
+   "loop": 4,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    1,
+    4,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "A.T.B.H..R..C.EBE..R..G.L.............P.N..D.V...E.",
+   "edges": 17,
+   "loop": 4,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    1,
+    5,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U....H..R......E....OG..A......L..E.O.M.N.A...ZD...",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    3,
+    4,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....S....ZE.B.U...E.....I..AL...N.........XPA.....VX",
+   "edges": 15,
+   "loop": 4,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    1,
+    4,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "...O.T.A..E....E.K.BE.....G..AG.....E...Q..PA.Z..I..",
+   "edges": 17,
+   "loop": 4,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    1,
+    4,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "..TOBA.N....C...E.A..O...A.E.O........PA.Z.....ROE.",
+   "edges": 18,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TO.A.N..U.C..B..A.I.....AR...A.A...........TP..I..",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    1,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....S....ZE.B....KE.........L........NX.Q.XP....D.VX",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    1,
+    4,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A............R..C.E....I...OL...NO..EN.AQ...A.Z..I..",
+   "edges": 16,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    0,
+    6,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "A.....H.BRUE..E..I.R...A......M.E.X.Q.....X..V.....",
+   "edges": 16,
+   "loop": 4,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    5,
+    6,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "AUTO........C..B..A.I.G..A.....A.A............PZDI..",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    3,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "..TOS....ZENB.....E.E.......L.............XP.....IVX",
+   "edges": 15,
+   "loop": 4,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    1,
+    4,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".UT........N..U......IA.R..........ME.X.Q...A.ZXDI.X",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    2,
+    3,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": ".U.............B.I....GAL.G.N..ME.X.....N.XD..X...M",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    4,
+    7,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TO....B...C..B..A.I..A......GA.A........X.Q.P..I..",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    7,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "..TO.....Z.N..U.....E...I..A....N.........XPA....IVX",
+   "edges": 15,
+   "loop": 4,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    4,
+    7,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A..OS.RA.Z...R.E.K........G.LA.E.OM..N.A............",
+   "edges": 17,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    0,
+    4,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "...O...NB.UE...B..A..OG.L..E..M.....Q...N..D....O..",
+   "edges": 16,
+   "loop": 4,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    2,
+    6,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "......H.BR.E.K.......O.A.....OG.L.....M...XAQ......X",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    6,
+    8,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "..TO..R....N.RU.C...E...I..A...EN..M........A....I..",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    5,
+    7,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "AUT........NBR.......IA..O..L....O...N.A.TX.......VX",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    0,
+    3,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "...O...N.....K.B..A.IOG.L..E.....N.A.T..N..DI...O..",
+   "edges": 17,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    0,
+    2,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U.........E.KE.......G.LA..IO......N.M........ZD.VX",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    3,
+    5,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A........Z...........I.R.OG..A....M.E.....XP..ZX..VX",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    2,
+    4,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".UTO...A...N...E.K...IA...G..A......E...Q...A.Z..I.X",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    3,
+    4,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "AUT.B.H..R..C.E.E..R......G.N..M......P......VX..EM",
+   "edges": 18,
+   "loop": 4,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    1,
+    4,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U..........C.EB..A...G.LA..I..A.A..N..........ZD.V.",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A........Z....U........RI..A.A..N...E.....XPA.Z...VX",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    4,
+    8,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "AUT........N.R..C.E..IAI...OL...NO...N.A...........X",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    0,
+    3,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": ".UT.B...B.UEC...E.........G.N.MM....Q.P.......X..EM",
+   "edges": 17,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    1,
+    4,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TOB.H..R.......I.RIO..........L.G.....E..A..P..I..",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    2,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "..TO.....Z.N.....K..E................NX.Q.XP....DIVX",
+   "edges": 15,
+   "loop": 4,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    4,
+    6,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....S.R..Z....U.........R......E..MME.X.Q...A.ZXDI..",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    2,
+    5,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "..T.BA..B.UEC...E........A...OM.....Q.PA.Z.....R.E.",
+   "edges": 17,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    1,
+    3,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U....H.BR...........OGA.A....G.L.........XAQ..ZD...",
+   "edges": 15,
+   "loop": 4,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    3,
+    6,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U...T.A.......E.K.B..A.......G..O...NXAQT......D...",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    3,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....T....E...U.C.EBE..IR..O..G.N..M..X....P...XD...",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    1,
+    2,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": "..T.BA......C..BE.....G.LA...O........PANZ.D...R.E.",
+   "edges": 17,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    1,
+    3,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TO.A.N..UE.K......I.....AR.O........M......TP..I.X",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    1,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "..TOST....ENB.....E.E.A.....L.G..O.....A.........I..",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    1,
+    3,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A...........BR..C.E....I.O.OL...NO...N.A.TX.......V.",
+   "edges": 16,
+   "loop": 5,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    0,
+    7,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": ".U.O.A.N..........A..O...AGENO.M.......A.Z....XRO.M",
+   "edges": 18,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "......H..R....E.E....O..L...I...L..ENO.M.N.A......V.",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "..TO.TR....N.R..C...E.A.......GE.O.M...A.........I..",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....STR..ZE........BE.........GE..M.E...Q..PA.Z..I..",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    1,
+    5,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": ".UT.B.......CK..E...I.....G.N..M.N.A.TP.....I.X..EM",
+   "edges": 18,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "........B..E.K..E......A.....OG....E.OMM.NX.Q......X",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    4,
+    8,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "......R......RU.CK......I..A...EN..M.NX.Q...A...D...",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    5,
+    6,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "AUT........N.R.......IA.....L....O..EN.AQ...A.Z..I.X",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 44,
+   "groups": [
+    0,
+    3,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 51,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPI",
+   "crib": ".U.O...N.......B..A..OG.L.GEN..M........N..D..X.O.M",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "known": 51,
+   "needed": 45,
+   "groups": [
+    2,
+    4,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....AHN.RU.....E....O....AR....L..E.O.M.N.A.T......",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    1,
+    4,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "..TO..R....N.R..CK..E..........E...M.NX.Q.......DI..",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "............C.EBE.A.....L...I..A.A.ENO.M.N........V.",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    4,
+    5,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U.....A.......E.K.B.I...OG.......M..NX.QT.....XD...",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    2,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "......H.BR..C..B..A..O.A......GALA........XAQ.......",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".........Z....U......I..IOGA....N.M.......XPA..X..VX",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    2,
+    4,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "AUTO..H..R..........IOG..A......L..........A..PZDI..",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    3,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TO.......N..U.....E..RI..A.A..N...E.......A.Z..I..",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TO....B..E.K......I..A.....OG.......M...X.Q.P..I.X",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    8,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "..............U..K...I..IOGA....N.M..NX.Q...A..XD...",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    2,
+    6,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TO.A.N..U.....E...I.....AR.......E.O.M.N...TP..I..",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U..S..A..E.B..E..EB.I...OG.L.....M......T.....X....",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TO.......E.KE.....I...L...IO......N.M.......P..IVX",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    5,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.....R......R..C....I.R.OG..A.E..MME.........ZX....",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    2,
+    5,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....A.N..UE.K..E.........AR.O.....E.OMM.N...T.....X",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    1,
+    4,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A...S.....E.B.U...E....RI..ALA..N...E.......A.Z.....",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    1,
+    8,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U..B...........EI.R..G..A........GE.O.MEN.....ZD...",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "..TOS.....ENB.U...E.E...I..AL...N...........A....I..",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    1,
+    7,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....AHNBRU..........O.A..AR..G.L.........XAQT......",
+   "edges": 16,
+   "loop": 5,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    1,
+    6,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U...T.A.......E...B.IA..OG...G..OM....A.T.....X....",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....A.N..U.C.EB..A.....L.ARI..A.A..N........T....V.",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    1,
+    5,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.....R..Z...R..C......R.....A.E...ME.....XP..Z...VX",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    4,
+    5,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "AUTO............E...I.G..A.........E.O.M.N....PZDI..",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".UTO...A...N..UE...BE...I..A....N........T..A....I..",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    7,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....B.......C.EB.IAR....L...I..A.AG.N...E.........V.",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    2,
+    5,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A...S.R...E.BR..C.E....R....LA.E...ME.........Z.....",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    1,
+    5,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U......B..E.K........GA.A...OG.......M...X.Q..ZD..X",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    3,
+    8,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "AU.....A.Z.....E...B...R.....A......E....TXP..Z...VX",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    4,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....B.......C..BEIAR...........A.AGE.O.MEN..........",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    2,
+    4,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....T........U......IA.IOGA..G.NOM....A....A..X....",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    2,
+    3,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U...A.N..U.C..B..A...G..AAR...A.A...........T.ZD...",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    1,
+    3,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....S.....E.B.U..KE.....I..AL...N....NX.Q...A...D...",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    1,
+    6,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U..B.......C..B.IAR..G..A.....A.AG.....E......ZD...",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    2,
+    3,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "..TO..R....N.R..C...EI...OG....E..MM...........X.I..",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    2,
+    5,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U...AHN.RU..........OG..AAR....L..........A.T.ZD...",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    1,
+    3,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "AUTO...A...N...E...BE..R.....A......E....T....Z..I..",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    7,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TO.A.NB.U.........I..A..AR..G...........X.QTP..I..",
+   "edges": 17,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    1,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TO.T.....N........E.AR.....AG..O..E..A......Z..I..",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    3,
+    7,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U......B.....E.......GALA..I.G.....N.....X.Q..ZD.V.",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    3,
+    5,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....T...Z.......K....A.......G..O...NXAQ.XP....D.VX",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    3,
+    4,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U...A.N..U...E.......G.LAARI.......N........T.ZD.V.",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    1,
+    3,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "..TO.T.....N........EIA..OG...G..OM....A.......X.I..",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    2,
+    3,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "...........ECKEB..A.....L...IO.A.A..N.M...........VX",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    5,
+    7,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".........Z.......K...I...OG.......M..NX.Q.XP...XD.VX",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "........B...C..BE.A....A......GA.A.E.O.M.NX.Q.......",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    4,
+    7,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U....RA.....RUEC..B....I..A...EN..M.....T..A.......",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    5,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....AHN.RU...E......O..L.ARI...L...N......A.T....V.",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    1,
+    5,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....ST....E.B....KE...A.....L.G..O...NXAQ.......D...",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    1,
+    3,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TO....B.....E.....I..AL...I.G.....N.....X.Q.P..IV.",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    5,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U..S..A.ZE.B..E..EB........L............TXP......VX",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....B.........E.EI.R....L...I.....GENO.MEN........V.",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U....RA.Z...R.EC..B...........E...M.....TXP......VX",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    4,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U....H..R.E.K.......OG..A...O..L.....M....A...ZD..X",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    3,
+    6,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....S.R...E.BR..CKE.........L..E...M.NX.Q.......D...",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    1,
+    5,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "AUTOB............I.RI.G..A........G.....E.....PZDI..",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "..TO.......N.....K..EI...OG.......M..NX.Q......XDI..",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    2,
+    6,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TO..H..R......E...IO..........L..E.O.M.N.A..P..I..",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    4,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....S.R...E.BRU.C.E.....I..AL..EN..M........A.......",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    1,
+    5,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....B......E.K..EI.R.........O....GE.OMMEN.........X",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    2,
+    4,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "......R......RU.C....I..IOGA...EN.MM........A..X....",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    2,
+    5,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TOB.........E..I.RI...L...I.....G.N...E.....P..IV.",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    2,
+    5
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TO..R....N.R..C...E..R.....A.E...ME.........Z..I..",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    5,
+    7,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TO..H..R..C..B..A.IO.........ALA.........A..P..I..",
+   "edges": 16,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    0,
+    6,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U...T.A.Z.....E...B..A.......G..O.....A.TXP......VX",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "......H..R..C..BE.A..O.........ALA.E.O.M.N.A........",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    4,
+    6,
+    7
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "..TO.T.....N..U.....E.A.I..A..G.NO.....A....A....I..",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    3,
+    7,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "......H.BR......E....O.A......G.L..E.O.M.NXAQ.......",
+   "edges": 15,
+   "loop": 0,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    4,
+    6,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".........Z....U..K......I..A....N....NX.Q.XPA...D.VX",
+   "edges": 15,
+   "loop": 4,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    4,
+    6,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....B......E.KE..I.R....L...IO....G.N.M.E.........VX",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    2,
+    5,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "....ST....E.B.U...E...A.I..AL.G.NO.....A....A.......",
+   "edges": 15,
+   "loop": 3,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    1,
+    3,
+    8
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".U....H..R....E......OG.LA..I...L...N......A...ZD.V.",
+   "edges": 15,
+   "loop": 2,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    3,
+    5,
+    6
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": "A.TO.....Z.N........E..R.....A......E.....XP..Z..IVX",
+   "edges": 15,
+   "loop": 4,
+   "hyp": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "known": 52,
+   "needed": 43,
+   "groups": [
+    4,
+    7,
+    9
+   ]
+  },
+  {
+   "at": 1,
+   "k": 52,
+   "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+   "crib": ".....A.N..UECK.B..A.......AR.O.A.A....M......T.....X",
+   "edges": 16,
+   "loop": 3,
+   "hyp": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "known": 52,
+   "needed": 45,
+   "groups": [
+    1,
+    7,
+    9
+   ]
+  }
+ ],
+ "families": [
+  {
+   "guess": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+   "at": 1,
+   "n": 52,
+   "clash": 2,
+   "menus": 120,
+   "partition": [
+    [
+     1,
+     7,
+     15,
+     19,
+     41
+    ],
+    [
+     4,
+     10,
+     12,
+     18,
+     28
+    ],
+    [
+     21,
+     25,
+     26,
+     34,
+     47
+    ],
+    [
+     5,
+     22,
+     30,
+     33,
+     39
+    ],
+    [
+     9,
+     42,
+     43,
+     50,
+     51
+    ],
+    [
+     6,
+     13,
+     16,
+     31,
+     35
+    ],
+    [
+     17,
+     37,
+     38,
+     40,
+     48
+    ],
+    [
+     2,
+     3,
+     11,
+     20,
+     49
+    ],
+    [
+     14,
+     24,
+     27,
+     32,
+     44
+    ],
+    [
+     0,
+     23,
+     29,
+     36,
+     46
+    ]
+   ],
+   "k": 3,
+   "extra_errors": 7,
+   "max_total": 9,
+   "covered_maximal": 99884400,
+   "needed": 43
+  },
+  {
+   "guess": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+   "at": 1,
+   "n": 52,
+   "clash": 2,
+   "menus": 84,
+   "partition": [
+    [
+     0,
+     13,
+     28,
+     33,
+     37,
+     39
+    ],
+    [
+     5,
+     10,
+     19,
+     20,
+     30,
+     43
+    ],
+    [
+     14,
+     24,
+     35,
+     38,
+     47,
+     48
+    ],
+    [
+     1,
+     2,
+     11,
+     21,
+     22,
+     51
+    ],
+    [
+     3,
+     7,
+     15,
+     17,
+     26,
+     29
+    ],
+    [
+     4,
+     6,
+     9,
+     31,
+     34
+    ],
+    [
+     36,
+     40,
+     44,
+     46,
+     49
+    ],
+    [
+     16,
+     18,
+     23,
+     27,
+     32
+    ],
+    [
+     12,
+     25,
+     41,
+     42,
+     50
+    ]
+   ],
+   "k": 3,
+   "extra_errors": 6,
+   "max_total": 8,
+   "covered_maximal": 15890700,
+   "needed": 44
+  },
+  {
+   "guess": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+   "at": 1,
+   "n": 51,
+   "clash": 0,
+   "menus": 84,
+   "partition": [
+    [
+     13,
+     20,
+     33,
+     35,
+     37,
+     44
+    ],
+    [
+     2,
+     4,
+     12,
+     16,
+     38,
+     49
+    ],
+    [
+     3,
+     7,
+     18,
+     21,
+     27,
+     48
+    ],
+    [
+     5,
+     25,
+     29,
+     39,
+     41,
+     47
+    ],
+    [
+     1,
+     26,
+     28,
+     31,
+     46,
+     50
+    ],
+    [
+     0,
+     6,
+     9,
+     14,
+     19,
+     45
+    ],
+    [
+     8,
+     10,
+     11,
+     30,
+     36
+    ],
+    [
+     15,
+     22,
+     24,
+     40,
+     43
+    ],
+    [
+     17,
+     23,
+     32,
+     34,
+     42
+    ]
+   ],
+   "k": 3,
+   "extra_errors": 6,
+   "max_total": 6,
+   "covered_maximal": 18009460,
+   "needed": 45
+  },
+  {
+   "guess": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+   "at": 1,
+   "n": 52,
+   "clash": 0,
+   "menus": 120,
+   "partition": [
+    [
+     0,
+     2,
+     3,
+     20,
+     46,
+     49
+    ],
+    [
+     5,
+     7,
+     10,
+     26,
+     27,
+     45
+    ],
+    [
+     4,
+     17,
+     19,
+     34,
+     40
+    ],
+    [
+     1,
+     22,
+     25,
+     47,
+     48
+    ],
+    [
+     16,
+     35,
+     37,
+     39,
+     41
+    ],
+    [
+     14,
+     24,
+     28,
+     36,
+     50
+    ],
+    [
+     6,
+     9,
+     21,
+     32,
+     43
+    ],
+    [
+     12,
+     15,
+     18,
+     31,
+     33
+    ],
+    [
+     8,
+     23,
+     30,
+     42,
+     44
+    ],
+    [
+     11,
+     13,
+     29,
+     38,
+     51
+    ]
+   ],
+   "k": 3,
+   "extra_errors": 7,
+   "max_total": 7,
+   "covered_maximal": 133784560,
+   "needed": 45
+  }
+ ]
+}

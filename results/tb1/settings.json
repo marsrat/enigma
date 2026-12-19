@@ -1,0 +1,29 @@
+{
+  "target": "JBIYH",
+  "tag": "tb1",
+  "orders": "ALL",
+  "ref": "B",
+  "ct": "NVYMIVLOGGKTDKKOYXWRDLBHRRZYPILVVXOGBEFXAXCWBNGILRWARXO",
+  "paths": "no",
+  "bench": true,
+  "steps": 9800,
+  "batch": 8192,
+  "nt": 240,
+  "reps": 16,
+  "tl": 1,
+  "temp": 95.0,
+  "end": 0.15,
+  "seed": 7173,
+  "keep": 10000,
+  "wu": 8,
+  "wb": 8,
+  "model": "n-.17-.36-.15-.17-.08-28-.3",
+  "until": "2026-12-19T00:18:15+00:00",
+  "pause": 0,
+  "src": {
+    "search.py": "8cae3be22c97b6bbc66edb3d33d40d63be32613878552c195a17638bcc787506",
+    "paths.py": "be4b6dc51c4251c83831735fc76ae4e1eb55028355d94e18d84366e4d7213d3e",
+    "sa.cl": "2ccc5ba3fc23de5be8ba8672174966f079016b50e2b85af4a77eee93382d2cf0"
+  },
+  "ng_sha256": "ec1779c349a983fcdd85c6b83fd8ae9285d1cd85285ac866390e39e4a13a6646"
+}

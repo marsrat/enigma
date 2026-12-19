@@ -1,0 +1,5 @@
+2026-12-18T22:10:34+00:00 Namespace(target='EHSTQ', tag='lanes-eh', orders='ALL', ref='B', ct='JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP', paths='no', bench=True, steps=10800, batch=4096, nt=256, reps=16, tl=1, temp=108.0, end=0.15, seed=220641, keep=110000, wu=8, wb=8, model='n-.17-.36-.15-.17-.08-28-.3', until='2026-12-19T00:18:15+00:00', pause=0, guide=3206, quad='q-.22-.36-.1-.24-.38-.38-25-.15', ind='EFT BEU')
+2026-12-18T22:10:37+00:00 NVIDIA GeForce RTX 2080 SUPER -DNT=256 -DREPS=16 -DLEN=52 -DTL=1 -DTABLE=local 47053
+2026-12-18T22:10:39+00:00 NVIDIA GeForce RTX 2080 SUPER shared 48080 private 0 -DNT=256 -DREPS=16 -DLEN=52 -DTL=1 -DTABLE=local
+All-lane cross-check 4093 61 0.008 seconds; 4093 same winners; (65488, 0, 0, 0.14731740951538086)
+All-lane cross-check 4096 10800 0.7825 seconds; 4096 same winners; (65269, 0, 0, 0.03857898712158203)

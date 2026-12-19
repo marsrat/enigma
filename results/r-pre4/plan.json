@@ -1,0 +1,272 @@
+{
+ "target": "RXPSB",
+ "ref": "B",
+ "ct": "RDHLUZNUQXTFYJJGX-WEOUBHLKSCGYMUTUPIGYGYGANNMPMQGASEQGTMLGHTUAFAMSMRDDXHXRQOQAZLGWTUHJGPDDFJLUCMXXYMUNU-TED",
+ "ind": "ZDN QMF",
+ "hyp": "STANDORTQUARTXABTXDUENABURGXDUENABURGX",
+ "at": 1,
+ "errors": 5,
+ "seed": 4141,
+ "edges": 14,
+ "orders": "ALL",
+ "tasks": [
+  {
+   "crib": ".T.ND..T.U..........ENAB.R...U..A.UR..",
+   "at": 1,
+   "k": 38,
+   "ct": "RDHLUZNUQXTFYJJGX-WEOUBHLKSCGYMUTUPIGY",
+   "edges": 14,
+   "loop": 3,
+   "hyp": "STANDORTQUARTXABTXDUENABURGXDUENABURGX",
+   "layer": 2,
+   "added": 1,
+   "left": 0
+  },
+  {
+   "crib": "S....O....ART..BT......B..GX...N.B.R.X",
+   "at": 1,
+   "k": 38,
+   "ct": "RDHLUZNUQXTFYJJGX-WEOUBHLKSCGYMUTUPIGY",
+   "edges": 14,
+   "loop": 3,
+   "hyp": "STANDORTQUARTXABTXDUENABURGXDUENABURGX",
+   "layer": 3,
+   "added": 12,
+   "left": 2
+  },
+  {
+   "crib": "ST.......U..T.A.T..UEN..U..X..E.A....X",
+   "at": 1,
+   "k": 38,
+   "ct": "RDHLUZNUQXTFYJJGX-WEOUBHLKSCGYMUTUPIGY",
+   "edges": 14,
+   "loop": 3,
+   "hyp": "STANDORTQUARTXABTXDUENABURGXDUENABURGX",
+   "layer": 3,
+   "added": 2,
+   "left": 0
+  },
+  {
+   "crib": "..AN.ORT..AR.X.B...U.N..UR...U........",
+   "at": 1,
+   "k": 38,
+   "ct": "RDHLUZNUQXTFYJJGX-WEOUBHLKSCGYMUTUPIGY",
+   "edges": 14,
+   "loop": 3,
+   "hyp": "STANDORTQUARTXABTXDUENABURGXDUENABURGX",
+   "layer": 4,
+   "added": 69,
+   "left": 54
+  },
+  {
+   "crib": "....D........XA...D...AB.RG.D.ENABU...",
+   "at": 1,
+   "k": 38,
+   "ct": "RDHLUZNUQXTFYJJGX-WEOUBHLKSCGYMUTUPIGY",
+   "edges": 14,
+   "loop": 0,
+   "hyp": "STANDORTQUARTXABTXDUENABURGXDUENABURGX",
+   "layer": 4,
+   "added": 39,
+   "left": 15
+  },
+  {
+   "crib": ".TA..O.T.U.R.XA...D.....U.G...E...UR..",
+   "at": 1,
+   "k": 38,
+   "ct": "RDHLUZNUQXTFYJJGX-WEOUBHLKSCGYMUTUPIGY",
+   "edges": 14,
+   "loop": 0,
+   "hyp": "STANDORTQUARTXABTXDUENABURGXDUENABURGX",
+   "layer": 4,
+   "added": 11,
+   "left": 4
+  },
+  {
+   "crib": "..AN..R..UA..XABT.D.E.......D.E...U...",
+   "at": 1,
+   "k": 38,
+   "ct": "RDHLUZNUQXTFYJJGX-WEOUBHLKSCGYMUTUPIGY",
+   "edges": 14,
+   "loop": 4,
+   "hyp": "STANDORTQUARTXABTXDUENABURGXDUENABURGX",
+   "layer": 4,
+   "added": 4,
+   "left": 0
+  },
+  {
+   "crib": "..A....T.UAR........E.A....XDU.NAB.R..",
+   "at": 1,
+   "k": 38,
+   "ct": "RDHLUZNUQXTFYJJGX-WEOUBHLKSCGYMUTUPIGY",
+   "edges": 14,
+   "loop": 2,
+   "hyp": "STANDORTQUARTXABTXDUENABURGXDUENABURGX",
+   "layer": 5,
+   "added": 207,
+   "left": 580
+  },
+  {
+   "crib": ".T.N.O......T...T..U.NA.U....UEN.BU...",
+   "at": 1,
+   "k": 38,
+   "ct": "RDHLUZNUQXTFYJJGX-WEOUBHLKSCGYMUTUPIGY",
+   "edges": 14,
+   "loop": 2,
+   "hyp": "STANDORTQUARTXABTXDUENABURGXDUENABURGX",
+   "layer": 5,
+   "added": 160,
+   "left": 420
+  },
+  {
+   "crib": ".T.N..RT.......B..D....B..G.DUEN.B...X",
+   "at": 1,
+   "k": 38,
+   "ct": "RDHLUZNUQXTFYJJGX-WEOUBHLKSCGYMUTUPIGY",
+   "edges": 14,
+   "loop": 5,
+   "hyp": "STANDORTQUARTXABTXDUENABURGXDUENABURGX",
+   "layer": 5,
+   "added": 110,
+   "left": 310
+  },
+  {
+   "crib": "....D.....A...ABT.DU..ABUR..DU.......X",
+   "at": 1,
+   "k": 38,
+   "ct": "RDHLUZNUQXTFYJJGX-WEOUBHLKSCGYMUTUPIGY",
+   "edges": 14,
+   "loop": 8,
+   "hyp": "STANDORTQUARTXABTXDUENABURGXDUENABURGX",
+   "layer": 5,
+   "added": 101,
+   "left": 209
+  },
+  {
+   "crib": ".T.NDO............DUENABU.GX....A.....",
+   "at": 1,
+   "k": 38,
+   "ct": "RDHLUZNUQXTFYJJGX-WEOUBHLKSCGYMUTUPIGY",
+   "edges": 14,
+   "loop": 3,
+   "hyp": "STANDORTQUARTXABTXDUENABURGXDUENABURGX",
+   "layer": 5,
+   "added": 68,
+   "left": 141
+  },
+  {
+   "crib": ".T.N...T.U...X.....U..A.UR.....NABU..X",
+   "at": 1,
+   "k": 38,
+   "ct": "RDHLUZNUQXTFYJJGX-WEOUBHLKSCGYMUTUPIGY",
+   "edges": 14,
+   "loop": 3,
+   "hyp": "STANDORTQUARTXABTXDUENABURGXDUENABURGX",
+   "layer": 5,
+   "added": 38,
+   "left": 103
+  },
+  {
+   "crib": "S...DORT...R..A...DU.N....GXDU........",
+   "at": 1,
+   "k": 38,
+   "ct": "RDHLUZNUQXTFYJJGX-WEOUBHLKSCGYMUTUPIGY",
+   "edges": 14,
+   "loop": 6,
+   "hyp": "STANDORTQUARTXABTXDUENABURGXDUENABURGX",
+   "layer": 5,
+   "added": 40,
+   "left": 63
+  },
+  {
+   "crib": "..AN........TXA.....EN.BU..X.....BUR.X",
+   "at": 1,
+   "k": 38,
+   "ct": "RDHLUZNUQXTFYJJGX-WEOUBHLKSCGYMUTUPIGY",
+   "edges": 14,
+   "loop": 3,
+   "hyp": "STANDORTQUARTXABTXDUENABURGXDUENABURGX",
+   "layer": 5,
+   "added": 23,
+   "left": 40
+  },
+  {
+   "crib": "S.A..OR.....TX..T...E...U.G.D.E...UR..",
+   "at": 1,
+   "k": 38,
+   "ct": "RDHLUZNUQXTFYJJGX-WEOUBHLKSCGYMUTUPIGY",
+   "edges": 14,
+   "loop": 0,
+   "hyp": "STANDORTQUARTXABTXDUENABURGXDUENABURGX",
+   "layer": 5,
+   "added": 18,
+   "left": 22
+  },
+  {
+   "crib": "ST.ND....U.RT...T.....A..R.X.....BU..X",
+   "at": 1,
+   "k": 38,
+   "ct": "RDHLUZNUQXTFYJJGX-WEOUBHLKSCGYMUTUPIGY",
+   "edges": 14,
+   "loop": 3,
+   "hyp": "STANDORTQUARTXABTXDUENABURGXDUENABURGX",
+   "layer": 5,
+   "added": 11,
+   "left": 11
+  },
+  {
+   "crib": "STA.DO..............E.A..R..D.ENAB...X",
+   "at": 1,
+   "k": 38,
+   "ct": "RDHLUZNUQXTFYJJGX-WEOUBHLKSCGYMUTUPIGY",
+   "edges": 14,
+   "loop": 5,
+   "hyp": "STANDORTQUARTXABTXDUENABURGXDUENABURGX",
+   "layer": 5,
+   "added": 7,
+   "left": 4
+  },
+  {
+   "crib": "ST..D.R...AR..A.....EN..U.G.D...A..R..",
+   "at": 1,
+   "k": 38,
+   "ct": "RDHLUZNUQXTFYJJGX-WEOUBHLKSCGYMUTUPIGY",
+   "edges": 14,
+   "loop": 2,
+   "hyp": "STANDORTQUARTXABTXDUENABURGXDUENABURGX",
+   "layer": 5,
+   "added": 4,
+   "left": 0
+  }
+ ],
+ "layers": [
+  {
+   "max_errors": 2,
+   "through": 1,
+   "placements": 1,
+   "known": 37,
+   "forced": 2
+  },
+  {
+   "max_errors": 3,
+   "through": 3,
+   "placements": 35,
+   "known": 37,
+   "forced": 2
+  },
+  {
+   "max_errors": 4,
+   "through": 7,
+   "placements": 595,
+   "known": 37,
+   "forced": 2
+  },
+  {
+   "max_errors": 5,
+   "through": 19,
+   "placements": 6545,
+   "known": 37,
+   "forced": 2
+  }
+ ]
+}

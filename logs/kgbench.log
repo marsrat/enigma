@@ -1,0 +1,5 @@
+2026-12-18T20:26:21+00:00 Namespace(target='KLJBO', tag='kgbench', orders='ALL', ref='B', ct=None, paths='slow', bench=True, steps=7200, batch=8192, nt=144, reps=8, tl=1, temp=93.0, end=0.15, seed=30941, keep=10000, wu=8, wb=8, model='n-.17-.36-.15-.17-.08-28-.3', until='2026-12-19T00:18:15+00:00', pause=0, guide=6, quad='q-.22-.36-.1-.24-.38-.38-25-.15', qhash='cf8048d7978c85365a2628d164fd850e4313f3eec484c1673c817a4ce4c69f46', kernel='674aeeb15ed35d7b646e970a7c86000aeb8235e8f36b42c64cd46b2c53bce329') YNGZOWCIRESGVEVKFGCNXDTLIKINLBOYL-NTNYBD-NWK-A-UVV
+2026-12-18T20:26:23+00:00 NVIDIA GeForce RTX 2080 SUPER shared 46264 private 0 -DNT=144 -DREPS=8 -DLEN=50 -DTL=1 -DTABLE=local
+0.6275s batch, 37.60 Gchar/s, 3958.4s sweep, max 5641 at 455369, target 5090 at 456976
+IDASJAEGFRASGIENXKOMSTEISQSIESETY-RBHLXS-HLM-N-IGE CM HZ IN JT LU OX SV
+Quantiles [5198.5    5443.09   5549.     5622.9798 5641.    ]

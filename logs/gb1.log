@@ -1,0 +1,5 @@
+2026-12-18T20:07:04+00:00 Namespace(target='JBIYH', tag='gb1', orders='ALL', ref='B', ct=None, paths='no', bench=True, steps=11600, batch=4096, nt=256, reps=32, tl=1, temp=118.0, end=0.15, seed=11176, keep=10000, wu=8, wb=8, model=None, until='2026-12-19T00:18:15+00:00', pause=0, guide=6, quad='q-.22-.36-.1-.24-.38-.38-25-.15', qhash='cf8048d7978c85365a2628d164fd850e4313f3eec484c1673c817a4ce4c69f46', kernel='0628e3e37002cfa3b9607fe42fb65ca4c0480579de1d4765f4cc0d06f0625c0e') NVYMIVLOGGKTDKKOYXWRDLBHRRZYPILVVXOGBEFXAXCWBNGILRWARXO
+2026-12-18T20:07:06+00:00 NVIDIA GeForce RTX 2080 SUPER shared 37888 private 0 -DNT=256 -DREPS=32 -DLEN=55 -DTL=1 -DTABLE=local
+2.4217s batch, 34.53 Gchar/s, 16211.0s sweep, max 7117 at 380927, target 6706 at 379289
+RIQTXZWFRHRIETNSTINXENNRNVOSTZEGFMEESTTSQEDDIERXWKAUNFL AL BC DF EX HQ IK MP NW OS UV
+Quantiles [6726.     6947.     7026.335  7105.9435 7117.    ]

@@ -1,0 +1,108 @@
+{
+  "campaign": "k-abend",
+  "guess": "WOBLEIBTABENDMELDUNGFRAGEROEMFUEN",
+  "max_errors": 4,
+  "masks": 54,
+  "maximal_sets": 40920,
+  "hits_with_repeats": 30,
+  "unique_path_boards": 4,
+  "unique_board_orders": 1,
+  "distance_hist": {
+    "4": 3,
+    "3": 1
+  },
+  "expanded_paths": 8,
+  "physical_by_distance": {
+    "4": 2
+  },
+  "physical": 2,
+  "settings": [
+    [
+      "142",
+      "PJG",
+      "XVN",
+      "BZ CH EW GT IY JO LX MQ PU RV"
+    ],
+    [
+      "142",
+      "QVF",
+      "YHM",
+      "BZ CH EW GT IY JO LX MQ PU RV"
+    ]
+  ],
+  "checks": [
+    {
+      "w": "142",
+      "local_id": 286943,
+      "plug": "BZ CH EW GT IY JO LX MQ PU RV",
+      "copies": 6,
+      "raw": "WOBLEIBTABENDMHLDAXGFRVGEROEMFUEN-",
+      "errors": [
+        15,
+        18,
+        19,
+        23
+      ],
+      "settings": [
+        {
+          "w": "142",
+          "r": "PJG",
+          "s": "XVN",
+          "p": "BZ CH EW GT IY JO LX MQ PU RV",
+          "raw": "WOBLEIBTABENDMHLDAXGFRVGEROEMFUEN-SELOAR-YLH-U-LAE",
+          "whole_id": 286943
+        }
+      ]
+    },
+    {
+      "w": "142",
+      "local_id": 304519,
+      "plug": "BZ CH EW GT IY JO LX MQ PU RV",
+      "copies": 6,
+      "raw": "WOBLEIBTABENDMHLDVXGFRVGEROEMFUEN-",
+      "errors": [
+        15,
+        18,
+        19,
+        23
+      ],
+      "settings": [
+        {
+          "w": "142",
+          "r": "QVF",
+          "s": "YHM",
+          "p": "BZ CH EW GT IY JO LX MQ PU RV",
+          "raw": "WOBLEIBTABENDMHLDVXGFRVGEROEMFUEN-SELOAR-YLD-M-EOM",
+          "whole_id": 1095439
+        }
+      ]
+    },
+    {
+      "w": "142",
+      "local_id": 322095,
+      "plug": "BZ CH EW GT IY JO LX MQ PU RV",
+      "copies": 12,
+      "raw": "WOBLEIBTABENDMHLDVNGFRVGEROEMFUEN-",
+      "errors": [
+        15,
+        18,
+        23
+      ],
+      "settings": []
+    },
+    {
+      "w": "142",
+      "local_id": 339671,
+      "plug": "BZ CH EW GT IY JO LX MQ PU RV",
+      "copies": 6,
+      "raw": "WOBLEIBTABENDMHLDVNSFRVGEROEMFUEN-",
+      "errors": [
+        15,
+        18,
+        20,
+        23
+      ],
+      "settings": []
+    }
+  ]
+}

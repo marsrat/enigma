@@ -1,0 +1,33 @@
+{
+  "target": "JBIYH",
+  "tag": "gb5",
+  "orders": "ALL",
+  "ref": "B",
+  "ct": "NVYMIVLOGGKTDKKOYXWRDLBHRRZYPILVVXOGBEFXAXCWBNGILRWARXO",
+  "paths": "no",
+  "bench": true,
+  "steps": 10700,
+  "batch": 4096,
+  "nt": 240,
+  "reps": 16,
+  "tl": 1,
+  "temp": 104.0,
+  "end": 0.15,
+  "seed": 97941,
+  "keep": 10000,
+  "wu": 8,
+  "wb": 8,
+  "model": "n-.17-.36-.15-.17-.08-28-.3",
+  "until": "2026-12-19T00:18:15+00:00",
+  "pause": 0,
+  "guide": 3206,
+  "quad": "q-.22-.36-.1-.24-.38-.38-25-.15",
+  "qhash": "cf8048d7978c85365a2628d164fd850e4313f3eec484c1673c817a4ce4c69f46",
+  "kernel": "8adb6a3e5769fb6d8867ad4bd3a50e22ac0449087e5d204f822c3464143ade29",
+  "src": {
+    "search.py": "8cae3be22c97b6bbc66edb3d33d40d63be32613878552c195a17638bcc787506",
+    "paths.py": "be4b6dc51c4251c83831735fc76ae4e1eb55028355d94e18d84366e4d7213d3e",
+    "sa.cl": "2ccc5ba3fc23de5be8ba8672174966f079016b50e2b85af4a77eee93382d2cf0"
+  },
+  "ng_sha256": "ec1779c349a983fcdd85c6b83fd8ae9285d1cd85285ac866390e39e4a13a6646"
+}

@@ -1,0 +1,1800 @@
+{
+  "hyp": "WOBLEIBTTAGESMELDUNG",
+  "normalized": 994,
+  "counts": {
+    "all": {
+      "combinations": 435448,
+      "distinct_second_groups": 17576,
+      "fraction": 1.0,
+      "observed_matches": 37
+    },
+    "ring": {
+      "combinations": 102945,
+      "distinct_second_groups": 17405,
+      "fraction": 0.9902708238507055,
+      "observed_matches": 2
+    },
+    "ring+wheel": {
+      "combinations": 62190,
+      "distinct_second_groups": 16359,
+      "fraction": 0.9307578516158398,
+      "observed_matches": 0
+    }
+  },
+  "approx_expectation": 28.372648091556623,
+  "candidates": [
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "134",
+      "ring": "PMW",
+      "start": "RMJ",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "AC BJ FO GS HK IM LV NY PT QW",
+      "pt": "WOULEIBTOAGEXMELDUMG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "ZIEAGNQRCOHBVNKXRLQU",
+      "differences": [
+        {
+          "position": 3,
+          "raw": "U",
+          "guess": "B",
+          "recorded_cipher": "X",
+          "guess_cipher": "E"
+        },
+        {
+          "position": 9,
+          "raw": "O",
+          "guess": "T",
+          "recorded_cipher": "K",
+          "guess_cipher": "C"
+        },
+        {
+          "position": 13,
+          "raw": "X",
+          "guess": "S",
+          "recorded_cipher": "P",
+          "guess_cipher": "V"
+        },
+        {
+          "position": 19,
+          "raw": "M",
+          "guess": "N",
+          "recorded_cipher": "F",
+          "guess_cipher": "Q"
+        }
+      ],
+      "ring_overlap": [
+        "W"
+      ],
+      "compatible_wheel": false,
+      "copies": 3
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "134",
+      "ring": "WTB",
+      "start": "YUO",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "AC BJ FO GS HK IM LV NY PT QW",
+      "pt": "WOULEIBTOAGEXMELDUMG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "ZIEAGNQRCOHBVNKXRLQU",
+      "differences": [
+        {
+          "position": 3,
+          "raw": "U",
+          "guess": "B",
+          "recorded_cipher": "X",
+          "guess_cipher": "E"
+        },
+        {
+          "position": 9,
+          "raw": "O",
+          "guess": "T",
+          "recorded_cipher": "K",
+          "guess_cipher": "C"
+        },
+        {
+          "position": 13,
+          "raw": "X",
+          "guess": "S",
+          "recorded_cipher": "P",
+          "guess_cipher": "V"
+        },
+        {
+          "position": 19,
+          "raw": "M",
+          "guess": "N",
+          "recorded_cipher": "F",
+          "guess_cipher": "Q"
+        }
+      ],
+      "ring_overlap": [
+        "B",
+        "W"
+      ],
+      "compatible_wheel": false,
+      "copies": 3
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "135",
+      "ring": "BHB",
+      "start": "UYY",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "BF CY EW HT IU JX KM LZ OS RV",
+      "pt": "WOVLEXBTTAGESMELIUNX",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "ZIIAGQQRKOHBPNKXXLFA",
+      "differences": [
+        {
+          "position": 3,
+          "raw": "V",
+          "guess": "B",
+          "recorded_cipher": "X",
+          "guess_cipher": "I"
+        },
+        {
+          "position": 6,
+          "raw": "X",
+          "guess": "I",
+          "recorded_cipher": "N",
+          "guess_cipher": "Q"
+        },
+        {
+          "position": 17,
+          "raw": "I",
+          "guess": "D",
+          "recorded_cipher": "R",
+          "guess_cipher": "X"
+        },
+        {
+          "position": 20,
+          "raw": "X",
+          "guess": "G",
+          "recorded_cipher": "U",
+          "guess_cipher": "A"
+        }
+      ],
+      "ring_overlap": [
+        "B",
+        "H"
+      ],
+      "compatible_wheel": true,
+      "copies": 2
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "142",
+      "ring": "HVG",
+      "start": "MHG",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "AM CJ DV EN FL GP OS QW TX YZ",
+      "pt": "LOALEIBTTAGESMEIDENG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "KIVAGNQRKOHBPNKRRIFU",
+      "differences": [
+        {
+          "position": 1,
+          "raw": "L",
+          "guess": "W",
+          "recorded_cipher": "Z",
+          "guess_cipher": "K"
+        },
+        {
+          "position": 3,
+          "raw": "A",
+          "guess": "B",
+          "recorded_cipher": "X",
+          "guess_cipher": "V"
+        },
+        {
+          "position": 16,
+          "raw": "I",
+          "guess": "L",
+          "recorded_cipher": "X",
+          "guess_cipher": "R"
+        },
+        {
+          "position": 18,
+          "raw": "E",
+          "guess": "U",
+          "recorded_cipher": "L",
+          "guess_cipher": "I"
+        }
+      ],
+      "ring_overlap": [
+        "H"
+      ],
+      "compatible_wheel": true,
+      "copies": 1
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "142",
+      "ring": "HVG",
+      "start": "MHG",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "AM CY DV EN FL GP JZ OS QW TX",
+      "pt": "QOALEIBTTAGESMEIDENG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "KIVAGNQRKOHBPNKRRIFU",
+      "differences": [
+        {
+          "position": 1,
+          "raw": "Q",
+          "guess": "W",
+          "recorded_cipher": "Z",
+          "guess_cipher": "K"
+        },
+        {
+          "position": 3,
+          "raw": "A",
+          "guess": "B",
+          "recorded_cipher": "X",
+          "guess_cipher": "V"
+        },
+        {
+          "position": 16,
+          "raw": "I",
+          "guess": "L",
+          "recorded_cipher": "X",
+          "guess_cipher": "R"
+        },
+        {
+          "position": 18,
+          "raw": "E",
+          "guess": "U",
+          "recorded_cipher": "L",
+          "guess_cipher": "I"
+        }
+      ],
+      "ring_overlap": [
+        "H"
+      ],
+      "compatible_wheel": true,
+      "copies": 1
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "142",
+      "ring": "HVG",
+      "start": "MHG",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "AM CZ DV EN FL GP JY OS QW TX",
+      "pt": "TOALEIBTTAGESMEIDENG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "KIVAGNQRKOHBPNKRRIFU",
+      "differences": [
+        {
+          "position": 1,
+          "raw": "T",
+          "guess": "W",
+          "recorded_cipher": "Z",
+          "guess_cipher": "K"
+        },
+        {
+          "position": 3,
+          "raw": "A",
+          "guess": "B",
+          "recorded_cipher": "X",
+          "guess_cipher": "V"
+        },
+        {
+          "position": 16,
+          "raw": "I",
+          "guess": "L",
+          "recorded_cipher": "X",
+          "guess_cipher": "R"
+        },
+        {
+          "position": 18,
+          "raw": "E",
+          "guess": "U",
+          "recorded_cipher": "L",
+          "guess_cipher": "I"
+        }
+      ],
+      "ring_overlap": [
+        "H"
+      ],
+      "compatible_wheel": true,
+      "copies": 1
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "143",
+      "ring": "RSZ",
+      "start": "FZQ",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "CE DN FV GQ HW JR KL PZ SY TU",
+      "pt": "HOBLEIBKTVGESXELDUNG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "OIXAGNQWKXHBPFKXRLFU",
+      "differences": [
+        {
+          "position": 1,
+          "raw": "H",
+          "guess": "W",
+          "recorded_cipher": "Z",
+          "guess_cipher": "O"
+        },
+        {
+          "position": 8,
+          "raw": "K",
+          "guess": "T",
+          "recorded_cipher": "R",
+          "guess_cipher": "W"
+        },
+        {
+          "position": 10,
+          "raw": "V",
+          "guess": "A",
+          "recorded_cipher": "O",
+          "guess_cipher": "X"
+        },
+        {
+          "position": 14,
+          "raw": "X",
+          "guess": "M",
+          "recorded_cipher": "N",
+          "guess_cipher": "F"
+        }
+      ],
+      "ring_overlap": [
+        "R"
+      ],
+      "compatible_wheel": true,
+      "copies": 1
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "143",
+      "ring": "RSZ",
+      "start": "FZQ",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "CE DN FV GQ HM JR KL PZ SY TU",
+      "pt": "WOBLEIBKTVMESXELDUNG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "ZIXAGNQMKXWBPRKXRLFU",
+      "differences": [
+        {
+          "position": 8,
+          "raw": "K",
+          "guess": "T",
+          "recorded_cipher": "R",
+          "guess_cipher": "M"
+        },
+        {
+          "position": 10,
+          "raw": "V",
+          "guess": "A",
+          "recorded_cipher": "O",
+          "guess_cipher": "X"
+        },
+        {
+          "position": 11,
+          "raw": "M",
+          "guess": "G",
+          "recorded_cipher": "H",
+          "guess_cipher": "W"
+        },
+        {
+          "position": 14,
+          "raw": "X",
+          "guess": "M",
+          "recorded_cipher": "N",
+          "guess_cipher": "R"
+        }
+      ],
+      "ring_overlap": [
+        "R"
+      ],
+      "compatible_wheel": true,
+      "copies": 4
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "143",
+      "ring": "RSZ",
+      "start": "FZQ",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "CE DN FV GQ HR JM KL PZ SY TU",
+      "pt": "WOBLEIBTTVTESXELCUNG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "ZIXAGNQRKXWBPRKXMLFU",
+      "differences": [
+        {
+          "position": 10,
+          "raw": "V",
+          "guess": "A",
+          "recorded_cipher": "O",
+          "guess_cipher": "X"
+        },
+        {
+          "position": 11,
+          "raw": "T",
+          "guess": "G",
+          "recorded_cipher": "H",
+          "guess_cipher": "W"
+        },
+        {
+          "position": 14,
+          "raw": "X",
+          "guess": "M",
+          "recorded_cipher": "N",
+          "guess_cipher": "R"
+        },
+        {
+          "position": 17,
+          "raw": "C",
+          "guess": "D",
+          "recorded_cipher": "R",
+          "guess_cipher": "M"
+        }
+      ],
+      "ring_overlap": [
+        "R"
+      ],
+      "compatible_wheel": true,
+      "copies": 1
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "152",
+      "ring": "ISY",
+      "start": "TTK",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "BD CR EH FT IZ JU LX MP QY VW",
+      "pt": "WOBLEIBTYNGESMETDUNZ",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "ZIXAGNQRZJHBPNKWRLFD",
+      "differences": [
+        {
+          "position": 9,
+          "raw": "Y",
+          "guess": "T",
+          "recorded_cipher": "K",
+          "guess_cipher": "Z"
+        },
+        {
+          "position": 10,
+          "raw": "N",
+          "guess": "A",
+          "recorded_cipher": "O",
+          "guess_cipher": "J"
+        },
+        {
+          "position": 16,
+          "raw": "T",
+          "guess": "L",
+          "recorded_cipher": "X",
+          "guess_cipher": "W"
+        },
+        {
+          "position": 20,
+          "raw": "Z",
+          "guess": "G",
+          "recorded_cipher": "U",
+          "guess_cipher": "D"
+        }
+      ],
+      "ring_overlap": [
+        "I"
+      ],
+      "compatible_wheel": false,
+      "copies": 3
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "153",
+      "ring": "HUN",
+      "start": "FWD",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "AT BM CZ EW HU IP JS KQ OX RY",
+      "pt": "WOBLEHBTTYGHSIELDUNG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "ZIXAGKQRKJHLPZKXRLFU",
+      "differences": [
+        {
+          "position": 6,
+          "raw": "H",
+          "guess": "I",
+          "recorded_cipher": "N",
+          "guess_cipher": "K"
+        },
+        {
+          "position": 10,
+          "raw": "Y",
+          "guess": "A",
+          "recorded_cipher": "O",
+          "guess_cipher": "J"
+        },
+        {
+          "position": 12,
+          "raw": "H",
+          "guess": "E",
+          "recorded_cipher": "B",
+          "guess_cipher": "L"
+        },
+        {
+          "position": 14,
+          "raw": "I",
+          "guess": "M",
+          "recorded_cipher": "N",
+          "guess_cipher": "Z"
+        }
+      ],
+      "ring_overlap": [
+        "H",
+        "U"
+      ],
+      "compatible_wheel": false,
+      "copies": 3
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "213",
+      "ring": "NBN",
+      "start": "WOC",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "AM CW DH EL GR IJ KZ QY ST VX",
+      "pt": "VOBLEIBETAIGSMELDUNG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "BIXAGNQBKOKAPNKXRLFU",
+      "differences": [
+        {
+          "position": 1,
+          "raw": "V",
+          "guess": "W",
+          "recorded_cipher": "Z",
+          "guess_cipher": "B"
+        },
+        {
+          "position": 8,
+          "raw": "E",
+          "guess": "T",
+          "recorded_cipher": "R",
+          "guess_cipher": "B"
+        },
+        {
+          "position": 11,
+          "raw": "I",
+          "guess": "G",
+          "recorded_cipher": "H",
+          "guess_cipher": "K"
+        },
+        {
+          "position": 12,
+          "raw": "G",
+          "guess": "E",
+          "recorded_cipher": "B",
+          "guess_cipher": "A"
+        }
+      ],
+      "ring_overlap": [
+        "B"
+      ],
+      "compatible_wheel": true,
+      "copies": 1
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "215",
+      "ring": "ULA",
+      "start": "ZYA",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "BX DS EW FH GM IV JK NZ OY QR",
+      "pt": "DOBLEIBTTAMLSMELDUNX",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "AIXAGNQRKOXHPNKXRLFP",
+      "differences": [
+        {
+          "position": 1,
+          "raw": "D",
+          "guess": "W",
+          "recorded_cipher": "Z",
+          "guess_cipher": "A"
+        },
+        {
+          "position": 11,
+          "raw": "M",
+          "guess": "G",
+          "recorded_cipher": "H",
+          "guess_cipher": "X"
+        },
+        {
+          "position": 12,
+          "raw": "L",
+          "guess": "E",
+          "recorded_cipher": "B",
+          "guess_cipher": "H"
+        },
+        {
+          "position": 20,
+          "raw": "X",
+          "guess": "G",
+          "recorded_cipher": "U",
+          "guess_cipher": "P"
+        }
+      ],
+      "ring_overlap": [
+        "L",
+        "U"
+      ],
+      "compatible_wheel": true,
+      "copies": 1
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "231",
+      "ring": "LXP",
+      "start": "IQI",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "AN CW DJ EU GH IS KX LQ MP RT",
+      "pt": "WOBOERBTTWXESMELDUNG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "ZIXMGHQRKZMBPNKXRLFU",
+      "differences": [
+        {
+          "position": 4,
+          "raw": "O",
+          "guess": "L",
+          "recorded_cipher": "A",
+          "guess_cipher": "M"
+        },
+        {
+          "position": 6,
+          "raw": "R",
+          "guess": "I",
+          "recorded_cipher": "N",
+          "guess_cipher": "H"
+        },
+        {
+          "position": 10,
+          "raw": "W",
+          "guess": "A",
+          "recorded_cipher": "O",
+          "guess_cipher": "Z"
+        },
+        {
+          "position": 11,
+          "raw": "X",
+          "guess": "G",
+          "recorded_cipher": "H",
+          "guess_cipher": "M"
+        }
+      ],
+      "ring_overlap": [
+        "L"
+      ],
+      "compatible_wheel": true,
+      "copies": 1
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "241",
+      "ring": "VJT",
+      "start": "ZLF",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "AO BQ CX DF EN HR IV JZ KP LY",
+      "pt": "WOBBEIBTTAGESMFLGUTG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "ZIXRGNQRKOHBPNWXCLEU",
+      "differences": [
+        {
+          "position": 4,
+          "raw": "B",
+          "guess": "L",
+          "recorded_cipher": "A",
+          "guess_cipher": "R"
+        },
+        {
+          "position": 15,
+          "raw": "F",
+          "guess": "E",
+          "recorded_cipher": "K",
+          "guess_cipher": "W"
+        },
+        {
+          "position": 17,
+          "raw": "G",
+          "guess": "D",
+          "recorded_cipher": "R",
+          "guess_cipher": "C"
+        },
+        {
+          "position": 19,
+          "raw": "T",
+          "guess": "N",
+          "recorded_cipher": "F",
+          "guess_cipher": "E"
+        }
+      ],
+      "ring_overlap": [
+        "J"
+      ],
+      "compatible_wheel": true,
+      "copies": 2
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "243",
+      "ring": "HAG",
+      "start": "JDR",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "AS BE CD FR GO IV JL TY UW XZ",
+      "pt": "WOBLEIVTUAGEZMELDTNG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "ZIXAGNZRZOHBWNKXRMFU",
+      "differences": [
+        {
+          "position": 7,
+          "raw": "V",
+          "guess": "B",
+          "recorded_cipher": "Q",
+          "guess_cipher": "Z"
+        },
+        {
+          "position": 9,
+          "raw": "U",
+          "guess": "T",
+          "recorded_cipher": "K",
+          "guess_cipher": "Z"
+        },
+        {
+          "position": 13,
+          "raw": "Z",
+          "guess": "S",
+          "recorded_cipher": "P",
+          "guess_cipher": "W"
+        },
+        {
+          "position": 18,
+          "raw": "T",
+          "guess": "U",
+          "recorded_cipher": "L",
+          "guess_cipher": "M"
+        }
+      ],
+      "ring_overlap": [
+        "H"
+      ],
+      "compatible_wheel": true,
+      "copies": 3
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "245",
+      "ring": "JPM",
+      "start": "EZM",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "AH CL EX FO GV IR JP MT NS QZ",
+      "pt": "WYBYXMBTTAGESMELDUNG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "ZLXOFDQRKOHBPNKXRLFU",
+      "differences": [
+        {
+          "position": 2,
+          "raw": "Y",
+          "guess": "O",
+          "recorded_cipher": "I",
+          "guess_cipher": "L"
+        },
+        {
+          "position": 4,
+          "raw": "Y",
+          "guess": "L",
+          "recorded_cipher": "A",
+          "guess_cipher": "O"
+        },
+        {
+          "position": 5,
+          "raw": "X",
+          "guess": "E",
+          "recorded_cipher": "G",
+          "guess_cipher": "F"
+        },
+        {
+          "position": 6,
+          "raw": "M",
+          "guess": "I",
+          "recorded_cipher": "N",
+          "guess_cipher": "D"
+        }
+      ],
+      "ring_overlap": [
+        "J"
+      ],
+      "compatible_wheel": true,
+      "copies": 3
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "314",
+      "ring": "AHK",
+      "start": "JJC",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "AQ DZ EM FO GY HP IS LX NW UV",
+      "pt": "WOGLEIBTTAGVSMBLAUNG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "ZIYAGNQRKOHXPNIXNLFU",
+      "differences": [
+        {
+          "position": 3,
+          "raw": "G",
+          "guess": "B",
+          "recorded_cipher": "X",
+          "guess_cipher": "Y"
+        },
+        {
+          "position": 12,
+          "raw": "V",
+          "guess": "E",
+          "recorded_cipher": "B",
+          "guess_cipher": "X"
+        },
+        {
+          "position": 15,
+          "raw": "B",
+          "guess": "E",
+          "recorded_cipher": "K",
+          "guess_cipher": "I"
+        },
+        {
+          "position": 17,
+          "raw": "A",
+          "guess": "D",
+          "recorded_cipher": "R",
+          "guess_cipher": "N"
+        }
+      ],
+      "ring_overlap": [
+        "H"
+      ],
+      "compatible_wheel": false,
+      "copies": 2
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "315",
+      "ring": "RWB",
+      "start": "CWV",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "AU CG DE FZ HT IL KQ NW PX RS",
+      "pt": "WJBLEEBTTAGESMELZUNF",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "ZUXAGRQRKOHBPNKXQLFX",
+      "differences": [
+        {
+          "position": 2,
+          "raw": "J",
+          "guess": "O",
+          "recorded_cipher": "I",
+          "guess_cipher": "U"
+        },
+        {
+          "position": 6,
+          "raw": "E",
+          "guess": "I",
+          "recorded_cipher": "N",
+          "guess_cipher": "R"
+        },
+        {
+          "position": 17,
+          "raw": "Z",
+          "guess": "D",
+          "recorded_cipher": "R",
+          "guess_cipher": "Q"
+        },
+        {
+          "position": 20,
+          "raw": "F",
+          "guess": "G",
+          "recorded_cipher": "U",
+          "guess_cipher": "X"
+        }
+      ],
+      "ring_overlap": [
+        "B",
+        "R",
+        "W"
+      ],
+      "compatible_wheel": false,
+      "copies": 2
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "315",
+      "ring": "BZW",
+      "start": "SGD",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "AB CO DU FN GZ HV IM JT LR XY",
+      "pt": "WOBVEIOTTDGESMELDUJG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "ZIXZGNXRKMHBPNKXRLGU",
+      "differences": [
+        {
+          "position": 4,
+          "raw": "V",
+          "guess": "L",
+          "recorded_cipher": "A",
+          "guess_cipher": "Z"
+        },
+        {
+          "position": 7,
+          "raw": "O",
+          "guess": "B",
+          "recorded_cipher": "Q",
+          "guess_cipher": "X"
+        },
+        {
+          "position": 10,
+          "raw": "D",
+          "guess": "A",
+          "recorded_cipher": "O",
+          "guess_cipher": "M"
+        },
+        {
+          "position": 19,
+          "raw": "J",
+          "guess": "N",
+          "recorded_cipher": "F",
+          "guess_cipher": "G"
+        }
+      ],
+      "ring_overlap": [
+        "B",
+        "W"
+      ],
+      "compatible_wheel": false,
+      "copies": 1
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "315",
+      "ring": "PET",
+      "start": "GLA",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "AB CO DU FN GZ HV IM JT LR XY",
+      "pt": "WOBVEIOTTDGESMELDUJG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "ZIXZGNXRKMHBPNKXRLGU",
+      "differences": [
+        {
+          "position": 4,
+          "raw": "V",
+          "guess": "L",
+          "recorded_cipher": "A",
+          "guess_cipher": "Z"
+        },
+        {
+          "position": 7,
+          "raw": "O",
+          "guess": "B",
+          "recorded_cipher": "Q",
+          "guess_cipher": "X"
+        },
+        {
+          "position": 10,
+          "raw": "D",
+          "guess": "A",
+          "recorded_cipher": "O",
+          "guess_cipher": "M"
+        },
+        {
+          "position": 19,
+          "raw": "J",
+          "guess": "N",
+          "recorded_cipher": "F",
+          "guess_cipher": "G"
+        }
+      ],
+      "ring_overlap": [],
+      "compatible_wheel": false,
+      "copies": 1
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "342",
+      "ring": "IGL",
+      "start": "LGA",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "AY BD CL EN FO GP JK MV RW TX",
+      "pt": "WMBLDIBTIAGESMGLDUNG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "ZDXAMNQRXOHBPNWXRLFU",
+      "differences": [
+        {
+          "position": 2,
+          "raw": "M",
+          "guess": "O",
+          "recorded_cipher": "I",
+          "guess_cipher": "D"
+        },
+        {
+          "position": 5,
+          "raw": "D",
+          "guess": "E",
+          "recorded_cipher": "G",
+          "guess_cipher": "M"
+        },
+        {
+          "position": 9,
+          "raw": "I",
+          "guess": "T",
+          "recorded_cipher": "K",
+          "guess_cipher": "X"
+        },
+        {
+          "position": 15,
+          "raw": "G",
+          "guess": "E",
+          "recorded_cipher": "K",
+          "guess_cipher": "W"
+        }
+      ],
+      "ring_overlap": [
+        "I",
+        "L"
+      ],
+      "compatible_wheel": false,
+      "copies": 2
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "352",
+      "ring": "XBA",
+      "start": "BIX",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "AP BF CR DU GO HS JX LQ TV YZ",
+      "pt": "WOCVEIBTTCGESMELDZNG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "ZIEBGNQRKGHBPNKXRAFU",
+      "differences": [
+        {
+          "position": 3,
+          "raw": "C",
+          "guess": "B",
+          "recorded_cipher": "X",
+          "guess_cipher": "E"
+        },
+        {
+          "position": 4,
+          "raw": "V",
+          "guess": "L",
+          "recorded_cipher": "A",
+          "guess_cipher": "B"
+        },
+        {
+          "position": 10,
+          "raw": "C",
+          "guess": "A",
+          "recorded_cipher": "O",
+          "guess_cipher": "G"
+        },
+        {
+          "position": 18,
+          "raw": "Z",
+          "guess": "U",
+          "recorded_cipher": "L",
+          "guess_cipher": "A"
+        }
+      ],
+      "ring_overlap": [
+        "B"
+      ],
+      "compatible_wheel": false,
+      "copies": 1
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "413",
+      "ring": "NIM",
+      "start": "LQH",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "AJ BR CL EZ FS IY KU MV OQ TX",
+      "pt": "WOBLEABTTAGESMXLDBPG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "ZIXAGWQRKOHBPNFXRQKU",
+      "differences": [
+        {
+          "position": 6,
+          "raw": "A",
+          "guess": "I",
+          "recorded_cipher": "N",
+          "guess_cipher": "W"
+        },
+        {
+          "position": 15,
+          "raw": "X",
+          "guess": "E",
+          "recorded_cipher": "K",
+          "guess_cipher": "F"
+        },
+        {
+          "position": 18,
+          "raw": "B",
+          "guess": "U",
+          "recorded_cipher": "L",
+          "guess_cipher": "Q"
+        },
+        {
+          "position": 19,
+          "raw": "P",
+          "guess": "N",
+          "recorded_cipher": "F",
+          "guess_cipher": "K"
+        }
+      ],
+      "ring_overlap": [
+        "I"
+      ],
+      "compatible_wheel": true,
+      "copies": 2
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "415",
+      "ring": "RYX",
+      "start": "BDX",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "AB CL DE GX IY KO NP QU SZ TW",
+      "pt": "WOBSEIBTTAGKSBGLDUNG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "ZIXMGNQRKOHZPZVXRLFU",
+      "differences": [
+        {
+          "position": 4,
+          "raw": "S",
+          "guess": "L",
+          "recorded_cipher": "A",
+          "guess_cipher": "M"
+        },
+        {
+          "position": 12,
+          "raw": "K",
+          "guess": "E",
+          "recorded_cipher": "B",
+          "guess_cipher": "Z"
+        },
+        {
+          "position": 14,
+          "raw": "B",
+          "guess": "M",
+          "recorded_cipher": "N",
+          "guess_cipher": "Z"
+        },
+        {
+          "position": 15,
+          "raw": "G",
+          "guess": "E",
+          "recorded_cipher": "K",
+          "guess_cipher": "V"
+        }
+      ],
+      "ring_overlap": [
+        "R"
+      ],
+      "compatible_wheel": true,
+      "copies": 2
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "421",
+      "ring": "ROP",
+      "start": "JWX",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "AV BO CY DK EH IP LN MR QS UZ",
+      "pt": "JKBLEIBTTALESMEIDUNG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "OAXAGNQRKOCBPNKARLFU",
+      "differences": [
+        {
+          "position": 1,
+          "raw": "J",
+          "guess": "W",
+          "recorded_cipher": "Z",
+          "guess_cipher": "O"
+        },
+        {
+          "position": 2,
+          "raw": "K",
+          "guess": "O",
+          "recorded_cipher": "I",
+          "guess_cipher": "A"
+        },
+        {
+          "position": 11,
+          "raw": "L",
+          "guess": "G",
+          "recorded_cipher": "H",
+          "guess_cipher": "C"
+        },
+        {
+          "position": 16,
+          "raw": "I",
+          "guess": "L",
+          "recorded_cipher": "X",
+          "guess_cipher": "A"
+        }
+      ],
+      "ring_overlap": [
+        "R"
+      ],
+      "compatible_wheel": true,
+      "copies": 3
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "421",
+      "ring": "YIK",
+      "start": "QQS",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "AV BO DK EH IP LN MR QS UZ WY",
+      "pt": "JKBLEIBTTALESMEIDUNG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "EAXAGNQRKOWBPNKARLFU",
+      "differences": [
+        {
+          "position": 1,
+          "raw": "J",
+          "guess": "W",
+          "recorded_cipher": "Z",
+          "guess_cipher": "E"
+        },
+        {
+          "position": 2,
+          "raw": "K",
+          "guess": "O",
+          "recorded_cipher": "I",
+          "guess_cipher": "A"
+        },
+        {
+          "position": 11,
+          "raw": "L",
+          "guess": "G",
+          "recorded_cipher": "H",
+          "guess_cipher": "W"
+        },
+        {
+          "position": 16,
+          "raw": "I",
+          "guess": "L",
+          "recorded_cipher": "X",
+          "guess_cipher": "A"
+        }
+      ],
+      "ring_overlap": [
+        "I"
+      ],
+      "compatible_wheel": true,
+      "copies": 3
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "421",
+      "ring": "YIK",
+      "start": "QQS",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "AV BO DK EH IP JW LN MR QS UZ",
+      "pt": "WKBLEIBTTALESMEIDUNG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "ZAXAGNQRKOYBPNKARLFU",
+      "differences": [
+        {
+          "position": 2,
+          "raw": "K",
+          "guess": "O",
+          "recorded_cipher": "I",
+          "guess_cipher": "A"
+        },
+        {
+          "position": 11,
+          "raw": "L",
+          "guess": "G",
+          "recorded_cipher": "H",
+          "guess_cipher": "Y"
+        },
+        {
+          "position": 16,
+          "raw": "I",
+          "guess": "L",
+          "recorded_cipher": "X",
+          "guess_cipher": "A"
+        }
+      ],
+      "ring_overlap": [
+        "I"
+      ],
+      "compatible_wheel": true,
+      "copies": 10
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "421",
+      "ring": "YIK",
+      "start": "QQS",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "AV BO DK EH IP JY LN MR QS UZ",
+      "pt": "YKBLEIBTTALESMEIDUNG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "OAXAGNQRKOJBPNKARLFU",
+      "differences": [
+        {
+          "position": 1,
+          "raw": "Y",
+          "guess": "W",
+          "recorded_cipher": "Z",
+          "guess_cipher": "O"
+        },
+        {
+          "position": 2,
+          "raw": "K",
+          "guess": "O",
+          "recorded_cipher": "I",
+          "guess_cipher": "A"
+        },
+        {
+          "position": 11,
+          "raw": "L",
+          "guess": "G",
+          "recorded_cipher": "H",
+          "guess_cipher": "J"
+        },
+        {
+          "position": 16,
+          "raw": "I",
+          "guess": "L",
+          "recorded_cipher": "X",
+          "guess_cipher": "A"
+        }
+      ],
+      "ring_overlap": [
+        "I"
+      ],
+      "compatible_wheel": true,
+      "copies": 3
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "421",
+      "ring": "YIK",
+      "start": "QQS",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "AV BO CJ DK EH IP LN MR QS UZ",
+      "pt": "CKBLEIBTTALESMEIDUNG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "OAXAGNQRKOYBPNKARLFU",
+      "differences": [
+        {
+          "position": 1,
+          "raw": "C",
+          "guess": "W",
+          "recorded_cipher": "Z",
+          "guess_cipher": "O"
+        },
+        {
+          "position": 2,
+          "raw": "K",
+          "guess": "O",
+          "recorded_cipher": "I",
+          "guess_cipher": "A"
+        },
+        {
+          "position": 11,
+          "raw": "L",
+          "guess": "G",
+          "recorded_cipher": "H",
+          "guess_cipher": "Y"
+        },
+        {
+          "position": 16,
+          "raw": "I",
+          "guess": "L",
+          "recorded_cipher": "X",
+          "guess_cipher": "A"
+        }
+      ],
+      "ring_overlap": [
+        "I"
+      ],
+      "compatible_wheel": true,
+      "copies": 3
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "421",
+      "ring": "YIK",
+      "start": "QQS",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "AV BO CW DK EH IP LN MR QS UZ",
+      "pt": "JKBLEIBTTALESMEIDUNG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "GAXAGNQRKOYBPNKARLFU",
+      "differences": [
+        {
+          "position": 1,
+          "raw": "J",
+          "guess": "W",
+          "recorded_cipher": "Z",
+          "guess_cipher": "G"
+        },
+        {
+          "position": 2,
+          "raw": "K",
+          "guess": "O",
+          "recorded_cipher": "I",
+          "guess_cipher": "A"
+        },
+        {
+          "position": 11,
+          "raw": "L",
+          "guess": "G",
+          "recorded_cipher": "H",
+          "guess_cipher": "Y"
+        },
+        {
+          "position": 16,
+          "raw": "I",
+          "guess": "L",
+          "recorded_cipher": "X",
+          "guess_cipher": "A"
+        }
+      ],
+      "ring_overlap": [
+        "I"
+      ],
+      "compatible_wheel": true,
+      "copies": 3
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "421",
+      "ring": "YIK",
+      "start": "QQS",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "AV BO CY DK EH IP LN MR QS UZ",
+      "pt": "JKBLEIBTTALESMEIDUNG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "OAXAGNQRKOCBPNKARLFU",
+      "differences": [
+        {
+          "position": 1,
+          "raw": "J",
+          "guess": "W",
+          "recorded_cipher": "Z",
+          "guess_cipher": "O"
+        },
+        {
+          "position": 2,
+          "raw": "K",
+          "guess": "O",
+          "recorded_cipher": "I",
+          "guess_cipher": "A"
+        },
+        {
+          "position": 11,
+          "raw": "L",
+          "guess": "G",
+          "recorded_cipher": "H",
+          "guess_cipher": "C"
+        },
+        {
+          "position": 16,
+          "raw": "I",
+          "guess": "L",
+          "recorded_cipher": "X",
+          "guess_cipher": "A"
+        }
+      ],
+      "ring_overlap": [
+        "I"
+      ],
+      "compatible_wheel": true,
+      "copies": 3
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "425",
+      "ring": "YOI",
+      "start": "XYU",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "BH CY DQ FR GX IW KU LZ OP ST",
+      "pt": "WOBLEIBTTGTEHMELDUKG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "ZIXAGNQRKSOBRNKXRLRU",
+      "differences": [
+        {
+          "position": 10,
+          "raw": "G",
+          "guess": "A",
+          "recorded_cipher": "O",
+          "guess_cipher": "S"
+        },
+        {
+          "position": 11,
+          "raw": "T",
+          "guess": "G",
+          "recorded_cipher": "H",
+          "guess_cipher": "O"
+        },
+        {
+          "position": 13,
+          "raw": "H",
+          "guess": "S",
+          "recorded_cipher": "P",
+          "guess_cipher": "R"
+        },
+        {
+          "position": 19,
+          "raw": "K",
+          "guess": "N",
+          "recorded_cipher": "F",
+          "guess_cipher": "R"
+        }
+      ],
+      "ring_overlap": [
+        "I"
+      ],
+      "compatible_wheel": true,
+      "copies": 2
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "452",
+      "ring": "LDK",
+      "start": "MBP",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "AN CO EJ GP HZ IW KS LY MT RU",
+      "pt": "WOBLEBBTUXGESMEVDUNG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "ZIXAGOQRDLHBPNKDRLFU",
+      "differences": [
+        {
+          "position": 6,
+          "raw": "B",
+          "guess": "I",
+          "recorded_cipher": "N",
+          "guess_cipher": "O"
+        },
+        {
+          "position": 9,
+          "raw": "U",
+          "guess": "T",
+          "recorded_cipher": "K",
+          "guess_cipher": "D"
+        },
+        {
+          "position": 10,
+          "raw": "X",
+          "guess": "A",
+          "recorded_cipher": "O",
+          "guess_cipher": "L"
+        },
+        {
+          "position": 16,
+          "raw": "V",
+          "guess": "L",
+          "recorded_cipher": "X",
+          "guess_cipher": "D"
+        }
+      ],
+      "ring_overlap": [
+        "D",
+        "L"
+      ],
+      "compatible_wheel": false,
+      "copies": 2
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "453",
+      "ring": "GGA",
+      "start": "ZUO",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "AW BT CO EI FV GH KM LR NQ SU",
+      "pt": "WOBSHIBTTAGENMELDYNG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "ZIXMKNQRKOHBRNKXRTFU",
+      "differences": [
+        {
+          "position": 4,
+          "raw": "S",
+          "guess": "L",
+          "recorded_cipher": "A",
+          "guess_cipher": "M"
+        },
+        {
+          "position": 5,
+          "raw": "H",
+          "guess": "E",
+          "recorded_cipher": "G",
+          "guess_cipher": "K"
+        },
+        {
+          "position": 13,
+          "raw": "N",
+          "guess": "S",
+          "recorded_cipher": "P",
+          "guess_cipher": "R"
+        },
+        {
+          "position": 18,
+          "raw": "Y",
+          "guess": "U",
+          "recorded_cipher": "L",
+          "guess_cipher": "T"
+        }
+      ],
+      "ring_overlap": [],
+      "compatible_wheel": false,
+      "copies": 2
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "513",
+      "ring": "UIE",
+      "start": "HSL",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "AS BZ DT EO FR HI JQ LP MV WX",
+      "pt": "LOKLEIBTTBGESMXLDUNG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "VIIAGNQRKRHBPNLXRLFU",
+      "differences": [
+        {
+          "position": 1,
+          "raw": "L",
+          "guess": "W",
+          "recorded_cipher": "Z",
+          "guess_cipher": "V"
+        },
+        {
+          "position": 3,
+          "raw": "K",
+          "guess": "B",
+          "recorded_cipher": "X",
+          "guess_cipher": "I"
+        },
+        {
+          "position": 10,
+          "raw": "B",
+          "guess": "A",
+          "recorded_cipher": "O",
+          "guess_cipher": "R"
+        },
+        {
+          "position": 15,
+          "raw": "X",
+          "guess": "E",
+          "recorded_cipher": "K",
+          "guess_cipher": "L"
+        }
+      ],
+      "ring_overlap": [
+        "I",
+        "U"
+      ],
+      "compatible_wheel": true,
+      "copies": 2
+    },
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "534",
+      "ring": "EPZ",
+      "start": "ENU",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "BX CQ DO ET FS GN HU IY MR PV",
+      "pt": "AOBLEXBTTAQESMEWDUNG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "TIXAGWQRKONBPNKDRLFU",
+      "differences": [
+        {
+          "position": 1,
+          "raw": "A",
+          "guess": "W",
+          "recorded_cipher": "Z",
+          "guess_cipher": "T"
+        },
+        {
+          "position": 6,
+          "raw": "X",
+          "guess": "I",
+          "recorded_cipher": "N",
+          "guess_cipher": "W"
+        },
+        {
+          "position": 11,
+          "raw": "Q",
+          "guess": "G",
+          "recorded_cipher": "H",
+          "guess_cipher": "N"
+        },
+        {
+          "position": 16,
+          "raw": "W",
+          "guess": "L",
+          "recorded_cipher": "X",
+          "guess_cipher": "D"
+        }
+      ],
+      "ring_overlap": [],
+      "compatible_wheel": false,
+      "copies": 1
+    }
+  ]
+}

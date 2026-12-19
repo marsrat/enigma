@@ -1,0 +1,13 @@
+BYQMZ {'n': 166, 'missing': '', 'collisions': 541, 'min26': 450, 'ic': 0.03950346841913107, 'blocks': 4, 'conditional_grid': (1260, 500000)}
+FKQLZ {'n': 107, 'missing': 'J', 'collisions': 185, 'min26': 168, 'ic': 0.0326221125022042, 'blocks': 2, 'low26': 0.0013529325706696813, 'low25': 4.805830823600746e-06, 'conditional_grid': (13541, 500000)}
+XFEDT {'n': 97, 'missing': 'J', 'collisions': 153, 'min26': 135, 'ic': 0.03286082474226804, 'blocks': 0, 'low26': 0.007495567349293547, 'low25': 0.0002654383688171703, 'conditional_grid': (657, 500000)}
+EHSTQ {'n': 52, 'missing': 'HOWX', 'collisions': 49, 'min26': 26, 'ic': 0.03695324283559578, 'blocks': 3, 'low26': 0.45425220231138924}
+RXPSB {'n': 105, 'missing': 'V', 'collisions': 244, 'min26': 160, 'ic': 0.04468864468864469, 'blocks': 12}
+KLJBO {'n': 46, 'missing': 'HJMPQ', 'collisions': 43, 'min26': 20, 'ic': 0.04154589371980676, 'blocks': 2, 'low26': 0.752026743867465, 'low25': 0.6695105715254898}
+LXACA {'n': 20, 'missing': 'CDEJMSTVWY', 'collisions': 4, 'min26': 0, 'ic': 0.021052631578947368, 'blocks': 0, 'low26': 0.12349289430475499, 'low25': 0.09908280160725268}
+QTXMA {'n': 155, 'missing': 'DFGU', 'collisions': 689, 'min26': 385, 'ic': 0.05772936740678676, 'blocks': 3}
+SZAEJ {'n': 51, 'missing': 'DFILQRU', 'collisions': 67, 'min26': 25, 'ic': 0.05254901960784314, 'blocks': 0}
+For specified FKQLZ and XFEDT: uniform 25-letter tail product 1.27565189462786e-09
+Joint specified J missing + two underdispersion thresholds, iid 26 4.2749492311219143e-13
+Conservative union bound for any common absent letter 1.1114868000916978e-11
+Control records >=60 (non-independent), number, four smallest or censored where excess >=32 55 [(0.0208927274588736, 'ALWOK', 124), (0.03004264155323241, 'DESGF', 63), (0.03564924411705058, 'TXIJQ', 118), (0.059769090445920076, 'ADAFU', 67)]

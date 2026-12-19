@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\splei\.t3\scratch\2026-12-18-break-at-least-1-of-16f1a983\src\radius.py", line 113, in <module>
+    if sys.argv[1]=='test':tests();sys.exit()
+                           ^^^^^^^
+  File "C:\Users\splei\.t3\scratch\2026-12-18-break-at-least-1-of-16f1a983\src\radius.py", line 93, in tests
+    m=lookup(target);p=m['plug'];w=m['w'];r=m['ring'];st=m['st'];ct=m['ct'];ind=m['ind']
+                       ~^^^^^^^^
+KeyError: 'plug'

@@ -1,0 +1,54 @@
+{
+ "ind": "LMA BJJ",
+ "w": "314",
+ "ring": "AIV",
+ "plug": "AH CN DF EI KY MP OZ RU SW VX",
+ "st": "GSR",
+ "from_header": "RBO",
+ "for_start": "QCV",
+ "2019_pdf": {
+  "ct": "XNQAEQNZLWFMQYTXOQZVXJKBOJKPCLJQZOVFLSVJBSRIYMRYWNUIVWYKXAKKFMSQFBBARNKNHBRHQSLIUVNEHMJKOZRXLJLWISNZZ",
+  "raw": "STANDORTDERLNKXLNKXISTXKUSOWNRUSSIXSEQSXKVXSUEDWEZTLIQXSAITSKAXSAGOSKAXKEINEAPSFAELLEXMATHIATVMATHIAT"
+ },
+ "current_html": {
+  "ct": "XNQAEQNZLWFMQGTXOQZVXJKBOJKPCLJQZOVFLSVJBSRIYMRYWNUJVWYKXAKKFMSQFBBARNKNHBRHQSLIUVNEHMJKAZRXLJLWISNZZ",
+  "raw": "STANDORTDERLNDXLNKXISTXKUSOWNRUSSIXSEQSXKVXSUEDWEZTZIQXSAITSKAXSAGOSKAXKEINEAPSFAELLEXMAWHIATVMATHIAT"
+ },
+ "differing_slots": [
+  14,
+  52,
+  89
+ ],
+ "alternatives": [
+  {
+   "clear": "LMA",
+   "enc": "EJJ",
+   "ring": "IJV",
+   "start": "OTR"
+  },
+  {
+   "clear": "LMA",
+   "enc": "QJJ",
+   "ring": "YJV",
+   "start": "ETR"
+  },
+  {
+   "clear": "AMA",
+   "enc": "BJJ",
+   "ring": "XJV",
+   "start": "DTR"
+  },
+  {
+   "clear": "NMA",
+   "enc": "BJJ",
+   "ring": "AJV",
+   "start": "GTR"
+  },
+  {
+   "clear": "LMV",
+   "enc": "BJJ",
+   "ring": "LBV",
+   "start": "RLR"
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+tag,stage,file,summary
+by1,lex,results/by1/lex/review.txt,by1 60 orders / 990000 candidates / 28388 compatible
+by1,repairs,results/by1/repairs/review.txt,"{'orders': 60, 'parents': 990000, 'tested': 195614162, 'valid': 5698724, 'weak': 92933}"
+by1,wire,results/by1/wire/review.txt,by1 60 orders 990000 loaded 13161 scored
+e-ss,strict,results/e-ss/strict.txt,"e-ss 140 local partial boards, 163 full path and board combinations, 0 indicator-compatible, before deduplication. Scores omit known crib letters."
+e1,aligned,results/e1/aligned/review.txt,"e1 60 orders, 4200000 retained samples screened, 146350 with indicator. Heuristic scores only."
+e1,lex,results/e1/lex/review.txt,e1 60 orders / 4200000 candidates / 146350 compatible
+e1,pattern-bridge-matches,results/e1/pattern-bridge-matches/review.txt,e1 60 orders 4200000 saved candidates
+e1,repairs,results/e1/repairs/review.txt,"{'orders': 60, 'parents': 4200000, 'tested': 775861482, 'valid': 27493336, 'weak': 375372}"
+e1,seven,results/e1/seven/review.txt,"{'orders': 60, 'parents': 25433, 'tested': 352501380, 'valid': 12658283, 'weak': 183141}"
+e1,wire,results/e1/wire/review.txt,e1 60 orders 4200000 loaded 97901 scored
+e2,aligned,results/e2/aligned/review.txt,"e2 60 orders, 5100000 retained samples screened, 7798 with indicator. Heuristic scores only."
+e2,lex,results/e2/lex/review.txt,e2 60 orders / 5100000 candidates / 7798 compatible
+e2,pattern-bridge-matches,results/e2/pattern-bridge-matches/review.txt,e2 60 orders 5100000 saved candidates
+e2,repairs,results/e2/repairs/review.txt,"{'orders': 60, 'parents': 5100000, 'tested': 948359979, 'valid': 1467266, 'weak': 26126}"
+e2,seven,results/e2/seven/review.txt,"{'orders': 60, 'parents': 42749, 'tested': 592501140, 'valid': 891245, 'weak': 11656}"
+e2,wire,results/e2/wire/review.txt,e2 60 orders 5100000 loaded 5012 scored
+e3,aligned,results/e3/aligned/review.txt,"e3 60 orders, 21624320 retained samples screened, 15197889 with indicator. Heuristic scores only."
+e3,compare-e1,results/e3/compare-e1/review.txt,"e3 compared with ['e1']. 4128721 same effective path. Equal board entries 0 to 26 = [262164, 588387, 597834, 454611, 342031, 252378, 191517, 153008, 123609, 104678, 89038, 78451, 69796, 62569, 58424, 53853, 51621, 48566, 47831, 45875, 44713, 43527, 43018, 48427, 38228, 0, 234567]. Shared pairs 0 to 13 = [1803043, 774815, 375045, 233540, 168859, 137473, 121457, 115273, 119980, 139939, 139297, 0, 0, 0]"
+e3,lex,results/e3/lex/review.txt,e3 60 orders / 21624320 candidates / 15197889 compatible
+e3,pattern-bridge-matches,results/e3/pattern-bridge-matches/review.txt,e3 60 orders 21624320 saved candidates
+e3,recurrent,results/e3/recurrent/review.txt,"e3 60 orders 27,418,560 settings 438,696,960 restarts 436,691,932 distinct terminal boards at those paths"
+e3,repairs,results/e3/repairs/review.txt,"{'orders': 60, 'parents': 21624320, 'tested': 4048209757, 'valid': 1311797252, 'weak': 18581283}"
+e3,wire,results/e3/wire/review.txt,e3 60 orders 21624320 loaded 10982382 scored
+eh1,aligned,results/eh1/aligned/review.txt,"eh1 60 orders, 1500000 retained samples screened, 1500000 with indicator. Heuristic scores only."
+eh1,lex,results/eh1/lex/review.txt,eh1 60 orders / 1500000 candidates / 1500000 compatible
+eh1,pattern-bridge-matches,results/eh1/pattern-bridge-matches/review.txt,eh1 60 orders 1500000 saved candidates
+eh1,wire,results/eh1/wire/review.txt,eh1 60 orders 1500000 loaded 1097988 scored
+ej1,aligned,results/ej1/aligned/review.txt,"ej1 60 orders, 8100000 retained samples screened, 8100000 with indicator. Heuristic scores only."
+ej1,compare-e1-e2,results/ej1/compare-e1-e2/review.txt,"ej1 compared with ['e1', 'e2']. 1524517 same effective path. Equal board entries 0 to 26 = [108390, 247559, 259092, 207329, 161544, 121289, 93032, 72538, 56518, 44481, 34762, 27211, 21598, 16705, 13333, 10179, 7991, 6030, 4600, 3504, 2555, 1612, 1086, 847, 358, 0, 374]. Shared pairs 0 to 13 = [783214, 364440, 174024, 93334, 52012, 28991, 15809, 7872, 3464, 1117, 240, 0, 0, 0]"
+ej1,lex,results/ej1/lex/review.txt,ej1 60 orders / 8100000 candidates / 8100000 compatible
+ej1,pattern-bridge-matches,results/ej1/pattern-bridge-matches/review.txt,ej1 60 orders 8100000 saved candidates
+ej1,wire,results/ej1/wire/review.txt,ej1 60 orders 8100000 loaded 5793256 scored
+ej1p,aligned,results/ej1p/aligned/review.txt,"ej1p 60 orders, 624270 retained samples screened, 624270 with indicator. Heuristic scores only."
+ej1p,lex,results/ej1p/lex/review.txt,ej1p 60 orders / 624270 candidates / 624270 compatible
+ej1p,pattern-bridge-matches,results/ej1p/pattern-bridge-matches/review.txt,ej1p 60 orders 624270 saved candidates
+ej1p,wire,results/ej1p/wire/review.txt,ej1p 60 orders 624270 loaded 624270 scored
+ej2,aligned,results/ej2/aligned/review.txt,"ej2 38 orders, 5395348 retained samples screened, 5395348 with indicator. Heuristic scores only."
+ej2,compare-e1-e2,results/ej2/compare-e1-e2/review.txt,"ej2 compared with ['e1', 'e2']. 1645264 same effective path. Equal board entries 0 to 26 = [113550, 261116, 274361, 219830, 173062, 131741, 101590, 80283, 62962, 50176, 39935, 31918, 25155, 19369, 15706, 12038, 9573, 6852, 5193, 3710, 2676, 1834, 1133, 822, 353, 0, 326]. Shared pairs 0 to 13 = [830668, 391633, 192479, 105698, 60106, 33377, 17992, 8531, 3483, 1082, 215, 0, 0, 0]"
+ej2,lex,results/ej2/lex/review.txt,ej2 60 orders / 8518244 candidates / 8518244 compatible
+ej2,pattern-e-extra-matches,results/ej2/pattern-e-extra-matches/review.txt,ej2 60 orders 8518244 saved candidates
+ej2,wire,results/ej2/wire/review.txt,ej2 60 orders 8518244 loaded 6002088 scored
+ej2,contextual,results/ej2/contextual/summary.json,"{""rows"": 8518244, ""trials"": 479232000, ""unique"": 474711030, ""exact"": 346757249, ""eligible"": 6002088, ""orders"": 60}"
+ej2,passage,results/ej2/passage/summary.json,"{""orders"": 60, ""scored"": 479232000, ""ten_header"": 268358082}"
+ej2,compact,results/ej2/terminal,"60 orders, 479,232,000 packed terminal boards"
+ej2p,aligned,results/ej2p/aligned/review.txt,"ej2p 60 orders, 2400000 retained samples screened, 2400000 with indicator. Heuristic scores only."
+ej2p,lex,results/ej2p/lex/review.txt,ej2p 60 orders / 2400000 candidates / 2400000 compatible
+ej2p,pattern-e-extra-matches,results/ej2p/pattern-e-extra-matches/review.txt,ej2p 60 orders 2400000 saved candidates
+ej2p,wire,results/ej2p/wire/review.txt,ej2p 32 orders 1280000 loaded 1280000 scored
+fk1,lex,results/fk1/lex/review.txt,fk1 60 orders / 900000 candidates / 28631 compatible
+fk1,repairs,results/fk1/repairs/review.txt,"{'orders': 60, 'parents': 900000, 'tested': 172274061, 'valid': 5598830, 'weak': 81146}"
+fk1,wire,results/fk1/wire/review.txt,fk1 60 orders 900000 loaded 15497 scored
+gap-archive,allgap,results/gap-archive/allgap/summary.json,"{""verified"": 800, ""orders"": 1}"
+gap-archive,compact,results/gap-archive/terminal,"1 orders, 15,600 packed terminal boards"
+joint-archive,passage,results/joint-archive/passage/summary.json,"{""orders"": 1, ""scored"": 32640, ""ten_header"": 16313}"
+joint-archive,compact,results/joint-archive/terminal,"1 orders, 32,640 packed terminal boards"
+k-road3,alignment,results/k-road3/alignment.json,"{""local"": 14414, ""expanded"": 214842, ""paths_with_header"": 3080, ""all_realizations"": 3139, ""target"": ""KLJBO"", ""verified_solution"": false, ""note"": ""Post-selection matches. The fragment is also present in the ranking corpus. No acceptance of the reading.""}"
+k-ver,audit,results/k-ver/audit.json,"{""target"": ""KLJBO"", ""claim"": false, ""reflector"": ""B"", ""wheels"": ""231"", ""hypothesis"": ""HOLT.........VERPFLEGUNGKLAM""}"
+k1,aligned,results/k1/aligned/review.txt,"k1 60 orders, 4500000 retained samples screened, 158812 with indicator. Heuristic scores only."
+k1,lex,results/k1/lex/review.txt,k1 60 orders / 4500000 candidates / 158812 compatible
+k1,pattern-k-late-matches,results/k1/pattern-k-late-matches/review.txt,k1 60 orders 4500000 saved candidates
+k1,repairs,results/k1/repairs/review.txt,"{'orders': 60, 'parents': 4500000, 'tested': 834676270, 'valid': 29951728, 'weak': 431464}"
+k1,seven,results/k1/seven/review.txt,"{'orders': 60, 'parents': 19261, 'tested': 266957460, 'valid': 9622508, 'weak': 141566}"
+k1,wire,results/k1/wire/review.txt,k1 60 orders 4500000 loaded 113093 scored
+k2,aligned,results/k2/aligned/review.txt,"k2 60 orders, 5400000 retained samples screened, 7492 with indicator. Heuristic scores only."
+k2,lex,results/k2/lex/review.txt,k2 60 orders / 5400000 candidates / 7492 compatible
+k2,pattern-k-late-matches,results/k2/pattern-k-late-matches/review.txt,k2 60 orders 5400000 saved candidates
+k2,repairs,results/k2/repairs/review.txt,"{'orders': 60, 'parents': 5400000, 'tested': 1665908804, 'valid': 2293244, 'weak': 34511}"
+k2,wire,results/k2/wire/review.txt,k2 60 orders 5400000 loaded 4897 scored
+k3,aligned,results/k3/aligned/review.txt,"k3 60 orders, 6000000 retained samples screened, 6000000 with indicator. Heuristic scores only."
+k3,compare-k1-k2,results/k3/compare-k1-k2/review.txt,"k3 compared with ['k1', 'k2']. 1131188 same effective path. Equal board entries 0 to 26 = [89869, 202533, 205859, 157944, 120604, 87523, 64753, 49190, 37182, 28373, 21414, 16794, 12877, 9782, 7512, 5437, 4158, 2962, 2254, 1529, 1002, 686, 398, 326, 118, 0, 109]. Shared pairs 0 to 13 = [614089, 271910, 121018, 61248, 32253, 16658, 8276, 3774, 1459, 430, 73, 0, 0, 0]"
+k3,lex,results/k3/lex/review.txt,k3 60 orders / 6000000 candidates / 6000000 compatible
+k3,pattern-k-late-matches,results/k3/pattern-k-late-matches/review.txt,k3 60 orders 6000000 saved candidates
+k3,wire,results/k3/wire/review.txt,k3 60 orders 6000000 loaded 4475854 scored
+k3p,aligned,results/k3p/aligned/review.txt,"k3p 60 orders, 504839 retained samples screened, 504839 with indicator. Heuristic scores only."
+k3p,lex,results/k3p/lex/review.txt,k3p 60 orders / 504839 candidates / 504839 compatible
+k3p,pattern-k-late-matches,results/k3p/pattern-k-late-matches/review.txt,k3p 60 orders 504839 saved candidates
+k3p,wire,results/k3p/wire/review.txt,k3p 60 orders 504839 loaded 504839 scored
+k4,aligned,results/k4/aligned/review.txt,"k4 60 orders, 6932213 retained samples screened, 6932213 with indicator. Heuristic scores only."
+k4,compare-k1-k2,results/k4/compare-k1-k2/review.txt,"k4 compared with ['k1', 'k2']. 1411571 same effective path. Equal board entries 0 to 26 = [102120, 234734, 241805, 189072, 147223, 110085, 84756, 66695, 51610, 41889, 32531, 26145, 20335, 16081, 12694, 9391, 7334, 5339, 3987, 2810, 1935, 1304, 729, 567, 188, 0, 212]. Shared pairs 0 to 13 = [722959, 334982, 162218, 88890, 50195, 27652, 14407, 6780, 2593, 752, 143, 0, 0, 0]"
+k4,lex,results/k4/lex/review.txt,k4 60 orders / 6932213 candidates / 6932213 compatible
+k4,pattern-k-late-matches,results/k4/pattern-k-late-matches/review.txt,k4 60 orders 6932213 saved candidates
+k4,wire,results/k4/wire/review.txt,k4 60 orders 6932213 loaded 5016494 scored
+k4,contextual,results/k4/contextual/summary.json,"{""rows"": 6932213, ""trials"": 276134400, ""unique"": 273821810, ""exact"": 211051199, ""eligible"": 5016494, ""orders"": 60}"
+k4,passage,results/k4/passage/summary.json,"{""orders"": 60, ""scored"": 276134400, ""ten_header"": 165527598}"
+k4,compact,results/k4/terminal,"60 orders, 276,134,400 packed terminal boards"
+k4p,aligned,results/k4p/aligned/review.txt,"k4p 60 orders, 2400000 retained samples screened, 2400000 with indicator. Heuristic scores only."
+k4p,lex,results/k4p/lex/review.txt,k4p 60 orders / 2400000 candidates / 2400000 compatible
+k4p,pattern-k-late-matches,results/k4p/pattern-k-late-matches/review.txt,k4p 60 orders 2400000 saved candidates
+k4p,wire,results/k4p/wire/review.txt,k4p 60 orders 2400000 loaded 2400000 scored
+lx10,audit,results/lx10/audit.json,"{""hyp"": ""WOBLEIBTTAGESMELDUNG"", ""normalized"": 994, ""approx_expectation"": 28.372648091556623}"
+lx4,audit,results/lx4/audit.json,"{""hyp"": ""WOBLEIBTTAGESMELDUNG"", ""normalized"": 18, ""approx_expectation"": 0.27736516247012954}"
+lx5,audit,results/lx5/audit.json,"{""hyp"": ""WOBLEIBTMELDUNGFRAGE"", ""normalized"": 34, ""approx_expectation"": 0.9674247431845346}"
+lx6,audit,results/lx6/audit.json,"{""hyp"": ""WOBLEIBTABENDMELDUNG"", ""normalized"": 7, ""approx_expectation"": 0.27736516247012954}"
+lx9,extension,results/lx9/extension.json,"{""source"": ""review.json""}"
+lxc1,audit,results/lxc1/audit.json,"{""hyp"": ""WOBLEIBTTAGESMELDUNG"", ""normalized"": 17, ""approx_expectation"": 0.27736516247012954}"
+r1,aligned,results/r1/aligned/review.txt,"r1 60 orders, 2400000 retained samples screened, 76668 with indicator. Heuristic scores only."
+r1,lex,results/r1/lex/review.txt,r1 60 orders / 2400000 candidates / 76668 compatible
+r1,realign,results/r1/realign/review.txt,"r1 60 orders 44482 physical settings with ten leads and an exact indicator, dynamic placement {'both_tail': 8357, 'one_tail': 11096, 'both_internal': 25029}"
+r1,repairs,results/r1/repairs/review.txt,"{'orders': 60, 'parents': 2400000, 'tested': 455959481, 'valid': 14828309, 'weak': 231962}"
+r1,seven,results/r1/seven/review.txt,"{'orders': 60, 'parents': 36681, 'tested': 508398660, 'valid': 16449184, 'weak': 265353}"
+r1,wire,results/r1/wire/review.txt,r1 60 orders 2400000 loaded 43736 scored
+r2,aligned,results/r2/aligned/review.txt,"r2 60 orders, 1800000 retained samples screened, 57291 with indicator. Heuristic scores only."
+r2,lex,results/r2/lex/review.txt,r2 60 orders / 1800000 candidates / 57291 compatible
+r2,repairs,results/r2/repairs/review.txt,"{'orders': 60, 'parents': 1800000, 'tested': 348777383, 'valid': 11303248, 'weak': 177492}"
+r2,wire,results/r2/wire/review.txt,r2 60 orders 1800000 loaded 30353 scored
+radius1,summary,results/radius1/summary.json,"{""done"": 12, ""planned"": 12, ""tested"": 404067300, ""fits"": 8614025}"
+radius2,summary,results/radius2/summary.json,"{""done"": 50, ""planned"": 50, ""tested"": 1512575540, ""fits"": 46150063}"
+radius3,summary,results/radius3/summary.json,"{""done"": 48, ""planned"": 48, ""tested"": 2727203808, ""fits"": 70656601}"
+rj1,aligned,results/rj1/aligned/review.txt,"rj1 32 orders, 1920000 retained samples screened, 1920000 with indicator. Heuristic scores only."
+rj1,compare-r1,results/rj1/compare-r1/review.txt,"rj1 compared with ['r1']. 193880 same effective path. Equal board entries 0 to 26 = [11038, 26035, 29723, 25837, 21586, 17421, 14077, 11033, 8704, 6798, 5400, 4104, 3227, 2335, 1795, 1333, 973, 730, 545, 380, 334, 171, 126, 70, 53, 0, 52]. Shared pairs 0 to 13 = [92099, 48998, 25513, 13657, 7058, 3547, 1744, 806, 330, 100, 28, 0, 0, 0]"
+rj1,lex,results/rj1/lex/review.txt,rj1 32 orders / 1920000 candidates / 1920000 compatible
+rj1,realign,results/rj1/realign/review.txt,"rj1 32 orders 1343001 physical settings with ten leads and an exact indicator, dynamic placement {'both_tail': 201682, 'one_tail': 283435, 'both_internal': 857884}"
+rj1,wire,results/rj1/wire/review.txt,rj1 32 orders 1920000 loaded 1343001 scored
+rj1p,aligned,results/rj1p/aligned/review.txt,"rj1p 32 orders, 349932 retained samples screened, 349932 with indicator. Heuristic scores only."
+rj1p,lex,results/rj1p/lex/review.txt,rj1p 32 orders / 349932 candidates / 349932 compatible
+rj1p,realign,results/rj1p/realign/review.txt,"rj1p 32 orders 349932 physical settings with ten leads and an exact indicator, dynamic placement {'both_tail': 47554, 'one_tail': 71066, 'both_internal': 231312}"
+rj1p,wire,results/rj1p/wire/review.txt,rj1p 32 orders 349932 loaded 349932 scored
+rjg1,aligned,results/rjg1/aligned/review.txt,"rjg1 32 orders, 1120000 retained samples screened, 1120000 with indicator. Heuristic scores only."
+rjg1,lex,results/rjg1/lex/review.txt,rjg1 32 orders / 1120000 candidates / 1120000 compatible
+rjg1,wire,results/rjg1/wire/review.txt,rjg1 32 orders 1120000 loaded 619155 scored
+rjg1,allgap,results/rjg1/allgap/summary.json,"{""verified"": 1120000, ""orders"": 32}"
+rjg1,compact,results/rjg1/terminal,"32 orders, 14,621,376 packed terminal boards"
+rjg1p,aligned,results/rjg1p/aligned/review.txt,"rjg1p 32 orders, 1099721 retained samples screened, 1099721 with indicator. Heuristic scores only."
+rjg1p,lex,results/rjg1p/lex/review.txt,rjg1p 32 orders / 1099721 candidates / 1099721 compatible
+rjg1p,wire,results/rjg1p/wire/review.txt,rjg1p 32 orders 1099721 loaded 1099721 scored
+rjg1p,replay,results/rjg1p/replay/summary.json,"{""orders"": 32, ""checked"": 1099721}"
+rjg2,compact,results/rjg2/terminal,"2 orders, 1,211,364 packed terminal boards"
+twin1,repairs,results/twin1/repairs/review.txt,"{'orders': 60, 'parents': 450000, 'tested': 86867790, 'valid': 2448174, 'weak': 34781}"
+twin2,repairs,results/twin2/repairs/review.txt,"{'orders': 60, 'parents': 510000, 'tested': 98443491, 'valid': 2510911, 'weak': 37949}"
+xf1,lex,results/xf1/lex/review.txt,xf1 60 orders / 900000 candidates / 29404 compatible
+xf1,repairs,results/xf1/repairs/review.txt,"{'orders': 60, 'parents': 900000, 'tested': 172098843, 'valid': 5720035, 'weak': 84678}"
+xf1,wire,results/xf1/wire/review.txt,xf1 60 orders 900000 loaded 15943 scored

@@ -1,0 +1,193 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<html>
+<head>
+<meta HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=UTF-8">
+<title>
+Frode Weierud&rsquo;s CryptoCellar | BGAC | Five Easy Pieces
+</title>
+<meta NAME="keywords" CONTENT="ebreaker,bigram,trigram,sinkov statistic,hillclimbing,hill-climbing,crypto,
+cryptography,cipher,code,ciphertext,code breaker,cryptanalysis,cipher machine,
+Enigma,history,Geoff Sullivan, Frode Weierud">
+<meta NAME="description" CONTENT="The Five or Six Easy Pieces contains six original German Army Enigma messages from 1941 with bigram and trigram tables for this traffic.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link type="text/css" rel="stylesheet" href="../assets/page.css">
+<style type="text/css">
+  body { margin-left: 2%; margin-right: 2%; }
+</style>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5VS6KCQNVS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-5VS6KCQNVS');
+</script>
+</head>
+
+<body text="#404040" bgColor="#D9D9D9">
+
+<center>
+<h1>Breaking German Army Ciphers</h1></center>
+<p>
+<p>
+<p align=center>
+<table width="50%" align=center border=1>
+  <tbody>
+  <tr>
+    <th align=middle bgColor="#6495ed" height=100><font color="#ffffff" 
+      size=5>Five or six Easy Pieces in the key of E.</font></th></tr></tbody></table>
+<p>Below are six original German Army Enigma messages 
+from 1941. The first five were originally published in our 
+<a target="_blank" href="http://www.tandfonline.com/doi/abs/10.1080/01611190508951299">Cryptologia</a> paper 
+<a href="index.html">Breaking German Army Ciphers</a> 
+as a challenge for those wishing to attempt to break them. The second message, 
+with the first group TAZUK, was given in error. The message ABTWU, number VI, 
+should have been given instead. Both these messages are using the same daily 
+settings but number II has some serious garbles in the first eleven groups and 
+therefore may be difficult to break. Furthermore there are errors in the 
+indicator given by the operator (SDV RUD) for this message. The other four 
+messages were each sent on different days.
+<p>
+<p>As an aid to breaking these messages, we give the 
+bigram and trigram frequency counts that we used to break them. This is based on 
+a number of raw message decrypts and can be downloaded
+<a href="1941freq.zip"> here.</a> The messages 
+used for these frequency counts are as decrypted, with some obvious garbles 
+removed and contain some place names. For example the trigram count for MOR, 
+normally infrequent in German, comes from the place name MORINA used in several 
+messages. We used the same data to break the 1945 messages described in the 
+paper. It may be that removal of names may be of some benefit, but the messages 
+from 1945 nonetheless broke using the 1941 data. 
+<p>
+<p>If anyone succeeds (or not) in breaking any of 
+these messages, we would be delighted to know. 
+<p>
+<hr>
+
+<center>
+<table cellSpacing=10 cellPadding=10 rules=all border=1>
+  <tbody>
+  <tr>
+    <td vAlign=top  bgColor="#ffffff"><pre><center><h3>I</h3></center><br>- 186 - DOQ VHZ -
+
+PBNXA SMDAX NOOYH RCZGV
+VZCBI GIBGW HMXKR RVQCF
+JCZPT UNSWA DDSTI GQQCS
+AGPKR XXLOM GFXAP HHMRF
+SDKYT MYPMV ROHAS QYRWF
+WVAVG CCUDB IBXXD YZSAC
+JSYOT MWUCN WOMHH JPYWD
+CCLUP GSWCL MBCZS SYXPG
+MGMQX AUFUL NOZEQ ENHEI
+ZZAKL C
+</pre></td>
+    <td vAlign=top  bgColor="#ffffff"><pre><center><h3>II</h3></center><br>- 241 - SDV RUD -
+
+TAZUK DVNNF AZOUV YYSXO
+ZLRJO TMMXK AWPVU TTUXS
+LAQOX GQUKX XKXAL URHGR
+SUOHD FJTRE TLFKD MGDXE
+MWIXX INTLG EDKVL RTJFX
+RFOIE NNIRR WFKTI BVFVE
+LLAWR GJNVB YHBZS CJVTZ
+PDBGV PBNNA LNAKX OUOJG
+WLJXO UXHDS HXJOU HVBVF
+DOLMN LYNVC MRGKK YTOCP
+DUEVN FMIPT GGJYA YBDES
+P
+</pre></td></tr>
+  <tr>
+    <td vAlign=top  bgColor="#ffffff"><pre><center><h3>III</h3></center><br>- 149 - TLS CMU -
+
+FTMKV DRJMG FBUDK LZCTR
+FLTUU IWVJL OYKYX GDCKJ
+TMDFB WNLZQ JAXHP GGKFG
+SBZOQ KQKUK TINMH BAJOO
+AUILA QVFTK LSTMM XGAQL
+CNHUW LFHKA ULTXT BIVIF
+EWWDY PUCNS TPJHR OBWHE
+KYUSB CANYC W
+</pre></td>
+    <td vAlign=top  bgColor="#ffffff"><pre><center><h3>IV</h3></center><br>- 83 - ADJ JNA -  
+
+LMHNX WEKLM UERDS EVHLC
+JSQQK VLDES ANEVT YEDGI
+ZQDOD RMDKG SXGSQ SHDQP
+VIEAP IENLI CLZCL LAGWC
+BJZD
+</pre></td></tr>
+  <tr>
+    <td vAlign=top  bgColor="#ffffff"><pre><center><h3>V</h3></center><br>- 167 - MRJ LLT -
+
+KLIBM ERJAR WMMHJ STHOY
+OOIQB HSSZU EOOKF TASXN
+XVYWE SCTCH NRNBL ZPEBH
+XPAQE DFNYS XHMNI HRARO
+UNBMD ZRZDN WTGUI UCBZN
+ZTFJA EKOMJ AZILN RKVFD
+UNIEW ILZVL KQYYJ ANKXG
+NNNHT EMAVD FXKAY MLWCV
+QDFWX LO
+</pre></td>
+    <td vAlign=top  bgColor="#ffffff"><PRE><center><h3>VI</h3></center><br>- 195 - EHW TNH -
+
+ABTWU GWDMP OGKMQ KBHGK
+HROUP RMYQY INHSA MWFBP
+CDQRG LDBFK YNXPP DIQHE
+AOIFQ AOLRZ ZFPDJ MCGEC
+TAHHQ MVUYA JIAWM WSOYU
+UTLEP AVZKG HJWCD LOQHW
+IMSTC LQDNP VCFCN FRUYR
+GSSJH ORQMU IFFYU WYNTA
+XPYIX MYTEE FTDCV EHUOA
+DCPLM APCAU JJYUK
+</pre></td></tr></tbody></table>
+<HR>
+
+<p align=center><b><font 
+size=4>Copyright:</font></b><br>All rights to the material described on these 
+pages belong to<br>Geoff Sullivan &amp; Frode Weierud, &copy; November 2005</p>
+<hr>
+
+<table border="0" width="100%" id="table1">
+	<tr>
+		<td width="33%">
+<a href="../index.html">
+<img src="../images/goto.gif" width="54" height="54"></a>
+&nbsp;<a href="../index.html">Back to Frode&rsquo;s CryptoCellar</a>
+		</td>
+		<td width="33%" align="center">
+			<b><font size="4">Site visitors:</font></b><br>
+<!-- Start of StatCounter Code for Default Guide -->
+<script type="text/javascript">
+var sc_project=1434569; 
+var sc_invisible=0; 
+var sc_security="4da9465e"; 
+var scJsHost = (("https:" == document.location.protocol) ?
+"https://secure." : "http://www.");
+document.write("<sc"+"ript type='text/javascript' src='" +
+scJsHost+
+"statcounter.com/counter/counter.js'></"+"script>");
+</script>
+<noscript><div class="statcounter"><a title="free web stats"
+href="http://statcounter.com/" target="_blank"><img
+class="statcounter"
+src="http://c.statcounter.com/1434569/0/4da9465e/0/"
+alt="free web stats"></a></div></noscript>
+<!-- End of StatCounter Code for Default Guide -->	
+		</td>
+		<td width="33%" align="center">
+			<p align="right"><a href="index.html">	
+			<img border="0" src="../images/RedCurLArw.gif" width="36" height="36"></a>&nbsp;
+			<a href="index.html">Breaking German Wehrmacht Ciphers</a> &nbsp;
+		</td>
+	</tr>
+</table>
+
+<hr>
+
+<p></p></center>
+
+</body></html>

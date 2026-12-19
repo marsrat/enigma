@@ -1,0 +1,552 @@
+{
+ "target": "EHSTQ",
+ "verified_solution": false,
+ "findings": [
+  {
+   "crib": "KOLONNENRAUM",
+   "start_at": 34,
+   "partial": 13331,
+   "full": 214629,
+   "indicator_paths": 3060,
+   "realizations": 3101,
+   "in_grid": {
+    "ej1": 12,
+    "ej2": 12
+   },
+   "top": [
+    {
+     "order": "354",
+     "ring": "SSQ",
+     "start": "UHB",
+     "plug": "AO BN CH DI EU JS KT PW QV XY",
+     "raw": "IXLHNULLMLMACHKZHXEDRCSCOJWEHKCUBKOLONNENRAUMHASTALI",
+     "residual": 3.039,
+     "within": [],
+     "rank": 1
+    },
+    {
+     "order": "354",
+     "ring": "SSQ",
+     "start": "UHB",
+     "plug": "AO BN CH DJ EU KT PS QV WZ XY",
+     "raw": "PELNNULLULMYXRHWHXEIRCHCOPSEPKCUKKOLONNENRAUMHASTFXG",
+     "residual": 2.0891,
+     "within": [],
+     "rank": 2
+    },
+    {
+     "order": "425",
+     "ring": "SAP",
+     "start": "MQJ",
+     "plug": "BR CF DN EU GM HX IW KV LP OQ",
+     "raw": "WCFDKDUWYPTVORMKWAVKQFUUQDORAWKKEKOLONNENRAUMBYNSCXB",
+     "residual": 1.9366,
+     "within": [],
+     "rank": 3
+    },
+    {
+     "order": "354",
+     "ring": "SSQ",
+     "start": "UHB",
+     "plug": "AO BN CH DJ EU IZ KT QV SW XY",
+     "raw": "WELCNULLXLMQXKUIHXEZRCTCOWPEDKCUKKOLONNENRAUMHATTQUO",
+     "residual": 1.7332,
+     "within": [],
+     "rank": 4
+    },
+    {
+     "order": "354",
+     "ring": "SSQ",
+     "start": "UHB",
+     "plug": "AO BN CH DI EU JS KT PZ QV XY",
+     "raw": "IXLKNULLMLMHCHKPHXEDRCACOJZEKKCUBKOLONNENRAUMHASTELE",
+     "residual": 1.5537,
+     "within": [],
+     "rank": 5
+    },
+    {
+     "order": "354",
+     "ring": "SSQ",
+     "start": "UHB",
+     "plug": "AO BN CH DI EU JS KT QV WZ XY",
+     "raw": "IXLCNULLMLMYCHKWHXEDRCHCOJPEJKCUBKOLONNENRAUMHASTQLO",
+     "residual": 1.4159,
+     "within": [],
+     "rank": 6
+    },
+    {
+     "order": "354",
+     "ring": "SSQ",
+     "start": "UHB",
+     "plug": "AO BN CH DS EU IZ KT PW QV XY",
+     "raw": "BBLHNULLDLMQMZUIHXEZRCTCODWEJKCUTKOLONNENRAUMHATTAUS",
+     "residual": 1.2197,
+     "within": [],
+     "rank": 7
+    },
+    {
+     "order": "354",
+     "ring": "SSQ",
+     "start": "UHB",
+     "plug": "AO BN CH DP EU IZ KT QV SW XY",
+     "raw": "BBLQNULLXLMQMKUIHXEZRCTCOWDEJKCUAKOLONNENRAUMHATTYUS",
+     "residual": 1.1999,
+     "within": [],
+     "rank": 8
+    },
+    {
+     "order": "425",
+     "ring": "SAP",
+     "start": "MQJ",
+     "plug": "BR CF DN EU GM HW IX KV LP OQ",
+     "raw": "XCFDKDUXYPTVORAKXAVKQFUUQDORAXKKEKOLONNENRAUMBYDSCGB",
+     "residual": 1.1274,
+     "within": [],
+     "rank": 9
+    },
+    {
+     "order": "425",
+     "ring": "SAP",
+     "start": "MQJ",
+     "plug": "BR CF DN EU GM HI KV LP OQ WX",
+     "raw": "HCFDKDUHYPTVORGKHAVKQFUUQDORAHKKEKOLONNENRAUMBYPSCXB",
+     "residual": 1.0662,
+     "within": [],
+     "rank": 10
+    }
+   ],
+   "within": [
+    {
+     "order": "531",
+     "ring": "XGK",
+     "start": "LKI",
+     "plug": "AM BZ CE DK GP JY OQ RX ST UW",
+     "raw": "KOTSSWZTDNGEMKEUUNDNUMBERSSSRINVZKOLONNENRAUMXHPZEQJ",
+     "residual": -1.1764,
+     "within": [
+      "ej2"
+     ],
+     "rank": 25
+    },
+    {
+     "order": "241",
+     "ring": "BWN",
+     "start": "OKM",
+     "plug": "AR BE DO FH IQ KU LT MZ PS VY",
+     "raw": "SHIERHQDABDDBTZEHVFYIWQUWVBGQNROPKOLONNENRAUMLLKMYFR",
+     "residual": -2.8149,
+     "within": [
+      "ej2"
+     ],
+     "rank": 62
+    },
+    {
+     "order": "531",
+     "ring": "XGK",
+     "start": "LKI",
+     "plug": "AM BZ CE DK GX JY OQ PR ST UW",
+     "raw": "KOTRSAZMDNREMKEUUNDNULBERUSSGINBZKOLONNENRAUMPHXZWQS",
+     "residual": -5.2298,
+     "within": [
+      "ej2"
+     ],
+     "rank": 125
+    },
+    {
+     "order": "514",
+     "ring": "HXU",
+     "start": "OFF",
+     "plug": "AW CH DN FK GT IP MV OZ QS RY",
+     "raw": "ZRZCDNAQZKOLUNOMITXZGXOAKQJGDJTTHKOLONNENRAUMTMQCOGT",
+     "residual": -7.8424,
+     "within": [
+      "ej1"
+     ],
+     "rank": 211
+    },
+    {
+     "order": "123",
+     "ring": "ERG",
+     "start": "GFD",
+     "plug": "AY BL CE DG FW HU JV KX MZ QT",
+     "raw": "WVFSDRFBQLOWUKSKVIYBLCABTHVTYMNHSKOLONNENRAUMBFYTYLE",
+     "residual": -9.2203,
+     "within": [
+      "ej1"
+     ],
+     "rank": 308
+    },
+    {
+     "order": "514",
+     "ring": "HXU",
+     "start": "OFF",
+     "plug": "AW CH DN FK GT IX MV OZ QS RY",
+     "raw": "ZRZZDNAQZKOLUNEMPTIZGIOAKQJGDJTTHKOLONNENRAUMTMNCNBY",
+     "residual": -10.0196,
+     "within": [
+      "ej1"
+     ],
+     "rank": 416
+    },
+    {
+     "order": "514",
+     "ring": "HXU",
+     "start": "OFF",
+     "plug": "AW CH DN FK GT IJ MV OZ QS RY",
+     "raw": "YAZZDNAQZKOLCNGMPTXZGXOAKQIGDITTHKOLONNENRAUMTMKCNMY",
+     "residual": -10.0261,
+     "within": [
+      "ej1"
+     ],
+     "rank": 418
+    },
+    {
+     "order": "135",
+     "ring": "TAC",
+     "start": "PIK",
+     "plug": "AV BP DJ EG FZ HQ MT NS UY WX",
+     "raw": "BBNRIPOPRWXMIYKZSSRDAKTHHALDDIWGBKOLONNENRAUMJCROLYY",
+     "residual": -10.4527,
+     "within": [
+      "ej1"
+     ],
+     "rank": 497
+    },
+    {
+     "order": "241",
+     "ring": "BWN",
+     "start": "OKM",
+     "plug": "AR BE DO FH IQ KU LT MZ SW VY",
+     "raw": "PHIMRHQDIBDDBNZEHVFYISQUSVBGQNROWKOLONNENRAUMLLKMVFE",
+     "residual": -10.5368,
+     "within": [
+      "ej2"
+     ],
+     "rank": 515
+    },
+    {
+     "order": "241",
+     "ring": "BWN",
+     "start": "OKM",
+     "plug": "AR BE DO FH IQ JX KU LT MZ VY",
+     "raw": "TPIMRHQDOBDDRUZEHVFYIWQUWVBGQNROSKOLONNENRAUMLLKMVFE",
+     "residual": -11.173,
+     "within": [
+      "ej2"
+     ],
+     "rank": 651
+    },
+    {
+     "order": "135",
+     "ring": "TAC",
+     "start": "PIK",
+     "plug": "AV BP DX EG FZ HQ JW MT NS UY",
+     "raw": "ZANRIPOPRDJMWYKZSSRWAKTHHALWWIDGGKOLONNENRAUMXCROLYY",
+     "residual": -11.3266,
+     "within": [
+      "ej1"
+     ],
+     "rank": 699
+    },
+    {
+     "order": "241",
+     "ring": "BWN",
+     "start": "OKM",
+     "plug": "AR BE DO FH IQ KU LT MZ VY WX",
+     "raw": "PHIMRHQDOBDDBUZEHVFYIXQUXVBGQNROSKOLONNENRAUMLLKMVFE",
+     "residual": -11.781,
+     "within": [
+      "ej2"
+     ],
+     "rank": 831
+    },
+    {
+     "order": "514",
+     "ring": "HXU",
+     "start": "OFF",
+     "plug": "AW CH DN FK GT MV OZ PX QS RY",
+     "raw": "ZRZWDNAQZKOLUNHMXTPZGPOAKQJGDJTTHKOLONNENRAUMTMACQFC",
+     "residual": -12.1138,
+     "within": [
+      "ej1"
+     ],
+     "rank": 939
+    },
+    {
+     "order": "135",
+     "ring": "TAC",
+     "start": "PIK",
+     "plug": "AV BP DW EG FZ HQ JX MT NS UY",
+     "raw": "QSNRIPOPRJDMPYKZSSRXAKTHHALXXIJGSKOLONNENRAUMWCROLYY",
+     "residual": -12.292,
+     "within": [
+      "ej1"
+     ],
+     "rank": 993
+    },
+    {
+     "order": "241",
+     "ring": "BWN",
+     "start": "OKM",
+     "plug": "AR BE DO FH IQ JS KU LT MZ VY",
+     "raw": "BOIMRHQDEBDDUYZEHVFYIWQUWVBGQNROJKOLONNENRAUMLLKMVFE",
+     "residual": -12.7264,
+     "within": [
+      "ej2"
+     ],
+     "rank": 1147
+    },
+    {
+     "order": "241",
+     "ring": "BWN",
+     "start": "OKM",
+     "plug": "AR BE DO FH IQ JW KU LT MZ VY",
+     "raw": "NTIMRHQDOBDDVUZEHVFYIJQUJVBGQNROSKOLONNENRAUMLLKMVFE",
+     "residual": -12.8316,
+     "within": [
+      "ej2"
+     ],
+     "rank": 1181
+    },
+    {
+     "order": "241",
+     "ring": "BWN",
+     "start": "OKM",
+     "plug": "AR BE DO FH IQ JP KU LT MZ VY",
+     "raw": "PXIHRHQDOBDDGUZEHVFYIWQUWVBGQNROSKOLONNENRAUMLLKMQFZ",
+     "residual": -12.9027,
+     "within": [
+      "ej2"
+     ],
+     "rank": 1205
+    },
+    {
+     "order": "514",
+     "ring": "HXU",
+     "start": "OFF",
+     "plug": "AW CH DN FK GT JP MV OZ QS RY",
+     "raw": "LWZTDNAQZKOLVNHMJTXZGXOAKQPGDPTTHKOLONNENRAUMTMACMFW",
+     "residual": -13.0976,
+     "within": [
+      "ej1"
+     ],
+     "rank": 1283
+    },
+    {
+     "order": "241",
+     "ring": "BWN",
+     "start": "OKM",
+     "plug": "AR BE DO FH IQ KU LT MZ PX VY",
+     "raw": "XHIGRHQDOBDDBUZEHVFYIWQUWVBGQNROSKOLONNENRAUMLLKMFFF",
+     "residual": -13.0996,
+     "within": [
+      "ej2"
+     ],
+     "rank": 1284
+    },
+    {
+     "order": "241",
+     "ring": "BWN",
+     "start": "OKM",
+     "plug": "AR BE DO FH IQ KU LT MZ SX VY",
+     "raw": "PHIMRHQDBBDDBQZEHVFYIWQUWVBGQNROXKOLONNENRAUMLLKMVFE",
+     "residual": -13.147,
+     "within": [
+      "ej2"
+     ],
+     "rank": 1302
+    },
+    {
+     "order": "514",
+     "ring": "HXU",
+     "start": "OFF",
+     "plug": "AW CH DN FK GT JX MV OZ QS RY",
+     "raw": "RVZZDNAQZKOLDNHMPTJZGJOAKQXGDXTTHKOLONNENRAUMTMACNFY",
+     "residual": -13.361,
+     "within": [
+      "ej1"
+     ],
+     "rank": 1382
+    },
+    {
+     "order": "241",
+     "ring": "BWN",
+     "start": "OKM",
+     "plug": "AR BE DO FH IQ KU LT MZ PW VY",
+     "raw": "WHIZRHQDOBDDBUZEHVFYIPQUPVBGQNROSKOLONNENRAUMLLKMUFB",
+     "residual": -14.0183,
+     "within": [
+      "ej2"
+     ],
+     "rank": 1724
+    },
+    {
+     "order": "251",
+     "ring": "FET",
+     "start": "PIK",
+     "plug": "BW CK DO EX FJ HM IS LV QR YZ",
+     "raw": "IVUJXKONBIPGYVXLJKPJWWBUKGRJLLOTPKOLONNENRAUMBRKCHYG",
+     "residual": -16.3606,
+     "within": [
+      "ej1"
+     ],
+     "rank": 2654
+    },
+    {
+     "order": "251",
+     "ring": "FET",
+     "start": "PIK",
+     "plug": "BW CK DO EX FJ HY IS LV MZ QR",
+     "raw": "IVUJRKONBKPNMVXLJTPJWWRKKGRJPLOTPKOLONNENRAUMBRKWZMG",
+     "residual": -18.9355,
+     "within": [
+      "ej1"
+     ],
+     "rank": 3073
+    }
+   ]
+  },
+  {
+   "crib": "KOLONNENRAUMX",
+   "start_at": 34,
+   "partial": 912,
+   "full": 7490,
+   "indicator_paths": 105,
+   "realizations": 106,
+   "in_grid": {
+    "ej1": 1,
+    "ej2": 1
+   },
+   "top": [
+    {
+     "order": "531",
+     "ring": "XGK",
+     "start": "LKI",
+     "plug": "AM BZ CE DK GP JY OQ RX ST UW",
+     "raw": "KOTSSWZTDNGEMKEUUNDNUMBERSSSRINVZKOLONNENRAUMXHPZEQJ",
+     "residual": -0.5046,
+     "within": [
+      "ej2"
+     ],
+     "rank": 1
+    },
+    {
+     "order": "415",
+     "ring": "KGL",
+     "start": "ZUB",
+     "plug": "AK BD ES GH JQ MR NV OY PZ UW",
+     "raw": "QZDFEYTDONBTTCQSTUAOQVWCQZLQIOOBLKOLONNENRAUMXHQEMWN",
+     "residual": -4.8539,
+     "within": [],
+     "rank": 2
+    },
+    {
+     "order": "135",
+     "ring": "IRP",
+     "start": "ZYR",
+     "plug": "AR CW EX FQ HY IK LU MS OT VZ",
+     "raw": "OMCMUUQLLIWFVUECVTZTYSPDYNTJNFHOEKOLONNENRAUMXQOLSDF",
+     "residual": -8.4913,
+     "within": [],
+     "rank": 3
+    },
+    {
+     "order": "531",
+     "ring": "GRQ",
+     "start": "ABH",
+     "plug": "AM CF DH GW IO NX PU QZ RV SY",
+     "raw": "LTPYJEOCBFAKBQWURCPWSYUOMETULFESPKOLONNENRAUMXYRGZUM",
+     "residual": -9.2614,
+     "within": [],
+     "rank": 4
+    },
+    {
+     "order": "123",
+     "ring": "KIN",
+     "start": "GZI",
+     "plug": "AX BQ CV DS EW GT HZ IY LR MO",
+     "raw": "VQNAQZKSQFNNUQRZJLDFSWBWVPACEFOMPKOLONNENRAUMXZZTNTA",
+     "residual": -9.3169,
+     "within": [],
+     "rank": 5
+    },
+    {
+     "order": "214",
+     "ring": "DCN",
+     "start": "RZE",
+     "plug": "BN CU EY GM HL IO JT KX PV QZ",
+     "raw": "GASLFVSOXROQEOKSSZIKBVOCPNAFEMUZTKOLONNENRAUMXXESFNO",
+     "residual": -9.4136,
+     "within": [],
+     "rank": 6
+    },
+    {
+     "order": "415",
+     "ring": "CTO",
+     "start": "RHE",
+     "plug": "AK BZ DP ES GH JQ MR NV OY UW",
+     "raw": "QDZWEYTZONPITCQSNUAOQMDBQDLQYOOPCKOLONNENRAUMXHGOBWM",
+     "residual": -9.5331,
+     "within": [],
+     "rank": 7
+    },
+    {
+     "order": "351",
+     "ring": "TBY",
+     "start": "LSZ",
+     "plug": "AF BK CV GH JM LQ NP OW RU XY",
+     "raw": "TLVWLFSBZDBTAWKMPJFUCBEBNOMOCARLTKOLONNENRAUMXBVCGNA",
+     "residual": -9.8744,
+     "within": [],
+     "rank": 8
+    },
+    {
+     "order": "214",
+     "ring": "VQT",
+     "start": "EFZ",
+     "plug": "AH BS DN EX FW JQ LZ OV PY TU",
+     "raw": "YXSIFUTDEKCXPWORGUOVUQMZLJSNRIJGTKOLONNENRAUMXTVSDBT",
+     "residual": -9.9519,
+     "within": [],
+     "rank": 9
+    },
+    {
+     "order": "431",
+     "ring": "OIK",
+     "start": "PWJ",
+     "plug": "AQ BC EU GM HK IS LO PX RV YZ",
+     "raw": "EVSTETJBLJKCIUCTKUBWJDDTYPJVUDOVBKOLONNENRAUMXXBPXJQ",
+     "residual": -10.3319,
+     "within": [],
+     "rank": 10
+    }
+   ],
+   "within": [
+    {
+     "order": "531",
+     "ring": "XGK",
+     "start": "LKI",
+     "plug": "AM BZ CE DK GP JY OQ RX ST UW",
+     "raw": "KOTSSWZTDNGEMKEUUNDNUMBERSSSRINVZKOLONNENRAUMXHPZEQJ",
+     "residual": -0.5046,
+     "within": [
+      "ej2"
+     ],
+     "rank": 1
+    },
+    {
+     "order": "135",
+     "ring": "TAC",
+     "start": "PIK",
+     "plug": "AV BP DX EG FZ HQ JW MT NS UY",
+     "raw": "ZANRIPOPRDJMWYKZSSRWAKTHHALWWIDGGKOLONNENRAUMXCROLYY",
+     "residual": -11.5594,
+     "within": [
+      "ej1"
+     ],
+     "rank": 22
+    }
+   ]
+  }
+ ]
+}

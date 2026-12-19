@@ -1,0 +1,17 @@
+2026-12-18T20:35:52+00:00 58 controls 50 headers as recorded Namespace(tag='jt1', model='n-.17-.36-.15-.17-.08-28-.3', proposals=['6,0,0', '6,0,160', '6,8,100', '6,8,165', '6,8,235', '16390,8,230', '65542,8,230', '3206,8,170'], temps=[95, 116], n=50, holes=[34, 41, 45, 47], reps=32, steps=10500, batch=8, threads=2, seed=630914, until='2026-12-19T00:18:15+00:00')
+2026-12-18T20:35:56+00:00 6,0,0 95 2.99 58 exact leads 3.0 raw 3.0 near 3.0 any near 4.0 any exact 3.0 header rate 0.0097 single rate 0.0097
+2026-12-18T20:35:59+00:00 6,0,0 116 2.95 58 exact leads 3.0 raw 3.0 near 3.5 any near 4.0 any exact 3.0 header rate 0.0102 single rate 0.00862
+2026-12-18T20:36:02+00:00 6,0,160 95 2.89 58 exact leads 16.5 raw 16.5 near 19.5 any near 19.75 any exact 16.5 header rate 0.2161 single rate 0.06196
+2026-12-18T20:36:05+00:00 6,0,160 116 2.99 58 exact leads 14.25 raw 14.25 near 17.0 any near 17.5 any exact 14.25 header rate 0.2004 single rate 0.05119
+2026-12-18T20:36:08+00:00 6,8,100 95 3.11 58 exact leads 20.5 raw 20.5 near 23.0 any near 23.0 any exact 20.5 header rate 0.2306 single rate 0.09375
+2026-12-18T20:36:11+00:00 6,8,100 116 2.92 58 exact leads 20.75 raw 20.75 near 24.25 any near 24.75 any exact 20.75 header rate 0.2328 single rate 0.0889
+2026-12-18T20:36:14+00:00 6,8,165 95 3.01 58 exact leads 26.25 raw 26.25 near 29.25 any near 29.5 any exact 26.25 header rate 0.5442 single rate 0.12554
+2026-12-18T20:36:17+00:00 6,8,165 116 2.89 58 exact leads 26.5 raw 26.5 near 32.0 any near 32.0 any exact 26.5 header rate 0.5663 single rate 0.12769
+2026-12-18T20:36:20+00:00 6,8,235 95 2.75 58 exact leads 27.75 raw 27.75 near 30.75 any near 30.75 any exact 27.75 header rate 0.8297 single rate 0.12123
+2026-12-18T20:36:23+00:00 6,8,235 116 2.98 58 exact leads 29.25 raw 29.25 near 33.0 any near 33.0 any exact 29.25 header rate 0.8378 single rate 0.13362
+2026-12-18T20:36:26+00:00 16390,8,230 95 2.89 58 exact leads 25.25 raw 25.25 near 28.5 any near 28.5 any exact 25.25 header rate 0.5264 single rate 0.10075
+2026-12-18T20:36:29+00:00 16390,8,230 116 3.03 58 exact leads 23.75 raw 23.75 near 28.25 any near 28.25 any exact 23.75 header rate 0.5846 single rate 0.10291
+2026-12-18T20:36:32+00:00 65542,8,230 95 3.42 58 exact leads 16.25 raw 16.25 near 19.25 any near 19.25 any exact 16.25 header rate 0.243 single rate 0.05603
+2026-12-18T20:36:35+00:00 65542,8,230 116 3.23 58 exact leads 13.25 raw 13.25 near 16.25 any near 16.25 any exact 13.25 header rate 0.3168 single rate 0.05819
+2026-12-18T20:36:39+00:00 3206,8,170 95 3.4 58 exact leads 29.0 raw 29.0 near 32.5 any near 32.75 any exact 29.0 header rate 0.5264 single rate 0.13308
+2026-12-18T20:36:42+00:00 3206,8,170 116 3.36 58 exact leads 25.0 raw 25.0 near 29.75 any near 30.0 any exact 25.25 header rate 0.5356 single rate 0.11907

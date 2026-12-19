@@ -1,0 +1,1984 @@
+{
+ "summary": {
+  "letters": 1712,
+  "errors": 162,
+  "messages": 44,
+  "one_edit": 77,
+  "uniform_one_edit": 0.2676923076923077,
+  "weights": {
+   "uniform": 0.19932185852150144,
+   "Morse_soft": 0.531680553256687,
+   "Morse_close": 0.068455318241275,
+   "alphabet": 0.0073342276227920345,
+   "machine_neighbor": 0.0479977903396547,
+   "plain_neighbor": 0.04282026537296989,
+   "plain_alphabet": 0.015459731235030898,
+   "similar_shapes": 0.08693025541008902
+  },
+  "held_log_gain": 20.145567016676228,
+  "held_mean_gain": 0.12435535195479153,
+  "positive_folds": 25
+ },
+ "folds": {
+  "ABAHP": {
+   "errors": 3,
+   "score": 0.9678
+  },
+  "ABDJV": {
+   "errors": 3,
+   "score": -1.1638
+  },
+  "ABGUX": {
+   "errors": 7,
+   "score": 0.1113
+  },
+  "ABNAQ": {
+   "errors": 9,
+   "score": 2.4195
+  },
+  "ABUNY": {
+   "errors": 3,
+   "score": -0.8498
+  },
+  "AJLJD": {
+   "errors": 2,
+   "score": 0.249
+  },
+  "ANIJQ": {
+   "errors": 5,
+   "score": -0.3912
+  },
+  "AWTZK": {
+   "errors": 9,
+   "score": 4.919
+  },
+  "BEYWU": {
+   "errors": 3,
+   "score": 0.3277
+  },
+  "BIOQN": {
+   "errors": 3,
+   "score": -1.5549
+  },
+  "CFYZR": {
+   "errors": 2,
+   "score": 1.3367
+  },
+  "DEROP": {
+   "errors": 2,
+   "score": 0.2605
+  },
+  "DESGF": {
+   "errors": 4,
+   "score": -1.6276
+  },
+  "EGERF": {
+   "errors": 1,
+   "score": 0.2587
+  },
+  "ENIDN": {
+   "errors": 5,
+   "score": -1.7608
+  },
+  "FGOID": {
+   "errors": 1,
+   "score": 0.2802
+  },
+  "FMNGI": {
+   "errors": 4,
+   "score": 3.0026
+  },
+  "GLPTL": {
+   "errors": 1,
+   "score": -0.5102
+  },
+  "GSEAN": {
+   "errors": 3,
+   "score": 1.846
+  },
+  "HBNVE": {
+   "errors": 3,
+   "score": -1.0722
+  },
+  "HJVVS": {
+   "errors": 2,
+   "score": -0.2391
+  },
+  "HXZKV": {
+   "errors": 3,
+   "score": 1.1364
+  },
+  "JBIYH": {
+   "errors": 5,
+   "score": 1.6611
+  },
+  "KLCYO": {
+   "errors": 1,
+   "score": 0.5062
+  },
+  "LYASO": {
+   "errors": 4,
+   "score": -0.1881
+  },
+  "MAKJH": {
+   "errors": 1,
+   "score": -0.5013
+  },
+  "MVUEH": {
+   "errors": 9,
+   "score": 0.326
+  },
+  "MYFRE": {
+   "errors": 1,
+   "score": 0.639
+  },
+  "NEWUY": {
+   "errors": 4,
+   "score": -1.2923
+  },
+  "NZGRZ": {
+   "errors": 2,
+   "score": -0.0694
+  },
+  "PLDRV": {
+   "errors": 3,
+   "score": 2.1403
+  },
+  "RDNAQ": {
+   "errors": 1,
+   "score": -0.2519
+  },
+  "RLGRZ": {
+   "errors": 3,
+   "score": -0.4708
+  },
+  "SHNQO": {
+   "errors": 3,
+   "score": 1.077
+  },
+  "SIPVX": {
+   "errors": 5,
+   "score": 3.4566
+  },
+  "SOFGI": {
+   "errors": 4,
+   "score": 1.8079
+  },
+  "TUGFI": {
+   "errors": 3,
+   "score": 0.4157
+  },
+  "TXIJQ": {
+   "errors": 9,
+   "score": -0.7345
+  },
+  "WEUWY": {
+   "errors": 2,
+   "score": -0.6761
+  },
+  "WNFGI": {
+   "errors": 3,
+   "score": -0.3868
+  },
+  "WRMKX": {
+   "errors": 8,
+   "score": 3.1539
+  },
+  "XNRLR": {
+   "errors": 4,
+   "score": 1.7132
+  },
+  "XTMSY": {
+   "errors": 3,
+   "score": -1.334
+  },
+  "ZNLZT": {
+   "errors": 6,
+   "score": 1.2079
+  }
+ },
+ "examples": [
+  {
+   "k": "HXZKV",
+   "pos": 2,
+   "guess": "T",
+   "raw": "Z",
+   "required": "C",
+   "observed": "O",
+   "morse_steps": 2,
+   "plain_near": true,
+   "ct_near": false
+  },
+  {
+   "k": "HXZKV",
+   "pos": 8,
+   "guess": "T",
+   "raw": "I",
+   "required": "V",
+   "observed": "U",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "HXZKV",
+   "pos": 13,
+   "guess": "T",
+   "raw": "N",
+   "required": "R",
+   "observed": "F",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": true
+  },
+  {
+   "k": "WRMKX",
+   "pos": 2,
+   "guess": "I",
+   "raw": "K",
+   "required": "H",
+   "observed": "S",
+   "morse_steps": 1,
+   "plain_near": true,
+   "ct_near": false
+  },
+  {
+   "k": "WRMKX",
+   "pos": 6,
+   "guess": "R",
+   "raw": "B",
+   "required": "G",
+   "observed": "Z",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": true
+  },
+  {
+   "k": "WRMKX",
+   "pos": 40,
+   "guess": "S",
+   "raw": "R",
+   "required": "I",
+   "observed": "E",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "WRMKX",
+   "pos": 49,
+   "guess": "A",
+   "raw": "J",
+   "required": "P",
+   "observed": "H",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "WRMKX",
+   "pos": 60,
+   "guess": "X",
+   "raw": "Q",
+   "required": "A",
+   "observed": "L",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "WRMKX",
+   "pos": 66,
+   "guess": "N",
+   "raw": "M",
+   "required": "M",
+   "observed": "N",
+   "morse_steps": 1,
+   "plain_near": true,
+   "ct_near": true
+  },
+  {
+   "k": "WRMKX",
+   "pos": 106,
+   "guess": "Q",
+   "raw": "R",
+   "required": "K",
+   "observed": "M",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": true
+  },
+  {
+   "k": "WRMKX",
+   "pos": 113,
+   "guess": "T",
+   "raw": "E",
+   "required": "F",
+   "observed": "R",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": true
+  },
+  {
+   "k": "PLDRV",
+   "pos": 2,
+   "guess": "E",
+   "raw": "B",
+   "required": "F",
+   "observed": "R",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": true
+  },
+  {
+   "k": "PLDRV",
+   "pos": 14,
+   "guess": "I",
+   "raw": "G",
+   "required": "J",
+   "observed": "P",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "PLDRV",
+   "pos": 17,
+   "guess": "A",
+   "raw": "N",
+   "required": "F",
+   "observed": "R",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": true
+  },
+  {
+   "k": "LYASO",
+   "pos": 20,
+   "guess": "S",
+   "raw": "I",
+   "required": "I",
+   "observed": "S",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "LYASO",
+   "pos": 75,
+   "guess": "A",
+   "raw": "P",
+   "required": "Y",
+   "observed": "I",
+   "morse_steps": 3,
+   "plain_near": true,
+   "ct_near": false
+  },
+  {
+   "k": "LYASO",
+   "pos": 114,
+   "guess": "S",
+   "raw": "C",
+   "required": "I",
+   "observed": "E",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "LYASO",
+   "pos": 134,
+   "guess": "B",
+   "raw": "T",
+   "required": "A",
+   "observed": "L",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "XTMSY",
+   "pos": 33,
+   "guess": "N",
+   "raw": "M",
+   "required": "Q",
+   "observed": "P",
+   "morse_steps": 2,
+   "plain_near": true,
+   "ct_near": false
+  },
+  {
+   "k": "XTMSY",
+   "pos": 56,
+   "guess": "T",
+   "raw": "L",
+   "required": "L",
+   "observed": "T",
+   "morse_steps": 3,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "XTMSY",
+   "pos": 90,
+   "guess": "G",
+   "raw": "O",
+   "required": "Y",
+   "observed": "F",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "DEROP",
+   "pos": 82,
+   "guess": "T",
+   "raw": "O",
+   "required": "H",
+   "observed": "S",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "DEROP",
+   "pos": 95,
+   "guess": "A",
+   "raw": "R",
+   "required": "O",
+   "observed": "D",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ABGUX",
+   "pos": 6,
+   "guess": "G",
+   "raw": "P",
+   "required": "R",
+   "observed": "C",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ABGUX",
+   "pos": 14,
+   "guess": "L",
+   "raw": "Z",
+   "required": "C",
+   "observed": "A",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ABGUX",
+   "pos": 20,
+   "guess": "D",
+   "raw": "Z",
+   "required": "N",
+   "observed": "U",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ABGUX",
+   "pos": 30,
+   "guess": "E",
+   "raw": "I",
+   "required": "I",
+   "observed": "E",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ABGUX",
+   "pos": 49,
+   "guess": "A",
+   "raw": "S",
+   "required": "D",
+   "observed": "B",
+   "morse_steps": 1,
+   "plain_near": true,
+   "ct_near": false
+  },
+  {
+   "k": "ABGUX",
+   "pos": 50,
+   "guess": "U",
+   "raw": "F",
+   "required": "Q",
+   "observed": "Y",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ABGUX",
+   "pos": 81,
+   "guess": "E",
+   "raw": "O",
+   "required": "X",
+   "observed": "A",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ABAHP",
+   "pos": 7,
+   "guess": "Z",
+   "raw": "Y",
+   "required": "W",
+   "observed": "O",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ABAHP",
+   "pos": 50,
+   "guess": "U",
+   "raw": "B",
+   "required": "M",
+   "observed": "N",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": true
+  },
+  {
+   "k": "ABAHP",
+   "pos": 75,
+   "guess": "D",
+   "raw": "N",
+   "required": "G",
+   "observed": "Y",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "GLPTL",
+   "pos": 28,
+   "guess": "X",
+   "raw": "A",
+   "required": "N",
+   "observed": "W",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ABDJV",
+   "pos": 41,
+   "guess": "U",
+   "raw": "Q",
+   "required": "J",
+   "observed": "A",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ABDJV",
+   "pos": 45,
+   "guess": "E",
+   "raw": "O",
+   "required": "G",
+   "observed": "Y",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ABDJV",
+   "pos": 76,
+   "guess": "Q",
+   "raw": "G",
+   "required": "J",
+   "observed": "A",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "HBNVE",
+   "pos": 12,
+   "guess": "A",
+   "raw": "O",
+   "required": "T",
+   "observed": "F",
+   "morse_steps": 3,
+   "plain_near": false,
+   "ct_near": true
+  },
+  {
+   "k": "HBNVE",
+   "pos": 28,
+   "guess": "G",
+   "raw": "L",
+   "required": "N",
+   "observed": "A",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "HBNVE",
+   "pos": 64,
+   "guess": "A",
+   "raw": "Y",
+   "required": "Y",
+   "observed": "A",
+   "morse_steps": 2,
+   "plain_near": true,
+   "ct_near": true
+  },
+  {
+   "k": "BEYWU",
+   "pos": 6,
+   "guess": "G",
+   "raw": "B",
+   "required": "J",
+   "observed": "Y",
+   "morse_steps": 2,
+   "plain_near": true,
+   "ct_near": false
+  },
+  {
+   "k": "BEYWU",
+   "pos": 12,
+   "guess": "A",
+   "raw": "Q",
+   "required": "H",
+   "observed": "S",
+   "morse_steps": 1,
+   "plain_near": true,
+   "ct_near": false
+  },
+  {
+   "k": "BEYWU",
+   "pos": 36,
+   "guess": "R",
+   "raw": "K",
+   "required": "Z",
+   "observed": "P",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "WEUWY",
+   "pos": 3,
+   "guess": "E",
+   "raw": "R",
+   "required": "Z",
+   "observed": "T",
+   "morse_steps": 3,
+   "plain_near": true,
+   "ct_near": true
+  },
+  {
+   "k": "WEUWY",
+   "pos": 11,
+   "guess": "T",
+   "raw": "J",
+   "required": "C",
+   "observed": "H",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "DESGF",
+   "pos": 15,
+   "guess": "T",
+   "raw": "X",
+   "required": "D",
+   "observed": "S",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": true
+  },
+  {
+   "k": "DESGF",
+   "pos": 26,
+   "guess": "N",
+   "raw": "D",
+   "required": "B",
+   "observed": "T",
+   "morse_steps": 3,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "DESGF",
+   "pos": 39,
+   "guess": "H",
+   "raw": "K",
+   "required": "F",
+   "observed": "N",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "DESGF",
+   "pos": 40,
+   "guess": "A",
+   "raw": "I",
+   "required": "N",
+   "observed": "F",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "TUGFI",
+   "pos": 13,
+   "guess": "G",
+   "raw": "I",
+   "required": "N",
+   "observed": "R",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "TUGFI",
+   "pos": 17,
+   "guess": "N",
+   "raw": "W",
+   "required": "P",
+   "observed": "A",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": true
+  },
+  {
+   "k": "TUGFI",
+   "pos": 40,
+   "guess": "E",
+   "raw": "D",
+   "required": "V",
+   "observed": "A",
+   "morse_steps": 2,
+   "plain_near": true,
+   "ct_near": false
+  },
+  {
+   "k": "WNFGI",
+   "pos": 18,
+   "guess": "M",
+   "raw": "K",
+   "required": "Y",
+   "observed": "V",
+   "morse_steps": 2,
+   "plain_near": true,
+   "ct_near": false
+  },
+  {
+   "k": "WNFGI",
+   "pos": 30,
+   "guess": "G",
+   "raw": "F",
+   "required": "Y",
+   "observed": "V",
+   "morse_steps": 2,
+   "plain_near": true,
+   "ct_near": false
+  },
+  {
+   "k": "WNFGI",
+   "pos": 55,
+   "guess": "A",
+   "raw": "F",
+   "required": "Y",
+   "observed": "U",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "SOFGI",
+   "pos": 42,
+   "guess": "U",
+   "raw": "R",
+   "required": "D",
+   "observed": "E",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": true
+  },
+  {
+   "k": "SOFGI",
+   "pos": 44,
+   "guess": "X",
+   "raw": "U",
+   "required": "D",
+   "observed": "B",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "SOFGI",
+   "pos": 59,
+   "guess": "S",
+   "raw": "H",
+   "required": "H",
+   "observed": "S",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "SOFGI",
+   "pos": 63,
+   "guess": "W",
+   "raw": "D",
+   "required": "H",
+   "observed": "S",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ABUNY",
+   "pos": 1,
+   "guess": "S",
+   "raw": "Q",
+   "required": "O",
+   "observed": "A",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ABUNY",
+   "pos": 36,
+   "guess": "E",
+   "raw": "F",
+   "required": "L",
+   "observed": "C",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ABUNY",
+   "pos": 45,
+   "guess": "L",
+   "raw": "V",
+   "required": "W",
+   "observed": "E",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": true
+  },
+  {
+   "k": "NEWUY",
+   "pos": 6,
+   "guess": "A",
+   "raw": "F",
+   "required": "K",
+   "observed": "V",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "NEWUY",
+   "pos": 52,
+   "guess": "E",
+   "raw": "Y",
+   "required": "S",
+   "observed": "A",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": true
+  },
+  {
+   "k": "NEWUY",
+   "pos": 62,
+   "guess": "W",
+   "raw": "V",
+   "required": "B",
+   "observed": "S",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "NEWUY",
+   "pos": 63,
+   "guess": "X",
+   "raw": "O",
+   "required": "P",
+   "observed": "B",
+   "morse_steps": 3,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ENIDN",
+   "pos": 9,
+   "guess": "S",
+   "raw": "R",
+   "required": "E",
+   "observed": "U",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ENIDN",
+   "pos": 10,
+   "guess": "T",
+   "raw": "G",
+   "required": "W",
+   "observed": "E",
+   "morse_steps": 2,
+   "plain_near": true,
+   "ct_near": true
+  },
+  {
+   "k": "ENIDN",
+   "pos": 19,
+   "guess": "N",
+   "raw": "X",
+   "required": "T",
+   "observed": "B",
+   "morse_steps": 3,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ENIDN",
+   "pos": 32,
+   "guess": "L",
+   "raw": "D",
+   "required": "O",
+   "observed": "A",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ENIDN",
+   "pos": 70,
+   "guess": "N",
+   "raw": "H",
+   "required": "O",
+   "observed": "D",
+   "morse_steps": 2,
+   "plain_near": true,
+   "ct_near": false
+  },
+  {
+   "k": "ANIJQ",
+   "pos": 35,
+   "guess": "D",
+   "raw": "V",
+   "required": "J",
+   "observed": "P",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ANIJQ",
+   "pos": 40,
+   "guess": "E",
+   "raw": "D",
+   "required": "C",
+   "observed": "A",
+   "morse_steps": 2,
+   "plain_near": true,
+   "ct_near": false
+  },
+  {
+   "k": "ANIJQ",
+   "pos": 50,
+   "guess": "U",
+   "raw": "C",
+   "required": "A",
+   "observed": "X",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ANIJQ",
+   "pos": 57,
+   "guess": "I",
+   "raw": "D",
+   "required": "Y",
+   "observed": "G",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ANIJQ",
+   "pos": 79,
+   "guess": "N",
+   "raw": "V",
+   "required": "O",
+   "observed": "A",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ABNAQ",
+   "pos": 10,
+   "guess": "E",
+   "raw": "Q",
+   "required": "M",
+   "observed": "N",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": true
+  },
+  {
+   "k": "ABNAQ",
+   "pos": 14,
+   "guess": "Z",
+   "raw": "I",
+   "required": "O",
+   "observed": "A",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ABNAQ",
+   "pos": 32,
+   "guess": "I",
+   "raw": "B",
+   "required": "U",
+   "observed": "N",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ABNAQ",
+   "pos": 37,
+   "guess": "D",
+   "raw": "G",
+   "required": "W",
+   "observed": "R",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ABNAQ",
+   "pos": 49,
+   "guess": "C",
+   "raw": "V",
+   "required": "O",
+   "observed": "A",
+   "morse_steps": 2,
+   "plain_near": true,
+   "ct_near": false
+  },
+  {
+   "k": "ABNAQ",
+   "pos": 53,
+   "guess": "E",
+   "raw": "R",
+   "required": "U",
+   "observed": "I",
+   "morse_steps": 1,
+   "plain_near": true,
+   "ct_near": true
+  },
+  {
+   "k": "ABNAQ",
+   "pos": 58,
+   "guess": "C",
+   "raw": "H",
+   "required": "U",
+   "observed": "N",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ABNAQ",
+   "pos": 59,
+   "guess": "H",
+   "raw": "O",
+   "required": "A",
+   "observed": "U",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ABNAQ",
+   "pos": 74,
+   "guess": "F",
+   "raw": "W",
+   "required": "G",
+   "observed": "P",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "RDNAQ",
+   "pos": 74,
+   "guess": "E",
+   "raw": "R",
+   "required": "W",
+   "observed": "K",
+   "morse_steps": 2,
+   "plain_near": true,
+   "ct_near": false
+  },
+  {
+   "k": "BIOQN",
+   "pos": 42,
+   "guess": "U",
+   "raw": "D",
+   "required": "R",
+   "observed": "E",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": true
+  },
+  {
+   "k": "BIOQN",
+   "pos": 47,
+   "guess": "A",
+   "raw": "W",
+   "required": "B",
+   "observed": "P",
+   "morse_steps": 3,
+   "plain_near": true,
+   "ct_near": false
+  },
+  {
+   "k": "BIOQN",
+   "pos": 48,
+   "guess": "R",
+   "raw": "M",
+   "required": "P",
+   "observed": "B",
+   "morse_steps": 3,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "SHNQO",
+   "pos": 17,
+   "guess": "V",
+   "raw": "F",
+   "required": "Y",
+   "observed": "G",
+   "morse_steps": 2,
+   "plain_near": true,
+   "ct_near": false
+  },
+  {
+   "k": "SHNQO",
+   "pos": 21,
+   "guess": "E",
+   "raw": "T",
+   "required": "J",
+   "observed": "O",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "SHNQO",
+   "pos": 43,
+   "guess": "D",
+   "raw": "Q",
+   "required": "R",
+   "observed": "E",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": true
+  },
+  {
+   "k": "TXIJQ",
+   "pos": 12,
+   "guess": "E",
+   "raw": "R",
+   "required": "B",
+   "observed": "L",
+   "morse_steps": 2,
+   "plain_near": true,
+   "ct_near": false
+  },
+  {
+   "k": "TXIJQ",
+   "pos": 13,
+   "guess": "L",
+   "raw": "X",
+   "required": "O",
+   "observed": "S",
+   "morse_steps": 3,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "TXIJQ",
+   "pos": 16,
+   "guess": "A",
+   "raw": "H",
+   "required": "C",
+   "observed": "X",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": true
+  },
+  {
+   "k": "TXIJQ",
+   "pos": 18,
+   "guess": "A",
+   "raw": "O",
+   "required": "R",
+   "observed": "C",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "TXIJQ",
+   "pos": 20,
+   "guess": "E",
+   "raw": "B",
+   "required": "W",
+   "observed": "N",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "TXIJQ",
+   "pos": 27,
+   "guess": "N",
+   "raw": "L",
+   "required": "X",
+   "observed": "C",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": true
+  },
+  {
+   "k": "TXIJQ",
+   "pos": 28,
+   "guess": "A",
+   "raw": "H",
+   "required": "B",
+   "observed": "Z",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "TXIJQ",
+   "pos": 33,
+   "guess": "N",
+   "raw": "M",
+   "required": "Y",
+   "observed": "J",
+   "morse_steps": 2,
+   "plain_near": true,
+   "ct_near": false
+  },
+  {
+   "k": "TXIJQ",
+   "pos": 42,
+   "guess": "I",
+   "raw": "A",
+   "required": "D",
+   "observed": "L",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "MVUEH",
+   "pos": 2,
+   "guess": "T",
+   "raw": "R",
+   "required": "C",
+   "observed": "D",
+   "morse_steps": 1,
+   "plain_near": true,
+   "ct_near": true
+  },
+  {
+   "k": "MVUEH",
+   "pos": 3,
+   "guess": "T",
+   "raw": "C",
+   "required": "R",
+   "observed": "E",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": true
+  },
+  {
+   "k": "MVUEH",
+   "pos": 6,
+   "guess": "M",
+   "raw": "Z",
+   "required": "O",
+   "observed": "A",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "MVUEH",
+   "pos": 11,
+   "guess": "B",
+   "raw": "K",
+   "required": "W",
+   "observed": "N",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "MVUEH",
+   "pos": 20,
+   "guess": "Q",
+   "raw": "V",
+   "required": "X",
+   "observed": "C",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": true
+  },
+  {
+   "k": "MVUEH",
+   "pos": 27,
+   "guess": "B",
+   "raw": "F",
+   "required": "N",
+   "observed": "M",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": true
+  },
+  {
+   "k": "MVUEH",
+   "pos": 43,
+   "guess": "E",
+   "raw": "T",
+   "required": "L",
+   "observed": "R",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "MVUEH",
+   "pos": 79,
+   "guess": "U",
+   "raw": "B",
+   "required": "G",
+   "observed": "J",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "MVUEH",
+   "pos": 80,
+   "guess": "S",
+   "raw": "P",
+   "required": "Y",
+   "observed": "F",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "SIPVX",
+   "pos": 17,
+   "guess": "M",
+   "raw": "F",
+   "required": "V",
+   "observed": "U",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "SIPVX",
+   "pos": 22,
+   "guess": "W",
+   "raw": "Q",
+   "required": "Z",
+   "observed": "G",
+   "morse_steps": 1,
+   "plain_near": true,
+   "ct_near": true
+  },
+  {
+   "k": "SIPVX",
+   "pos": 62,
+   "guess": "F",
+   "raw": "Q",
+   "required": "B",
+   "observed": "D",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "SIPVX",
+   "pos": 66,
+   "guess": "A",
+   "raw": "Q",
+   "required": "Q",
+   "observed": "A",
+   "morse_steps": 2,
+   "plain_near": true,
+   "ct_near": true
+  },
+  {
+   "k": "SIPVX",
+   "pos": 85,
+   "guess": "A",
+   "raw": "I",
+   "required": "F",
+   "observed": "R",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": true
+  },
+  {
+   "k": "RLGRZ",
+   "pos": 10,
+   "guess": "E",
+   "raw": "K",
+   "required": "Q",
+   "observed": "N",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "RLGRZ",
+   "pos": 21,
+   "guess": "T",
+   "raw": "V",
+   "required": "O",
+   "observed": "A",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "RLGRZ",
+   "pos": 22,
+   "guess": "Z",
+   "raw": "A",
+   "required": "R",
+   "observed": "E",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": true
+  },
+  {
+   "k": "NZGRZ",
+   "pos": 15,
+   "guess": "E",
+   "raw": "A",
+   "required": "S",
+   "observed": "Z",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "NZGRZ",
+   "pos": 29,
+   "guess": "L",
+   "raw": "U",
+   "required": "W",
+   "observed": "M",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "AWTZK",
+   "pos": 2,
+   "guess": "O",
+   "raw": "E",
+   "required": "H",
+   "observed": "B",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": true
+  },
+  {
+   "k": "AWTZK",
+   "pos": 19,
+   "guess": "R",
+   "raw": "W",
+   "required": "F",
+   "observed": "C",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": true
+  },
+  {
+   "k": "AWTZK",
+   "pos": 20,
+   "guess": "T",
+   "raw": "X",
+   "required": "F",
+   "observed": "C",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": true
+  },
+  {
+   "k": "AWTZK",
+   "pos": 33,
+   "guess": "R",
+   "raw": "P",
+   "required": "W",
+   "observed": "G",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "AWTZK",
+   "pos": 37,
+   "guess": "T",
+   "raw": "G",
+   "required": "Y",
+   "observed": "C",
+   "morse_steps": 1,
+   "plain_near": true,
+   "ct_near": false
+  },
+  {
+   "k": "AWTZK",
+   "pos": 42,
+   "guess": "E",
+   "raw": "R",
+   "required": "O",
+   "observed": "Q",
+   "morse_steps": 1,
+   "plain_near": true,
+   "ct_near": false
+  },
+  {
+   "k": "AWTZK",
+   "pos": 46,
+   "guess": "F",
+   "raw": "W",
+   "required": "Y",
+   "observed": "C",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "AWTZK",
+   "pos": 48,
+   "guess": "E",
+   "raw": "T",
+   "required": "R",
+   "observed": "S",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "AWTZK",
+   "pos": 49,
+   "guess": "N",
+   "raw": "I",
+   "required": "F",
+   "observed": "S",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ZNLZT",
+   "pos": 2,
+   "guess": "I",
+   "raw": "W",
+   "required": "L",
+   "observed": "C",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ZNLZT",
+   "pos": 9,
+   "guess": "X",
+   "raw": "I",
+   "required": "O",
+   "observed": "A",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ZNLZT",
+   "pos": 11,
+   "guess": "I",
+   "raw": "C",
+   "required": "G",
+   "observed": "P",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ZNLZT",
+   "pos": 13,
+   "guess": "B",
+   "raw": "T",
+   "required": "D",
+   "observed": "L",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "ZNLZT",
+   "pos": 19,
+   "guess": "O",
+   "raw": "Y",
+   "required": "B",
+   "observed": "H",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": true
+  },
+  {
+   "k": "ZNLZT",
+   "pos": 66,
+   "guess": "N",
+   "raw": "V",
+   "required": "G",
+   "observed": "Q",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "MAKJH",
+   "pos": 38,
+   "guess": "A",
+   "raw": "L",
+   "required": "C",
+   "observed": "P",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "MYFRE",
+   "pos": 7,
+   "guess": "G",
+   "raw": "T",
+   "required": "O",
+   "observed": "J",
+   "morse_steps": 1,
+   "plain_near": true,
+   "ct_near": false
+  },
+  {
+   "k": "GSEAN",
+   "pos": 64,
+   "guess": "B",
+   "raw": "F",
+   "required": "Y",
+   "observed": "C",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "GSEAN",
+   "pos": 55,
+   "guess": "O",
+   "raw": "V",
+   "required": "G",
+   "observed": "C",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "GSEAN",
+   "pos": 57,
+   "guess": "E",
+   "raw": "M",
+   "required": "O",
+   "observed": "G",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "EGERF",
+   "pos": 56,
+   "guess": "O",
+   "raw": "C",
+   "required": "R",
+   "observed": "N",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "CFYZR",
+   "pos": 29,
+   "guess": "T",
+   "raw": "P",
+   "required": "F",
+   "observed": "H",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "CFYZR",
+   "pos": 30,
+   "guess": "E",
+   "raw": "C",
+   "required": "H",
+   "observed": "F",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "HJVVS",
+   "pos": 5,
+   "guess": "N",
+   "raw": "V",
+   "required": "Q",
+   "observed": "K",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "HJVVS",
+   "pos": 56,
+   "guess": "M",
+   "raw": "D",
+   "required": "E",
+   "observed": "C",
+   "morse_steps": 3,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "XNRLR",
+   "pos": 23,
+   "guess": "R",
+   "raw": "W",
+   "required": "W",
+   "observed": "R",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "XNRLR",
+   "pos": 26,
+   "guess": "Z",
+   "raw": "M",
+   "required": "I",
+   "observed": "U",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": true
+  },
+  {
+   "k": "XNRLR",
+   "pos": 41,
+   "guess": "R",
+   "raw": "W",
+   "required": "W",
+   "observed": "R",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "XNRLR",
+   "pos": 43,
+   "guess": "C",
+   "raw": "G",
+   "required": "R",
+   "observed": "Z",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "JBIYH",
+   "pos": 7,
+   "guess": "E",
+   "raw": "X",
+   "required": "T",
+   "observed": "L",
+   "morse_steps": 3,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "JBIYH",
+   "pos": 10,
+   "guess": "S",
+   "raw": "V",
+   "required": "Q",
+   "observed": "G",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "JBIYH",
+   "pos": 11,
+   "guess": "P",
+   "raw": "J",
+   "required": "Q",
+   "observed": "K",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "JBIYH",
+   "pos": 25,
+   "guess": "G",
+   "raw": "B",
+   "required": "E",
+   "observed": "R",
+   "morse_steps": 2,
+   "plain_near": true,
+   "ct_near": true
+  },
+  {
+   "k": "JBIYH",
+   "pos": 50,
+   "guess": "I",
+   "raw": "Q",
+   "required": "L",
+   "observed": "R",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "AJLJD",
+   "pos": 21,
+   "guess": "T",
+   "raw": "H",
+   "required": "M",
+   "observed": "U",
+   "morse_steps": 2,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "AJLJD",
+   "pos": 24,
+   "guess": "G",
+   "raw": "Z",
+   "required": "F",
+   "observed": "U",
+   "morse_steps": 1,
+   "plain_near": true,
+   "ct_near": false
+  },
+  {
+   "k": "KLCYO",
+   "pos": 34,
+   "guess": "E",
+   "raw": "A",
+   "required": "X",
+   "observed": "B",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "FGOID",
+   "pos": 74,
+   "guess": "D",
+   "raw": "M",
+   "required": "R",
+   "observed": "C",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "FMNGI",
+   "pos": 4,
+   "guess": "O",
+   "raw": "J",
+   "required": "J",
+   "observed": "O",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "FMNGI",
+   "pos": 39,
+   "guess": "N",
+   "raw": "A",
+   "required": "I",
+   "observed": "E",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "FMNGI",
+   "pos": 42,
+   "guess": "E",
+   "raw": "Y",
+   "required": "H",
+   "observed": "S",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  },
+  {
+   "k": "FMNGI",
+   "pos": 55,
+   "guess": "E",
+   "raw": "Z",
+   "required": "X",
+   "observed": "K",
+   "morse_steps": 1,
+   "plain_near": false,
+   "ct_near": false
+  }
+ ]
+}

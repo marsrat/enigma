@@ -1,0 +1,2842 @@
+{
+ "order": "521",
+ "counts": [
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   10,
+   26,
+   134,
+   364
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   15,
+   274,
+   2478,
+   11763,
+   37113
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   6,
+   277,
+   4180,
+   39655,
+   207438,
+   744294
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   2,
+   13,
+   592,
+   11235,
+   116092,
+   667457,
+   2758821
+  ]
+ ],
+ "leaders": {
+  "any-long": [
+   {
+    "value": 1203841,
+    "w": "521",
+    "ring": "VCK",
+    "start": "XVN",
+    "plug": "AP BW CL DR EF IN JX KY QV SZ",
+    "raw": "TAFRQPMOOXEIFXNROEMEINSBERDWIUHNE-XBUCQQ-EIG-N-EPT",
+    "index": 462236,
+    "lane": 2,
+    "header": 2,
+    "metrics": [
+     12,
+     34,
+     7,
+     347
+    ],
+    "segments": [
+     [
+      6,
+      15,
+      "NROEME"
+     ],
+     [
+      7,
+      15,
+      "NROEMEI"
+     ],
+     [
+      8,
+      15,
+      "NROEMEIN"
+     ],
+     [
+      9,
+      15,
+      "NROEMEINS"
+     ],
+     [
+      10,
+      15,
+      "NROEMEINSB"
+     ],
+     [
+      11,
+      15,
+      "NROEMEINSBE"
+     ],
+     [
+      12,
+      15,
+      "NROEMEINSBER"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 1104081,
+    "w": "521",
+    "ring": "YPN",
+    "start": "IHG",
+    "plug": "AF CH DE IU KZ LS OT PW QX VY",
+    "raw": "EYYRASTWCFPRMVIERFXSIEBENXKOEHDOD-ZWOSIG-MTM-F-OYJ",
+    "index": 278033,
+    "lane": 3,
+    "header": 2,
+    "metrics": [
+     11,
+     30,
+     6,
+     989
+    ],
+    "segments": [
+     [
+      6,
+      19,
+      "XSIEBE"
+     ],
+     [
+      7,
+      19,
+      "XSIEBEN"
+     ],
+     [
+      8,
+      19,
+      "XSIEBENX"
+     ],
+     [
+      9,
+      19,
+      "XSIEBENXK"
+     ],
+     [
+      10,
+      19,
+      "XSIEBENXKO"
+     ],
+     [
+      11,
+      19,
+      "XSIEBENXKOE"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 1103198,
+    "w": "521",
+    "ring": "FYA",
+    "start": "LMN",
+    "plug": "AF BN CG DQ HP LU MO RX SZ",
+    "raw": "SEHCTNULLNULLUHRMQSAMMVESCRERNMXC-EISRGN-UCU-T-PQS",
+    "index": 170670,
+    "lane": 4,
+    "header": 3,
+    "metrics": [
+     11,
+     30,
+     6,
+     106
+    ],
+    "segments": [
+     [
+      6,
+      6,
+      "NULLNU"
+     ],
+     [
+      7,
+      6,
+      "NULLNUL"
+     ],
+     [
+      8,
+      6,
+      "NULLNULL"
+     ],
+     [
+      9,
+      6,
+      "NULLNULLU"
+     ],
+     [
+      10,
+      6,
+      "NULLNULLUH"
+     ],
+     [
+      11,
+      6,
+      "NULLNULLUHR"
+     ]
+    ],
+    "originally_selected": true
+   },
+   {
+    "value": 1103037,
+    "w": "521",
+    "ring": "XCQ",
+    "start": "OKM",
+    "plug": "AY BZ CJ EX GQ IK MN OT PU RW",
+    "raw": "IOEITTOMORFQAUWGTENXDIVXGEFBIERVQ-TMTXGW-STD-H-ZUY",
+    "index": 111111,
+    "lane": 2,
+    "header": 2,
+    "metrics": [
+     11,
+     30,
+     6,
+     -55
+    ],
+    "segments": [
+     [
+      6,
+      17,
+      "TENXDI"
+     ],
+     [
+      7,
+      17,
+      "TENXDIV"
+     ],
+     [
+      8,
+      17,
+      "TENXDIVX"
+     ],
+     [
+      9,
+      17,
+      "TENXDIVXG"
+     ],
+     [
+      10,
+      17,
+      "TENXDIVXGE"
+     ],
+     [
+      11,
+      17,
+      "TENXDIVXGEF"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 1005194,
+    "w": "521",
+    "ring": "QGO",
+    "start": "UTS",
+    "plug": "AW BX FY GL HM IV KZ NR PS QT",
+    "raw": "EDRIBBSSTOFFERGNGENEUMXVEXRDURDHV-BSHERA-IAA-G-OIL",
+    "index": 344588,
+    "lane": 5,
+    "header": 2,
+    "metrics": [
+     10,
+     32,
+     5,
+     1994
+    ],
+    "segments": [
+     [
+      6,
+      6,
+      "BSSTOF"
+     ],
+     [
+      7,
+      6,
+      "BSSTOFF"
+     ],
+     [
+      8,
+      6,
+      "BSSTOFFE"
+     ],
+     [
+      9,
+      6,
+      "BSSTOFFER"
+     ],
+     [
+      10,
+      6,
+      "BSSTOFFERG"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 1004885,
+    "w": "521",
+    "ring": "PZC",
+    "start": "PXV",
+    "plug": "AT BJ CU DE GI HX KO NY QV RS",
+    "raw": "ERVDAIKOWAAEINSSQEMPFANGENXAYALXH-RATITT-KMZ-E-MLU",
+    "index": 430349,
+    "lane": 1,
+    "header": 3,
+    "metrics": [
+     10,
+     36,
+     7,
+     1289
+    ],
+    "segments": [
+     [
+      6,
+      11,
+      "AEINSS"
+     ],
+     [
+      6,
+      17,
+      "QEMPFA"
+     ],
+     [
+      6,
+      18,
+      "EMPFAN"
+     ],
+     [
+      7,
+      18,
+      "EMPFANG"
+     ],
+     [
+      8,
+      18,
+      "EMPFANGE"
+     ],
+     [
+      9,
+      18,
+      "EMPFANGEN"
+     ],
+     [
+      10,
+      18,
+      "EMPFANGENX"
+     ]
+    ],
+    "originally_selected": true
+   },
+   {
+    "value": 1004794,
+    "w": "521",
+    "ring": "XNK",
+    "start": "OTQ",
+    "plug": "AC DE FL IM NT OQ RS UX",
+    "raw": "MFQINEMBSSTOFFERGNZULLIGMARZXEVVN-EIQEHN-KOT-Z-MLT",
+    "index": 563905,
+    "lane": 1,
+    "header": 2,
+    "metrics": [
+     10,
+     26,
+     5,
+     2104
+    ],
+    "segments": [
+     [
+      6,
+      8,
+      "BSSTOF"
+     ],
+     [
+      7,
+      8,
+      "BSSTOFF"
+     ],
+     [
+      8,
+      8,
+      "BSSTOFFE"
+     ],
+     [
+      9,
+      8,
+      "BSSTOFFER"
+     ],
+     [
+      10,
+      8,
+      "BSSTOFFERG"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 1004421,
+    "w": "521",
+    "ring": "FVN",
+    "start": "ETU",
+    "plug": "BX CU DZ EI GH KV LY MR OP",
+    "raw": "USUSIEBENXEIXPAUEALTHERMAXMASCTON-ZHLHNI-WXI-D-DRU",
+    "index": 395109,
+    "lane": 3,
+    "header": 2,
+    "metrics": [
+     10,
+     26,
+     5,
+     1731
+    ],
+    "segments": [
+     [
+      6,
+      4,
+      "SIEBEN"
+     ],
+     [
+      7,
+      4,
+      "SIEBENX"
+     ],
+     [
+      8,
+      4,
+      "SIEBENXE"
+     ],
+     [
+      9,
+      4,
+      "SIEBENXEI"
+     ],
+     [
+      10,
+      4,
+      "SIEBENXEIX"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 1004385,
+    "w": "521",
+    "ring": "CXT",
+    "start": "CSQ",
+    "plug": "AB CE GP HW IQ KM LS NZ OT RX",
+    "raw": "AEBHGBMELDUNGANGEREQVOKFELLLXDNXB-RSCHOF-AXD-W-OSE",
+    "index": 16129,
+    "lane": 6,
+    "header": 1,
+    "metrics": [
+     10,
+     26,
+     5,
+     1695
+    ],
+    "segments": [
+     [
+      6,
+      7,
+      "MELDUN"
+     ],
+     [
+      7,
+      7,
+      "MELDUNG"
+     ],
+     [
+      8,
+      7,
+      "MELDUNGA"
+     ],
+     [
+      9,
+      7,
+      "MELDUNGAN"
+     ],
+     [
+      10,
+      7,
+      "MELDUNGANG"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 1004252,
+    "w": "521",
+    "ring": "POA",
+    "start": "UHB",
+    "plug": "AG BM CR DH ET FX IN LO PW SV",
+    "raw": "SFBEXPAHBAUFEIXSIEBENXBENDHPDARGS-IUKEHN-TOA-E-MOT",
+    "index": 128520,
+    "lane": 5,
+    "header": 2,
+    "metrics": [
+     10,
+     26,
+     5,
+     1562
+    ],
+    "segments": [
+     [
+      6,
+      13,
+      "EIXSIE"
+     ],
+     [
+      7,
+      13,
+      "EIXSIEB"
+     ],
+     [
+      8,
+      13,
+      "EIXSIEBE"
+     ],
+     [
+      9,
+      13,
+      "EIXSIEBEN"
+     ],
+     [
+      10,
+      13,
+      "EIXSIEBENX"
+     ]
+    ],
+    "originally_selected": false
+   }
+  ],
+  "ten-long": [
+   {
+    "value": 1004885,
+    "w": "521",
+    "ring": "PZC",
+    "start": "PXV",
+    "plug": "AT BJ CU DE GI HX KO NY QV RS",
+    "raw": "ERVDAIKOWAAEINSSQEMPFANGENXAYALXH-RATITT-KMZ-E-MLU",
+    "index": 430349,
+    "lane": 1,
+    "header": 3,
+    "metrics": [
+     10,
+     36,
+     7,
+     1289
+    ],
+    "segments": [
+     [
+      6,
+      11,
+      "AEINSS"
+     ],
+     [
+      6,
+      17,
+      "QEMPFA"
+     ],
+     [
+      6,
+      18,
+      "EMPFAN"
+     ],
+     [
+      7,
+      18,
+      "EMPFANG"
+     ],
+     [
+      8,
+      18,
+      "EMPFANGE"
+     ],
+     [
+      9,
+      18,
+      "EMPFANGEN"
+     ],
+     [
+      10,
+      18,
+      "EMPFANGENX"
+     ]
+    ],
+    "originally_selected": true
+   },
+   {
+    "value": 1003478,
+    "w": "521",
+    "ring": "MYT",
+    "start": "WXY",
+    "plug": "BW CD ES FM GQ HU IT JN LY VZ",
+    "raw": "RBERQUARTIEEEMISSQBEWIVHUEUHEXYWB-FUEIAF-IBW-C-DWE",
+    "index": 361714,
+    "lane": 4,
+    "header": 3,
+    "metrics": [
+     10,
+     26,
+     5,
+     788
+    ],
+    "segments": [
+     [
+      6,
+      2,
+      "BERQUA"
+     ],
+     [
+      7,
+      2,
+      "BERQUAR"
+     ],
+     [
+      8,
+      2,
+      "BERQUART"
+     ],
+     [
+      9,
+      2,
+      "BERQUARTI"
+     ],
+     [
+      10,
+      2,
+      "BERQUARTIE"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 1003443,
+    "w": "521",
+    "ring": "POG",
+    "start": "TSR",
+    "plug": "AN BE FI GT HW JR KU MS PZ VX",
+    "raw": "OTCENIKZTRABEINSNULLURBEBOTEOQHRD-BJQFUK-EIJ-D-RYY",
+    "index": 340691,
+    "lane": 1,
+    "header": 3,
+    "metrics": [
+     10,
+     26,
+     5,
+     753
+    ],
+    "segments": [
+     [
+      6,
+      11,
+      "ABEINS"
+     ],
+     [
+      7,
+      11,
+      "ABEINSN"
+     ],
+     [
+      8,
+      11,
+      "ABEINSNU"
+     ],
+     [
+      9,
+      11,
+      "ABEINSNUL"
+     ],
+     [
+      10,
+      11,
+      "ABEINSNULL"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 1003159,
+    "w": "521",
+    "ring": "MTG",
+    "start": "TEQ",
+    "plug": "AO BF CS DP EV JZ KQ LX MU TW",
+    "raw": "KBFUYHEXEXINSSIEBENXLRINEZOLFXDFP-ZWQVSE-CAB-N-SGH",
+    "index": 443366,
+    "lane": 1,
+    "header": 3,
+    "metrics": [
+     10,
+     26,
+     5,
+     469
+    ],
+    "segments": [
+     [
+      6,
+      11,
+      "INSSIE"
+     ],
+     [
+      7,
+      11,
+      "INSSIEB"
+     ],
+     [
+      8,
+      11,
+      "INSSIEBE"
+     ],
+     [
+      9,
+      11,
+      "INSSIEBEN"
+     ],
+     [
+      10,
+      11,
+      "INSSIEBENX"
+     ]
+    ],
+    "originally_selected": true
+   },
+   {
+    "value": 1002842,
+    "w": "521",
+    "ring": "OPG",
+    "start": "ITW",
+    "plug": "AS BR EY GH IU KX LO NQ PW TZ",
+    "raw": "NSNDIAHLENMELDUXKRGXHUIPGRYZFEWNS-ENIRTU-OTG-M-SCW",
+    "index": 512291,
+    "lane": 3,
+    "header": 3,
+    "metrics": [
+     10,
+     26,
+     5,
+     152
+    ],
+    "segments": [
+     [
+      6,
+      6,
+      "AHLENM"
+     ],
+     [
+      7,
+      6,
+      "AHLENME"
+     ],
+     [
+      8,
+      6,
+      "AHLENMEL"
+     ],
+     [
+      9,
+      6,
+      "AHLENMELD"
+     ],
+     [
+      10,
+      6,
+      "AHLENMELDU"
+     ]
+    ],
+    "originally_selected": true
+   },
+   {
+    "value": 1002607,
+    "w": "521",
+    "ring": "PGE",
+    "start": "BCD",
+    "plug": "AS CT DL EY FX HR IK JM QW VZ",
+    "raw": "NGNDCRNBEIBBGXXMASTXMASTUEERUFXCU-QMLDQN-EFA-K-ZAX",
+    "index": 250993,
+    "lane": 2,
+    "header": 3,
+    "metrics": [
+     10,
+     26,
+     5,
+     -83
+    ],
+    "segments": [
+     [
+      6,
+      15,
+      "XMASTX"
+     ],
+     [
+      7,
+      15,
+      "XMASTXM"
+     ],
+     [
+      8,
+      15,
+      "XMASTXMA"
+     ],
+     [
+      9,
+      15,
+      "XMASTXMAS"
+     ],
+     [
+      10,
+      15,
+      "XMASTXMAST"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 1002468,
+    "w": "521",
+    "ring": "VNX",
+    "start": "THM",
+    "plug": "AE BZ FI GL KV MR NU OX QS TY",
+    "raw": "URFGUHIENCQTXBHFESXSIEBENXNDXFTRX-DAXQUY-CFR-W-GJZ",
+    "index": 62298,
+    "lane": 7,
+    "header": 3,
+    "metrics": [
+     10,
+     26,
+     5,
+     -222
+    ],
+    "segments": [
+     [
+      6,
+      18,
+      "SXSIEB"
+     ],
+     [
+      7,
+      18,
+      "SXSIEBE"
+     ],
+     [
+      8,
+      18,
+      "SXSIEBEN"
+     ],
+     [
+      9,
+      18,
+      "SXSIEBENX"
+     ],
+     [
+      10,
+      18,
+      "SXSIEBENXN"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 904248,
+    "w": "521",
+    "ring": "XFP",
+    "start": "PON",
+    "plug": "BV CU DT EF HY IW JQ KZ OS PX",
+    "raw": "WGOSMVILFFNNOSPREREINGANGSNICERSS-XAUSPR-DXH-D-IQY",
+    "index": 306922,
+    "lane": 2,
+    "header": 3,
+    "metrics": [
+     9,
+     22,
+     4,
+     1960
+    ],
+    "segments": [
+     [
+      6,
+      17,
+      "EREING"
+     ],
+     [
+      7,
+      17,
+      "EREINGA"
+     ],
+     [
+      8,
+      17,
+      "EREINGAN"
+     ],
+     [
+      9,
+      17,
+      "EREINGANG"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 904195,
+    "w": "521",
+    "ring": "GFE",
+    "start": "MVY",
+    "plug": "AO BR CD FV GN IS JM KT UX WY",
+    "raw": "KORRHIDFLANZKONSZZNASENKMNORDOUTU-YIQIMS-XRG-D-NSS",
+    "index": 525568,
+    "lane": 6,
+    "header": 3,
+    "metrics": [
+     9,
+     28,
+     4,
+     1397
+    ],
+    "segments": [
+     [
+      6,
+      22,
+      "ENKMNO"
+     ],
+     [
+      7,
+      22,
+      "ENKMNOR"
+     ],
+     [
+      8,
+      22,
+      "ENKMNORD"
+     ],
+     [
+      9,
+      22,
+      "ENKMNORDO"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 904157,
+    "w": "521",
+    "ring": "APO",
+    "start": "EZO",
+    "plug": "AU BK CO DH FZ GW IY JQ LM PS",
+    "raw": "IXPAWENXWIRDERLZGIRMINSXDTATIOITP-TLAOEG-TDG-O-QSN",
+    "index": 506032,
+    "lane": 0,
+    "header": 3,
+    "metrics": [
+     9,
+     28,
+     4,
+     1359
+    ],
+    "segments": [
+     [
+      6,
+      6,
+      "ENXWIR"
+     ],
+     [
+      7,
+      6,
+      "ENXWIRD"
+     ],
+     [
+      8,
+      6,
+      "ENXWIRDE"
+     ],
+     [
+      9,
+      6,
+      "ENXWIRDER"
+     ]
+    ],
+    "originally_selected": false
+   }
+  ],
+  "any-chain": [
+   {
+    "value": 3602549,
+    "w": "521",
+    "ring": "PZC",
+    "start": "PXV",
+    "plug": "AT BJ CU DE GI HX KO NY QV RS",
+    "raw": "ERVDAIKOWAAEINSSQEMPFANGENXAYALXH-RATITT-KMZ-E-MLU",
+    "index": 430349,
+    "lane": 1,
+    "header": 3,
+    "metrics": [
+     10,
+     36,
+     7,
+     1289
+    ],
+    "segments": [
+     [
+      6,
+      11,
+      "AEINSS"
+     ],
+     [
+      6,
+      17,
+      "QEMPFA"
+     ],
+     [
+      6,
+      18,
+      "EMPFAN"
+     ],
+     [
+      7,
+      18,
+      "EMPFANG"
+     ],
+     [
+      8,
+      18,
+      "EMPFANGE"
+     ],
+     [
+      9,
+      18,
+      "EMPFANGEN"
+     ],
+     [
+      10,
+      18,
+      "EMPFANGENX"
+     ]
+    ],
+    "originally_selected": true
+   },
+   {
+    "value": 3601667,
+    "w": "521",
+    "ring": "GVO",
+    "start": "MNB",
+    "plug": "AY BS CI DK EO FM GH PU TX VZ",
+    "raw": "RRQFUEHREDIVESEQSIEBERXAQGZKMWEST-UPIKRG-HHE-B-KCQ",
+    "index": 174548,
+    "lane": 0,
+    "header": 2,
+    "metrics": [
+     7,
+     36,
+     4,
+     947
+    ],
+    "segments": [
+     [
+      6,
+      2,
+      "RQFUEH"
+     ],
+     [
+      7,
+      2,
+      "RQFUEHR"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 3402794,
+    "w": "521",
+    "ring": "YTG",
+    "start": "VGZ",
+    "plug": "BZ EW GK HU JR LO NY PS QT",
+    "raw": "KOINRUMENMVIERNAQXKEIAPPEREMEISTE-IEUEWW-TSN-R-XZU",
+    "index": 131111,
+    "lane": 7,
+    "header": 3,
+    "metrics": [
+     8,
+     34,
+     4,
+     2074
+    ],
+    "segments": [
+     [
+      6,
+      11,
+      "VIERNA"
+     ],
+     [
+      7,
+      11,
+      "VIERNAQ"
+     ],
+     [
+      8,
+      11,
+      "VIERNAQX"
+     ]
+    ],
+    "originally_selected": true
+   },
+   {
+    "value": 3402710,
+    "w": "521",
+    "ring": "NTV",
+    "start": "LBX",
+    "plug": "AU BZ DP FS GR KO MN QY VW",
+    "raw": "EUSGESIWNZRVKRARTILTEINGETROSLAKS-AGTEQN-OEL-X-HPL",
+    "index": 520639,
+    "lane": 2,
+    "header": 1,
+    "metrics": [
+     9,
+     34,
+     4,
+     1990
+    ],
+    "segments": [
+     [
+      6,
+      20,
+      "TEINGE"
+     ],
+     [
+      7,
+      20,
+      "TEINGET"
+     ],
+     [
+      8,
+      20,
+      "TEINGETR"
+     ],
+     [
+      9,
+      20,
+      "TEINGETRO"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 3401607,
+    "w": "521",
+    "ring": "VCK",
+    "start": "XVN",
+    "plug": "AP BW CL DR EF IN JX KY QV SZ",
+    "raw": "TAFRQPMOOXEIFXNROEMEINSBERDWIUHNE-XBUCQQ-EIG-N-EPT",
+    "index": 462236,
+    "lane": 2,
+    "header": 2,
+    "metrics": [
+     12,
+     34,
+     7,
+     347
+    ],
+    "segments": [
+     [
+      6,
+      15,
+      "NROEME"
+     ],
+     [
+      7,
+      15,
+      "NROEMEI"
+     ],
+     [
+      8,
+      15,
+      "NROEMEIN"
+     ],
+     [
+      9,
+      15,
+      "NROEMEINS"
+     ],
+     [
+      10,
+      15,
+      "NROEMEINSB"
+     ],
+     [
+      11,
+      15,
+      "NROEMEINSBE"
+     ],
+     [
+      12,
+      15,
+      "NROEMEINSBER"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 3401575,
+    "w": "521",
+    "ring": "ZMS",
+    "start": "XFZ",
+    "plug": "BX EK FL HI MR NZ OQ TW",
+    "raw": "SXNXHARTQNULLNULPYECDERVUENKOMMXA-RFZZOP-BVF-L-TRH",
+    "index": 77915,
+    "lane": 7,
+    "header": 3,
+    "metrics": [
+     7,
+     34,
+     4,
+     855
+    ],
+    "segments": [
+     [
+      6,
+      3,
+      "NXHART"
+     ],
+     [
+      6,
+      10,
+      "NULLNU"
+     ],
+     [
+      7,
+      10,
+      "NULLNUL"
+     ]
+    ],
+    "originally_selected": true
+   },
+   {
+    "value": 3401462,
+    "w": "521",
+    "ring": "TQN",
+    "start": "NGR",
+    "plug": "AO BM CH DW EZ IV LS NX PR",
+    "raw": "EHYXTXFUSPNULLNULXSEREGFRIEDENECD-SXTAWF-FOW-W-TKO",
+    "index": 33938,
+    "lane": 3,
+    "header": 2,
+    "metrics": [
+     7,
+     34,
+     4,
+     742
+    ],
+    "segments": [
+     [
+      6,
+      11,
+      "NULLNU"
+     ],
+     [
+      7,
+      11,
+      "NULLNUL"
+     ],
+     [
+      7,
+      22,
+      "EGFRIED"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 3203753,
+    "w": "521",
+    "ring": "KAO",
+    "start": "UTE",
+    "plug": "AV BG CQ ER FH IP KW LY OS TU",
+    "raw": "ETSTEIJSIGUKKORIELLESTATERSTELLTW-HIQRTX-STV-R-KQT",
+    "index": 447608,
+    "lane": 5,
+    "header": 2,
+    "metrics": [
+     9,
+     32,
+     5,
+     2853
+    ],
+    "segments": [
+     [
+      6,
+      17,
+      "ELLEST"
+     ],
+     [
+      6,
+      24,
+      "TERSTE"
+     ],
+     [
+      7,
+      24,
+      "TERSTEL"
+     ],
+     [
+      8,
+      24,
+      "TERSTELL"
+     ],
+     [
+      9,
+      24,
+      "TERSTELLT"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 3203004,
+    "w": "521",
+    "ring": "EYT",
+    "start": "XWV",
+    "plug": "AM BG CQ EU FL HY IX NV OP SZ",
+    "raw": "BTLGIANHERXOSTRNERFUEHRUNGDJUPANN-WLQSNE-RBV-O-FES",
+    "index": 366754,
+    "lane": 6,
+    "header": 2,
+    "metrics": [
+     8,
+     32,
+     7,
+     1744
+    ],
+    "segments": [
+     [
+      6,
+      8,
+      "HERXOS"
+     ],
+     [
+      7,
+      8,
+      "HERXOST"
+     ],
+     [
+      7,
+      9,
+      "ERXOSTR"
+     ],
+     [
+      7,
+      19,
+      "FUEHRUN"
+     ],
+     [
+      8,
+      19,
+      "FUEHRUNG"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 3202894,
+    "w": "521",
+    "ring": "QGO",
+    "start": "UTS",
+    "plug": "AW BX FY GL HM IV KZ NR PS QT",
+    "raw": "EDRIBBSSTOFFERGNGENEUMXVEXRDURDHV-BSHERA-IAA-G-OIL",
+    "index": 344588,
+    "lane": 5,
+    "header": 2,
+    "metrics": [
+     10,
+     32,
+     5,
+     1994
+    ],
+    "segments": [
+     [
+      6,
+      6,
+      "BSSTOF"
+     ],
+     [
+      7,
+      6,
+      "BSSTOFF"
+     ],
+     [
+      8,
+      6,
+      "BSSTOFFE"
+     ],
+     [
+      9,
+      6,
+      "BSSTOFFER"
+     ],
+     [
+      10,
+      6,
+      "BSSTOFFERG"
+     ]
+    ],
+    "originally_selected": false
+   }
+  ],
+  "ten-chain": [
+   {
+    "value": 3602549,
+    "w": "521",
+    "ring": "PZC",
+    "start": "PXV",
+    "plug": "AT BJ CU DE GI HX KO NY QV RS",
+    "raw": "ERVDAIKOWAAEINSSQEMPFANGENXAYALXH-RATITT-KMZ-E-MLU",
+    "index": 430349,
+    "lane": 1,
+    "header": 3,
+    "metrics": [
+     10,
+     36,
+     7,
+     1289
+    ],
+    "segments": [
+     [
+      6,
+      11,
+      "AEINSS"
+     ],
+     [
+      6,
+      17,
+      "QEMPFA"
+     ],
+     [
+      6,
+      18,
+      "EMPFAN"
+     ],
+     [
+      7,
+      18,
+      "EMPFANG"
+     ],
+     [
+      8,
+      18,
+      "EMPFANGE"
+     ],
+     [
+      9,
+      18,
+      "EMPFANGEN"
+     ],
+     [
+      10,
+      18,
+      "EMPFANGENX"
+     ]
+    ],
+    "originally_selected": true
+   },
+   {
+    "value": 3202672,
+    "w": "521",
+    "ring": "GCS",
+    "start": "VDW",
+    "plug": "CP DI EX FJ GT KL MR OU QW SY",
+    "raw": "BEJNEVOMPANIEINSTOFZUGRASLAKGYKDI-RAFTST-LUN-C-TSF",
+    "index": 72711,
+    "lane": 7,
+    "header": 3,
+    "metrics": [
+     7,
+     32,
+     3,
+     2132
+    ],
+    "segments": [
+     [
+      6,
+      7,
+      "OMPANI"
+     ],
+     [
+      7,
+      7,
+      "OMPANIE"
+     ]
+    ],
+    "originally_selected": true
+   },
+   {
+    "value": 3201572,
+    "w": "521",
+    "ring": "SFG",
+    "start": "THM",
+    "plug": "AX BZ DK EO FL JS MQ NR TW UV",
+    "raw": "AZWMMTXALXTMRASXSIEBHMWXVIEREINSF-SFJAHW-RAB-Y-ROD",
+    "index": 62847,
+    "lane": 0,
+    "header": 3,
+    "metrics": [
+     9,
+     32,
+     5,
+     672
+    ],
+    "segments": [
+     [
+      6,
+      15,
+      "SXSIEB"
+     ],
+     [
+      6,
+      24,
+      "XVIERE"
+     ],
+     [
+      7,
+      24,
+      "XVIEREI"
+     ],
+     [
+      8,
+      24,
+      "XVIEREIN"
+     ],
+     [
+      9,
+      24,
+      "XVIEREINS"
+     ]
+    ],
+    "originally_selected": true
+   },
+   {
+    "value": 3201417,
+    "w": "521",
+    "ring": "ZNS",
+    "start": "BCY",
+    "plug": "BI CO DG EH JZ KM NU PY RV TX",
+    "raw": "AOIOAXHYXGENFUENTWAROKFUEHRERVZWI-ULHHYG-QVI-L-ESK",
+    "index": 379820,
+    "lane": 4,
+    "header": 3,
+    "metrics": [
+     8,
+     32,
+     5,
+     517
+    ],
+    "segments": [
+     [
+      6,
+      10,
+      "GENFUE"
+     ],
+     [
+      7,
+      10,
+      "GENFUEN"
+     ],
+     [
+      7,
+      23,
+      "FUEHRER"
+     ],
+     [
+      8,
+      23,
+      "FUEHRERV"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 3201141,
+    "w": "521",
+    "ring": "OFM",
+    "start": "OZE",
+    "plug": "AZ BL CU DK EY HT JM NV OR SX",
+    "raw": "KTFWENKLAMMTENXOSORBGPRXSIWSSIENT-BHARAR-GZW-N-FRX",
+    "index": 532765,
+    "lane": 2,
+    "header": 3,
+    "metrics": [
+     7,
+     32,
+     2,
+     781
+    ],
+    "segments": [
+     [
+      6,
+      5,
+      "ENKLAM"
+     ],
+     [
+      7,
+      5,
+      "ENKLAMM"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 3200903,
+    "w": "521",
+    "ring": "FEM",
+    "start": "PAW",
+    "plug": "AC BK DX EM FU GI HZ JL QT RW",
+    "raw": "DETANGRNNSXDRHIEDWESTRSVDAGAENXSO-PHPZVR-EFT-D-OXS",
+    "index": 117821,
+    "lane": 2,
+    "header": 3,
+    "metrics": [
+     6,
+     32,
+     2,
+     543
+    ],
+    "segments": [
+     [
+      6,
+      2,
+      "ETANGR"
+     ],
+     [
+      6,
+      16,
+      "EDWEST"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 3002476,
+    "w": "521",
+    "ring": "KNA",
+    "start": "EGM",
+    "plug": "AN BI CH DW EF GY MT OU QZ VX",
+    "raw": "RAJNDHERSTEWINZIGAHUSJCTEINSOXSGR-KEDIDA-AHJ-K-OAQ",
+    "index": 202950,
+    "lane": 0,
+    "header": 3,
+    "metrics": [
+     8,
+     30,
+     3,
+     1936
+    ],
+    "segments": [
+     [
+      6,
+      4,
+      "NDHERS"
+     ],
+     [
+      7,
+      4,
+      "NDHERST"
+     ],
+     [
+      8,
+      4,
+      "NDHERSTE"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 3002435,
+    "w": "521",
+    "ring": "CTM",
+    "start": "RSP",
+    "plug": "CQ DO FZ GS IY KU LX MW NR TV",
+    "raw": "IEDWESTNUTBNEIRXTERHERPGOLAERUNGW-OLVATI-ANC-D-CHA",
+    "index": 56965,
+    "lane": 2,
+    "header": 3,
+    "metrics": [
+     7,
+     30,
+     3,
+     1895
+    ],
+    "segments": [
+     [
+      6,
+      2,
+      "EDWEST"
+     ],
+     [
+      6,
+      26,
+      "LAERUN"
+     ],
+     [
+      7,
+      26,
+      "LAERUNG"
+     ]
+    ],
+    "originally_selected": true
+   },
+   {
+    "value": 3002247,
+    "w": "521",
+    "ring": "MQZ",
+    "start": "ESY",
+    "plug": "BQ CI DZ FS HK JT LV MX OR WY",
+    "raw": "LETUSGESQLTENBESUXVDREXSTUHLRENGK-LFWWNA-EYM-G-MMX",
+    "index": 104746,
+    "lane": 7,
+    "header": 3,
+    "metrics": [
+     7,
+     30,
+     3,
+     1707
+    ],
+    "segments": [
+     [
+      6,
+      4,
+      "USGESQ"
+     ],
+     [
+      7,
+      4,
+      "USGESQL"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 3002146,
+    "w": "521",
+    "ring": "NEF",
+    "start": "RGN",
+    "plug": "AF CK DJ GL HZ IW MT NP OQ XY",
+    "raw": "ETERLAGENXMUNIMARLAXIBESONGEIEHLV-INAVDM-HZJ-Z-TOC",
+    "index": 51583,
+    "lane": 0,
+    "header": 3,
+    "metrics": [
+     8,
+     30,
+     3,
+     1606
+    ],
+    "segments": [
+     [
+      6,
+      2,
+      "TERLAG"
+     ],
+     [
+      7,
+      2,
+      "TERLAGE"
+     ],
+     [
+      8,
+      2,
+      "TERLAGEN"
+     ]
+    ],
+    "originally_selected": true
+   }
+  ],
+  "any-plain": [
+   {
+    "value": 3692,
+    "w": "521",
+    "ring": "AQM",
+    "start": "NFW",
+    "plug": "AT BW DF EN GX IV JY KO LP MQ",
+    "raw": "EMWEITERNNDERVERPFOHARFNAMSGELTVO-SQGTTE-OPG-L-XIA",
+    "index": 216339,
+    "lane": 1,
+    "header": 2,
+    "metrics": [
+     6,
+     20,
+     2,
+     3692
+    ],
+    "segments": [
+     [
+      6,
+      3,
+      "WEITER"
+     ],
+     [
+      6,
+      11,
+      "DERVER"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 3619,
+    "w": "521",
+    "ring": "MZV",
+    "start": "PYX",
+    "plug": "AR BW DZ FG HJ IK LO QT XY",
+    "raw": "QWERVEESSOLLSTIUPAUSSUNTERNACHTVG-QUYALA-ORP-M-OMW",
+    "index": 182178,
+    "lane": 4,
+    "header": 2,
+    "metrics": [
+     5,
+     18,
+     0,
+     3619
+    ],
+    "segments": [],
+    "originally_selected": false
+   },
+   {
+    "value": 3608,
+    "w": "521",
+    "ring": "TAS",
+    "start": "PSR",
+    "plug": "AS BU DV EN FT GW HP IL MZ",
+    "raw": "DRBEIQERINNENTEGENMERIETTDEMBONSN-SWZELL-AVF-Y-SCG",
+    "index": 42004,
+    "lane": 7,
+    "header": 2,
+    "metrics": [
+     6,
+     16,
+     1,
+     3608
+    ],
+    "segments": [
+     [
+      6,
+      7,
+      "ERINNE"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 3548,
+    "w": "521",
+    "ring": "YMN",
+    "start": "LVP",
+    "plug": "AQ BG CK ET FM HY IV JZ LS NR",
+    "raw": "UBREUNDDERAUNGOOTESONEGENDYICMARK-XVEREN-XYM-R-ELX",
+    "index": 559599,
+    "lane": 6,
+    "header": 2,
+    "metrics": [
+     5,
+     6,
+     0,
+     3548
+    ],
+    "segments": [],
+    "originally_selected": false
+   },
+   {
+    "value": 3544,
+    "w": "521",
+    "ring": "CXF",
+    "start": "PXV",
+    "plug": "DY EP HO JU KN LR ST VZ WX",
+    "raw": "IESCHUSDENTAFTLINDESBERRNURVELVER-XIMIDA-DRE-N-NXM",
+    "index": 432298,
+    "lane": 3,
+    "header": 0,
+    "metrics": [
+     5,
+     12,
+     0,
+     3544
+    ],
+    "segments": [],
+    "originally_selected": false
+   },
+   {
+    "value": 3501,
+    "w": "521",
+    "ring": "NCY",
+    "start": "YXW",
+    "plug": "BE CP DZ FJ GY HT IS LU NO RW",
+    "raw": "KMEGTERKEINSCHENZYEPUNGEBEVFANNAU-WXTTER-REG-Z-OEB",
+    "index": 369827,
+    "lane": 1,
+    "header": 2,
+    "metrics": [
+     0,
+     0,
+     0,
+     3501
+    ],
+    "segments": [],
+    "originally_selected": false
+   },
+   {
+    "value": 3495,
+    "w": "521",
+    "ring": "MPV",
+    "start": "VXP",
+    "plug": "AB CE DR GV HK IX LT PZ QU",
+    "raw": "DMTNULGESTNAONDERABDVSEINSTREITSO-ILUNGU-XVI-Z-GZG",
+    "index": 455644,
+    "lane": 3,
+    "header": 2,
+    "metrics": [
+     5,
+     24,
+     0,
+     3495
+    ],
+    "segments": [],
+    "originally_selected": false
+   },
+   {
+    "value": 3475,
+    "w": "521",
+    "ring": "YTP",
+    "start": "MNO",
+    "plug": "AZ BW CP DQ EG FI HV KR SU TX",
+    "raw": "OSKOMMRKVIEBENDEISTAREIINNEVNMEIN-AQLEFE-ETA-X-RIF",
+    "index": 294306,
+    "lane": 5,
+    "header": 1,
+    "metrics": [
+     5,
+     12,
+     0,
+     3475
+    ],
+    "segments": [],
+    "originally_selected": false
+   },
+   {
+    "value": 3473,
+    "w": "521",
+    "ring": "FPN",
+    "start": "PVL",
+    "plug": "AQ BI DN ER HS JX KP LO MZ UV",
+    "raw": "GZDEMTASTSIERTIENUNGEMPAGEAUFIGST-CIQIII-ENH-U-DRI",
+    "index": 570609,
+    "lane": 4,
+    "header": 3,
+    "metrics": [
+     6,
+     22,
+     1,
+     3473
+    ],
+    "segments": [
+     [
+      6,
+      24,
+      "AGEAUF"
+     ]
+    ],
+    "originally_selected": true
+   },
+   {
+    "value": 3470,
+    "w": "521",
+    "ring": "TQN",
+    "start": "YSE",
+    "plug": "AQ DM EU FR GK HL IW OX PS TY",
+    "raw": "DGLOERUNDSFONBERMEHRLTGABDERSCHLI-RRADRL-TSZ-S-TFL",
+    "index": 152258,
+    "lane": 6,
+    "header": 3,
+    "metrics": [
+     5,
+     12,
+     0,
+     3470
+    ],
+    "segments": [],
+    "originally_selected": false
+   }
+  ],
+  "ten-plain": [
+   {
+    "value": 3473,
+    "w": "521",
+    "ring": "FPN",
+    "start": "PVL",
+    "plug": "AQ BI DN ER HS JX KP LO MZ UV",
+    "raw": "GZDEMTASTSIERTIENUNGEMPAGEAUFIGST-CIQIII-ENH-U-DRI",
+    "index": 570609,
+    "lane": 4,
+    "header": 3,
+    "metrics": [
+     6,
+     22,
+     1,
+     3473
+    ],
+    "segments": [
+     [
+      6,
+      24,
+      "AGEAUF"
+     ]
+    ],
+    "originally_selected": true
+   },
+   {
+    "value": 3470,
+    "w": "521",
+    "ring": "TQN",
+    "start": "YSE",
+    "plug": "AQ DM EU FR GK HL IW OX PS TY",
+    "raw": "DGLOERUNDSFONBERMEHRLTGABDERSCHLI-RRADRL-TSZ-S-TFL",
+    "index": 152258,
+    "lane": 6,
+    "header": 3,
+    "metrics": [
+     5,
+     12,
+     0,
+     3470
+    ],
+    "segments": [],
+    "originally_selected": false
+   },
+   {
+    "value": 3336,
+    "w": "521",
+    "ring": "QMY",
+    "start": "NGR",
+    "plug": "AU BK CM DV EY GJ HO IX LT NZ",
+    "raw": "BXUHDERHALTENBENUNGEWEBENQETIEXJB-ZQGROC-REN-J-SLQ",
+    "index": 34472,
+    "lane": 0,
+    "header": 3,
+    "metrics": [
+     8,
+     24,
+     3,
+     3336
+    ],
+    "segments": [
+     [
+      6,
+      6,
+      "ERHALT"
+     ],
+     [
+      7,
+      6,
+      "ERHALTE"
+     ],
+     [
+      8,
+      6,
+      "ERHALTEN"
+     ]
+    ],
+    "originally_selected": true
+   },
+   {
+    "value": 3335,
+    "w": "521",
+    "ring": "CKT",
+    "start": "CBM",
+    "plug": "AE BY CG DJ HW IR KU MV OZ ST",
+    "raw": "FKENDERHACHENAZMXINSTANENSTEVIERE-DZSOUU-FQF-M-KGQ",
+    "index": 387545,
+    "lane": 7,
+    "header": 3,
+    "metrics": [
+     5,
+     18,
+     0,
+     3335
+    ],
+    "segments": [],
+    "originally_selected": true
+   },
+   {
+    "value": 3257,
+    "w": "521",
+    "ring": "CAV",
+    "start": "ZFX",
+    "plug": "AG BJ DF EI HT KS LR OU QX VZ",
+    "raw": "MIKIENIENDIEDTESWEVABIENENFRIEBED-EMSEIT-LJN-F-ADO",
+    "index": 89523,
+    "lane": 7,
+    "header": 3,
+    "metrics": [
+     5,
+     12,
+     0,
+     3257
+    ],
+    "segments": [],
+    "originally_selected": true
+   },
+   {
+    "value": 3227,
+    "w": "521",
+    "ring": "SXP",
+    "start": "DGJ",
+    "plug": "BI CS DO EG FN JV KR LX MY PZ",
+    "raw": "ZYSUNNTESRREINLERAUCCOSTOPPERSRHE-QIEBER-FYI-I-AUB",
+    "index": 389091,
+    "lane": 6,
+    "header": 3,
+    "metrics": [
+     0,
+     0,
+     0,
+     3227
+    ],
+    "segments": [],
+    "originally_selected": true
+   },
+   {
+    "value": 3210,
+    "w": "521",
+    "ring": "MGV",
+    "start": "BVC",
+    "plug": "AT BI CH EX FY KQ LR MU NP VZ",
+    "raw": "IDREINDFESTEEZZUGXREUSETZENTJEDER-JJBBVI-TCE-Q-MCW",
+    "index": 161944,
+    "lane": 1,
+    "header": 3,
+    "metrics": [
+     7,
+     20,
+     2,
+     3210
+    ],
+    "segments": [
+     [
+      6,
+      21,
+      "USETZE"
+     ],
+     [
+      7,
+      21,
+      "USETZEN"
+     ]
+    ],
+    "originally_selected": true
+   },
+   {
+    "value": 3168,
+    "w": "521",
+    "ring": "NMF",
+    "start": "IJK",
+    "plug": "AO BL CM DY EQ GR HZ IX JW KU",
+    "raw": "DVBRMERNEQROERDIERTWDIEINENENEMAS-ROWIPP-ACL-L-ARZ",
+    "index": 284082,
+    "lane": 4,
+    "header": 3,
+    "metrics": [
+     5,
+     6,
+     0,
+     3168
+    ],
+    "segments": [],
+    "originally_selected": true
+   },
+   {
+    "value": 3141,
+    "w": "521",
+    "ring": "ZAT",
+    "start": "PAW",
+    "plug": "BP CJ DW EY FH GL IN MR OV QS",
+    "raw": "XZIEINERVIERINEINMZFEIZAUSHAMTSEI-VNUDVS-EQG-U-ESG",
+    "index": 114483,
+    "lane": 5,
+    "header": 3,
+    "metrics": [
+     6,
+     10,
+     1,
+     3141
+    ],
+    "segments": [
+     [
+      6,
+      7,
+      "ERVIER"
+     ]
+    ],
+    "originally_selected": true
+   },
+   {
+    "value": 3124,
+    "w": "521",
+    "ring": "FEV",
+    "start": "MLK",
+    "plug": "AS CR DU EX GO JK MP NV QZ TY",
+    "raw": "FDUUZTODERAUERWIRDWILXHHALTUENSAU-EEINRI-TAB-B-AQU",
+    "index": 293254,
+    "lane": 7,
+    "header": 3,
+    "metrics": [
+     5,
+     6,
+     0,
+     3124
+    ],
+    "segments": [],
+    "originally_selected": true
+   }
+  ],
+  "any-blend": [
+   {
+    "value": 6019,
+    "w": "521",
+    "ring": "KAO",
+    "start": "UTE",
+    "plug": "AV BG CQ ER FH IP KW LY OS TU",
+    "raw": "ETSTEIJSIGUKKORIELLESTATERSTELLTW-HIQRTX-STV-R-KQT",
+    "index": 447608,
+    "lane": 5,
+    "header": 2,
+    "metrics": [
+     9,
+     32,
+     5,
+     2853
+    ],
+    "segments": [
+     [
+      6,
+      17,
+      "ELLEST"
+     ],
+     [
+      6,
+      24,
+      "TERSTE"
+     ],
+     [
+      7,
+      24,
+      "TERSTEL"
+     ],
+     [
+      8,
+      24,
+      "TERSTELL"
+     ],
+     [
+      9,
+      24,
+      "TERSTELLT"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 5923,
+    "w": "521",
+    "ring": "PYX",
+    "start": "XYP",
+    "plug": "BY CT DM EU GQ HS JK NR PX",
+    "raw": "ADQERSTENTERSTENQREUARMANVORALGWU-DAHXGU-IMF-U-SAN",
+    "index": 189632,
+    "lane": 2,
+    "header": 3,
+    "metrics": [
+     7,
+     30,
+     5,
+     2995
+    ],
+    "segments": [
+     [
+      6,
+      3,
+      "QERSTE"
+     ],
+     [
+      6,
+      4,
+      "ERSTEN"
+     ],
+     [
+      6,
+      9,
+      "NTERST"
+     ],
+     [
+      7,
+      9,
+      "NTERSTE"
+     ]
+    ],
+    "originally_selected": true
+   },
+   {
+    "value": 5761,
+    "w": "521",
+    "ring": "OVK",
+    "start": "LJZ",
+    "plug": "AP BV DU EZ HJ IY KW MN OS RX",
+    "raw": "RQVIEBENWIKIANAMIEGEREINUUKUNGSAD-TUEINE-XZX-M-VFR",
+    "index": 26710,
+    "lane": 5,
+    "header": 2,
+    "metrics": [
+     7,
+     26,
+     2,
+     3257
+    ],
+    "segments": [
+     [
+      6,
+      4,
+      "IEBENW"
+     ],
+     [
+      7,
+      4,
+      "IEBENWI"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 5732,
+    "w": "521",
+    "ring": "QMY",
+    "start": "NGR",
+    "plug": "AU BK CM DV EY GJ HO IX LT NZ",
+    "raw": "BXUHDERHALTENBENUNGEWEBENQETIEXJB-ZQGROC-REN-J-SLQ",
+    "index": 34472,
+    "lane": 0,
+    "header": 3,
+    "metrics": [
+     8,
+     24,
+     3,
+     3336
+    ],
+    "segments": [
+     [
+      6,
+      6,
+      "ERHALT"
+     ],
+     [
+      7,
+      6,
+      "ERHALTE"
+     ],
+     [
+      8,
+      6,
+      "ERHALTEN"
+     ]
+    ],
+    "originally_selected": true
+   },
+   {
+    "value": 5705,
+    "w": "521",
+    "ring": "MPV",
+    "start": "VXP",
+    "plug": "AB CE DR GV HK IX LT PZ QU",
+    "raw": "DMTNULGESTNAONDERABDVSEINSTREITSO-ILUNGU-XVI-Z-GZG",
+    "index": 455644,
+    "lane": 3,
+    "header": 2,
+    "metrics": [
+     5,
+     24,
+     0,
+     3495
+    ],
+    "segments": [],
+    "originally_selected": false
+   },
+   {
+    "value": 5652,
+    "w": "521",
+    "ring": "AQM",
+    "start": "NFW",
+    "plug": "AT BW DF EN GX IV JY KO LP MQ",
+    "raw": "EMWEITERNNDERVERPFOHARFNAMSGELTVO-SQGTTE-OPG-L-XIA",
+    "index": 216339,
+    "lane": 1,
+    "header": 2,
+    "metrics": [
+     6,
+     20,
+     2,
+     3692
+    ],
+    "segments": [
+     [
+      6,
+      3,
+      "WEITER"
+     ],
+     [
+      6,
+      11,
+      "DERVER"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 5575,
+    "w": "521",
+    "ring": "FPN",
+    "start": "PVL",
+    "plug": "AQ BI DN ER HS JX KP LO MZ UV",
+    "raw": "GZDEMTASTSIERTIENUNGEMPAGEAUFIGST-CIQIII-ENH-U-DRI",
+    "index": 570609,
+    "lane": 4,
+    "header": 3,
+    "metrics": [
+     6,
+     22,
+     1,
+     3473
+    ],
+    "segments": [
+     [
+      6,
+      24,
+      "AGEAUF"
+     ]
+    ],
+    "originally_selected": true
+   },
+   {
+    "value": 5496,
+    "w": "521",
+    "ring": "VNP",
+    "start": "XBL",
+    "plug": "AE CN DY GH IM KU LV OX PS TZ",
+    "raw": "WZZWHSTAYAERSTARUNDMELDTEINSSIZKI-IHXMIT-TAH-K-WDN",
+    "index": 551902,
+    "lane": 2,
+    "header": 1,
+    "metrics": [
+     7,
+     30,
+     3,
+     2624
+    ],
+    "segments": [
+     [
+      6,
+      18,
+      "NDMELD"
+     ],
+     [
+      6,
+      24,
+      "TEINSS"
+     ],
+     [
+      7,
+      24,
+      "TEINSSI"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 5495,
+    "w": "521",
+    "ring": "VQM",
+    "start": "CSQ",
+    "plug": "BT CJ DQ EI FU GW HM LO SZ VX",
+    "raw": "VHLENMINSAMMWIQEUEDERINNMONVNGABE-BUYRES-ESP-P-TDM",
+    "index": 13299,
+    "lane": 0,
+    "header": 3,
+    "metrics": [
+     6,
+     28,
+     1,
+     2883
+    ],
+    "segments": [
+     [
+      6,
+      19,
+      "DERINN"
+     ]
+    ],
+    "originally_selected": true
+   },
+   {
+    "value": 5394,
+    "w": "521",
+    "ring": "SQT",
+    "start": "OZE",
+    "plug": "CJ DK EQ FM HN IS LZ RV TY WX",
+    "raw": "EIINIERVERLUTAXTSCHEDVARKURSAUENS-SIHBEJ-MGC-K-NGH",
+    "index": 531935,
+    "lane": 6,
+    "header": 2,
+    "metrics": [
+     8,
+     24,
+     3,
+     2998
+    ],
+    "segments": [
+     [
+      6,
+      14,
+      "AXTSCH"
+     ],
+     [
+      7,
+      14,
+      "AXTSCHE"
+     ],
+     [
+      8,
+      14,
+      "AXTSCHED"
+     ]
+    ],
+    "originally_selected": false
+   }
+  ],
+  "ten-blend": [
+   {
+    "value": 5732,
+    "w": "521",
+    "ring": "QMY",
+    "start": "NGR",
+    "plug": "AU BK CM DV EY GJ HO IX LT NZ",
+    "raw": "BXUHDERHALTENBENUNGEWEBENQETIEXJB-ZQGROC-REN-J-SLQ",
+    "index": 34472,
+    "lane": 0,
+    "header": 3,
+    "metrics": [
+     8,
+     24,
+     3,
+     3336
+    ],
+    "segments": [
+     [
+      6,
+      6,
+      "ERHALT"
+     ],
+     [
+      7,
+      6,
+      "ERHALTE"
+     ],
+     [
+      8,
+      6,
+      "ERHALTEN"
+     ]
+    ],
+    "originally_selected": true
+   },
+   {
+    "value": 5575,
+    "w": "521",
+    "ring": "FPN",
+    "start": "PVL",
+    "plug": "AQ BI DN ER HS JX KP LO MZ UV",
+    "raw": "GZDEMTASTSIERTIENUNGEMPAGEAUFIGST-CIQIII-ENH-U-DRI",
+    "index": 570609,
+    "lane": 4,
+    "header": 3,
+    "metrics": [
+     6,
+     22,
+     1,
+     3473
+    ],
+    "segments": [
+     [
+      6,
+      24,
+      "AGEAUF"
+     ]
+    ],
+    "originally_selected": true
+   },
+   {
+    "value": 5495,
+    "w": "521",
+    "ring": "VQM",
+    "start": "CSQ",
+    "plug": "BT CJ DQ EI FU GW HM LO SZ VX",
+    "raw": "VHLENMINSAMMWIQEUEDERINNMONVNGABE-BUYRES-ESP-P-TDM",
+    "index": 13299,
+    "lane": 0,
+    "header": 3,
+    "metrics": [
+     6,
+     28,
+     1,
+     2883
+    ],
+    "segments": [
+     [
+      6,
+      19,
+      "DERINN"
+     ]
+    ],
+    "originally_selected": true
+   },
+   {
+    "value": 5344,
+    "w": "521",
+    "ring": "SPZ",
+    "start": "UGC",
+    "plug": "AC BG DY EM HL IZ NV OR PU SW",
+    "raw": "ZAETWPISEINENKOMMSUEDANONXEINERSC-EKOPFO-KNT-G-MTW",
+    "index": 66826,
+    "lane": 1,
+    "header": 3,
+    "metrics": [
+     6,
+     24,
+     1,
+     3072
+    ],
+    "segments": [
+     [
+      6,
+      12,
+      "ENKOMM"
+     ]
+    ],
+    "originally_selected": true
+   },
+   {
+    "value": 5298,
+    "w": "521",
+    "ring": "MSP",
+    "start": "QDB",
+    "plug": "AW BL CU EN FS GM HR IX KT OV",
+    "raw": "SHOHERSTERFIGUNRINGENONEYRAFVORKS-XRJCWA-HUZ-Z-JPL",
+    "index": 231217,
+    "lane": 3,
+    "header": 3,
+    "metrics": [
+     7,
+     24,
+     5,
+     2880
+    ],
+    "segments": [
+     [
+      6,
+      4,
+      "HERSTE"
+     ],
+     [
+      6,
+      5,
+      "ERSTER"
+     ],
+     [
+      7,
+      5,
+      "ERSTERF"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 5204,
+    "w": "521",
+    "ring": "MGV",
+    "start": "BVC",
+    "plug": "AT BI CH EX FY KQ LR MU NP VZ",
+    "raw": "IDREINDFESTEEZZUGXREUSETZENTJEDER-JJBBVI-TCE-Q-MCW",
+    "index": 161944,
+    "lane": 1,
+    "header": 3,
+    "metrics": [
+     7,
+     20,
+     2,
+     3210
+    ],
+    "segments": [
+     [
+      6,
+      21,
+      "USETZE"
+     ],
+     [
+      7,
+      21,
+      "USETZEN"
+     ]
+    ],
+    "originally_selected": true
+   },
+   {
+    "value": 5201,
+    "w": "521",
+    "ring": "ECA",
+    "start": "OGY",
+    "plug": "AY BH CG DN IQ KS LU MV OX TW",
+    "raw": "OFUEHRBNDGNCTDERDERTETENBEVERKEEA-JKQMDP-VXC-D-RFZ",
+    "index": 489345,
+    "lane": 7,
+    "header": 3,
+    "metrics": [
+     6,
+     26,
+     2,
+     2731
+    ],
+    "segments": [
+     [
+      6,
+      2,
+      "FUEHRB"
+     ],
+     [
+      6,
+      16,
+      "RDERTE"
+     ]
+    ],
+    "originally_selected": false
+   },
+   {
+    "value": 5174,
+    "w": "521",
+    "ring": "GCS",
+    "start": "VDW",
+    "plug": "CP DI EX FJ GT KL MR OU QW SY",
+    "raw": "BEJNEVOMPANIEINSTOFZUGRASLAKGYKDI-RAFTST-LUN-C-TSF",
+    "index": 72711,
+    "lane": 7,
+    "header": 3,
+    "metrics": [
+     7,
+     32,
+     3,
+     2132
+    ],
+    "segments": [
+     [
+      6,
+      7,
+      "OMPANI"
+     ],
+     [
+      7,
+      7,
+      "OMPANIE"
+     ]
+    ],
+    "originally_selected": true
+   },
+   {
+    "value": 5166,
+    "w": "521",
+    "ring": "QKE",
+    "start": "OJB",
+    "plug": "AN FJ GP HQ IS KW LU MV OY TX",
+    "raw": "NGENWESWEITERNMITXEKUIERFLATMKNXE-SBRHAR-TAC-I-WTQ",
+    "index": 38578,
+    "lane": 3,
+    "header": 3,
+    "metrics": [
+     6,
+     26,
+     2,
+     2696
+    ],
+    "segments": [
+     [
+      6,
+      1,
+      "NGENWE"
+     ],
+     [
+      6,
+      8,
+      "WEITER"
+     ]
+    ],
+    "originally_selected": true
+   },
+   {
+    "value": 5105,
+    "w": "521",
+    "ring": "FVG",
+    "start": "QSC",
+    "plug": "AT BD CJ EF GH IZ LR QY SW UV",
+    "raw": "XIBREINSXUMSICHUBCNDERSTCCELEGANF-AERSTA-IQZ-I-AAO",
+    "index": 48312,
+    "lane": 7,
+    "header": 3,
+    "metrics": [
+     6,
+     22,
+     1,
+     3003
+    ],
+    "segments": [
+     [
+      6,
+      4,
+      "REINSX"
+     ]
+    ],
+    "originally_selected": true
+   }
+  ]
+ },
+ "seconds": 4.6
+}

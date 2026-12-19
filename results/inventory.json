@@ -1,0 +1,2274 @@
+{
+ "snapshot": "2026-12-18T23:53:28+00:00",
+ "menu_jobs": {
+  "EHSTQ": 10025,
+  "RXPSB": 12098,
+  "KLJBO": 12992,
+  "LXACA": 6657,
+  "BYQMZ": 0,
+  "FKQLZ": 0,
+  "XFEDT": 1
+ },
+ "campaigns": [
+  {
+   "tag": "by1",
+   "target": "BYQMZ",
+   "kind": "normalized no",
+   "ref": "B",
+   "n": 167,
+   "done": 60,
+   "planned": 60,
+   "remaining": "",
+   "count": 27418560,
+   "restarts": 3,
+   "moves": 3700,
+   "stored": 990000,
+   "internal_visits": 0,
+   "lane_trials": 0,
+   "unique_terminal": 0,
+   "terminal_fits": 0,
+   "review": "by1 60 orders. Reviewed 990000 retained candidates, 28388 distinct boards+paths with an indicator fit, 450 with a flagged operator start. THESE ARE UNVERIFIED.",
+   "settings_sha256": "61388ce9ba97873253bf8378c8f0ca5fd0701ae996506c0c050a01c3d1bbe767"
+  },
+  {
+   "tag": "e1",
+   "target": "EHSTQ",
+   "kind": "normalized no",
+   "ref": "B",
+   "n": 52,
+   "done": 60,
+   "planned": 60,
+   "remaining": "",
+   "count": 27418560,
+   "restarts": 16,
+   "moves": 9100,
+   "stored": 4200000,
+   "internal_visits": 0,
+   "lane_trials": 0,
+   "unique_terminal": 0,
+   "terminal_fits": 0,
+   "review": "e1 60 orders. Reviewed 4200000 retained candidates, 146350 distinct boards+paths with an indicator fit, 2045 with a flagged operator start. THESE ARE UNVERIFIED.",
+   "settings_sha256": "d3d3365a8e95c19ff14d4f3df8cf9a0a44de3e8373577619a68d6d59b8b9ffaf"
+  },
+  {
+   "tag": "e2",
+   "target": "EHSTQ",
+   "kind": "normalized slow",
+   "ref": "B",
+   "n": 52,
+   "done": 60,
+   "planned": 60,
+   "remaining": "",
+   "count": 53782560,
+   "restarts": 8,
+   "moves": 8800,
+   "stored": 5100000,
+   "internal_visits": 0,
+   "lane_trials": 0,
+   "unique_terminal": 0,
+   "terminal_fits": 0,
+   "review": "e2 60 orders. Reviewed 5100000 retained candidates, 7798 distinct boards+paths with an indicator fit, 137 with a flagged operator start. THESE ARE UNVERIFIED.",
+   "settings_sha256": "ea7a4c4745f3dc1265c761ef38f9178e8be968f7c15f5a41de853e5206a51b3b"
+  },
+  {
+   "tag": "e3",
+   "target": "EHSTQ",
+   "kind": "normalized no plus every header fit",
+   "ref": "B",
+   "n": 52,
+   "done": 60,
+   "planned": 60,
+   "remaining": "",
+   "count": 27418560,
+   "restarts": 16,
+   "moves": 10800,
+   "stored": 21624320,
+   "internal_visits": 0,
+   "lane_trials": 438696960,
+   "unique_terminal": 436691932,
+   "terminal_fits": 15197889,
+   "review": "e3 60 orders. Reviewed 21624320 retained candidates, 15197889 distinct boards+paths with an indicator fit, 212837 with a flagged operator start. THESE ARE UNVERIFIED.",
+   "settings_sha256": "3c40cef4e598c78b4b0794ed2b05434d719c111cb80b88c3b3799a38aa754b3f"
+  },
+  {
+   "tag": "eh1",
+   "target": "EHSTQ",
+   "kind": "physical",
+   "ref": "B",
+   "n": 52,
+   "done": 60,
+   "planned": 60,
+   "remaining": "",
+   "count": 2812500,
+   "restarts": 8,
+   "moves": 8500,
+   "stored": 1500000,
+   "internal_visits": 0,
+   "lane_trials": 0,
+   "unique_terminal": 0,
+   "terminal_fits": 0,
+   "review": "eh1 60 orders. Reviewed 1500000 retained candidates, 1500000 distinct boards+paths with an indicator fit, 21583 with a flagged operator start. THESE ARE UNVERIFIED.",
+   "settings_sha256": "35b09db7591dfd14ca312ca026413d5716409d64bfda59cf1ce409a8301a2500"
+  },
+  {
+   "tag": "ej1",
+   "target": "EHSTQ",
+   "kind": "physical",
+   "ref": "B",
+   "n": 52,
+   "done": 60,
+   "planned": 60,
+   "remaining": "",
+   "count": 67392000,
+   "restarts": 8,
+   "moves": 8900,
+   "stored": 8100000,
+   "internal_visits": 0,
+   "lane_trials": 0,
+   "unique_terminal": 0,
+   "terminal_fits": 0,
+   "review": "ej1 60 orders. Reviewed 8100000 retained candidates, 8100000 distinct boards+paths with an indicator fit, 7534156 with a flagged operator start. THESE ARE UNVERIFIED.",
+   "settings_sha256": "070f32b3d8bbd0fa435d18fdc787f920016423a0aa3f2495e1693760b81c3556"
+  },
+  {
+   "tag": "ej1p",
+   "target": "EHSTQ",
+   "kind": "physical repair",
+   "ref": "B",
+   "n": 52,
+   "done": 60,
+   "planned": 60,
+   "remaining": "",
+   "count": 1800000,
+   "restarts": 0,
+   "moves": 0,
+   "stored": 624270,
+   "internal_visits": 750273418,
+   "lane_trials": 0,
+   "unique_terminal": 0,
+   "terminal_fits": 0,
+   "review": "",
+   "settings_sha256": "1f9d592138f7dfea1c6358928f654d662679e915f4cbc30bf5d9acda578135b7"
+  },
+  {
+   "tag": "ej2",
+   "target": "EHSTQ",
+   "kind": "physical with every restart saved",
+   "ref": "B",
+   "n": 52,
+   "done": 60,
+   "planned": 60,
+   "remaining": "",
+   "count": 59904000,
+   "restarts": 8,
+   "moves": 8200,
+   "stored": 8518244,
+   "internal_visits": 0,
+   "lane_trials": 479232000,
+   "unique_terminal": 474711030,
+   "terminal_fits": 346757249,
+   "review": "",
+   "settings_sha256": "76c294ba74e70d8eeed5179b70b3288b08b9ee14cdf42686b8c88cb454a9d80e"
+  },
+  {
+   "tag": "ej2p",
+   "target": "EHSTQ",
+   "kind": "physical repair",
+   "ref": "B",
+   "n": 52,
+   "done": 60,
+   "planned": 60,
+   "remaining": "",
+   "count": 8518244,
+   "restarts": 0,
+   "moves": 0,
+   "stored": 2400000,
+   "internal_visits": 3723229335,
+   "lane_trials": 0,
+   "unique_terminal": 0,
+   "terminal_fits": 0,
+   "review": "",
+   "settings_sha256": "b0030bebf0a0752c5da8ac3ad2e1fe908edaf1a115a04cf760ebb5c6ac50547f"
+  },
+  {
+   "tag": "fk1",
+   "target": "FKQLZ",
+   "kind": "normalized no",
+   "ref": "B",
+   "n": 107,
+   "done": 60,
+   "planned": 60,
+   "remaining": "",
+   "count": 27418560,
+   "restarts": 4,
+   "moves": 4450,
+   "stored": 900000,
+   "internal_visits": 0,
+   "lane_trials": 0,
+   "unique_terminal": 0,
+   "terminal_fits": 0,
+   "review": "fk1 60 orders. Reviewed 900000 retained candidates, 28631 distinct boards+paths with an indicator fit, 420 with a flagged operator start. THESE ARE UNVERIFIED.",
+   "settings_sha256": "d174fe3aea4dde879efe4e30b95e9706fba4a4c42a9beea1a7308f737282a245"
+  },
+  {
+   "tag": "gap-archive",
+   "target": "DEROP",
+   "kind": "physical with two extra gaps",
+   "ref": "B",
+   "n": 107,
+   "done": 1,
+   "planned": 1,
+   "remaining": "",
+   "count": 15600,
+   "restarts": 6,
+   "moves": 6000,
+   "stored": 800,
+   "internal_visits": 0,
+   "lane_trials": 0,
+   "unique_terminal": 0,
+   "terminal_fits": 0,
+   "review": "",
+   "settings_sha256": "b5cd91cd21179f264495d4be5b58b51cefae84f2cc5a847d089f5b20e09a784d"
+  },
+  {
+   "tag": "joint-archive",
+   "target": "AWTZK",
+   "kind": "physical with every restart saved",
+   "ref": "B",
+   "n": 49,
+   "done": 1,
+   "planned": 1,
+   "remaining": "",
+   "count": 4080,
+   "restarts": 8,
+   "moves": 8900,
+   "stored": 322,
+   "internal_visits": 0,
+   "lane_trials": 32640,
+   "unique_terminal": 32213,
+   "terminal_fits": 20469,
+   "review": "",
+   "settings_sha256": "ff16d6ce2182891a71233bcd25239d4571943a45c3e2d7a8779e6f32ff76f829"
+  },
+  {
+   "tag": "joint-pilot",
+   "target": "AWTZK",
+   "kind": "physical-all-lanes",
+   "ref": "B",
+   "n": 49,
+   "done": 1,
+   "planned": 1,
+   "remaining": "",
+   "count": 383520,
+   "restarts": 8,
+   "moves": 230,
+   "stored": 34788,
+   "internal_visits": 0,
+   "lane_trials": 3068160,
+   "unique_terminal": 3068144,
+   "terminal_fits": 1312286,
+   "review": "",
+   "settings_sha256": "89eff43394b530d0ce49806f03d35f2cfe625befe5579282b5eb7bac5fc30e9c"
+  },
+  {
+   "tag": "k1",
+   "target": "KLJBO",
+   "kind": "normalized no",
+   "ref": "B",
+   "n": 50,
+   "done": 60,
+   "planned": 60,
+   "remaining": "",
+   "count": 27418560,
+   "restarts": 16,
+   "moves": 10400,
+   "stored": 4500000,
+   "internal_visits": 0,
+   "lane_trials": 0,
+   "unique_terminal": 0,
+   "terminal_fits": 0,
+   "review": "k1 60 orders. Reviewed 4500000 retained candidates, 158812 distinct boards+paths with an indicator fit, 2264 with a flagged operator start. THESE ARE UNVERIFIED.",
+   "settings_sha256": "691bba861c9e1d824325462943de9e88d82ac69f1028e0ccd2db88a4a50d1f8c"
+  },
+  {
+   "tag": "k2",
+   "target": "KLJBO",
+   "kind": "normalized slow",
+   "ref": "B",
+   "n": 50,
+   "done": 60,
+   "planned": 60,
+   "remaining": "",
+   "count": 51673440,
+   "restarts": 8,
+   "moves": 8200,
+   "stored": 5400000,
+   "internal_visits": 0,
+   "lane_trials": 0,
+   "unique_terminal": 0,
+   "terminal_fits": 0,
+   "review": "k2 60 orders. Reviewed 5400000 retained candidates, 7492 distinct boards+paths with an indicator fit, 111 with a flagged operator start. THESE ARE UNVERIFIED.",
+   "settings_sha256": "7aadb5472dd72ef003b6f54e96c9e1a611d55191ca817de9741f58a819749d2d"
+  },
+  {
+   "tag": "k3",
+   "target": "KLJBO",
+   "kind": "physical",
+   "ref": "B",
+   "n": 50,
+   "done": 60,
+   "planned": 60,
+   "remaining": "",
+   "count": 24235200,
+   "restarts": 8,
+   "moves": 9800,
+   "stored": 6000000,
+   "internal_visits": 0,
+   "lane_trials": 0,
+   "unique_terminal": 0,
+   "terminal_fits": 0,
+   "review": "k3 60 orders. Reviewed 6000000 retained candidates, 6000000 distinct boards+paths with an indicator fit, 5391416 with a flagged operator start. THESE ARE UNVERIFIED.",
+   "settings_sha256": "83196741bf0f7037b442dd3ed4b874d3a4e27050b110631c2635b8949eed0653"
+  },
+  {
+   "tag": "k3p",
+   "target": "KLJBO",
+   "kind": "physical repair",
+   "ref": "B",
+   "n": 50,
+   "done": 60,
+   "planned": 60,
+   "remaining": "",
+   "count": 1440000,
+   "restarts": 0,
+   "moves": 0,
+   "stored": 504839,
+   "internal_visits": 610494730,
+   "lane_trials": 0,
+   "unique_terminal": 0,
+   "terminal_fits": 0,
+   "review": "",
+   "settings_sha256": "f52501f007cf0e1e78242f9e9fc1aff858008b4963571bad272ca79255409b00"
+  },
+  {
+   "tag": "k4",
+   "target": "KLJBO",
+   "kind": "physical with every restart saved",
+   "ref": "B",
+   "n": 50,
+   "done": 60,
+   "planned": 60,
+   "remaining": "",
+   "count": 34516800,
+   "restarts": 8,
+   "moves": 8900,
+   "stored": 6932213,
+   "internal_visits": 0,
+   "lane_trials": 276134400,
+   "unique_terminal": 273821810,
+   "terminal_fits": 211051199,
+   "review": "",
+   "settings_sha256": "d32da7976a4f0ef6b2805b004df4729d2ac161e049c9519ed58ce955e5f283ee"
+  },
+  {
+   "tag": "k4p",
+   "target": "KLJBO",
+   "kind": "physical repair",
+   "ref": "B",
+   "n": 50,
+   "done": 60,
+   "planned": 60,
+   "remaining": "",
+   "count": 6932213,
+   "restarts": 0,
+   "moves": 0,
+   "stored": 2400000,
+   "internal_visits": 3076866282,
+   "lane_trials": 0,
+   "unique_terminal": 0,
+   "terminal_fits": 0,
+   "review": "",
+   "settings_sha256": "ad0030f2f4267f4315509c5d0571c31c66cc861dc3db304216381abe2ada0725"
+  },
+  {
+   "tag": "lanes-tiny",
+   "target": "JBIYH",
+   "kind": "normalized 21:22 plus every header fit",
+   "ref": "B",
+   "n": 55,
+   "done": 1,
+   "planned": 1,
+   "remaining": "",
+   "count": 17576,
+   "restarts": 16,
+   "moves": 260,
+   "stored": 11911,
+   "internal_visits": 0,
+   "lane_trials": 281216,
+   "unique_terminal": 281215,
+   "terminal_fits": 10275,
+   "review": "lanes-tiny 1 orders. Reviewed 11911 retained candidates, 10275 distinct boards+paths with an indicator fit, 199 with a flagged operator start. THESE ARE UNVERIFIED.",
+   "settings_sha256": "ec3137e898f41c4ca8ec89d394c8e5506f30b72a8e5615215506b5af7088ccf6"
+  },
+  {
+   "tag": "r1",
+   "target": "RXPSB",
+   "kind": "normalized no",
+   "ref": "B",
+   "n": 107,
+   "done": 60,
+   "planned": 60,
+   "remaining": "",
+   "count": 27418560,
+   "restarts": 4,
+   "moves": 4600,
+   "stored": 2400000,
+   "internal_visits": 0,
+   "lane_trials": 0,
+   "unique_terminal": 0,
+   "terminal_fits": 0,
+   "review": "r1 60 orders. Reviewed 2400000 retained candidates, 76668 distinct boards+paths with an indicator fit, 1201 with a flagged operator start. THESE ARE UNVERIFIED.",
+   "settings_sha256": "60244e60e0a3ef77c8fac39f42ab00888a8b8559162318ee06055a0d1214c5a4"
+  },
+  {
+   "tag": "r2",
+   "target": "RXPSB",
+   "kind": "two extra gaps",
+   "ref": "B",
+   "n": 107,
+   "done": 60,
+   "planned": 60,
+   "remaining": "",
+   "count": 27418560,
+   "restarts": 4,
+   "moves": 8700,
+   "stored": 1800000,
+   "internal_visits": 0,
+   "lane_trials": 0,
+   "unique_terminal": 0,
+   "terminal_fits": 0,
+   "review": "r2 1800000 retained boards, 57291 compatible with indicator. Two hypothetical extra erasures in each line.",
+   "settings_sha256": "e85a9533363ad3f938d48c1a145c575ea722d9d181cacafc2daa95cbbfb06823"
+  },
+  {
+   "tag": "rj1",
+   "target": "RXPSB",
+   "kind": "physical",
+   "ref": "B",
+   "n": 107,
+   "done": 32,
+   "planned": 32,
+   "remaining": "",
+   "count": 33663168,
+   "restarts": 8,
+   "moves": 6100,
+   "stored": 1920000,
+   "internal_visits": 0,
+   "lane_trials": 0,
+   "unique_terminal": 0,
+   "terminal_fits": 0,
+   "review": "rj1 32 orders. Reviewed 1920000 retained candidates, 1920000 distinct boards+paths with an indicator fit, 1727735 with a flagged operator start. THESE ARE UNVERIFIED.",
+   "settings_sha256": "5a7f84dbb1be6c8070fd7d1665c921c22be6d85588e6e54abc27f2fc6fcf3389"
+  },
+  {
+   "tag": "rj1p",
+   "target": "RXPSB",
+   "kind": "physical repair",
+   "ref": "B",
+   "n": 107,
+   "done": 32,
+   "planned": 32,
+   "remaining": "",
+   "count": 960000,
+   "restarts": 0,
+   "moves": 0,
+   "stored": 349932,
+   "internal_visits": 404112401,
+   "lane_trials": 0,
+   "unique_terminal": 0,
+   "terminal_fits": 0,
+   "review": "",
+   "settings_sha256": "1f59cc20e9d0462d528ec58f2c0e7affe5a86d05a2bf3b2277ba7678c7755557"
+  },
+  {
+   "tag": "rjg1",
+   "target": "RXPSB",
+   "kind": "physical with two extra gaps",
+   "ref": "B",
+   "n": 107,
+   "done": 32,
+   "planned": 32,
+   "remaining": "",
+   "count": 14621376,
+   "restarts": 8,
+   "moves": 4270,
+   "stored": 1120000,
+   "internal_visits": 0,
+   "lane_trials": 0,
+   "unique_terminal": 0,
+   "terminal_fits": 0,
+   "review": "rjg1 1120000 retained boards, 1120000 compatible with indicator. Two hypothetical extra erasures in each line.",
+   "settings_sha256": "d1397f9e4efc491850a7706428c1284a8875b8a6298a004eca257fc69fb2de88"
+  },
+  {
+   "tag": "rjg1p",
+   "target": "RXPSB",
+   "kind": "four-gram two-gap repair",
+   "ref": "B",
+   "n": 107,
+   "done": 32,
+   "planned": 32,
+   "remaining": "",
+   "count": 1120000,
+   "restarts": 0,
+   "moves": 0,
+   "stored": 1099721,
+   "internal_visits": 609550453,
+   "lane_trials": 0,
+   "unique_terminal": 0,
+   "terminal_fits": 0,
+   "review": "",
+   "settings_sha256": "b6932fa1025660b8e7ec17520b6268d265b8b0ec9999014b901c8ff1c96f7dd8"
+  },
+  {
+   "tag": "rjg2",
+   "target": "RXPSB",
+   "kind": "physical with two extra gaps",
+   "ref": "B",
+   "n": 107,
+   "done": 2,
+   "planned": 32,
+   "remaining": "125,134,135,143,145,213,214,215,231,234,235,241,243,245,413,415,421,423,425,431,435,513,514,521,523,524,531,534,541,543",
+   "count": 1211364,
+   "restarts": 8,
+   "moves": 3950,
+   "stored": 70000,
+   "internal_visits": 0,
+   "lane_trials": 0,
+   "unique_terminal": 0,
+   "terminal_fits": 0,
+   "review": "",
+   "settings_sha256": "4c4282a974853d365115efed39da1150fb5fa992de8ab4cd3dd6a0cc078cb8ed"
+  },
+  {
+   "tag": "twin1",
+   "target": "EHTSQ",
+   "kind": "normalized no",
+   "ref": "B",
+   "n": 181,
+   "done": 60,
+   "planned": 60,
+   "remaining": "",
+   "count": 27418560,
+   "restarts": 2,
+   "moves": 3200,
+   "stored": 450000,
+   "internal_visits": 0,
+   "lane_trials": 0,
+   "unique_terminal": 0,
+   "terminal_fits": 0,
+   "review": "twin1 60 orders. Reviewed 450000 retained candidates, 12535 distinct boards+paths with an indicator fit, 170 with a flagged operator start. THESE ARE UNVERIFIED.",
+   "settings_sha256": "ce31cc651e29ffddb3ada1d816981fc00351c6886df0d2b3036dc9100405a21e"
+  },
+  {
+   "tag": "twin2",
+   "target": "GKVWS",
+   "kind": "normalized no",
+   "ref": "B",
+   "n": 228,
+   "done": 60,
+   "planned": 60,
+   "remaining": "",
+   "count": 27418560,
+   "restarts": 2,
+   "moves": 3200,
+   "stored": 510000,
+   "internal_visits": 0,
+   "lane_trials": 0,
+   "unique_terminal": 0,
+   "terminal_fits": 0,
+   "review": "twin2 60 orders. Reviewed 510000 retained candidates, 12721 distinct boards+paths with an indicator fit, 205 with a flagged operator start. THESE ARE UNVERIFIED.",
+   "settings_sha256": "3dcbac35f63910f061916f0213f91826a47dfb4ae5108a873d74cc879e57f487"
+  },
+  {
+   "tag": "xf1",
+   "target": "XFEDT",
+   "kind": "normalized no",
+   "ref": "B",
+   "n": 97,
+   "done": 60,
+   "planned": 60,
+   "remaining": "",
+   "count": 27418560,
+   "restarts": 4,
+   "moves": 4450,
+   "stored": 900000,
+   "internal_visits": 0,
+   "lane_trials": 0,
+   "unique_terminal": 0,
+   "terminal_fits": 0,
+   "review": "xf1 60 orders. Reviewed 900000 retained candidates, 29404 distinct boards+paths with an indicator fit, 433 with a flagged operator start. THESE ARE UNVERIFIED.",
+   "settings_sha256": "579eaec14822c72208247a893eea7788d8d00b924865fde423a9198197e529a8"
+  }
+ ],
+ "menus": [
+  {
+   "tag": "e-an1",
+   "target": "EHSTQ",
+   "method": "indicator + exact menu",
+   "ref": "B",
+   "done": 24,
+   "planned": 24,
+   "remaining": "",
+   "plan_sha256": "ee47c09abeee6682c089641ac69f2cee532f31bf265a7e774d3d56d06d3decc4",
+   "state": "complete",
+   "review": "e-an1 29141 local partial boards, 140222 full path and board combinations, 140222 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "e-an2",
+   "target": "EHSTQ",
+   "method": "indicator + exact menu",
+   "ref": "B",
+   "done": 849,
+   "planned": 849,
+   "remaining": "",
+   "plan_sha256": "bf8230939c132700f3265d0def4a72707a9fc09fd652cc402e9c212c42cf89cd",
+   "state": "complete",
+   "review": "e-an2 997999 local partial boards, 4089058 full path and board combinations, 4089058 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "e-autostr",
+   "target": "EHSTQ",
+   "method": "partition substitution cover",
+   "ref": "B",
+   "done": 49,
+   "planned": 408,
+   "remaining": "49-407",
+   "plan_sha256": "14cfa44ef5ff29302574316503fdbbb31a084b5fb9097ee291b7ff9f390c49e5",
+   "state": "partial",
+   "review": ""
+  },
+  {
+   "tag": "e-br1",
+   "target": "EHSTQ",
+   "method": "local menu",
+   "ref": "B",
+   "done": 125,
+   "planned": 125,
+   "remaining": "",
+   "plan_sha256": "8dc5a8e932f555badeceaee64502c45b7c5e75b3fe1917e19752e4ff5634f0dd",
+   "state": "complete",
+   "review": "e-br1 578 local partial boards, 3913 full path and board combinations, 86 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "e-br2",
+   "target": "EHSTQ",
+   "method": "substitution cover",
+   "ref": "B",
+   "done": 245,
+   "planned": 245,
+   "remaining": "",
+   "plan_sha256": "c90a0bbde9baaaa852c6aed731948b0da358ec9a46ad326be122eeb19c85403b",
+   "state": "complete",
+   "review": "e-br2 12349 local partial boards, 21658 full path and board combinations, 91 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "e-br3",
+   "target": "EHSTQ",
+   "method": "sampled submenus",
+   "ref": "B",
+   "done": 1873,
+   "planned": 1873,
+   "remaining": "",
+   "plan_sha256": "6a3e3991f4dd1f38fc83c8bd6958e4b814b9c65efdd6ffe25f68e0542ba4612d",
+   "state": "complete",
+   "review": "e-br3 8 local partial boards, 8 full path and board combinations, 0 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "e-br4",
+   "target": "EHSTQ",
+   "method": "substitution cover",
+   "ref": "B",
+   "done": 838,
+   "planned": 838,
+   "remaining": "",
+   "plan_sha256": "3cb70d32ddab789198702de699240e76d385397d5c79673f79544dba26e91198",
+   "state": "complete",
+   "review": "e-br4 29 local partial boards, 33 full path and board combinations, 0 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "e-br5",
+   "target": "EHSTQ",
+   "method": "local menu",
+   "ref": "B",
+   "done": 253,
+   "planned": 253,
+   "remaining": "",
+   "plan_sha256": "5360dc53ca02565dafe31032f678ec032c30c81e95f48eb49562582901027a70",
+   "state": "complete",
+   "review": "e-br5 10603 local partial boards, 140613 full path and board combinations, 1650 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "e-geo1",
+   "target": "EHSTQ",
+   "method": "local menu",
+   "ref": "B",
+   "done": 441,
+   "planned": 441,
+   "remaining": "",
+   "plan_sha256": "df7e2e66d2b1f0ede60fdf6609728137e78c9423fd57f0425ed5e3799288795e",
+   "state": "complete",
+   "review": "e-geo1 85994 local partial boards, 1287528 full path and board combinations, 16138 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "e-nach",
+   "target": "EHSTQ",
+   "method": "local menu",
+   "ref": "B",
+   "done": 14,
+   "planned": 14,
+   "remaining": "",
+   "plan_sha256": "f69a638fe60e2d3a766290d51154f484ce26ecdc4cb6126a34d6a62bd9b212f2",
+   "state": "complete",
+   "review": "e-nach 1019 local partial boards, 26083 full path and board combinations, 338 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "e-p4-1",
+   "target": "EHSTQ",
+   "method": "substitution cover",
+   "ref": "B",
+   "done": 204,
+   "planned": 204,
+   "remaining": "",
+   "plan_sha256": "a356645ab0bf2622adaa8c5e588e974e09fc4e5c35453b87987dc362722752a8",
+   "state": "complete",
+   "review": "e-p4-1 0 local partial boards, 0 full path and board combinations, 0 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "e-p4-2",
+   "target": "EHSTQ",
+   "method": "substitution cover",
+   "ref": "B",
+   "done": 117,
+   "planned": 117,
+   "remaining": "",
+   "plan_sha256": "49381781586e1ea1731f80b281cf04e13bdd384fa191e4895103b11438448dad",
+   "state": "complete",
+   "review": "e-p4-2 0 local partial boards, 0 full path and board combinations, 0 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "e-p4-3",
+   "target": "EHSTQ",
+   "method": "substitution cover",
+   "ref": "B",
+   "done": 71,
+   "planned": 71,
+   "remaining": "",
+   "plan_sha256": "9122d032b35e4d7919fd99a7cee81c38f522e062bfcbdbdf2b98af7a4e483e5b",
+   "state": "complete",
+   "review": "e-p4-3 0 local partial boards, 0 full path and board combinations, 0 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "e-p4-rest",
+   "target": "EHSTQ",
+   "method": "local menu",
+   "ref": "B",
+   "done": 342,
+   "planned": 342,
+   "remaining": "",
+   "plan_sha256": "4a31579db0e0921b18dfdac0aed82200168ce808eae791faf0b883f62a2d48c9",
+   "state": "complete",
+   "review": "e-p4-rest 62693 local partial boards, 895051 full path and board combinations, 11606 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "e-pan",
+   "target": "EHSTQ",
+   "method": "sliding substitution cover",
+   "ref": "B",
+   "done": 0,
+   "planned": 1444,
+   "remaining": "0-1443",
+   "plan_sha256": "49df1b3b59570a84d5e1e1e58fad7de0e742d53d30cbddb2c75409d210a01986",
+   "state": "plan only",
+   "review": ""
+  },
+  {
+   "tag": "e-pan2",
+   "target": "EHSTQ",
+   "method": "sliding substitution cover",
+   "ref": "B",
+   "done": 454,
+   "planned": 454,
+   "remaining": "",
+   "plan_sha256": "1a9338c0138b10fac39cc8057362843f1cb6c2baa5d0f95452d32262088b998d",
+   "state": "complete",
+   "review": "e-pan2 1237896 local partial boards, 3634434 full path and board combinations, 47397 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "e-ss",
+   "target": "EHSTQ",
+   "method": "sliding substitution cover",
+   "ref": "B",
+   "done": 510,
+   "planned": 510,
+   "remaining": "",
+   "plan_sha256": "acec7e5858dab135935b726e8174ed651d163e7b129320ec7068b636eb863263",
+   "state": "complete",
+   "review": "e-ss 140 local partial boards, 163 full path and board combinations, 0 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "e-talk",
+   "target": "EHSTQ",
+   "method": "local menu",
+   "ref": "B",
+   "done": 776,
+   "planned": 776,
+   "remaining": "",
+   "plan_sha256": "33fe116ac08849e698f977399b21199b07e64450ef0c65f27e8cdddf1d51a555",
+   "state": "complete",
+   "review": "e-talk 186750 local partial boards, 3289132 full path and board combinations, 44588 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "e-town",
+   "target": "EHSTQ",
+   "method": "sliding substitution cover",
+   "ref": "B",
+   "done": 1589,
+   "planned": 1589,
+   "remaining": "",
+   "plan_sha256": "c653dcd9768bd54646d96c63ba044a6e73565bef163bef761be352c4aeb5afd0",
+   "state": "complete",
+   "review": "e-town 47786 local partial boards, 132153 full path and board combinations, 2056 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "e-tw1",
+   "target": "EHSTQ",
+   "method": "repetition",
+   "ref": "B",
+   "done": 1251,
+   "planned": 1251,
+   "remaining": "",
+   "plan_sha256": "0c3e8fb32118383e5a9e54806d30cabfc896b6ac5cd441f5431eed3d387e10c7",
+   "state": "complete",
+   "review": "e-tw1 191191 local partial boards, 1150999 full path and board combinations, 15091 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "k-34",
+   "target": "KLJBO",
+   "method": "local menu",
+   "ref": "B",
+   "done": 441,
+   "planned": 441,
+   "remaining": "",
+   "plan_sha256": "69414c71b6f262cb37448db7966ec2b262ef656500e2330960be3841336f034b",
+   "state": "complete",
+   "review": "k-34 35442 local partial boards, 457288 full path and board combinations, 5829 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "k-an1",
+   "target": "KLJBO",
+   "method": "indicator + exact menu",
+   "ref": "B",
+   "done": 35,
+   "planned": 35,
+   "remaining": "",
+   "plan_sha256": "6ee18b3a3922346315dc34100fc7a1d6f87740ddff564086fccda79e6fb2d95a",
+   "state": "complete",
+   "review": "k-an1 69731 local partial boards, 189891 full path and board combinations, 189891 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "k-an2",
+   "target": "KLJBO",
+   "method": "indicator + exact menu",
+   "ref": "B",
+   "done": 261,
+   "planned": 261,
+   "remaining": "",
+   "plan_sha256": "55787326b322eedeedefb4ed06a9f0d337f94d7936331f43da7d82df9fe02ca6",
+   "state": "complete",
+   "review": "k-an2 42560 local partial boards, 188489 full path and board combinations, 188489 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "k-an3",
+   "target": "KLJBO",
+   "method": "indicator + exact menu",
+   "ref": "B",
+   "done": 270,
+   "planned": 270,
+   "remaining": "",
+   "plan_sha256": "cda5a5cc38e42207d3cb868e46bdd9379f6bec772cc4d890033de71fb90f7262",
+   "state": "complete",
+   "review": "k-an3 90041 local partial boards, 416718 full path and board combinations, 416718 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "k-bt",
+   "target": "KLJBO",
+   "method": "substitution cover",
+   "ref": "B",
+   "done": 142,
+   "planned": 142,
+   "remaining": "",
+   "plan_sha256": "5fc431e4f280f88ddfcad717b42b5214c450c2599f1a6b3f58d8416834e14f7d",
+   "state": "complete",
+   "review": "k-bt 0 local partial boards, 0 full path and board combinations, 0 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "k-context",
+   "target": "KLJBO",
+   "method": "local menu",
+   "ref": "B",
+   "done": 505,
+   "planned": 505,
+   "remaining": "",
+   "plan_sha256": "680f7ddc918677aaa48cf9e674edbbec1081fe3075dce8cd389295ffabc3bec0",
+   "state": "complete",
+   "review": "k-context 84877 local partial boards, 1230696 full path and board combinations, 16603 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "k-dr",
+   "target": "KLJBO",
+   "method": "local menu",
+   "ref": "B",
+   "done": 1,
+   "planned": 1,
+   "remaining": "",
+   "plan_sha256": "eaa20d98ba7efed3d2ae7f2fd733ca457138aa7f887c20c30063a473e89dd99c",
+   "state": "complete",
+   "review": "k-dr 225 local partial boards, 12573 full path and board combinations, 307 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "k-fuel",
+   "target": "KLJBO",
+   "method": "sampled submenus",
+   "ref": "B",
+   "done": 1977,
+   "planned": 1977,
+   "remaining": "",
+   "plan_sha256": "e5b90dbf38ebbd15dada32c1fe7c30013234407226bbe79fd902a84826d7c67f",
+   "state": "complete",
+   "review": "k-fuel 80 local partial boards, 117 full path and board combinations, 7 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "k-holt",
+   "target": "KLJBO",
+   "method": "substitution cover",
+   "ref": "B",
+   "done": 26,
+   "planned": 26,
+   "remaining": "",
+   "plan_sha256": "450d7dcf8184c6129e6acb541f5c0aae07858e4e954bbf734c20306732a4d4eb",
+   "state": "complete",
+   "review": "k-holt 882 local partial boards, 1764 full path and board combinations, 108 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "k-late",
+   "target": "KLJBO",
+   "method": "sliding substitution cover",
+   "ref": "B",
+   "done": 2551,
+   "planned": 2551,
+   "remaining": "",
+   "plan_sha256": "5c717a68953c0df872e60101ad44abd036d4df50de90ce610470df198c9899ad",
+   "state": "complete",
+   "review": "k-late 10268 local partial boards, 22397 full path and board combinations, 304 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "k-p4a",
+   "target": "KLJBO",
+   "method": "local menu",
+   "ref": "B",
+   "done": 136,
+   "planned": 136,
+   "remaining": "",
+   "plan_sha256": "3663a9a800d0cb275f03c233a15107604c5b6b9da1dfcf9a90f71bc2d9f60b5e",
+   "state": "complete",
+   "review": "k-p4a 11625 local partial boards, 156513 full path and board combinations, 2025 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "k-pieces",
+   "target": "KLJBO",
+   "method": "sliding substitution cover",
+   "ref": "B",
+   "done": 668,
+   "planned": 829,
+   "remaining": "668-828",
+   "plan_sha256": "09e1a7582cd9a45b9f9f98a48236df96837f9b02d72e25133be1084942ef5705",
+   "state": "partial",
+   "review": ""
+  },
+  {
+   "tag": "k-pos21",
+   "target": "KLJBO",
+   "method": "sliding substitution cover",
+   "ref": "B",
+   "done": 394,
+   "planned": 1595,
+   "remaining": "394-1594",
+   "plan_sha256": "cc240e08f876a0376a34109022b484b4a7b3a6117c3bdac86efa5235c087bdf2",
+   "state": "partial",
+   "review": ""
+  },
+  {
+   "tag": "k-question",
+   "target": "KLJBO",
+   "method": "sliding substitution cover",
+   "ref": "B",
+   "done": 988,
+   "planned": 988,
+   "remaining": "",
+   "plan_sha256": "dcac82880858ec0d80f9369f7806bc39c6241487de55e31a1f415bda0d626191",
+   "state": "complete",
+   "review": "k-question 47933 local partial boards, 124378 full path and board combinations, 1514 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "k-road1",
+   "target": "KLJBO",
+   "method": "local menu",
+   "ref": "B",
+   "done": 215,
+   "planned": 215,
+   "remaining": "",
+   "plan_sha256": "e384c32f7641f199b7875316a98cda517b5034f3457f4b1069da1561c9e01000",
+   "state": "complete",
+   "review": "k-road1 45666 local partial boards, 626327 full path and board combinations, 9414 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "k-road3",
+   "target": "KLJBO",
+   "method": "local menu",
+   "ref": "B",
+   "done": 1,
+   "planned": 1,
+   "remaining": "",
+   "plan_sha256": "90616d2708cb47c8e106503796a3aba184f398b5fccd9c4bb64c7055b3edf681",
+   "state": "complete",
+   "review": "k-road3 14414 local partial boards, 214842 full path and board combinations, 3080 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "k-roll",
+   "target": "KLJBO",
+   "method": "sliding substitution cover",
+   "ref": "B",
+   "done": 1629,
+   "planned": 1629,
+   "remaining": "",
+   "plan_sha256": "7d9948c5046c1a249768d731c1a0d9b8d5e40bd433dc7a57687853020d45c975",
+   "state": "complete",
+   "review": "k-roll 3166363 local partial boards, 7040824 full path and board combinations, 92672 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "k-scat",
+   "target": "KLJBO",
+   "method": "sampled submenus",
+   "ref": "B",
+   "done": 1158,
+   "planned": 1158,
+   "remaining": "",
+   "plan_sha256": "248537d46372a22027dba93e7982970e42da9d7e173483bf2e5d4b365984931e",
+   "state": "complete",
+   "review": "k-scat 14 local partial boards, 15 full path and board combinations, 0 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "k-tage",
+   "target": "KLJBO",
+   "method": "substitution cover",
+   "ref": "B",
+   "done": 462,
+   "planned": 462,
+   "remaining": "",
+   "plan_sha256": "4523072cb0282e381443488501bc05521c0e7cd9a3d3137174887eff2d6ed733",
+   "state": "complete",
+   "review": "k-tage 0 local partial boards, 0 full path and board combinations, 0 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "k-tw1",
+   "target": "KLJBO",
+   "method": "repetition",
+   "ref": "B",
+   "done": 838,
+   "planned": 838,
+   "remaining": "",
+   "plan_sha256": "1d4437feb445f12161ceb32b78c1a7d96f2a7381984b52b2025c18880e6cb72a",
+   "state": "complete",
+   "review": "k-tw1 70574 local partial boards, 998749 full path and board combinations, 15552 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "k-vall",
+   "target": "KLJBO",
+   "method": "local menu",
+   "ref": "B",
+   "done": 22,
+   "planned": 22,
+   "remaining": "",
+   "plan_sha256": "ddf7e8c014b5373e42e4dfc785785dfd372afa4fb6b2a4ac41b17ee589f43d6a",
+   "state": "complete",
+   "review": "k-vall 316 local partial boards, 3203 full path and board combinations, 70 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "k-ver",
+   "target": "KLJBO",
+   "method": "indicator + exact menu",
+   "ref": "B",
+   "done": 127,
+   "planned": 127,
+   "remaining": "",
+   "plan_sha256": "9f79f1e21a8fa2113c8fbc390f7c3f60a2fd93c50abeee0c4ba0e4baf33f752b",
+   "state": "complete",
+   "review": "k-ver 49 local partial boards, 298 full path and board combinations, 298 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "k-zahl",
+   "target": "KLJBO",
+   "method": "substitution cover",
+   "ref": "B",
+   "done": 145,
+   "planned": 145,
+   "remaining": "",
+   "plan_sha256": "37eac51ece3d7de046287f00d74cf94d83d1cf14fee34bebb9d5214e564aa383",
+   "state": "complete",
+   "review": "k-zahl 0 local partial boards, 0 full path and board combinations, 0 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "lx10",
+   "target": "LXACA",
+   "method": "substitution cover",
+   "ref": "B",
+   "done": 316,
+   "planned": 316,
+   "remaining": "",
+   "plan_sha256": "b2488d8e909474d28fd30eb6c1247d74143284d010091d4724fd113889c34715",
+   "state": "complete",
+   "review": "lx10 2456 local partial boards, 2456 full path and board combinations, 80 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "lx11",
+   "target": "LXACA",
+   "method": "post-keying segment loss",
+   "ref": "B",
+   "done": 392,
+   "planned": 392,
+   "remaining": "",
+   "plan_sha256": "b335d425ffd87e082e71998f76d68ead5b19dc78c956562f9a0f2f2f7573182f",
+   "state": "complete",
+   "review": "{'complete': True, 'menus': 392, 'done': 392, 'raw': 34408, 'completions_with_reuse': 112937, 'distinct_body_hits': 6, 'header_fits': 0}"
+  },
+  {
+   "tag": "lx12",
+   "target": "LXACA",
+   "method": "shared masks",
+   "ref": "B",
+   "done": 836,
+   "planned": 1297,
+   "remaining": "836-1296",
+   "plan_sha256": "3bce93f7547a0e15c240aa21883a2bc6552beb5c783f7095186bc932869de27d",
+   "state": "partial",
+   "review": ""
+  },
+  {
+   "tag": "lx13",
+   "target": "LXACA",
+   "method": "shared masks",
+   "ref": "B",
+   "done": 37,
+   "planned": 37,
+   "remaining": "",
+   "plan_sha256": "89f50d7ef598662f1b096932df1f2c77f9f0dc5357a3e60b4b9df7bea41c20d4",
+   "state": "complete",
+   "review": "{'tag': 'lx13', 'guesses': 20, 'eligible': 20, 'tested': 37, 'menus': 37, 'complete': True, 'raw': 2539, 'completions': 6573, 'distinct_body_hits': 0, 'physical': 0, 'indicator': 0, 'distinct_triplets': 0, 'restricted_triplets': 0, 'restricted_fits': 0}"
+  },
+  {
+   "tag": "lx2",
+   "target": "LXACA",
+   "method": "exact phrase masks",
+   "ref": "B",
+   "done": 1542,
+   "planned": 1542,
+   "remaining": "",
+   "plan_sha256": "67d61f1262c68926934647fc3545252517232bcc840ec94b05f14da9d472e47b",
+   "state": "complete",
+   "review": "See corresponding execution log"
+  },
+  {
+   "tag": "lx3",
+   "target": "LXACA",
+   "method": "exact phrase masks",
+   "ref": "B",
+   "done": 406,
+   "planned": 406,
+   "remaining": "",
+   "plan_sha256": "0ddb7a8a09d111085124582526c64c76079902ce07ba4077427de8074c22cefb",
+   "state": "complete",
+   "review": "See corresponding execution log"
+  },
+  {
+   "tag": "lx4",
+   "target": "LXACA",
+   "method": "substitution cover",
+   "ref": "B",
+   "done": 112,
+   "planned": 112,
+   "remaining": "",
+   "plan_sha256": "bdeb98eceb59b4cf64df5dad6f1a77f5d4767c2de0f72b187610034661d7ebe9",
+   "state": "complete",
+   "review": "lx4 32 local partial boards, 32 full path and board combinations, 3 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "lx5",
+   "target": "LXACA",
+   "method": "substitution cover",
+   "ref": "B",
+   "done": 34,
+   "planned": 34,
+   "remaining": "",
+   "plan_sha256": "315101652a0bf7ecaf847e4c5d57bb6c1366829e14c8e29bed30fcef30e88a0a",
+   "state": "complete",
+   "review": "lx5 38 local partial boards, 38 full path and board combinations, 0 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "lx6",
+   "target": "LXACA",
+   "method": "substitution cover",
+   "ref": "B",
+   "done": 113,
+   "planned": 113,
+   "remaining": "",
+   "plan_sha256": "96c5a22a19c6481753c9bb1e4a75b5f846171a6bc99bd7a61d338eb102f3ded8",
+   "state": "complete",
+   "review": "lx6 19 local partial boards, 19 full path and board combinations, 0 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "lx7",
+   "target": "LXACA",
+   "method": "shared masks",
+   "ref": "B",
+   "done": 0,
+   "planned": 23169,
+   "remaining": "0-23168",
+   "plan_sha256": "6a11a2dcd1745d9fc705fe76ff0474ec47b7aa1323677dede39b2f58aba3ff05",
+   "state": "plan only",
+   "review": ""
+  },
+  {
+   "tag": "lx8",
+   "target": "LXACA",
+   "method": "shared masks",
+   "ref": "B",
+   "done": 1099,
+   "planned": 1099,
+   "remaining": "",
+   "plan_sha256": "3bebb1161262f1c9374f824d1cd087e0fe39918e797ae773c278383aa6663255",
+   "state": "complete",
+   "review": "{'tag': 'lx8', 'guesses': 94, 'eligible': 89, 'tested': 1099, 'menus': 1099, 'complete': True, 'raw': 80627, 'completions': 181682, 'distinct_body_hits': 0, 'physical': 0, 'indicator': 0, 'distinct_triplets': 0, 'restricted_triplets': 0, 'restricted_fits': 0}"
+  },
+  {
+   "tag": "lx9",
+   "target": "LXACA",
+   "method": "indicator + shared masks",
+   "ref": "B",
+   "done": 1658,
+   "planned": 1658,
+   "remaining": "",
+   "plan_sha256": "ad8c95cf23e7184a328a30d323735381fe28ab0143663cbeee365b4e345080f4",
+   "state": "complete",
+   "review": "{'tag': 'lx9', 'complete': True, 'done': 1658, 'masks': 1658, 'hypotheses': 38, 'raw': 640948, 'expanded': 2046330, 'before_dedup': 313393, 'physical_fits': 285229, 'double_checked': 200, 'distances': {'0': 2, '1': 685, '2': 116596, '3': 167945, '5': 1}}"
+  },
+  {
+   "tag": "lxc1",
+   "target": "LXACA",
+   "method": "substitution cover",
+   "ref": "C",
+   "done": 112,
+   "planned": 112,
+   "remaining": "",
+   "plan_sha256": "a973ceb8efd38e54e5f245208db380fe738cf4500d57101bb3b1a817be1d6362",
+   "state": "complete",
+   "review": "lxc1 31 local partial boards, 31 full path and board combinations, 0 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "multi-test",
+   "target": "NZGRZ",
+   "method": "indicator + shared masks",
+   "ref": "B",
+   "done": 90,
+   "planned": 90,
+   "remaining": "",
+   "plan_sha256": "815f3f331d2b9f33f50a2adfe63a106706fee1d90c905a68b04fbf04f7b6f044",
+   "state": "complete",
+   "review": "{'tag': 'multi-test', 'complete': True, 'done': 90, 'masks': 90, 'hypotheses': 4, 'raw': 236, 'expanded': 5556, 'before_dedup': 1219, 'physical_fits': 627, 'double_checked': 200, 'distances': {'1': 3, '2': 47, '3': 577}}"
+  },
+  {
+   "tag": "r-an1",
+   "target": "RXPSB",
+   "method": "indicator + exact menu",
+   "ref": "B",
+   "done": 23,
+   "planned": 23,
+   "remaining": "",
+   "plan_sha256": "68c6caa0c045cc0f1bda6d79836ad501c6d671b0d55155e4f4fd5760976f8c65",
+   "state": "complete",
+   "review": "r-an1 16102 local partial boards, 52750 full path and board combinations, 52750 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "r-geo1",
+   "target": "RXPSB",
+   "method": "local menu",
+   "ref": "B",
+   "done": 482,
+   "planned": 482,
+   "remaining": "",
+   "plan_sha256": "6b1cf31be15317aa8e8e1152c61ba12189ea44b7310be1652bf0ea9ec50956a9",
+   "state": "complete",
+   "review": "r-geo1 37256 local partial boards, 1203428 full path and board combinations, 8625 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "r-geo2",
+   "target": "RXPSB",
+   "method": "local menu",
+   "ref": "B",
+   "done": 1109,
+   "planned": 1109,
+   "remaining": "",
+   "plan_sha256": "5ad22d1486cca92e216b264847e97326f62bd204ac3028a62e810e3680fe66e3",
+   "state": "complete",
+   "review": "r-geo2 100809 local partial boards, 2190406 full path and board combinations, 15479 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "r-pre1",
+   "target": "RXPSB",
+   "method": "substitution cover",
+   "ref": "B",
+   "done": 299,
+   "planned": 299,
+   "remaining": "",
+   "plan_sha256": "1460c842f0dbc7baa9ad3ab9b631f95f060b012cd165f9664e2244246a2f8e9e",
+   "state": "complete",
+   "review": "r-pre1 0 local partial boards, 0 full path and board combinations, 0 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "r-pre3",
+   "target": "RXPSB",
+   "method": "substitution cover",
+   "ref": "B",
+   "done": 57,
+   "planned": 57,
+   "remaining": "",
+   "plan_sha256": "55296013fcbc7dbd7518aecd4ee39398858378bd005fe41e8cd0c9e0ff885b3d",
+   "state": "complete",
+   "review": "r-pre3 0 local partial boards, 0 full path and board combinations, 0 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "r-pre4",
+   "target": "RXPSB",
+   "method": "substitution cover",
+   "ref": "B",
+   "done": 19,
+   "planned": 19,
+   "remaining": "",
+   "plan_sha256": "d2e7ccc7dd8b038855fd44c78ab84333fa4895913deb376ef668a3cf895c9268",
+   "state": "complete",
+   "review": "r-pre4 0 local partial boards, 0 full path and board combinations, 0 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "r-qu3",
+   "target": "RXPSB",
+   "method": "local menu",
+   "ref": "B",
+   "done": 1677,
+   "planned": 1677,
+   "remaining": "",
+   "plan_sha256": "dacf50a9a96cdd70170509fe5c35e39d11ddf24823de8ced1269c759c99d8ba3",
+   "state": "complete",
+   "review": "r-qu3 347932 local partial boards, 6664915 full path and board combinations, 49014 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "r-roll",
+   "target": "RXPSB",
+   "method": "sliding substitution cover",
+   "ref": "B",
+   "done": 0,
+   "planned": 5923,
+   "remaining": "0-5922",
+   "plan_sha256": "ed344c31464e3e3e37fdcfb149e6bde03c9ea7b6366770cde79da43e42389f3f",
+   "state": "plan only",
+   "review": ""
+  },
+  {
+   "tag": "r-ss",
+   "target": "RXPSB",
+   "method": "sampled submenus",
+   "ref": "B",
+   "done": 1448,
+   "planned": 1448,
+   "remaining": "",
+   "plan_sha256": "8d7ddd8e081bff80878a514b30d1d2f8ebb0f54a489005cfff350e969e369631",
+   "state": "complete",
+   "review": "r-ss 48 local partial boards, 113 full path and board combinations, 1 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "r-std",
+   "target": "RXPSB",
+   "method": "substitution cover",
+   "ref": "B",
+   "done": 120,
+   "planned": 120,
+   "remaining": "",
+   "plan_sha256": "54aedd1dc43a1c9f84e51087d796cad4ad9d9300fa574e94085fe207e2e0f9da",
+   "state": "complete",
+   "review": "r-std 15856 local partial boards, 65112 full path and board combinations, 524 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "r-town",
+   "target": "RXPSB",
+   "method": "sliding substitution cover",
+   "ref": "B",
+   "done": 3665,
+   "planned": 3665,
+   "remaining": "",
+   "plan_sha256": "c39e0915e101a7de899079d7a7c4cef7b4654871692e44636397ec6bbd951826",
+   "state": "complete",
+   "review": "r-town 292390 local partial boards, 1212230 full path and board combinations, 8801 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "r-tw1",
+   "target": "RXPSB",
+   "method": "repetition",
+   "ref": "B",
+   "done": 3199,
+   "planned": 3199,
+   "remaining": "",
+   "plan_sha256": "3b5a3a795fa35dfce3ea50625dbea56b1514f72ac9a7ec8f6a0972798b26f131",
+   "state": "complete",
+   "review": "r-tw1 355219 local partial boards, 4530296 full path and board combinations, 34139 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "scatter-test",
+   "target": "AWTZK",
+   "method": "sampled submenus",
+   "ref": "B",
+   "done": 140,
+   "planned": 140,
+   "remaining": "",
+   "plan_sha256": "32b29c5454399b5b3144f4a7e02e4c729d81e6e3b0249da833e0e012e7913b71",
+   "state": "complete",
+   "review": "scatter-test 183 local partial boards, 183 full path and board combinations, 33 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "wr-test",
+   "target": "WRMKX",
+   "method": "substitution cover",
+   "ref": "B",
+   "done": 298,
+   "planned": 298,
+   "remaining": "",
+   "plan_sha256": "bad9c8fdec99453246a5a4a5c786505a41ae584403255966f8eae133b860e62f",
+   "state": "complete",
+   "review": "wr-test 10 local partial boards, 50 full path and board combinations, 4 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "xf-word",
+   "target": "XFEDT",
+   "method": "local menu",
+   "ref": "B",
+   "done": 1,
+   "planned": 1,
+   "remaining": "",
+   "plan_sha256": "34e1e72512e1089c52858ea64699bfce27d664ae4403fbe6c48f125e770f7a27",
+   "state": "complete",
+   "review": "xf-word 996 local partial boards, 12729 full path and board combinations, 99 indicator-compatible, before deduplication. Scores omit known crib letters."
+  }
+ ],
+ "reviews": [
+  {
+   "tag": "by1",
+   "stage": "lex",
+   "file": "results/by1/lex/review.txt",
+   "summary": "by1 60 orders / 990000 candidates / 28388 compatible"
+  },
+  {
+   "tag": "by1",
+   "stage": "repairs",
+   "file": "results/by1/repairs/review.txt",
+   "summary": "{'orders': 60, 'parents': 990000, 'tested': 195614162, 'valid': 5698724, 'weak': 92933}"
+  },
+  {
+   "tag": "by1",
+   "stage": "wire",
+   "file": "results/by1/wire/review.txt",
+   "summary": "by1 60 orders 990000 loaded 13161 scored"
+  },
+  {
+   "tag": "e-ss",
+   "stage": "strict",
+   "file": "results/e-ss/strict.txt",
+   "summary": "e-ss 140 local partial boards, 163 full path and board combinations, 0 indicator-compatible, before deduplication. Scores omit known crib letters."
+  },
+  {
+   "tag": "e1",
+   "stage": "aligned",
+   "file": "results/e1/aligned/review.txt",
+   "summary": "e1 60 orders, 4200000 retained samples screened, 146350 with indicator. Heuristic scores only."
+  },
+  {
+   "tag": "e1",
+   "stage": "lex",
+   "file": "results/e1/lex/review.txt",
+   "summary": "e1 60 orders / 4200000 candidates / 146350 compatible"
+  },
+  {
+   "tag": "e1",
+   "stage": "pattern-bridge-matches",
+   "file": "results/e1/pattern-bridge-matches/review.txt",
+   "summary": "e1 60 orders 4200000 saved candidates"
+  },
+  {
+   "tag": "e1",
+   "stage": "repairs",
+   "file": "results/e1/repairs/review.txt",
+   "summary": "{'orders': 60, 'parents': 4200000, 'tested': 775861482, 'valid': 27493336, 'weak': 375372}"
+  },
+  {
+   "tag": "e1",
+   "stage": "seven",
+   "file": "results/e1/seven/review.txt",
+   "summary": "{'orders': 60, 'parents': 25433, 'tested': 352501380, 'valid': 12658283, 'weak': 183141}"
+  },
+  {
+   "tag": "e1",
+   "stage": "wire",
+   "file": "results/e1/wire/review.txt",
+   "summary": "e1 60 orders 4200000 loaded 97901 scored"
+  },
+  {
+   "tag": "e2",
+   "stage": "aligned",
+   "file": "results/e2/aligned/review.txt",
+   "summary": "e2 60 orders, 5100000 retained samples screened, 7798 with indicator. Heuristic scores only."
+  },
+  {
+   "tag": "e2",
+   "stage": "lex",
+   "file": "results/e2/lex/review.txt",
+   "summary": "e2 60 orders / 5100000 candidates / 7798 compatible"
+  },
+  {
+   "tag": "e2",
+   "stage": "pattern-bridge-matches",
+   "file": "results/e2/pattern-bridge-matches/review.txt",
+   "summary": "e2 60 orders 5100000 saved candidates"
+  },
+  {
+   "tag": "e2",
+   "stage": "repairs",
+   "file": "results/e2/repairs/review.txt",
+   "summary": "{'orders': 60, 'parents': 5100000, 'tested': 948359979, 'valid': 1467266, 'weak': 26126}"
+  },
+  {
+   "tag": "e2",
+   "stage": "seven",
+   "file": "results/e2/seven/review.txt",
+   "summary": "{'orders': 60, 'parents': 42749, 'tested': 592501140, 'valid': 891245, 'weak': 11656}"
+  },
+  {
+   "tag": "e2",
+   "stage": "wire",
+   "file": "results/e2/wire/review.txt",
+   "summary": "e2 60 orders 5100000 loaded 5012 scored"
+  },
+  {
+   "tag": "e3",
+   "stage": "aligned",
+   "file": "results/e3/aligned/review.txt",
+   "summary": "e3 60 orders, 21624320 retained samples screened, 15197889 with indicator. Heuristic scores only."
+  },
+  {
+   "tag": "e3",
+   "stage": "compare-e1",
+   "file": "results/e3/compare-e1/review.txt",
+   "summary": "e3 compared with ['e1']. 4128721 same effective path. Equal board entries 0 to 26 = [262164, 588387, 597834, 454611, 342031, 252378, 191517, 153008, 123609, 104678, 89038, 78451, 69796, 62569, 58424, 53853, 51621, 48566, 47831, 45875, 44713, 43527, 43018, 48427, 38228, 0, 234567]. Shared pairs 0 to 13 = [1803043, 774815, 375045, 233540, 168859, 137473, 121457, 115273, 119980, 139939, 139297, 0, 0, 0]"
+  },
+  {
+   "tag": "e3",
+   "stage": "lex",
+   "file": "results/e3/lex/review.txt",
+   "summary": "e3 60 orders / 21624320 candidates / 15197889 compatible"
+  },
+  {
+   "tag": "e3",
+   "stage": "pattern-bridge-matches",
+   "file": "results/e3/pattern-bridge-matches/review.txt",
+   "summary": "e3 60 orders 21624320 saved candidates"
+  },
+  {
+   "tag": "e3",
+   "stage": "recurrent",
+   "file": "results/e3/recurrent/review.txt",
+   "summary": "e3 60 orders 27,418,560 settings 438,696,960 restarts 436,691,932 distinct terminal boards at those paths"
+  },
+  {
+   "tag": "e3",
+   "stage": "repairs",
+   "file": "results/e3/repairs/review.txt",
+   "summary": "{'orders': 60, 'parents': 21624320, 'tested': 4048209757, 'valid': 1311797252, 'weak': 18581283}"
+  },
+  {
+   "tag": "e3",
+   "stage": "wire",
+   "file": "results/e3/wire/review.txt",
+   "summary": "e3 60 orders 21624320 loaded 10982382 scored"
+  },
+  {
+   "tag": "eh1",
+   "stage": "aligned",
+   "file": "results/eh1/aligned/review.txt",
+   "summary": "eh1 60 orders, 1500000 retained samples screened, 1500000 with indicator. Heuristic scores only."
+  },
+  {
+   "tag": "eh1",
+   "stage": "lex",
+   "file": "results/eh1/lex/review.txt",
+   "summary": "eh1 60 orders / 1500000 candidates / 1500000 compatible"
+  },
+  {
+   "tag": "eh1",
+   "stage": "pattern-bridge-matches",
+   "file": "results/eh1/pattern-bridge-matches/review.txt",
+   "summary": "eh1 60 orders 1500000 saved candidates"
+  },
+  {
+   "tag": "eh1",
+   "stage": "wire",
+   "file": "results/eh1/wire/review.txt",
+   "summary": "eh1 60 orders 1500000 loaded 1097988 scored"
+  },
+  {
+   "tag": "ej1",
+   "stage": "aligned",
+   "file": "results/ej1/aligned/review.txt",
+   "summary": "ej1 60 orders, 8100000 retained samples screened, 8100000 with indicator. Heuristic scores only."
+  },
+  {
+   "tag": "ej1",
+   "stage": "compare-e1-e2",
+   "file": "results/ej1/compare-e1-e2/review.txt",
+   "summary": "ej1 compared with ['e1', 'e2']. 1524517 same effective path. Equal board entries 0 to 26 = [108390, 247559, 259092, 207329, 161544, 121289, 93032, 72538, 56518, 44481, 34762, 27211, 21598, 16705, 13333, 10179, 7991, 6030, 4600, 3504, 2555, 1612, 1086, 847, 358, 0, 374]. Shared pairs 0 to 13 = [783214, 364440, 174024, 93334, 52012, 28991, 15809, 7872, 3464, 1117, 240, 0, 0, 0]"
+  },
+  {
+   "tag": "ej1",
+   "stage": "lex",
+   "file": "results/ej1/lex/review.txt",
+   "summary": "ej1 60 orders / 8100000 candidates / 8100000 compatible"
+  },
+  {
+   "tag": "ej1",
+   "stage": "pattern-bridge-matches",
+   "file": "results/ej1/pattern-bridge-matches/review.txt",
+   "summary": "ej1 60 orders 8100000 saved candidates"
+  },
+  {
+   "tag": "ej1",
+   "stage": "wire",
+   "file": "results/ej1/wire/review.txt",
+   "summary": "ej1 60 orders 8100000 loaded 5793256 scored"
+  },
+  {
+   "tag": "ej1p",
+   "stage": "aligned",
+   "file": "results/ej1p/aligned/review.txt",
+   "summary": "ej1p 60 orders, 624270 retained samples screened, 624270 with indicator. Heuristic scores only."
+  },
+  {
+   "tag": "ej1p",
+   "stage": "lex",
+   "file": "results/ej1p/lex/review.txt",
+   "summary": "ej1p 60 orders / 624270 candidates / 624270 compatible"
+  },
+  {
+   "tag": "ej1p",
+   "stage": "pattern-bridge-matches",
+   "file": "results/ej1p/pattern-bridge-matches/review.txt",
+   "summary": "ej1p 60 orders 624270 saved candidates"
+  },
+  {
+   "tag": "ej1p",
+   "stage": "wire",
+   "file": "results/ej1p/wire/review.txt",
+   "summary": "ej1p 60 orders 624270 loaded 624270 scored"
+  },
+  {
+   "tag": "ej2",
+   "stage": "aligned",
+   "file": "results/ej2/aligned/review.txt",
+   "summary": "ej2 38 orders, 5395348 retained samples screened, 5395348 with indicator. Heuristic scores only."
+  },
+  {
+   "tag": "ej2",
+   "stage": "compare-e1-e2",
+   "file": "results/ej2/compare-e1-e2/review.txt",
+   "summary": "ej2 compared with ['e1', 'e2']. 1645264 same effective path. Equal board entries 0 to 26 = [113550, 261116, 274361, 219830, 173062, 131741, 101590, 80283, 62962, 50176, 39935, 31918, 25155, 19369, 15706, 12038, 9573, 6852, 5193, 3710, 2676, 1834, 1133, 822, 353, 0, 326]. Shared pairs 0 to 13 = [830668, 391633, 192479, 105698, 60106, 33377, 17992, 8531, 3483, 1082, 215, 0, 0, 0]"
+  },
+  {
+   "tag": "ej2",
+   "stage": "lex",
+   "file": "results/ej2/lex/review.txt",
+   "summary": "ej2 60 orders / 8518244 candidates / 8518244 compatible"
+  },
+  {
+   "tag": "ej2",
+   "stage": "pattern-e-extra-matches",
+   "file": "results/ej2/pattern-e-extra-matches/review.txt",
+   "summary": "ej2 60 orders 8518244 saved candidates"
+  },
+  {
+   "tag": "ej2",
+   "stage": "wire",
+   "file": "results/ej2/wire/review.txt",
+   "summary": "ej2 60 orders 8518244 loaded 6002088 scored"
+  },
+  {
+   "tag": "ej2",
+   "stage": "contextual",
+   "file": "results/ej2/contextual/summary.json",
+   "summary": "{\"rows\": 8518244, \"trials\": 479232000, \"unique\": 474711030, \"exact\": 346757249, \"eligible\": 6002088, \"orders\": 60}"
+  },
+  {
+   "tag": "ej2",
+   "stage": "passage",
+   "file": "results/ej2/passage/summary.json",
+   "summary": "{\"orders\": 60, \"scored\": 479232000, \"ten_header\": 268358082}"
+  },
+  {
+   "tag": "ej2",
+   "stage": "compact",
+   "file": "results/ej2/terminal",
+   "summary": "60 orders, 479,232,000 packed terminal boards"
+  },
+  {
+   "tag": "ej2p",
+   "stage": "aligned",
+   "file": "results/ej2p/aligned/review.txt",
+   "summary": "ej2p 60 orders, 2400000 retained samples screened, 2400000 with indicator. Heuristic scores only."
+  },
+  {
+   "tag": "ej2p",
+   "stage": "lex",
+   "file": "results/ej2p/lex/review.txt",
+   "summary": "ej2p 60 orders / 2400000 candidates / 2400000 compatible"
+  },
+  {
+   "tag": "ej2p",
+   "stage": "pattern-e-extra-matches",
+   "file": "results/ej2p/pattern-e-extra-matches/review.txt",
+   "summary": "ej2p 60 orders 2400000 saved candidates"
+  },
+  {
+   "tag": "ej2p",
+   "stage": "wire",
+   "file": "results/ej2p/wire/review.txt",
+   "summary": "ej2p 32 orders 1280000 loaded 1280000 scored"
+  },
+  {
+   "tag": "fk1",
+   "stage": "lex",
+   "file": "results/fk1/lex/review.txt",
+   "summary": "fk1 60 orders / 900000 candidates / 28631 compatible"
+  },
+  {
+   "tag": "fk1",
+   "stage": "repairs",
+   "file": "results/fk1/repairs/review.txt",
+   "summary": "{'orders': 60, 'parents': 900000, 'tested': 172274061, 'valid': 5598830, 'weak': 81146}"
+  },
+  {
+   "tag": "fk1",
+   "stage": "wire",
+   "file": "results/fk1/wire/review.txt",
+   "summary": "fk1 60 orders 900000 loaded 15497 scored"
+  },
+  {
+   "tag": "gap-archive",
+   "stage": "allgap",
+   "file": "results/gap-archive/allgap/summary.json",
+   "summary": "{\"verified\": 800, \"orders\": 1}"
+  },
+  {
+   "tag": "gap-archive",
+   "stage": "compact",
+   "file": "results/gap-archive/terminal",
+   "summary": "1 orders, 15,600 packed terminal boards"
+  },
+  {
+   "tag": "joint-archive",
+   "stage": "passage",
+   "file": "results/joint-archive/passage/summary.json",
+   "summary": "{\"orders\": 1, \"scored\": 32640, \"ten_header\": 16313}"
+  },
+  {
+   "tag": "joint-archive",
+   "stage": "compact",
+   "file": "results/joint-archive/terminal",
+   "summary": "1 orders, 32,640 packed terminal boards"
+  },
+  {
+   "tag": "k-road3",
+   "stage": "alignment",
+   "file": "results/k-road3/alignment.json",
+   "summary": "{\"local\": 14414, \"expanded\": 214842, \"paths_with_header\": 3080, \"all_realizations\": 3139, \"target\": \"KLJBO\", \"verified_solution\": false, \"note\": \"Post-selection matches. The fragment is also present in the ranking corpus. No acceptance of the reading.\"}"
+  },
+  {
+   "tag": "k-ver",
+   "stage": "audit",
+   "file": "results/k-ver/audit.json",
+   "summary": "{\"target\": \"KLJBO\", \"claim\": false, \"reflector\": \"B\", \"wheels\": \"231\", \"hypothesis\": \"HOLT.........VERPFLEGUNGKLAM\"}"
+  },
+  {
+   "tag": "k1",
+   "stage": "aligned",
+   "file": "results/k1/aligned/review.txt",
+   "summary": "k1 60 orders, 4500000 retained samples screened, 158812 with indicator. Heuristic scores only."
+  },
+  {
+   "tag": "k1",
+   "stage": "lex",
+   "file": "results/k1/lex/review.txt",
+   "summary": "k1 60 orders / 4500000 candidates / 158812 compatible"
+  },
+  {
+   "tag": "k1",
+   "stage": "pattern-k-late-matches",
+   "file": "results/k1/pattern-k-late-matches/review.txt",
+   "summary": "k1 60 orders 4500000 saved candidates"
+  },
+  {
+   "tag": "k1",
+   "stage": "repairs",
+   "file": "results/k1/repairs/review.txt",
+   "summary": "{'orders': 60, 'parents': 4500000, 'tested': 834676270, 'valid': 29951728, 'weak': 431464}"
+  },
+  {
+   "tag": "k1",
+   "stage": "seven",
+   "file": "results/k1/seven/review.txt",
+   "summary": "{'orders': 60, 'parents': 19261, 'tested': 266957460, 'valid': 9622508, 'weak': 141566}"
+  },
+  {
+   "tag": "k1",
+   "stage": "wire",
+   "file": "results/k1/wire/review.txt",
+   "summary": "k1 60 orders 4500000 loaded 113093 scored"
+  },
+  {
+   "tag": "k2",
+   "stage": "aligned",
+   "file": "results/k2/aligned/review.txt",
+   "summary": "k2 60 orders, 5400000 retained samples screened, 7492 with indicator. Heuristic scores only."
+  },
+  {
+   "tag": "k2",
+   "stage": "lex",
+   "file": "results/k2/lex/review.txt",
+   "summary": "k2 60 orders / 5400000 candidates / 7492 compatible"
+  },
+  {
+   "tag": "k2",
+   "stage": "pattern-k-late-matches",
+   "file": "results/k2/pattern-k-late-matches/review.txt",
+   "summary": "k2 60 orders 5400000 saved candidates"
+  },
+  {
+   "tag": "k2",
+   "stage": "repairs",
+   "file": "results/k2/repairs/review.txt",
+   "summary": "{'orders': 60, 'parents': 5400000, 'tested': 1665908804, 'valid': 2293244, 'weak': 34511}"
+  },
+  {
+   "tag": "k2",
+   "stage": "wire",
+   "file": "results/k2/wire/review.txt",
+   "summary": "k2 60 orders 5400000 loaded 4897 scored"
+  },
+  {
+   "tag": "k3",
+   "stage": "aligned",
+   "file": "results/k3/aligned/review.txt",
+   "summary": "k3 60 orders, 6000000 retained samples screened, 6000000 with indicator. Heuristic scores only."
+  },
+  {
+   "tag": "k3",
+   "stage": "compare-k1-k2",
+   "file": "results/k3/compare-k1-k2/review.txt",
+   "summary": "k3 compared with ['k1', 'k2']. 1131188 same effective path. Equal board entries 0 to 26 = [89869, 202533, 205859, 157944, 120604, 87523, 64753, 49190, 37182, 28373, 21414, 16794, 12877, 9782, 7512, 5437, 4158, 2962, 2254, 1529, 1002, 686, 398, 326, 118, 0, 109]. Shared pairs 0 to 13 = [614089, 271910, 121018, 61248, 32253, 16658, 8276, 3774, 1459, 430, 73, 0, 0, 0]"
+  },
+  {
+   "tag": "k3",
+   "stage": "lex",
+   "file": "results/k3/lex/review.txt",
+   "summary": "k3 60 orders / 6000000 candidates / 6000000 compatible"
+  },
+  {
+   "tag": "k3",
+   "stage": "pattern-k-late-matches",
+   "file": "results/k3/pattern-k-late-matches/review.txt",
+   "summary": "k3 60 orders 6000000 saved candidates"
+  },
+  {
+   "tag": "k3",
+   "stage": "wire",
+   "file": "results/k3/wire/review.txt",
+   "summary": "k3 60 orders 6000000 loaded 4475854 scored"
+  },
+  {
+   "tag": "k3p",
+   "stage": "aligned",
+   "file": "results/k3p/aligned/review.txt",
+   "summary": "k3p 60 orders, 504839 retained samples screened, 504839 with indicator. Heuristic scores only."
+  },
+  {
+   "tag": "k3p",
+   "stage": "lex",
+   "file": "results/k3p/lex/review.txt",
+   "summary": "k3p 60 orders / 504839 candidates / 504839 compatible"
+  },
+  {
+   "tag": "k3p",
+   "stage": "pattern-k-late-matches",
+   "file": "results/k3p/pattern-k-late-matches/review.txt",
+   "summary": "k3p 60 orders 504839 saved candidates"
+  },
+  {
+   "tag": "k3p",
+   "stage": "wire",
+   "file": "results/k3p/wire/review.txt",
+   "summary": "k3p 60 orders 504839 loaded 504839 scored"
+  },
+  {
+   "tag": "k4",
+   "stage": "aligned",
+   "file": "results/k4/aligned/review.txt",
+   "summary": "k4 60 orders, 6932213 retained samples screened, 6932213 with indicator. Heuristic scores only."
+  },
+  {
+   "tag": "k4",
+   "stage": "compare-k1-k2",
+   "file": "results/k4/compare-k1-k2/review.txt",
+   "summary": "k4 compared with ['k1', 'k2']. 1411571 same effective path. Equal board entries 0 to 26 = [102120, 234734, 241805, 189072, 147223, 110085, 84756, 66695, 51610, 41889, 32531, 26145, 20335, 16081, 12694, 9391, 7334, 5339, 3987, 2810, 1935, 1304, 729, 567, 188, 0, 212]. Shared pairs 0 to 13 = [722959, 334982, 162218, 88890, 50195, 27652, 14407, 6780, 2593, 752, 143, 0, 0, 0]"
+  },
+  {
+   "tag": "k4",
+   "stage": "lex",
+   "file": "results/k4/lex/review.txt",
+   "summary": "k4 60 orders / 6932213 candidates / 6932213 compatible"
+  },
+  {
+   "tag": "k4",
+   "stage": "pattern-k-late-matches",
+   "file": "results/k4/pattern-k-late-matches/review.txt",
+   "summary": "k4 60 orders 6932213 saved candidates"
+  },
+  {
+   "tag": "k4",
+   "stage": "wire",
+   "file": "results/k4/wire/review.txt",
+   "summary": "k4 60 orders 6932213 loaded 5016494 scored"
+  },
+  {
+   "tag": "k4",
+   "stage": "contextual",
+   "file": "results/k4/contextual/summary.json",
+   "summary": "{\"rows\": 6932213, \"trials\": 276134400, \"unique\": 273821810, \"exact\": 211051199, \"eligible\": 5016494, \"orders\": 60}"
+  },
+  {
+   "tag": "k4",
+   "stage": "passage",
+   "file": "results/k4/passage/summary.json",
+   "summary": "{\"orders\": 60, \"scored\": 276134400, \"ten_header\": 165527598}"
+  },
+  {
+   "tag": "k4",
+   "stage": "compact",
+   "file": "results/k4/terminal",
+   "summary": "60 orders, 276,134,400 packed terminal boards"
+  },
+  {
+   "tag": "k4p",
+   "stage": "aligned",
+   "file": "results/k4p/aligned/review.txt",
+   "summary": "k4p 60 orders, 2400000 retained samples screened, 2400000 with indicator. Heuristic scores only."
+  },
+  {
+   "tag": "k4p",
+   "stage": "lex",
+   "file": "results/k4p/lex/review.txt",
+   "summary": "k4p 60 orders / 2400000 candidates / 2400000 compatible"
+  },
+  {
+   "tag": "k4p",
+   "stage": "pattern-k-late-matches",
+   "file": "results/k4p/pattern-k-late-matches/review.txt",
+   "summary": "k4p 60 orders 2400000 saved candidates"
+  },
+  {
+   "tag": "k4p",
+   "stage": "wire",
+   "file": "results/k4p/wire/review.txt",
+   "summary": "k4p 60 orders 2400000 loaded 2400000 scored"
+  },
+  {
+   "tag": "lx10",
+   "stage": "audit",
+   "file": "results/lx10/audit.json",
+   "summary": "{\"hyp\": \"WOBLEIBTTAGESMELDUNG\", \"normalized\": 994, \"approx_expectation\": 28.372648091556623}"
+  },
+  {
+   "tag": "lx4",
+   "stage": "audit",
+   "file": "results/lx4/audit.json",
+   "summary": "{\"hyp\": \"WOBLEIBTTAGESMELDUNG\", \"normalized\": 18, \"approx_expectation\": 0.27736516247012954}"
+  },
+  {
+   "tag": "lx5",
+   "stage": "audit",
+   "file": "results/lx5/audit.json",
+   "summary": "{\"hyp\": \"WOBLEIBTMELDUNGFRAGE\", \"normalized\": 34, \"approx_expectation\": 0.9674247431845346}"
+  },
+  {
+   "tag": "lx6",
+   "stage": "audit",
+   "file": "results/lx6/audit.json",
+   "summary": "{\"hyp\": \"WOBLEIBTABENDMELDUNG\", \"normalized\": 7, \"approx_expectation\": 0.27736516247012954}"
+  },
+  {
+   "tag": "lx9",
+   "stage": "extension",
+   "file": "results/lx9/extension.json",
+   "summary": "{\"source\": \"review.json\"}"
+  },
+  {
+   "tag": "lxc1",
+   "stage": "audit",
+   "file": "results/lxc1/audit.json",
+   "summary": "{\"hyp\": \"WOBLEIBTTAGESMELDUNG\", \"normalized\": 17, \"approx_expectation\": 0.27736516247012954}"
+  },
+  {
+   "tag": "r1",
+   "stage": "aligned",
+   "file": "results/r1/aligned/review.txt",
+   "summary": "r1 60 orders, 2400000 retained samples screened, 76668 with indicator. Heuristic scores only."
+  },
+  {
+   "tag": "r1",
+   "stage": "lex",
+   "file": "results/r1/lex/review.txt",
+   "summary": "r1 60 orders / 2400000 candidates / 76668 compatible"
+  },
+  {
+   "tag": "r1",
+   "stage": "realign",
+   "file": "results/r1/realign/review.txt",
+   "summary": "r1 60 orders 44482 physical settings with ten leads and an exact indicator, dynamic placement {'both_tail': 8357, 'one_tail': 11096, 'both_internal': 25029}"
+  },
+  {
+   "tag": "r1",
+   "stage": "repairs",
+   "file": "results/r1/repairs/review.txt",
+   "summary": "{'orders': 60, 'parents': 2400000, 'tested': 455959481, 'valid': 14828309, 'weak': 231962}"
+  },
+  {
+   "tag": "r1",
+   "stage": "seven",
+   "file": "results/r1/seven/review.txt",
+   "summary": "{'orders': 60, 'parents': 36681, 'tested': 508398660, 'valid': 16449184, 'weak': 265353}"
+  },
+  {
+   "tag": "r1",
+   "stage": "wire",
+   "file": "results/r1/wire/review.txt",
+   "summary": "r1 60 orders 2400000 loaded 43736 scored"
+  },
+  {
+   "tag": "r2",
+   "stage": "aligned",
+   "file": "results/r2/aligned/review.txt",
+   "summary": "r2 60 orders, 1800000 retained samples screened, 57291 with indicator. Heuristic scores only."
+  },
+  {
+   "tag": "r2",
+   "stage": "lex",
+   "file": "results/r2/lex/review.txt",
+   "summary": "r2 60 orders / 1800000 candidates / 57291 compatible"
+  },
+  {
+   "tag": "r2",
+   "stage": "repairs",
+   "file": "results/r2/repairs/review.txt",
+   "summary": "{'orders': 60, 'parents': 1800000, 'tested': 348777383, 'valid': 11303248, 'weak': 177492}"
+  },
+  {
+   "tag": "r2",
+   "stage": "wire",
+   "file": "results/r2/wire/review.txt",
+   "summary": "r2 60 orders 1800000 loaded 30353 scored"
+  },
+  {
+   "tag": "radius1",
+   "stage": "summary",
+   "file": "results/radius1/summary.json",
+   "summary": "{\"done\": 12, \"planned\": 12, \"tested\": 404067300, \"fits\": 8614025}"
+  },
+  {
+   "tag": "radius2",
+   "stage": "summary",
+   "file": "results/radius2/summary.json",
+   "summary": "{\"done\": 50, \"planned\": 50, \"tested\": 1512575540, \"fits\": 46150063}"
+  },
+  {
+   "tag": "radius3",
+   "stage": "summary",
+   "file": "results/radius3/summary.json",
+   "summary": "{\"done\": 48, \"planned\": 48, \"tested\": 2727203808, \"fits\": 70656601}"
+  },
+  {
+   "tag": "rj1",
+   "stage": "aligned",
+   "file": "results/rj1/aligned/review.txt",
+   "summary": "rj1 32 orders, 1920000 retained samples screened, 1920000 with indicator. Heuristic scores only."
+  },
+  {
+   "tag": "rj1",
+   "stage": "compare-r1",
+   "file": "results/rj1/compare-r1/review.txt",
+   "summary": "rj1 compared with ['r1']. 193880 same effective path. Equal board entries 0 to 26 = [11038, 26035, 29723, 25837, 21586, 17421, 14077, 11033, 8704, 6798, 5400, 4104, 3227, 2335, 1795, 1333, 973, 730, 545, 380, 334, 171, 126, 70, 53, 0, 52]. Shared pairs 0 to 13 = [92099, 48998, 25513, 13657, 7058, 3547, 1744, 806, 330, 100, 28, 0, 0, 0]"
+  },
+  {
+   "tag": "rj1",
+   "stage": "lex",
+   "file": "results/rj1/lex/review.txt",
+   "summary": "rj1 32 orders / 1920000 candidates / 1920000 compatible"
+  },
+  {
+   "tag": "rj1",
+   "stage": "realign",
+   "file": "results/rj1/realign/review.txt",
+   "summary": "rj1 32 orders 1343001 physical settings with ten leads and an exact indicator, dynamic placement {'both_tail': 201682, 'one_tail': 283435, 'both_internal': 857884}"
+  },
+  {
+   "tag": "rj1",
+   "stage": "wire",
+   "file": "results/rj1/wire/review.txt",
+   "summary": "rj1 32 orders 1920000 loaded 1343001 scored"
+  },
+  {
+   "tag": "rj1p",
+   "stage": "aligned",
+   "file": "results/rj1p/aligned/review.txt",
+   "summary": "rj1p 32 orders, 349932 retained samples screened, 349932 with indicator. Heuristic scores only."
+  },
+  {
+   "tag": "rj1p",
+   "stage": "lex",
+   "file": "results/rj1p/lex/review.txt",
+   "summary": "rj1p 32 orders / 349932 candidates / 349932 compatible"
+  },
+  {
+   "tag": "rj1p",
+   "stage": "realign",
+   "file": "results/rj1p/realign/review.txt",
+   "summary": "rj1p 32 orders 349932 physical settings with ten leads and an exact indicator, dynamic placement {'both_tail': 47554, 'one_tail': 71066, 'both_internal': 231312}"
+  },
+  {
+   "tag": "rj1p",
+   "stage": "wire",
+   "file": "results/rj1p/wire/review.txt",
+   "summary": "rj1p 32 orders 349932 loaded 349932 scored"
+  },
+  {
+   "tag": "rjg1",
+   "stage": "aligned",
+   "file": "results/rjg1/aligned/review.txt",
+   "summary": "rjg1 32 orders, 1120000 retained samples screened, 1120000 with indicator. Heuristic scores only."
+  },
+  {
+   "tag": "rjg1",
+   "stage": "lex",
+   "file": "results/rjg1/lex/review.txt",
+   "summary": "rjg1 32 orders / 1120000 candidates / 1120000 compatible"
+  },
+  {
+   "tag": "rjg1",
+   "stage": "wire",
+   "file": "results/rjg1/wire/review.txt",
+   "summary": "rjg1 32 orders 1120000 loaded 619155 scored"
+  },
+  {
+   "tag": "rjg1",
+   "stage": "allgap",
+   "file": "results/rjg1/allgap/summary.json",
+   "summary": "{\"verified\": 1120000, \"orders\": 32}"
+  },
+  {
+   "tag": "rjg1",
+   "stage": "compact",
+   "file": "results/rjg1/terminal",
+   "summary": "32 orders, 14,621,376 packed terminal boards"
+  },
+  {
+   "tag": "rjg1p",
+   "stage": "aligned",
+   "file": "results/rjg1p/aligned/review.txt",
+   "summary": "rjg1p 32 orders, 1099721 retained samples screened, 1099721 with indicator. Heuristic scores only."
+  },
+  {
+   "tag": "rjg1p",
+   "stage": "lex",
+   "file": "results/rjg1p/lex/review.txt",
+   "summary": "rjg1p 32 orders / 1099721 candidates / 1099721 compatible"
+  },
+  {
+   "tag": "rjg1p",
+   "stage": "wire",
+   "file": "results/rjg1p/wire/review.txt",
+   "summary": "rjg1p 32 orders 1099721 loaded 1099721 scored"
+  },
+  {
+   "tag": "rjg1p",
+   "stage": "replay",
+   "file": "results/rjg1p/replay/summary.json",
+   "summary": "{\"orders\": 32, \"checked\": 1099721}"
+  },
+  {
+   "tag": "rjg2",
+   "stage": "compact",
+   "file": "results/rjg2/terminal",
+   "summary": "2 orders, 1,211,364 packed terminal boards"
+  },
+  {
+   "tag": "twin1",
+   "stage": "repairs",
+   "file": "results/twin1/repairs/review.txt",
+   "summary": "{'orders': 60, 'parents': 450000, 'tested': 86867790, 'valid': 2448174, 'weak': 34781}"
+  },
+  {
+   "tag": "twin2",
+   "stage": "repairs",
+   "file": "results/twin2/repairs/review.txt",
+   "summary": "{'orders': 60, 'parents': 510000, 'tested': 98443491, 'valid': 2510911, 'weak': 37949}"
+  },
+  {
+   "tag": "xf1",
+   "stage": "lex",
+   "file": "results/xf1/lex/review.txt",
+   "summary": "xf1 60 orders / 900000 candidates / 29404 compatible"
+  },
+  {
+   "tag": "xf1",
+   "stage": "repairs",
+   "file": "results/xf1/repairs/review.txt",
+   "summary": "{'orders': 60, 'parents': 900000, 'tested': 172098843, 'valid': 5720035, 'weak': 84678}"
+  },
+  {
+   "tag": "xf1",
+   "stage": "wire",
+   "file": "results/xf1/wire/review.txt",
+   "summary": "xf1 60 orders 900000 loaded 15943 scored"
+  }
+ ]
+}

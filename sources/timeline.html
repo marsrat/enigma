@@ -1,0 +1,163 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<html>
+<head>
+<meta HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=UTF-8">
+<title>
+Frode Weierud&rsquo;s CryptoCellar | BGAC | Enigma Time Line
+</title>
+<meta NAME="keywords" CONTENT="ebreaker,bigram,trigram,sinkov statistic,hillclimbing,hill-climbing,crypto,
+cryptography,cipher,code,ciphertext,code breaker,cryptanalysis,cipher machine,
+Enigma,history,Geoff Sullivan, Frode Weierud">
+<meta NAME="description" CONTENT="The Enigma Time Line contains information on the keying procedures
+used by the German Wehrmacht for setting up the 3-wheel Wehrmacht Enigma machine.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link type="text/css" rel="stylesheet" href="../assets/page.css">
+<style type="text/css">
+  body { margin-left: 2%; margin-right: 2%; }
+</style>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5VS6KCQNVS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-5VS6KCQNVS');
+</script>
+</head>
+
+<body text="#404040" bgColor="#D9D9D9">
+
+<center>
+<hr>
+<font color = "#008000">
+<h2> ENIGMA TIMELINE</h2>
+<h3>(three-wheeled Service machine only)</h3>
+</font>
+</center>
+<hr>
+
+<p><b>193?</b><br>Steckered Enigma machine adopted by the German army. 
+Wheels used: <em>Umkehrwalze</em> A (reflector) and wheels I, II, III. Messages used a fixed daily 
+<em>Grundstellung</em> to double encipher each message key. 
+The message header would contain two trigrams which is the double enciphered message key enciphered 
+using the daily <em>Grundstellung</em> (message key was keyed in twice).</p>
+
+<p><b>1932</b><br>Late 1932 Polish Cryptanalyst Marian Rejewski recovers 
+the entire machine wiring by mathematical analysis using a group of intercepts and machine settings 
+for two months, September and October 1932, supplied by the French.</p>
+
+<p><b>1937</b><br> On 2nd November <em>Umkehrwalze</em> B was introduced, 
+replacing <em>Umkehrwalze</em> A and this remained in use until the end of the war in 1945.</p>
+
+<p><b>1938</b><br>On September 15th the fixed daily <em>Grundstellung</em> 
+was dropped. Each message must now have a different <em>Grundstellung</em> selected by the operator. 
+The message header would contain three trigrams, the <em>Grundstellung</em> followed by the double 
+enciphered message key enciphered using the message <em>Grundstellung</em>.</p> 
+
+<p><b>1938</b><br>On 15th December wheels IV and V were added. Three wheels 
+could now be selected from a set of five &mdash; giving 60 possible arrangements. A different wheel arrangement 
+could now be used for every day of the month. The two additional wheel wirings were quickly recovered 
+by Rejewski.</p>
+
+<p><b>1939</b><br>On 1st January the number of plugboard connections was 
+increased from six to ten.</p>
+<p><b>1940</b><br>The First Welchman-Turing Bombe enters service in March.</p>
+<p><b>1940</b><br>On 1st May the double enciphered message key was dropped. 
+The Message key was only enciphered once from now on. The message header would contain two trigrams, 
+the message <em>Grundstellung</em> followed by the enciphered message key.</p>
+
+<hr>
+<h3>Sample Message</h3>
+<p>A sample test message using the 1940 procedure:<br></p>
+<font color = "#008000">
+<pre><p><tt>Wheel Order II I IV (2 1 4)
+<em>Ringstellung</em> CAS
+<em>Steckers</em> AG CH EP JX LZ NR OQ SV TW UY
+Selected <em>Grundstellung</em> SCA
+Message key enciphered at this <em>Grundstellung</em> ZHR
+Message:
+
+1645 - 40 - SCA ZHR -
+MKINZ FZBWZ FEGRJ CPSAR BHCGB EQJFH AJIPV OMEZL ar sk
+</tt></p></pre>
+</font>
+<p>(Set up the machine as above, Set the wheels to SCA. Type in ZHR. Note which three lamps light up. Set these three lamp letters on the wheels and type in the 40 letter message).</p>
+<hr>
+<h3>Message length</h3>
+<p>Message lengths were strictly limited to a maximum of 250 letters, or fifty groups of five - 
+there were only fifty cipher group boxes on the pre-printed message forms. Messages longer than 
+250 letters were split into two or more parts. Something like this may be used:</p>
+<pre><p><tt>0824 - 2tle - 1tl - 244 - PGS YJZ -
+UPXBW BDFUD LBNXZ XAZQA .......
+
+0824 - 2tl - 233 -	JDR IGU
+AMXNL TONVD GDLSV WKOLD .....
+</tt></p></pre>
+
+<p>This is a two part (2 teile) message composed of part 1 (1 teil) of 
+244 letters and part 2 (2 teil) of 233 letters. The time of origin of the message is 0824 hours.</p>
+<hr>
+<h3>Variations</h3>
+<p>There were many variations to the Enigma procedures in the Army, Air Force and Navy. 
+Air Force (<em>Luftwaffe</em>) messages usually included a message number in the message header.  
+Most networks also used a <em><a href="km-indicating-system.pdf">Kenngruppe</a></em>. This was a three or more letter indication used 
+to identify a cipher network and hence tell the receiver which key-sheet was used to encipher 
+the message. The <em>Kenngruppe</em> usually consisted of three letters taken from a list of 
+daily settings, four for each day. These three letters were arranged in random order and preceded 
+by two dummy letters. This group of five, sent in clear,  would form the first group of the message. Another variation was to include the group of three letters with the message indicator. 
+The </em><em>Kenngruppe</em></em> was later dropped from some networks, since it gave away information about the networks and identified messages on the same key.<br>
+Naval Enigma used an entirely different procedure.</p>
+<hr>
+<font color = "#c00000">
+<h3>Sample message forms illustrating an original message from July 1941</h3></font>
+<table align = center cellpadding = 20><tr>
+<td><a href = "spruch.html"><IMG align=center src="2tl-24-t.jpg" width = 213></a></td><td><a href = "form.html">
+<IMG align=center src="redform-t.jpg" width=213></a></td></tr><tr><td>German Enigma operator's<br>message form.</td><td>Reconstructed Intercept Operator's<br> message form.</td></tr></table><hr>
+
+<P align=center><b>
+<font size=4>Copyright:</font></b><br>All rights to the material described on these 
+pages belong to<br>Geoff Sullivan &amp; Frode Weierud, 	
+&copy; March 2006</p>
+<hr>
+
+<table border="0" width="100%" id="table1">
+	<tr>
+		<td width="33%">
+<a href="../index.html">
+<img src="../images/goto.gif" width="54" height="54"></a>
+&nbsp;<a href="../index.html">Back to Frode&rsquo;s CryptoCellar</a>
+		</td>
+		<td width="33%" align="center">
+			<b><font size="4">Site visitors:</font></b><br>
+<!-- Default Statcounter code for Frode Weierud's
+CryptoCellar https://cryptocellar.org -->
+<script type="text/javascript">
+var sc_project=1434569; 
+var sc_invisible=0; 
+var sc_security="4da9465e"; 
+var scJsHost = "https://";
+document.write("<sc"+"ript type='text/javascript' src='" +
+scJsHost+
+"statcounter.com/counter/counter.js'></"+"script>");
+</script>
+<noscript><div class="statcounter"><a title="Web Analytics"
+href="https://statcounter.com/" target="_blank"><img
+class="statcounter"
+src="https://c.statcounter.com/1434569/0/4da9465e/0/"
+alt="Web Analytics"></a></div></noscript>
+<!-- End of Statcounter Code -->	
+		</td>
+		<td width="33%" align="right">
+			<p><a href="index.html">	
+			<img border="0" src="../images/RedCurLArw.gif" width="36" height="36"></a>&nbsp;
+			<a href="index.html">Breaking German Wehrmacht Ciphers</a> &nbsp;
+		</td>
+	</tr>
+</table>
+
+<hr>
+
+</body>
+</html>

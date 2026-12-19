@@ -1,0 +1,29 @@
+{
+  "target": "DEROP",
+  "tag": "sbench3",
+  "orders": "ALL",
+  "ref": "B",
+  "ct": "AQDEGMQTRRJYMHBITNRQOXTCSNFSLVNPDLRVDRRPTZXFRCWMIDYQDSEXLJIKAKCWGMIQCPNEQEVDNMSLDSSWIOKEIBKPYJDPRNKHKSYNOOMGZENLBCNSLHNXOCSEB",
+  "paths": "no",
+  "crop": 125,
+  "bench": true,
+  "steps": 2300,
+  "batch": 768,
+  "nc": 3,
+  "reps": 2,
+  "tl": 1,
+  "temp": 138.0,
+  "end": 0.15,
+  "seed": 120304,
+  "keep": 10000,
+  "wu": 8,
+  "wb": 8,
+  "until": "2026-12-19T00:18:15+00:00",
+  "pause": 0,
+  "src": {
+    "search.py": "a578aa1a8ec568d06f4ccc564243574913f36e0d9d917cd962a0bc6047e09b55",
+    "paths.py": "be4b6dc51c4251c83831735fc76ae4e1eb55028355d94e18d84366e4d7213d3e",
+    "stripe.cl": "53f67495563d7c3d50f4eb32131a9d03537cc60d3053ddd11cdce75851b20453",
+    "stripe.py": "efe089e377fd606d2285723444e057163b302e4c5d7c9b420bd06faf665513eb"
+  }
+}

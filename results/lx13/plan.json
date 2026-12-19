@@ -1,0 +1,356 @@
+{
+ "target": "LXACA",
+ "ind": "OGD PKN",
+ "ref": "B",
+ "ct": "ZIXAGNQRKOHBPNKXRLFU",
+ "targets": [
+  "OBLEIBTROEMEINSBERTA",
+  "WBLEIBTROEMEINSBERTA",
+  "WOLEIBTROEMEINSBERTA",
+  "WOBEIBTROEMEINSBERTA",
+  "WOBLIBTROEMEINSBERTA",
+  "WOBLEBTROEMEINSBERTA",
+  "WOBLEITROEMEINSBERTA",
+  "WOBLEIBROEMEINSBERTA",
+  "WOBLEIBTOEMEINSBERTA",
+  "WOBLEIBTREMEINSBERTA",
+  "WOBLEIBTROMEINSBERTA",
+  "WOBLEIBTROEEINSBERTA",
+  "WOBLEIBTROEMINSBERTA",
+  "WOBLEIBTROEMENSBERTA",
+  "WOBLEIBTROEMEISBERTA",
+  "WOBLEIBTROEMEINBERTA",
+  "WOBLEIBTROEMEINSERTA",
+  "WOBLEIBTROEMEINSBRTA",
+  "WOBLEIBTROEMEINSBETA",
+  "WOBLEIBTROEMEINSBERA"
+ ],
+ "errors": 2,
+ "edges": 14,
+ "tasks": [
+  {
+   "mask": "..LEIBT..EMEI.SBER.A",
+   "owner": 0,
+   "loop": 5,
+   "gain": 1
+  },
+  {
+   "mask": ".OB.IBT..EME..SBERTA",
+   "owner": 3,
+   "loop": 2,
+   "gain": 1
+  },
+  {
+   "mask": "WOBLEB...EMEI.SBER..",
+   "owner": 5,
+   "loop": 2,
+   "gain": 1
+  },
+  {
+   "mask": "W.BL.I..OEMEI.SB.RTA",
+   "owner": 6,
+   "loop": 2,
+   "gain": 1
+  },
+  {
+   "mask": ".OBLE.BT.EM.I..BERTA",
+   "owner": 8,
+   "loop": 2,
+   "gain": 5
+  },
+  {
+   "mask": "WO.LEIBTO..EI.S.ERT.",
+   "owner": 8,
+   "loop": 0,
+   "gain": 5
+  },
+  {
+   "mask": "WOB.EI.TOEME..SBE.T.",
+   "owner": 8,
+   "loop": 2,
+   "gain": 3
+  },
+  {
+   "mask": "WOBL...TOE.EI.SBER.A",
+   "owner": 8,
+   "loop": 2,
+   "gain": 1
+  },
+  {
+   "mask": "W.B.EI.TREME..SBERT.",
+   "owner": 9,
+   "loop": 2,
+   "gain": 5
+  },
+  {
+   "mask": "WO.L.IB.REMEI..BER.A",
+   "owner": 9,
+   "loop": 0,
+   "gain": 4
+  },
+  {
+   "mask": ".OBLEIBT...EI.SBE.TA",
+   "owner": 9,
+   "loop": 2,
+   "gain": 3
+  },
+  {
+   "mask": "W.BLEIBTREMEI....RT.",
+   "owner": 9,
+   "loop": 0,
+   "gain": 2
+  },
+  {
+   "mask": ".OBLEIBTR..M...BERTA",
+   "owner": 12,
+   "loop": 2,
+   "gain": 1
+  },
+  {
+   "mask": "W..L.IBTR.E.EIS.ERTA",
+   "owner": 14,
+   "loop": 2,
+   "gain": 5
+  },
+  {
+   "mask": "WOB.E.BT..EMEISB.R.A",
+   "owner": 14,
+   "loop": 2,
+   "gain": 5
+  },
+  {
+   "mask": "WOBL.I..R..MEISBERT.",
+   "owner": 14,
+   "loop": 2,
+   "gain": 3
+  },
+  {
+   "mask": "WOBLE.B.R.EME.SB..TA",
+   "owner": 14,
+   "loop": 2,
+   "gain": 1
+  },
+  {
+   "mask": "W.BL.I.TR.EMEINB..TA",
+   "owner": 15,
+   "loop": 2,
+   "gain": 5
+  },
+  {
+   "mask": "WO..EIB...EMEINBERT.",
+   "owner": 15,
+   "loop": 2,
+   "gain": 5
+  },
+  {
+   "mask": "WOB.E.BTR.EMEIN..R.A",
+   "owner": 15,
+   "loop": 0,
+   "gain": 3
+  },
+  {
+   "mask": "W.BLEIB.R...EINB.RTA",
+   "owner": 15,
+   "loop": 2,
+   "gain": 1
+  },
+  {
+   "mask": ".OBLEI..R.EMEI.SERT.",
+   "owner": 16,
+   "loop": 2,
+   "gain": 5
+  },
+  {
+   "mask": "W.B..IBTR..M.INSERTA",
+   "owner": 16,
+   "loop": 2,
+   "gain": 4
+  },
+  {
+   "mask": "WO.LEIBTR...EI.SE.TA",
+   "owner": 16,
+   "loop": 2,
+   "gain": 3
+  },
+  {
+   "mask": ".OBLEIB...EME.NSER.A",
+   "owner": 16,
+   "loop": 0,
+   "gain": 2
+  },
+  {
+   "mask": ".O.LEIBTR..M.INSBRT.",
+   "owner": 17,
+   "loop": 2,
+   "gain": 5
+  },
+  {
+   "mask": "W.BLEI..R...EINSBRTA",
+   "owner": 17,
+   "loop": 2,
+   "gain": 4
+  },
+  {
+   "mask": "WO.L.IB...EMEI.SBRTA",
+   "owner": 17,
+   "loop": 2,
+   "gain": 3
+  },
+  {
+   "mask": "WOBLEIBT..EME.N.B.T.",
+   "owner": 17,
+   "loop": 0,
+   "gain": 2
+  },
+  {
+   "mask": "..BLEIB.R.EMEINS.E.A",
+   "owner": 18,
+   "loop": 2,
+   "gain": 5
+  },
+  {
+   "mask": "WO.L.I.TR..MEINSB.TA",
+   "owner": 18,
+   "loop": 2,
+   "gain": 4
+  },
+  {
+   "mask": "W.B...BTR.EMEI.SBETA",
+   "owner": 18,
+   "loop": 0,
+   "gain": 3
+  },
+  {
+   "mask": "WOBLEI..R.E..IN.BETA",
+   "owner": 18,
+   "loop": 2,
+   "gain": 2
+  },
+  {
+   "mask": "WO.LEI.TR.E..IN.BERA",
+   "owner": 19,
+   "loop": 2,
+   "gain": 5
+  },
+  {
+   "mask": "WOB..IB.R.EMEI.SBER.",
+   "owner": 19,
+   "loop": 2,
+   "gain": 4
+  },
+  {
+   "mask": "WOBLE.B...EM.INSB.RA",
+   "owner": 19,
+   "loop": 0,
+   "gain": 3
+  },
+  {
+   "mask": "W.B..IBTR..ME.NSBERA",
+   "owner": 19,
+   "loop": 0,
+   "gain": 2
+  }
+ ],
+ "covers": [
+  {
+   "phrase": 0,
+   "forced": 2,
+   "combinations": 1
+  },
+  {
+   "phrase": 1,
+   "forced": 2,
+   "combinations": 1
+  },
+  {
+   "phrase": 2,
+   "forced": 2,
+   "combinations": 1
+  },
+  {
+   "phrase": 3,
+   "forced": 2,
+   "combinations": 1
+  },
+  {
+   "phrase": 4,
+   "forced": 2,
+   "combinations": 1
+  },
+  {
+   "phrase": 5,
+   "forced": 2,
+   "combinations": 1
+  },
+  {
+   "phrase": 6,
+   "forced": 2,
+   "combinations": 1
+  },
+  {
+   "phrase": 7,
+   "forced": 2,
+   "combinations": 1
+  },
+  {
+   "phrase": 8,
+   "forced": 1,
+   "combinations": 19
+  },
+  {
+   "phrase": 9,
+   "forced": 1,
+   "combinations": 19
+  },
+  {
+   "phrase": 10,
+   "forced": 2,
+   "combinations": 1
+  },
+  {
+   "phrase": 11,
+   "forced": 2,
+   "combinations": 1
+  },
+  {
+   "phrase": 12,
+   "forced": 2,
+   "combinations": 1
+  },
+  {
+   "phrase": 13,
+   "forced": 2,
+   "combinations": 1
+  },
+  {
+   "phrase": 14,
+   "forced": 1,
+   "combinations": 19
+  },
+  {
+   "phrase": 15,
+   "forced": 1,
+   "combinations": 19
+  },
+  {
+   "phrase": 16,
+   "forced": 1,
+   "combinations": 19
+  },
+  {
+   "phrase": 17,
+   "forced": 1,
+   "combinations": 19
+  },
+  {
+   "phrase": 18,
+   "forced": 1,
+   "combinations": 19
+  },
+  {
+   "phrase": 19,
+   "forced": 1,
+   "combinations": 19
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+  "label": "LXACA",
+  "meaning": "Five-letter system label excluded from rotor stream",
+  "historical_status": "Not determined by replay. Separate provenance and independence check required.",
+  "machine": "Service Enigma I, slow to fast, windows pre-keypress, standard double step",
+  "reflector": "B",
+  "wheels": "IV II I",
+  "ring_letters": "YIK",
+  "ring_numbers": "25 09 11",
+  "stecker": "AV BO DK EH IP JW LN MR QS UZ",
+  "clear_display": "OGD",
+  "encrypted_indicator": "PKN",
+  "derived_start": "QQS",
+  "tested_start": "QQS",
+  "regenerated_indicator": "PKN",
+  "indicator_match": true,
+  "stored_ciphertext": "ZIXAGNQRKOHBPNKXRLFU",
+  "source_slots": 20,
+  "legible_letters": 20,
+  "unknown_slots": [],
+  "raw_decryption": "WKBLEIBTTALESMEIDUNG",
+  "tested_plaintext": "WOBLEIBTTAGESMELDUNG",
+  "regenerated_ciphertext": "ZAXAGNQRKOYBPNKARLFU",
+  "disagreements": [
+    {
+      "slot": 2,
+      "recorded": "I",
+      "produced": "A",
+      "raw": "K",
+      "proposed": "O"
+    },
+    {
+      "slot": 11,
+      "recorded": "H",
+      "produced": "Y",
+      "raw": "L",
+      "proposed": "G"
+    },
+    {
+      "slot": 16,
+      "recorded": "X",
+      "produced": "A",
+      "raw": "I",
+      "proposed": "L"
+    }
+  ],
+  "full_body_byte_match": false,
+  "full_supplied_test_passed": false,
+  "validation": "fails",
+  "body_ascii_sha256": "f352209b342e840ba0dab49e88fdbf634669ddbabfbc956472ad1517eb1c5d07",
+  "replay_ascii_sha256": "5115cfbbe70834bf5e63f8050368726a1429bd2414b5aadab100e12437499580",
+  "implementations": [
+    "machine.py",
+    "py-enigma 1.0.2"
+  ],
+  "facsimile": "sources/spruch/05071941-100-in.pdf",
+  "facsimile_sha256": "3863a24758f7c1e113e3e5aa8e6b9f2366b02b9361315b0048b79b3bffb05608"
+}

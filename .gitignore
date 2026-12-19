@@ -1,0 +1,26 @@
+# Environment & build artifacts
+.venv/
+build/
+__pycache__/
+*.py[cod]
+*.dll
+*.pyd
+Enigma-1941-notebook.zip
+
+# Nested third-party git repo & large NARA microfilm PDFs (57-188 MB each)
+sources/jbiyh/
+sources/archive/
+
+# Large binary search arrays (~11.4 GB) & oversized dumps
+results/**/*.npy
+results/**/*.npz
+results/lx9/review.json
+results/lx9/journal.jsonl
+
+# Scratch renders, caches & verification sandboxes (keep analysis scripts)
+tmp/*
+!tmp/*.py
+
+# Local secrets/env (safety net)
+.env
+.env.*

@@ -1,0 +1,1548 @@
+{
+ "label": "KLJBO",
+ "order": "421",
+ "ring": "ZQM",
+ "indicator": "RGN KUI",
+ "start": "NOP",
+ "plug": "BL CI DF GN JP MV OR QW UX YZ",
+ "literal": "PXUARTNPARMZEITMITTEILENXUNPEXUKO-INFERU-JLT-M-XBH",
+ "original": "YNGZOWCIRESGVEVKFGCNXDTLIKINLBOYL-NTNYBD-NWK-A-UVV",
+ "input_body": "YNGZOWCIRESGVEVKFGCNXDTLIKINLBOYL-NTNYBD-NWK-A-UVV",
+ "artificial_reset": null,
+ "first": 24,
+ "last": 28,
+ "hypothesis": "Reset after the indicated number of presses, same day key. Not an accepted decryption.",
+ "by_length": [
+  {
+   "after": 24,
+   "expected_display": "NPN",
+   "unique_paths": 16926,
+   "top": {
+    "combined": {
+     "natural_rank": 287,
+     "injected_rank": null,
+     "best": [
+      {
+       "after": 24,
+       "score": 14.7708,
+       "expected": "NPN",
+       "tested": "MVT",
+       "raw": "CWHIMDLDE-MEXNDL-CHW-M-CFW"
+      },
+      {
+       "after": 24,
+       "score": 11.6711,
+       "expected": "NPN",
+       "tested": "RYD",
+       "raw": "VYLYRSTER-YHWIEL-TDS-D-AEU"
+      },
+      {
+       "after": 24,
+       "score": 7.6558,
+       "expected": "NPN",
+       "tested": "BJH",
+       "raw": "NBRVEUERQ-OFRTIL-CFI-J-EOM"
+      },
+      {
+       "after": 24,
+       "score": 7.406,
+       "expected": "NPN",
+       "tested": "VXJ",
+       "raw": "WEGENLRAA-TNZBOS-INQ-Q-CCG"
+      }
+     ]
+    },
+    "language": {
+     "natural_rank": 194,
+     "injected_rank": null,
+     "best": [
+      {
+       "after": 24,
+       "score": 7.8997,
+       "expected": "NPN",
+       "tested": "RYD",
+       "raw": "VYLYRSTER-YHWIEL-TDS-D-AEU"
+      },
+      {
+       "after": 24,
+       "score": 7.2045,
+       "expected": "NPN",
+       "tested": "VXJ",
+       "raw": "WEGENLRAA-TNZBOS-INQ-Q-CCG"
+      },
+      {
+       "after": 24,
+       "score": 6.3199,
+       "expected": "NPN",
+       "tested": "SBL",
+       "raw": "OSZUNGSBI-RPSAEJ-RIJ-J-NWB"
+      },
+      {
+       "after": 24,
+       "score": 5.7024,
+       "expected": "NPN",
+       "tested": "HOQ",
+       "raw": "EYQXARKKI-UWEGEI-ZKB-H-MCI"
+      }
+     ]
+    },
+    "adjusted": {
+     "natural_rank": 1149,
+     "injected_rank": null,
+     "best": [
+      {
+       "after": 24,
+       "score": 10.8428,
+       "expected": "NPN",
+       "tested": "MVT",
+       "raw": "CWHIMDLDE-MEXNDL-CHW-M-CFW"
+      },
+      {
+       "after": 24,
+       "score": 10.1378,
+       "expected": "NPN",
+       "tested": "YRU",
+       "raw": "DGDDQCGLX-LRCTKR-FCC-G-XTG"
+      },
+      {
+       "after": 24,
+       "score": 7.1506,
+       "expected": "NPN",
+       "tested": "ONP",
+       "raw": "VIBLEKBIH-IWIEZK-ENN-Y-XXO"
+      },
+      {
+       "after": 24,
+       "score": 6.7385,
+       "expected": "NPN",
+       "tested": "QZC",
+       "raw": "FYFCHSWAK-ZPPIMH-AON-Y-IEZ"
+      }
+     ]
+    },
+    "word": {
+     "natural_rank": 515,
+     "injected_rank": null,
+     "best": [
+      {
+       "after": 24,
+       "score": 6.48,
+       "expected": "NPN",
+       "tested": "VXJ",
+       "raw": "WEGENLRAA-TNZBOS-INQ-Q-CCG"
+      },
+      {
+       "after": 24,
+       "score": 4.5184,
+       "expected": "NPN",
+       "tested": "KHP",
+       "raw": "HINVRJUIY-KEINEV-BVJ-N-HGB"
+      },
+      {
+       "after": 24,
+       "score": 4.2768,
+       "expected": "NPN",
+       "tested": "VUQ",
+       "raw": "SEQSORWXQ-KKQLEN-QOQ-C-PBK"
+      },
+      {
+       "after": 24,
+       "score": 4.2768,
+       "expected": "NPN",
+       "tested": "EVX",
+       "raw": "GIQCBNNDK-EMILZW-JHO-P-VER"
+      }
+     ]
+    },
+    "quad": {
+     "natural_rank": 228,
+     "injected_rank": null,
+     "best": [
+      {
+       "after": 24,
+       "score": 8.4027,
+       "expected": "NPN",
+       "tested": "RYD",
+       "raw": "VYLYRSTER-YHWIEL-TDS-D-AEU"
+      },
+      {
+       "after": 24,
+       "score": 6.3524,
+       "expected": "NPN",
+       "tested": "SBL",
+       "raw": "OSZUNGSBI-RPSAEJ-RIJ-J-NWB"
+      },
+      {
+       "after": 24,
+       "score": 4.9134,
+       "expected": "NPN",
+       "tested": "LMA",
+       "raw": "DFFINRMXZ-XNYARE-ULD-R-ENX"
+      },
+      {
+       "after": 24,
+       "score": 4.5373,
+       "expected": "NPN",
+       "tested": "ARJ",
+       "raw": "AXNCKRUGA-VRUGEL-JUT-P-CLJ"
+      }
+     ]
+    },
+    "cover": {
+     "natural_rank": 970,
+     "injected_rank": null,
+     "best": [
+      {
+       "after": 24,
+       "score": 12.9837,
+       "expected": "NPN",
+       "tested": "ONP",
+       "raw": "VIBLEKBIH-IWIEZK-ENN-Y-XXO"
+      },
+      {
+       "after": 24,
+       "score": 12.3441,
+       "expected": "NPN",
+       "tested": "QZC",
+       "raw": "FYFCHSWAK-ZPPIMH-AON-Y-IEZ"
+      },
+      {
+       "after": 24,
+       "score": 12.1608,
+       "expected": "NPN",
+       "tested": "MVT",
+       "raw": "CWHIMDLDE-MEXNDL-CHW-M-CFW"
+      },
+      {
+       "after": 24,
+       "score": 12.0614,
+       "expected": "NPN",
+       "tested": "ANR",
+       "raw": "BQWETCART-ASQBUV-RFD-V-OLT"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "after": 25,
+   "expected_display": "NPO",
+   "unique_paths": 16926,
+   "top": {
+    "combined": {
+     "natural_rank": 204,
+     "injected_rank": null,
+     "best": [
+      {
+       "after": 25,
+       "score": 15.0931,
+       "expected": "NPO",
+       "tested": "MVU",
+       "raw": "WHIMDLDE-MEXNDL-CHW-M-CFW"
+      },
+      {
+       "after": 25,
+       "score": 12.6922,
+       "expected": "NPO",
+       "tested": "RYE",
+       "raw": "YLYRSTER-YHWIEL-TDS-D-AEU"
+      },
+      {
+       "after": 25,
+       "score": 8.6077,
+       "expected": "NPO",
+       "tested": "BJI",
+       "raw": "BRVEUERQ-OFRTIL-CFI-J-EOM"
+      },
+      {
+       "after": 25,
+       "score": 7.4611,
+       "expected": "NPO",
+       "tested": "PKE",
+       "raw": "AMOEGLVS-MCJVPU-BFE-L-EXL"
+      }
+     ]
+    },
+    "language": {
+     "natural_rank": 102,
+     "injected_rank": null,
+     "best": [
+      {
+       "after": 25,
+       "score": 8.6601,
+       "expected": "NPO",
+       "tested": "RYE",
+       "raw": "YLYRSTER-YHWIEL-TDS-D-AEU"
+      },
+      {
+       "after": 25,
+       "score": 6.2661,
+       "expected": "NPO",
+       "tested": "SBM",
+       "raw": "SZUNGSBI-RPSAEJ-RIJ-J-NWB"
+      },
+      {
+       "after": 25,
+       "score": 5.8353,
+       "expected": "NPO",
+       "tested": "HPR",
+       "raw": "YQXARKKI-UWEGEI-ZKB-H-MCI"
+      },
+      {
+       "after": 25,
+       "score": 5.4813,
+       "expected": "NPO",
+       "tested": "MVU",
+       "raw": "WHIMDLDE-MEXNDL-CHW-M-CFW"
+      }
+     ]
+    },
+    "adjusted": {
+     "natural_rank": 1243,
+     "injected_rank": null,
+     "best": [
+      {
+       "after": 25,
+       "score": 11.3081,
+       "expected": "NPO",
+       "tested": "MVU",
+       "raw": "WHIMDLDE-MEXNDL-CHW-M-CFW"
+      },
+      {
+       "after": 25,
+       "score": 10.134,
+       "expected": "NPO",
+       "tested": "YRV",
+       "raw": "GDDQCGLX-LRCTKR-FCC-G-XTG"
+      },
+      {
+       "after": 25,
+       "score": 7.697,
+       "expected": "NPO",
+       "tested": "ONQ",
+       "raw": "IBLEKBIH-IWIEZK-ENN-Y-XXO"
+      },
+      {
+       "after": 25,
+       "score": 6.6782,
+       "expected": "NPO",
+       "tested": "QZD",
+       "raw": "YFCHSWAK-ZPPIMH-AON-Y-IEZ"
+      }
+     ]
+    },
+    "word": {
+     "natural_rank": 473,
+     "injected_rank": null,
+     "best": [
+      {
+       "after": 25,
+       "score": 4.5144,
+       "expected": "NPO",
+       "tested": "KHQ",
+       "raw": "INVRJUIY-KEINEV-BVJ-N-HGB"
+      },
+      {
+       "after": 25,
+       "score": 4.2768,
+       "expected": "NPO",
+       "tested": "LXK",
+       "raw": "GEMILGLE-VJFIDM-FCA-Q-RXZ"
+      },
+      {
+       "after": 25,
+       "score": 4.2768,
+       "expected": "NPO",
+       "tested": "QDF",
+       "raw": "HFRHWSNG-ZPHOCK-PDY-K-IDT"
+      },
+      {
+       "after": 25,
+       "score": 4.2768,
+       "expected": "NPO",
+       "tested": "HPR",
+       "raw": "YQXARKKI-UWEGEI-ZKB-H-MCI"
+      }
+     ]
+    },
+    "quad": {
+     "natural_rank": 67,
+     "injected_rank": null,
+     "best": [
+      {
+       "after": 25,
+       "score": 10.5751,
+       "expected": "NPO",
+       "tested": "RYE",
+       "raw": "YLYRSTER-YHWIEL-TDS-D-AEU"
+      },
+      {
+       "after": 25,
+       "score": 7.3305,
+       "expected": "NPO",
+       "tested": "ARK",
+       "raw": "XNCKRUGA-VRUGEL-JUT-P-CLJ"
+      },
+      {
+       "after": 25,
+       "score": 6.3067,
+       "expected": "NPO",
+       "tested": "ZJM",
+       "raw": "TEGESQMG-CGENST-EFB-B-GGO"
+      },
+      {
+       "after": 25,
+       "score": 6.1985,
+       "expected": "NPO",
+       "tested": "SBM",
+       "raw": "SZUNGSBI-RPSAEJ-RIJ-J-NWB"
+      }
+     ]
+    },
+    "cover": {
+     "natural_rank": 920,
+     "injected_rank": null,
+     "best": [
+      {
+       "after": 25,
+       "score": 12.9266,
+       "expected": "NPO",
+       "tested": "ONQ",
+       "raw": "IBLEKBIH-IWIEZK-ENN-Y-XXO"
+      },
+      {
+       "after": 25,
+       "score": 12.5148,
+       "expected": "NPO",
+       "tested": "CQJ",
+       "raw": "NWOZLENM-ADVLOW-XAI-I-EIM"
+      },
+      {
+       "after": 25,
+       "score": 12.3932,
+       "expected": "NPO",
+       "tested": "MVU",
+       "raw": "WHIMDLDE-MEXNDL-CHW-M-CFW"
+      },
+      {
+       "after": 25,
+       "score": 12.2388,
+       "expected": "NPO",
+       "tested": "QZD",
+       "raw": "YFCHSWAK-ZPPIMH-AON-Y-IEZ"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "after": 26,
+   "expected_display": "NPP",
+   "unique_paths": 16926,
+   "top": {
+    "combined": {
+     "natural_rank": 228,
+     "injected_rank": null,
+     "best": [
+      {
+       "after": 26,
+       "score": 15.567,
+       "expected": "NPP",
+       "tested": "MVV",
+       "raw": "HIMDLDE-MEXNDL-CHW-M-CFW"
+      },
+      {
+       "after": 26,
+       "score": 13.5379,
+       "expected": "NPP",
+       "tested": "RYF",
+       "raw": "LYRSTER-YHWIEL-TDS-D-AEU"
+      },
+      {
+       "after": 26,
+       "score": 7.7989,
+       "expected": "NPP",
+       "tested": "BJJ",
+       "raw": "RVEUERQ-OFRTIL-CFI-J-EOM"
+      },
+      {
+       "after": 26,
+       "score": 7.0035,
+       "expected": "NPP",
+       "tested": "BTZ",
+       "raw": "AACUSSM-BWEISE-OSU-R-RDX"
+      }
+     ]
+    },
+    "language": {
+     "natural_rank": 142,
+     "injected_rank": null,
+     "best": [
+      {
+       "after": 26,
+       "score": 9.2071,
+       "expected": "NPP",
+       "tested": "RYF",
+       "raw": "LYRSTER-YHWIEL-TDS-D-AEU"
+      },
+      {
+       "after": 26,
+       "score": 5.7853,
+       "expected": "NPP",
+       "tested": "SBN",
+       "raw": "ZUNGSBI-RPSAEJ-RIJ-J-NWB"
+      },
+      {
+       "after": 26,
+       "score": 5.7073,
+       "expected": "NPP",
+       "tested": "MVV",
+       "raw": "HIMDLDE-MEXNDL-CHW-M-CFW"
+      },
+      {
+       "after": 26,
+       "score": 5.4721,
+       "expected": "NPP",
+       "tested": "HPS",
+       "raw": "QXARKKI-UWEGEI-ZKB-H-MCI"
+      }
+     ]
+    },
+    "adjusted": {
+     "natural_rank": 988,
+     "injected_rank": null,
+     "best": [
+      {
+       "after": 26,
+       "score": 11.5997,
+       "expected": "NPP",
+       "tested": "MVV",
+       "raw": "HIMDLDE-MEXNDL-CHW-M-CFW"
+      },
+      {
+       "after": 26,
+       "score": 10.4717,
+       "expected": "NPP",
+       "tested": "YRW",
+       "raw": "DDQCGLX-LRCTKR-FCC-G-XTG"
+      },
+      {
+       "after": 26,
+       "score": 8.1804,
+       "expected": "NPP",
+       "tested": "OOR",
+       "raw": "BLEKBIH-IWIEZK-ENN-Y-XXO"
+      },
+      {
+       "after": 26,
+       "score": 6.8268,
+       "expected": "NPP",
+       "tested": "IKF",
+       "raw": "EINYSKZ-DVIKHG-SZN-R-IDZ"
+      }
+     ]
+    },
+    "word": {
+     "natural_rank": 440,
+     "injected_rank": null,
+     "best": [
+      {
+       "after": 26,
+       "score": 4.5144,
+       "expected": "NPP",
+       "tested": "KIR",
+       "raw": "NVRJUIY-KEINEV-BVJ-N-HGB"
+      },
+      {
+       "after": 26,
+       "score": 4.2768,
+       "expected": "NPP",
+       "tested": "HPS",
+       "raw": "QXARKKI-UWEGEI-ZKB-H-MCI"
+      },
+      {
+       "after": 26,
+       "score": 4.2768,
+       "expected": "NPP",
+       "tested": "LXL",
+       "raw": "EMILGLE-VJFIDM-FCA-Q-RXZ"
+      },
+      {
+       "after": 26,
+       "score": 4.2768,
+       "expected": "NPP",
+       "tested": "SPX",
+       "raw": "HHALBOO-WXLPMY-ZRH-R-HAF"
+      }
+     ]
+    },
+    "quad": {
+     "natural_rank": 146,
+     "injected_rank": null,
+     "best": [
+      {
+       "after": 26,
+       "score": 12.1381,
+       "expected": "NPP",
+       "tested": "RYF",
+       "raw": "LYRSTER-YHWIEL-TDS-D-AEU"
+      },
+      {
+       "after": 26,
+       "score": 7.4418,
+       "expected": "NPP",
+       "tested": "MEV",
+       "raw": "HGMERWE-MJXSOF-GNC-B-CUF"
+      },
+      {
+       "after": 26,
+       "score": 7.4418,
+       "expected": "NPP",
+       "tested": "NFV",
+       "raw": "HGMERWE-MJXSOF-GNC-B-CUF"
+      },
+      {
+       "after": 26,
+       "score": 7.0957,
+       "expected": "NPP",
+       "tested": "ARL",
+       "raw": "NCKRUGA-VRUGEL-JUT-P-CLJ"
+      }
+     ]
+    },
+    "cover": {
+     "natural_rank": 843,
+     "injected_rank": null,
+     "best": [
+      {
+       "after": 26,
+       "score": 12.9968,
+       "expected": "NPP",
+       "tested": "OOR",
+       "raw": "BLEKBIH-IWIEZK-ENN-Y-XXO"
+      },
+      {
+       "after": 26,
+       "score": 12.5758,
+       "expected": "NPP",
+       "tested": "MVV",
+       "raw": "HIMDLDE-MEXNDL-CHW-M-CFW"
+      },
+      {
+       "after": 26,
+       "score": 12.0281,
+       "expected": "NPP",
+       "tested": "CQK",
+       "raw": "WOZLENM-ADVLOW-XAI-I-EIM"
+      },
+      {
+       "after": 26,
+       "score": 10.115,
+       "expected": "NPP",
+       "tested": "FJB",
+       "raw": "KITCNNE-FYBWIR-TIM-K-HNQ"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "after": 27,
+   "expected_display": "NPQ",
+   "unique_paths": 16926,
+   "top": {
+    "combined": {
+     "natural_rank": 231,
+     "injected_rank": null,
+     "best": [
+      {
+       "after": 27,
+       "score": 16.3796,
+       "expected": "NPQ",
+       "tested": "MVW",
+       "raw": "IMDLDE-MEXNDL-CHW-M-CFW"
+      },
+      {
+       "after": 27,
+       "score": 13.3652,
+       "expected": "NPQ",
+       "tested": "RYG",
+       "raw": "YRSTER-YHWIEL-TDS-D-AEU"
+      },
+      {
+       "after": 27,
+       "score": 9.251,
+       "expected": "NPQ",
+       "tested": "BJK",
+       "raw": "VEUERQ-OFRTIL-CFI-J-EOM"
+      },
+      {
+       "after": 27,
+       "score": 7.3381,
+       "expected": "NPQ",
+       "tested": "ANU",
+       "raw": "ETCART-ASQBUV-RFD-V-OLT"
+      }
+     ]
+    },
+    "language": {
+     "natural_rank": 148,
+     "injected_rank": null,
+     "best": [
+      {
+       "after": 27,
+       "score": 9.0585,
+       "expected": "NPQ",
+       "tested": "RYG",
+       "raw": "YRSTER-YHWIEL-TDS-D-AEU"
+      },
+      {
+       "after": 27,
+       "score": 6.4773,
+       "expected": "NPQ",
+       "tested": "MVW",
+       "raw": "IMDLDE-MEXNDL-CHW-M-CFW"
+      },
+      {
+       "after": 27,
+       "score": 6.1325,
+       "expected": "NPQ",
+       "tested": "QDH",
+       "raw": "RHWSNG-ZPHOCK-PDY-K-IDT"
+      },
+      {
+       "after": 27,
+       "score": 5.9981,
+       "expected": "NPQ",
+       "tested": "BTA",
+       "raw": "ACUSSM-BWEISE-OSU-R-RDX"
+      }
+     ]
+    },
+    "adjusted": {
+     "natural_rank": 914,
+     "injected_rank": null,
+     "best": [
+      {
+       "after": 27,
+       "score": 11.6497,
+       "expected": "NPQ",
+       "tested": "MVW",
+       "raw": "IMDLDE-MEXNDL-CHW-M-CFW"
+      },
+      {
+       "after": 27,
+       "score": 10.7647,
+       "expected": "NPQ",
+       "tested": "YRX",
+       "raw": "DQCGLX-LRCTKR-FCC-G-XTG"
+      },
+      {
+       "after": 27,
+       "score": 7.4138,
+       "expected": "NPQ",
+       "tested": "OOS",
+       "raw": "LEKBIH-IWIEZK-ENN-Y-XXO"
+      },
+      {
+       "after": 27,
+       "score": 6.7785,
+       "expected": "NPQ",
+       "tested": "BJK",
+       "raw": "VEUERQ-OFRTIL-CFI-J-EOM"
+      }
+     ]
+    },
+    "word": {
+     "natural_rank": 392,
+     "injected_rank": null,
+     "best": [
+      {
+       "after": 27,
+       "score": 4.5144,
+       "expected": "NPQ",
+       "tested": "KIS",
+       "raw": "VRJUIY-KEINEV-BVJ-N-HGB"
+      },
+      {
+       "after": 27,
+       "score": 4.2768,
+       "expected": "NPQ",
+       "tested": "EVA",
+       "raw": "CBNNDK-EMILZW-JHO-P-VER"
+      },
+      {
+       "after": 27,
+       "score": 4.2768,
+       "expected": "NPQ",
+       "tested": "QPJ",
+       "raw": "WCNEMJ-SEQSGQ-UGN-M-JWY"
+      },
+      {
+       "after": 27,
+       "score": 4.2768,
+       "expected": "NPQ",
+       "tested": "SPY",
+       "raw": "HALBOO-WXLPMY-ZRH-R-HAF"
+      }
+     ]
+    },
+    "quad": {
+     "natural_rank": 219,
+     "injected_rank": null,
+     "best": [
+      {
+       "after": 27,
+       "score": 11.7134,
+       "expected": "NPQ",
+       "tested": "RYG",
+       "raw": "YRSTER-YHWIEL-TDS-D-AEU"
+      },
+      {
+       "after": 27,
+       "score": 8.183,
+       "expected": "NPQ",
+       "tested": "ARM",
+       "raw": "CKRUGA-VRUGEL-JUT-P-CLJ"
+      },
+      {
+       "after": 27,
+       "score": 7.9135,
+       "expected": "NPQ",
+       "tested": "UCG",
+       "raw": "VCVSTE-LAIAIX-OSJ-M-QCR"
+      },
+      {
+       "after": 27,
+       "score": 7.6803,
+       "expected": "NPQ",
+       "tested": "USJ",
+       "raw": "DCZERB-PMWEGG-DGL-X-NAP"
+      }
+     ]
+    },
+    "cover": {
+     "natural_rank": 797,
+     "injected_rank": null,
+     "best": [
+      {
+       "after": 27,
+       "score": 12.6007,
+       "expected": "NPQ",
+       "tested": "OOS",
+       "raw": "LEKBIH-IWIEZK-ENN-Y-XXO"
+      },
+      {
+       "after": 27,
+       "score": 12.5966,
+       "expected": "NPQ",
+       "tested": "MVW",
+       "raw": "IMDLDE-MEXNDL-CHW-M-CFW"
+      },
+      {
+       "after": 27,
+       "score": 10.0607,
+       "expected": "NPQ",
+       "tested": "ANU",
+       "raw": "ETCART-ASQBUV-RFD-V-OLT"
+      },
+      {
+       "after": 27,
+       "score": 10.0546,
+       "expected": "NPQ",
+       "tested": "FJC",
+       "raw": "ITCNNE-FYBWIR-TIM-K-HNQ"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "after": 28,
+   "expected_display": "NQR",
+   "unique_paths": 16926,
+   "top": {
+    "combined": {
+     "natural_rank": 202,
+     "injected_rank": null,
+     "best": [
+      {
+       "after": 28,
+       "score": 15.7172,
+       "expected": "NQR",
+       "tested": "MVX",
+       "raw": "MDLDE-MEXNDL-CHW-M-CFW"
+      },
+      {
+       "after": 28,
+       "score": 7.9205,
+       "expected": "NQR",
+       "tested": "ANV",
+       "raw": "TCART-ASQBUV-RFD-V-OLT"
+      },
+      {
+       "after": 28,
+       "score": 7.9158,
+       "expected": "NQR",
+       "tested": "RYH",
+       "raw": "RSTER-YHWIEL-TDS-D-AEU"
+      },
+      {
+       "after": 28,
+       "score": 7.7205,
+       "expected": "NQR",
+       "tested": "YRY",
+       "raw": "QCGLX-LRCTKR-FCC-G-XTG"
+      }
+     ]
+    },
+    "language": {
+     "natural_rank": 137,
+     "injected_rank": null,
+     "best": [
+      {
+       "after": 28,
+       "score": 8.3128,
+       "expected": "NQR",
+       "tested": "RYH",
+       "raw": "RSTER-YHWIEL-TDS-D-AEU"
+      },
+      {
+       "after": 28,
+       "score": 6.6595,
+       "expected": "NQR",
+       "tested": "QDI",
+       "raw": "HWSNG-ZPHOCK-PDY-K-IDT"
+      },
+      {
+       "after": 28,
+       "score": 5.8424,
+       "expected": "NQR",
+       "tested": "EVB",
+       "raw": "BNNDK-EMILZW-JHO-P-VER"
+      },
+      {
+       "after": 28,
+       "score": 5.7479,
+       "expected": "NQR",
+       "tested": "HPU",
+       "raw": "ARKKI-UWEGEI-ZKB-H-MCI"
+      }
+     ]
+    },
+    "adjusted": {
+     "natural_rank": 720,
+     "injected_rank": null,
+     "best": [
+      {
+       "after": 28,
+       "score": 11.8602,
+       "expected": "NQR",
+       "tested": "MVX",
+       "raw": "MDLDE-MEXNDL-CHW-M-CFW"
+      },
+      {
+       "after": 28,
+       "score": 10.9042,
+       "expected": "NQR",
+       "tested": "YRY",
+       "raw": "QCGLX-LRCTKR-FCC-G-XTG"
+      },
+      {
+       "after": 28,
+       "score": 7.0623,
+       "expected": "NQR",
+       "tested": "OOT",
+       "raw": "EKBIH-IWIEZK-ENN-Y-XXO"
+      },
+      {
+       "after": 28,
+       "score": 6.7919,
+       "expected": "NQR",
+       "tested": "CZL",
+       "raw": "BMQRR-AVHGUM-CYN-N-GKM"
+      }
+     ]
+    },
+    "word": {
+     "natural_rank": 339,
+     "injected_rank": null,
+     "best": [
+      {
+       "after": 28,
+       "score": 4.5144,
+       "expected": "NQR",
+       "tested": "KIT",
+       "raw": "RJUIY-KEINEV-BVJ-N-HGB"
+      },
+      {
+       "after": 28,
+       "score": 4.2768,
+       "expected": "NQR",
+       "tested": "QPK",
+       "raw": "CNEMJ-SEQSGQ-UGN-M-JWY"
+      },
+      {
+       "after": 28,
+       "score": 4.2768,
+       "expected": "NQR",
+       "tested": "EVB",
+       "raw": "BNNDK-EMILZW-JHO-P-VER"
+      },
+      {
+       "after": 28,
+       "score": 4.2768,
+       "expected": "NQR",
+       "tested": "QDI",
+       "raw": "HWSNG-ZPHOCK-PDY-K-IDT"
+      }
+     ]
+    },
+    "quad": {
+     "natural_rank": 253,
+     "injected_rank": null,
+     "best": [
+      {
+       "after": 28,
+       "score": 9.5829,
+       "expected": "NQR",
+       "tested": "RYH",
+       "raw": "RSTER-YHWIEL-TDS-D-AEU"
+      },
+      {
+       "after": 28,
+       "score": 8.2732,
+       "expected": "NQR",
+       "tested": "UCH",
+       "raw": "CVSTE-LAIAIX-OSJ-M-QCR"
+      },
+      {
+       "after": 28,
+       "score": 7.4315,
+       "expected": "NQR",
+       "tested": "FUC",
+       "raw": "VUTSC-TCDENE-JDI-H-QJR"
+      },
+      {
+       "after": 28,
+       "score": 6.9025,
+       "expected": "NQR",
+       "tested": "ARN",
+       "raw": "KRUGA-VRUGEL-JUT-P-CLJ"
+      }
+     ]
+    },
+    "cover": {
+     "natural_rank": 648,
+     "injected_rank": null,
+     "best": [
+      {
+       "after": 28,
+       "score": 12.5621,
+       "expected": "NQR",
+       "tested": "MVX",
+       "raw": "MDLDE-MEXNDL-CHW-M-CFW"
+      },
+      {
+       "after": 28,
+       "score": 10.0304,
+       "expected": "NQR",
+       "tested": "FJD",
+       "raw": "TCNNE-FYBWIR-TIM-K-HNQ"
+      },
+      {
+       "after": 28,
+       "score": 9.9683,
+       "expected": "NQR",
+       "tested": "ANV",
+       "raw": "TCART-ASQBUV-RFD-V-OLT"
+      },
+      {
+       "after": 28,
+       "score": 9.415,
+       "expected": "NQR",
+       "tested": "QZG",
+       "raw": "HSWAK-ZPPIMH-AON-Y-IEZ"
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "best": {
+  "combined": [
+   {
+    "after": 27,
+    "score": 16.3796,
+    "expected": "NPQ",
+    "tested": "MVW",
+    "raw": "IMDLDE-MEXNDL-CHW-M-CFW"
+   },
+   {
+    "after": 28,
+    "score": 15.7172,
+    "expected": "NQR",
+    "tested": "MVX",
+    "raw": "MDLDE-MEXNDL-CHW-M-CFW"
+   },
+   {
+    "after": 26,
+    "score": 15.567,
+    "expected": "NPP",
+    "tested": "MVV",
+    "raw": "HIMDLDE-MEXNDL-CHW-M-CFW"
+   },
+   {
+    "after": 25,
+    "score": 15.0931,
+    "expected": "NPO",
+    "tested": "MVU",
+    "raw": "WHIMDLDE-MEXNDL-CHW-M-CFW"
+   },
+   {
+    "after": 24,
+    "score": 14.7708,
+    "expected": "NPN",
+    "tested": "MVT",
+    "raw": "CWHIMDLDE-MEXNDL-CHW-M-CFW"
+   },
+   {
+    "after": 26,
+    "score": 13.5379,
+    "expected": "NPP",
+    "tested": "RYF",
+    "raw": "LYRSTER-YHWIEL-TDS-D-AEU"
+   },
+   {
+    "after": 27,
+    "score": 13.3652,
+    "expected": "NPQ",
+    "tested": "RYG",
+    "raw": "YRSTER-YHWIEL-TDS-D-AEU"
+   },
+   {
+    "after": 25,
+    "score": 12.6922,
+    "expected": "NPO",
+    "tested": "RYE",
+    "raw": "YLYRSTER-YHWIEL-TDS-D-AEU"
+   },
+   {
+    "after": 24,
+    "score": 11.6711,
+    "expected": "NPN",
+    "tested": "RYD",
+    "raw": "VYLYRSTER-YHWIEL-TDS-D-AEU"
+   },
+   {
+    "after": 27,
+    "score": 9.251,
+    "expected": "NPQ",
+    "tested": "BJK",
+    "raw": "VEUERQ-OFRTIL-CFI-J-EOM"
+   }
+  ],
+  "language": [
+   {
+    "after": 26,
+    "score": 9.2071,
+    "expected": "NPP",
+    "tested": "RYF",
+    "raw": "LYRSTER-YHWIEL-TDS-D-AEU"
+   },
+   {
+    "after": 27,
+    "score": 9.0585,
+    "expected": "NPQ",
+    "tested": "RYG",
+    "raw": "YRSTER-YHWIEL-TDS-D-AEU"
+   },
+   {
+    "after": 25,
+    "score": 8.6601,
+    "expected": "NPO",
+    "tested": "RYE",
+    "raw": "YLYRSTER-YHWIEL-TDS-D-AEU"
+   },
+   {
+    "after": 28,
+    "score": 8.3128,
+    "expected": "NQR",
+    "tested": "RYH",
+    "raw": "RSTER-YHWIEL-TDS-D-AEU"
+   },
+   {
+    "after": 24,
+    "score": 7.8997,
+    "expected": "NPN",
+    "tested": "RYD",
+    "raw": "VYLYRSTER-YHWIEL-TDS-D-AEU"
+   },
+   {
+    "after": 24,
+    "score": 7.2045,
+    "expected": "NPN",
+    "tested": "VXJ",
+    "raw": "WEGENLRAA-TNZBOS-INQ-Q-CCG"
+   },
+   {
+    "after": 28,
+    "score": 6.6595,
+    "expected": "NQR",
+    "tested": "QDI",
+    "raw": "HWSNG-ZPHOCK-PDY-K-IDT"
+   },
+   {
+    "after": 27,
+    "score": 6.4773,
+    "expected": "NPQ",
+    "tested": "MVW",
+    "raw": "IMDLDE-MEXNDL-CHW-M-CFW"
+   },
+   {
+    "after": 24,
+    "score": 6.3199,
+    "expected": "NPN",
+    "tested": "SBL",
+    "raw": "OSZUNGSBI-RPSAEJ-RIJ-J-NWB"
+   },
+   {
+    "after": 25,
+    "score": 6.2661,
+    "expected": "NPO",
+    "tested": "SBM",
+    "raw": "SZUNGSBI-RPSAEJ-RIJ-J-NWB"
+   }
+  ],
+  "adjusted": [
+   {
+    "after": 28,
+    "score": 11.8602,
+    "expected": "NQR",
+    "tested": "MVX",
+    "raw": "MDLDE-MEXNDL-CHW-M-CFW"
+   },
+   {
+    "after": 27,
+    "score": 11.6497,
+    "expected": "NPQ",
+    "tested": "MVW",
+    "raw": "IMDLDE-MEXNDL-CHW-M-CFW"
+   },
+   {
+    "after": 26,
+    "score": 11.5997,
+    "expected": "NPP",
+    "tested": "MVV",
+    "raw": "HIMDLDE-MEXNDL-CHW-M-CFW"
+   },
+   {
+    "after": 25,
+    "score": 11.3081,
+    "expected": "NPO",
+    "tested": "MVU",
+    "raw": "WHIMDLDE-MEXNDL-CHW-M-CFW"
+   },
+   {
+    "after": 28,
+    "score": 10.9042,
+    "expected": "NQR",
+    "tested": "YRY",
+    "raw": "QCGLX-LRCTKR-FCC-G-XTG"
+   },
+   {
+    "after": 24,
+    "score": 10.8428,
+    "expected": "NPN",
+    "tested": "MVT",
+    "raw": "CWHIMDLDE-MEXNDL-CHW-M-CFW"
+   },
+   {
+    "after": 27,
+    "score": 10.7647,
+    "expected": "NPQ",
+    "tested": "YRX",
+    "raw": "DQCGLX-LRCTKR-FCC-G-XTG"
+   },
+   {
+    "after": 26,
+    "score": 10.4717,
+    "expected": "NPP",
+    "tested": "YRW",
+    "raw": "DDQCGLX-LRCTKR-FCC-G-XTG"
+   },
+   {
+    "after": 24,
+    "score": 10.1378,
+    "expected": "NPN",
+    "tested": "YRU",
+    "raw": "DGDDQCGLX-LRCTKR-FCC-G-XTG"
+   },
+   {
+    "after": 25,
+    "score": 10.134,
+    "expected": "NPO",
+    "tested": "YRV",
+    "raw": "GDDQCGLX-LRCTKR-FCC-G-XTG"
+   }
+  ],
+  "word": [
+   {
+    "after": 24,
+    "score": 6.48,
+    "expected": "NPN",
+    "tested": "VXJ",
+    "raw": "WEGENLRAA-TNZBOS-INQ-Q-CCG"
+   },
+   {
+    "after": 24,
+    "score": 4.5184,
+    "expected": "NPN",
+    "tested": "KHP",
+    "raw": "HINVRJUIY-KEINEV-BVJ-N-HGB"
+   },
+   {
+    "after": 25,
+    "score": 4.5144,
+    "expected": "NPO",
+    "tested": "KHQ",
+    "raw": "INVRJUIY-KEINEV-BVJ-N-HGB"
+   },
+   {
+    "after": 26,
+    "score": 4.5144,
+    "expected": "NPP",
+    "tested": "KIR",
+    "raw": "NVRJUIY-KEINEV-BVJ-N-HGB"
+   },
+   {
+    "after": 27,
+    "score": 4.5144,
+    "expected": "NPQ",
+    "tested": "KIS",
+    "raw": "VRJUIY-KEINEV-BVJ-N-HGB"
+   },
+   {
+    "after": 28,
+    "score": 4.5144,
+    "expected": "NQR",
+    "tested": "KIT",
+    "raw": "RJUIY-KEINEV-BVJ-N-HGB"
+   },
+   {
+    "after": 24,
+    "score": 4.2768,
+    "expected": "NPN",
+    "tested": "VUQ",
+    "raw": "SEQSORWXQ-KKQLEN-QOQ-C-PBK"
+   },
+   {
+    "after": 24,
+    "score": 4.2768,
+    "expected": "NPN",
+    "tested": "EVX",
+    "raw": "GIQCBNNDK-EMILZW-JHO-P-VER"
+   },
+   {
+    "after": 25,
+    "score": 4.2768,
+    "expected": "NPO",
+    "tested": "LXK",
+    "raw": "GEMILGLE-VJFIDM-FCA-Q-RXZ"
+   },
+   {
+    "after": 25,
+    "score": 4.2768,
+    "expected": "NPO",
+    "tested": "QDF",
+    "raw": "HFRHWSNG-ZPHOCK-PDY-K-IDT"
+   }
+  ],
+  "quad": [
+   {
+    "after": 26,
+    "score": 12.1381,
+    "expected": "NPP",
+    "tested": "RYF",
+    "raw": "LYRSTER-YHWIEL-TDS-D-AEU"
+   },
+   {
+    "after": 27,
+    "score": 11.7134,
+    "expected": "NPQ",
+    "tested": "RYG",
+    "raw": "YRSTER-YHWIEL-TDS-D-AEU"
+   },
+   {
+    "after": 25,
+    "score": 10.5751,
+    "expected": "NPO",
+    "tested": "RYE",
+    "raw": "YLYRSTER-YHWIEL-TDS-D-AEU"
+   },
+   {
+    "after": 28,
+    "score": 9.5829,
+    "expected": "NQR",
+    "tested": "RYH",
+    "raw": "RSTER-YHWIEL-TDS-D-AEU"
+   },
+   {
+    "after": 24,
+    "score": 8.4027,
+    "expected": "NPN",
+    "tested": "RYD",
+    "raw": "VYLYRSTER-YHWIEL-TDS-D-AEU"
+   },
+   {
+    "after": 28,
+    "score": 8.2732,
+    "expected": "NQR",
+    "tested": "UCH",
+    "raw": "CVSTE-LAIAIX-OSJ-M-QCR"
+   },
+   {
+    "after": 27,
+    "score": 8.183,
+    "expected": "NPQ",
+    "tested": "ARM",
+    "raw": "CKRUGA-VRUGEL-JUT-P-CLJ"
+   },
+   {
+    "after": 27,
+    "score": 7.9135,
+    "expected": "NPQ",
+    "tested": "UCG",
+    "raw": "VCVSTE-LAIAIX-OSJ-M-QCR"
+   },
+   {
+    "after": 27,
+    "score": 7.6803,
+    "expected": "NPQ",
+    "tested": "USJ",
+    "raw": "DCZERB-PMWEGG-DGL-X-NAP"
+   },
+   {
+    "after": 26,
+    "score": 7.4418,
+    "expected": "NPP",
+    "tested": "MEV",
+    "raw": "HGMERWE-MJXSOF-GNC-B-CUF"
+   }
+  ],
+  "cover": [
+   {
+    "after": 26,
+    "score": 12.9968,
+    "expected": "NPP",
+    "tested": "OOR",
+    "raw": "BLEKBIH-IWIEZK-ENN-Y-XXO"
+   },
+   {
+    "after": 24,
+    "score": 12.9837,
+    "expected": "NPN",
+    "tested": "ONP",
+    "raw": "VIBLEKBIH-IWIEZK-ENN-Y-XXO"
+   },
+   {
+    "after": 25,
+    "score": 12.9266,
+    "expected": "NPO",
+    "tested": "ONQ",
+    "raw": "IBLEKBIH-IWIEZK-ENN-Y-XXO"
+   },
+   {
+    "after": 27,
+    "score": 12.6007,
+    "expected": "NPQ",
+    "tested": "OOS",
+    "raw": "LEKBIH-IWIEZK-ENN-Y-XXO"
+   },
+   {
+    "after": 27,
+    "score": 12.5966,
+    "expected": "NPQ",
+    "tested": "MVW",
+    "raw": "IMDLDE-MEXNDL-CHW-M-CFW"
+   },
+   {
+    "after": 26,
+    "score": 12.5758,
+    "expected": "NPP",
+    "tested": "MVV",
+    "raw": "HIMDLDE-MEXNDL-CHW-M-CFW"
+   },
+   {
+    "after": 28,
+    "score": 12.5621,
+    "expected": "NQR",
+    "tested": "MVX",
+    "raw": "MDLDE-MEXNDL-CHW-M-CFW"
+   },
+   {
+    "after": 25,
+    "score": 12.5148,
+    "expected": "NPO",
+    "tested": "CQJ",
+    "raw": "NWOZLENM-ADVLOW-XAI-I-EIM"
+   },
+   {
+    "after": 25,
+    "score": 12.3932,
+    "expected": "NPO",
+    "tested": "MVU",
+    "raw": "WHIMDLDE-MEXNDL-CHW-M-CFW"
+   },
+   {
+    "after": 24,
+    "score": 12.3441,
+    "expected": "NPN",
+    "tested": "QZC",
+    "raw": "FYFCHSWAK-ZPPIMH-AON-Y-IEZ"
+   }
+  ]
+ },
+ "claimed_solution": false,
+ "replay": {
+  "label": "KLJBO",
+  "meaning": "Five-letter system label excluded from rotor stream",
+  "historical_status": "Not determined by replay. Separate provenance and independence check required.",
+  "machine": "Service Enigma I, slow to fast, windows pre-keypress, standard double step",
+  "reflector": "B",
+  "wheels": "IV II I",
+  "ring_letters": "ZQM",
+  "ring_numbers": "26 17 13",
+  "stecker": "BL CI DF GN JP MV OR QW UX YZ",
+  "clear_display": "RGN",
+  "encrypted_indicator": "KUI",
+  "derived_start": "NOP",
+  "tested_start": "NOP",
+  "regenerated_indicator": "KUI",
+  "indicator_match": true,
+  "stored_ciphertext": "YNGZOWCIRESGVEVKFGCNXDTLIKINLBOYL-NTNYBD-NWK-A-UVV",
+  "source_slots": 50,
+  "legible_letters": 46,
+  "unknown_slots": [
+   34,
+   41,
+   45,
+   47
+  ],
+  "raw_decryption": "PXUARTNPARMZEITMITTEILENXUNPEXUKO-INFERU-JLT-M-XBH",
+  "tested_plaintext": "PXUARTNPARMZEITMITTEILENXUNPEXUKO-INFERU-JLT-M-XBH",
+  "regenerated_ciphertext": "YNGZOWCIRESGVEVKFGCNXDTLIKINLBOYL-NTNYBD-NWK-A-UVV",
+  "disagreements": [],
+  "full_body_byte_match": false,
+  "full_supplied_test_passed": false,
+  "validation": "observed slots only",
+  "body_ascii_sha256": "4d82bfddcb4ef29549cd17adb220089828b7284a7fa7a8e309190fb4baad6549",
+  "replay_ascii_sha256": "4d82bfddcb4ef29549cd17adb220089828b7284a7fa7a8e309190fb4baad6549",
+  "implementations": [
+   "machine.py",
+   "py-enigma 1.0.2"
+  ],
+  "facsimile": "sources/spruch/03071941-087-in.pdf",
+  "facsimile_sha256": "e61641c35220125df30dc0b615c6f9d98e3dbe79d961f27c171ebf45609f78cd"
+ }
+}

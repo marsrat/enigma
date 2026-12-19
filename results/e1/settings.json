@@ -1,0 +1,27 @@
+{
+  "target": "EHSTQ",
+  "tag": "e1",
+  "orders": "ALL",
+  "ref": "B",
+  "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+  "paths": "no",
+  "bench": false,
+  "steps": 9100,
+  "batch": 4096,
+  "nt": 256,
+  "reps": 16,
+  "tl": 1,
+  "temp": 105.0,
+  "end": 0.15,
+  "seed": 181226,
+  "keep": 70000,
+  "wu": 8,
+  "wb": 8,
+  "until": "2026-12-19T00:18:15+00:00",
+  "pause": 0,
+  "src": {
+    "search.py": "a578aa1a8ec568d06f4ccc564243574913f36e0d9d917cd962a0bc6047e09b55",
+    "paths.py": "be4b6dc51c4251c83831735fc76ae4e1eb55028355d94e18d84366e4d7213d3e",
+    "sa.cl": "2ccc5ba3fc23de5be8ba8672174966f079016b50e2b85af4a77eee93382d2cf0"
+  }
+}

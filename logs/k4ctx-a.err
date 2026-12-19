@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\Users\splei\.t3\scratch\2026-12-18-break-at-least-1-of-16f1a983\src\contextual.py", line 81, in <module>
+    if __name__=='__main__':run(sys.argv[1])
+                            ^^^^^^^^^^^^^^^^
+  File "C:\Users\splei\.t3\scratch\2026-12-18-break-at-least-1-of-16f1a983\src\contextual.py", line 69, in run
+    obj=process(w,f,cfg,forms,masks)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\splei\.t3\scratch\2026-12-18-break-at-least-1-of-16f1a983\src\contextual.py", line 58, in process
+    save(grp,sel,match*100.+allscore,templ,outside)
+                 ~~~~~~~~~~^~~~~~~~~
+ValueError: operands could not be broadcast together with shapes (600,) (83606,) 

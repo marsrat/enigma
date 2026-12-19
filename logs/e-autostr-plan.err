@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\Users\splei\.t3\scratch\2026-12-18-break-at-least-1-of-16f1a983\src\groupcover.py", line 51, in <module>
+    a=p.parse_args();a.tries='partition-v1';scatter.candidates=grouped;scatter.go(a)
+                                                                       ^^^^^^^^^^^^^
+  File "C:\Users\splei\.t3\scratch\2026-12-18-break-at-least-1-of-16f1a983\src\scatter.py", line 60, in go
+    tasks,families=candidates(ct,lines,a.seed,a.tries,a.edges)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\splei\.t3\scratch\2026-12-18-break-at-least-1-of-16f1a983\src\groupcover.py", line 27, in grouped
+    value+=len(lp) if lp else 55
+                      ^^
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()

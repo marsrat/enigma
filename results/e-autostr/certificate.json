@@ -1,0 +1,57 @@
+{
+  "tag": "e-autostr",
+  "orders": "ALL",
+  "ref": "B",
+  "jobs": 408,
+  "planned": 408,
+  "families": [
+    {
+      "text": "AUTOSTRASZENBRUECKEBEIARIOGALAGENOMMENXAQTXPANZXDIVX",
+      "at": 1,
+      "forced": 2,
+      "max_errors": 9,
+      "maximal_sets": 99884400,
+      "completed_masks": 120,
+      "missing_masks": 0,
+      "coverage_certified": true,
+      "body_matches": 0,
+      "expanded": 1801
+    },
+    {
+      "text": "AUTOSTRASZENBRUECKEBEIAIROGOLAGENOMMENXAQTXPANZXDIVX",
+      "at": 1,
+      "forced": 2,
+      "max_errors": 8,
+      "maximal_sets": 15890700,
+      "completed_masks": 84,
+      "missing_masks": 0,
+      "coverage_certified": true,
+      "body_matches": 0,
+      "expanded": 62
+    },
+    {
+      "text": "AUTOBAHNBRUECKEBEIARIOGALAGENOMMENXAQTPANZXDIVXROEM",
+      "at": 1,
+      "forced": 0,
+      "max_errors": 6,
+      "maximal_sets": 18009460,
+      "completed_masks": 84,
+      "missing_masks": 0,
+      "coverage_certified": true,
+      "body_matches": 0,
+      "expanded": 3
+    },
+    {
+      "text": "AUTOBAHNBRUECKEBEIARIOGALAARIOGALAGENOMMENXAQTPZDIVX",
+      "at": 1,
+      "forced": 0,
+      "max_errors": 7,
+      "maximal_sets": 133784560,
+      "completed_masks": 120,
+      "missing_masks": 0,
+      "coverage_certified": true,
+      "body_matches": 0,
+      "expanded": 635
+    }
+  ]
+}

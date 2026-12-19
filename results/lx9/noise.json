@@ -1,0 +1,10361 @@
+{
+ "matches": 276,
+ "unique": 253,
+ "ranked": [
+  {
+   "raw": "WOBXEVBTZNNPNMELDUNG",
+   "correct": 13,
+   "wrong": 2,
+   "log_gain": 1.8747,
+   "edits": [
+    [
+     4,
+     "L",
+     "X",
+     "E",
+     "A",
+     1,
+     1.025
+    ],
+    [
+     6,
+     "I",
+     "V",
+     "T",
+     "N",
+     1,
+     0.849
+    ]
+   ],
+   "conditional_score": 38.4014,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "213",
+   "ring": "TEQ",
+   "start": "BOI",
+   "plugs": "AQ CW DX EI FJ GO HM RV SU TY"
+  },
+  {
+   "raw": "WOBLVINTZMWRRMELDUNG",
+   "correct": 13,
+   "wrong": 2,
+   "log_gain": 0.8367,
+   "edits": [
+    [
+     5,
+     "E",
+     "V",
+     "C",
+     "G",
+     1,
+     0.982
+    ],
+    [
+     7,
+     "B",
+     "N",
+     "M",
+     "Q",
+     2,
+     -0.145
+    ]
+   ],
+   "conditional_score": 37.3635,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "423",
+   "ring": "AYX",
+   "start": "ZTR",
+   "plugs": "BU CM ET GH IQ KP LZ OS RY VX"
+  },
+  {
+   "raw": "WOBLEIBTGKWKOZELQUNG",
+   "correct": 13,
+   "wrong": 2,
+   "log_gain": 0.5459,
+   "edits": [
+    [
+     14,
+     "M",
+     "Z",
+     "E",
+     "N",
+     1,
+     1.01
+    ],
+    [
+     17,
+     "D",
+     "Q",
+     "M",
+     "R",
+     2,
+     -0.464
+    ]
+   ],
+   "conditional_score": 37.0726,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "142",
+   "ring": "MFT",
+   "start": "RHL",
+   "plugs": "BW CX DL EN FG HP JK MZ OV TY"
+  },
+  {
+   "raw": "WOBLEKBTJXBJGMELDUNZ",
+   "correct": 13,
+   "wrong": 2,
+   "log_gain": 0.3533,
+   "edits": [
+    [
+     6,
+     "I",
+     "K",
+     "A",
+     "N",
+     2,
+     -0.213
+    ],
+    [
+     20,
+     "G",
+     "Z",
+     "X",
+     "U",
+     1,
+     0.566
+    ]
+   ],
+   "conditional_score": 36.88,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "243",
+   "ring": "PMV",
+   "start": "BOK",
+   "plugs": "AM BY CL DV GX HO IU KP QW TZ"
+  },
+  {
+   "raw": "SOBLEIBTGKWKOMELQUNG",
+   "correct": 13,
+   "wrong": 2,
+   "log_gain": 0.2702,
+   "edits": [
+    [
+     1,
+     "W",
+     "S",
+     "M",
+     "Z",
+     2,
+     -0.183
+    ],
+    [
+     17,
+     "D",
+     "Q",
+     "S",
+     "R",
+     1,
+     0.453
+    ]
+   ],
+   "conditional_score": 36.7969,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "142",
+   "ring": "MFT",
+   "start": "RHL",
+   "plugs": "BW CX DL EN FG HP JK OV SZ TY"
+  },
+  {
+   "raw": "WHBLSIBTTAGEMMELDUQQ",
+   "correct": 15,
+   "wrong": 5,
+   "log_gain": -0.435,
+   "edits": [
+    [
+     2,
+     "O",
+     "H",
+     "P",
+     "I",
+     2,
+     -0.419
+    ],
+    [
+     5,
+     "E",
+     "S",
+     "T",
+     "G",
+     2,
+     0.153
+    ],
+    [
+     13,
+     "S",
+     "M",
+     "J",
+     "P",
+     1,
+     0.918
+    ],
+    [
+     19,
+     "N",
+     "Q",
+     "K",
+     "F",
+     2,
+     -0.611
+    ],
+    [
+     20,
+     "G",
+     "Q",
+     "L",
+     "U",
+     2,
+     -0.477
+    ]
+   ],
+   "conditional_score": 36.7092,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "431",
+   "ring": "CVE",
+   "start": "SDF",
+   "plugs": "AK CZ EN FL GR IQ JU MV TW XY"
+  },
+  {
+   "raw": "WOBLIIBTUDZWZMELHUNG",
+   "correct": 13,
+   "wrong": 2,
+   "log_gain": -0.6388,
+   "edits": [
+    [
+     5,
+     "E",
+     "I",
+     "J",
+     "G",
+     2,
+     -0.186
+    ],
+    [
+     17,
+     "D",
+     "H",
+     "O",
+     "R",
+     2,
+     -0.453
+    ]
+   ],
+   "conditional_score": 35.8879,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "413",
+   "ring": "QPO",
+   "start": "WUK",
+   "plugs": "CF DO GR HT IN JP KZ LV QW SU"
+  },
+  {
+   "raw": "WOBLUIBZTAGENMULDUTG",
+   "correct": 15,
+   "wrong": 5,
+   "log_gain": -1.3464,
+   "edits": [
+    [
+     5,
+     "E",
+     "U",
+     "B",
+     "G",
+     2,
+     -0.152
+    ],
+    [
+     8,
+     "T",
+     "Z",
+     "G",
+     "R",
+     1,
+     0.512
+    ],
+    [
+     13,
+     "S",
+     "N",
+     "Q",
+     "P",
+     2,
+     -0.245
+    ],
+    [
+     15,
+     "E",
+     "U",
+     "G",
+     "K",
+     2,
+     -0.604
+    ],
+    [
+     19,
+     "N",
+     "T",
+     "Z",
+     "F",
+     3,
+     -0.858
+    ]
+   ],
+   "conditional_score": 35.7978,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "532",
+   "ring": "NVG",
+   "start": "TZU",
+   "plugs": "AW BC EJ GL HY IS KZ MQ NP TX"
+  },
+  {
+   "raw": "WOBLEIBDWQVPKJELDCNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 2.538,
+   "edits": [
+    [
+     8,
+     "T",
+     "D",
+     "S",
+     "R",
+     1,
+     0.476
+    ],
+    [
+     14,
+     "M",
+     "J",
+     "E",
+     "N",
+     1,
+     1.083
+    ],
+    [
+     18,
+     "U",
+     "C",
+     "Z",
+     "L",
+     1,
+     0.979
+    ]
+   ],
+   "conditional_score": 34.1112,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "125",
+   "ring": "MYG",
+   "start": "WER",
+   "plugs": "AE BK FP GM HX IS JY NO QZ UW"
+  },
+  {
+   "raw": "WOBLEIBDWQVPKYELDJNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 2.5308,
+   "edits": [
+    [
+     8,
+     "T",
+     "D",
+     "S",
+     "R",
+     1,
+     0.476
+    ],
+    [
+     14,
+     "M",
+     "Y",
+     "E",
+     "N",
+     1,
+     1.008
+    ],
+    [
+     18,
+     "U",
+     "J",
+     "Z",
+     "L",
+     1,
+     1.047
+    ]
+   ],
+   "conditional_score": 34.104,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "125",
+   "ring": "MYG",
+   "start": "WER",
+   "plugs": "AE BK CJ FP GM HX IS NO QZ UW"
+  },
+  {
+   "raw": "WOBLEIBDWQCPKYELDVNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 2.5142,
+   "edits": [
+    [
+     8,
+     "T",
+     "D",
+     "S",
+     "R",
+     1,
+     0.476
+    ],
+    [
+     14,
+     "M",
+     "Y",
+     "E",
+     "N",
+     1,
+     1.008
+    ],
+    [
+     18,
+     "U",
+     "V",
+     "Z",
+     "L",
+     1,
+     1.03
+    ]
+   ],
+   "conditional_score": 34.0874,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "125",
+   "ring": "MYG",
+   "start": "WER",
+   "plugs": "AE BK CV FP GM HX IS NO QZ UW"
+  },
+  {
+   "raw": "WOBLEIBDWQVPKYELDCNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 2.5,
+   "edits": [
+    [
+     8,
+     "T",
+     "D",
+     "C",
+     "R",
+     1,
+     0.513
+    ],
+    [
+     14,
+     "M",
+     "Y",
+     "E",
+     "N",
+     1,
+     1.008
+    ],
+    [
+     18,
+     "U",
+     "C",
+     "Z",
+     "L",
+     1,
+     0.979
+    ]
+   ],
+   "conditional_score": 34.0732,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "125",
+   "ring": "MYG",
+   "start": "WER",
+   "plugs": "AE BK FP GM HX IS JT NO QZ UW"
+  },
+  {
+   "raw": "WOBLEIBDWQVPKCELDYNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 2.4646,
+   "edits": [
+    [
+     8,
+     "T",
+     "D",
+     "S",
+     "R",
+     1,
+     0.476
+    ],
+    [
+     14,
+     "M",
+     "C",
+     "E",
+     "N",
+     1,
+     1.008
+    ],
+    [
+     18,
+     "U",
+     "Y",
+     "Z",
+     "L",
+     1,
+     0.98
+    ]
+   ],
+   "conditional_score": 34.0379,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "125",
+   "ring": "MYG",
+   "start": "WER",
+   "plugs": "AE BK CY FP GM HX IS NO QZ UW"
+  },
+  {
+   "raw": "WOBLEIBDWQYPKVELDCNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 2.4646,
+   "edits": [
+    [
+     8,
+     "T",
+     "D",
+     "S",
+     "R",
+     1,
+     0.476
+    ],
+    [
+     14,
+     "M",
+     "V",
+     "E",
+     "N",
+     1,
+     1.009
+    ],
+    [
+     18,
+     "U",
+     "C",
+     "Z",
+     "L",
+     1,
+     0.979
+    ]
+   ],
+   "conditional_score": 34.0378,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "125",
+   "ring": "MYG",
+   "start": "WER",
+   "plugs": "AE BK FP GM HX IS NO QZ UW VY"
+  },
+  {
+   "raw": "WOBLEIBDWQJPKYELDCNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 2.4634,
+   "edits": [
+    [
+     8,
+     "T",
+     "D",
+     "S",
+     "R",
+     1,
+     0.476
+    ],
+    [
+     14,
+     "M",
+     "Y",
+     "E",
+     "N",
+     1,
+     1.008
+    ],
+    [
+     18,
+     "U",
+     "C",
+     "Z",
+     "L",
+     1,
+     0.979
+    ]
+   ],
+   "conditional_score": 34.0367,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "125",
+   "ring": "MYG",
+   "start": "WER",
+   "plugs": "AE BK FP GM HX IS JV NO QZ UW"
+  },
+  {
+   "raw": "WOBLEIBDWQTPKYELDCNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 2.3605,
+   "edits": [
+    [
+     8,
+     "T",
+     "D",
+     "Z",
+     "R",
+     2,
+     0.373
+    ],
+    [
+     14,
+     "M",
+     "Y",
+     "E",
+     "N",
+     1,
+     1.008
+    ],
+    [
+     18,
+     "U",
+     "C",
+     "Z",
+     "L",
+     1,
+     0.979
+    ]
+   ],
+   "conditional_score": 33.9338,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "125",
+   "ring": "MYG",
+   "start": "WER",
+   "plugs": "AE BK FP GM HX IS NO QZ TV UW"
+  },
+  {
+   "raw": "WOBLEIBDWQVPKYELDTNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.8717,
+   "edits": [
+    [
+     8,
+     "T",
+     "D",
+     "J",
+     "R",
+     2,
+     -0.174
+    ],
+    [
+     14,
+     "M",
+     "Y",
+     "E",
+     "N",
+     1,
+     1.008
+    ],
+    [
+     18,
+     "U",
+     "T",
+     "Z",
+     "L",
+     1,
+     1.038
+    ]
+   ],
+   "conditional_score": 33.4449,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "125",
+   "ring": "MYG",
+   "start": "WER",
+   "plugs": "AE BK CT FP GM HX IS NO QZ UW"
+  },
+  {
+   "raw": "ABBLEIBZOUTHIMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.8679,
+   "edits": [
+    [
+     1,
+     "W",
+     "A",
+     "G",
+     "Z",
+     1,
+     0.56
+    ],
+    [
+     2,
+     "O",
+     "B",
+     "N",
+     "I",
+     1,
+     0.608
+    ],
+    [
+     8,
+     "T",
+     "Z",
+     "P",
+     "R",
+     1,
+     0.7
+    ]
+   ],
+   "conditional_score": 33.4412,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "421",
+   "ring": "EFN",
+   "start": "ABC",
+   "plugs": "AM BF CY DP IS JZ KW OU QT RX"
+  },
+  {
+   "raw": "WOBLVOFTTHYNFMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.8493,
+   "edits": [
+    [
+     5,
+     "E",
+     "V",
+     "Q",
+     "G",
+     1,
+     0.943
+    ],
+    [
+     6,
+     "I",
+     "O",
+     "M",
+     "N",
+     1,
+     1.189
+    ],
+    [
+     7,
+     "B",
+     "F",
+     "V",
+     "Q",
+     2,
+     -0.282
+    ]
+   ],
+   "conditional_score": 33.4225,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "243",
+   "ring": "KGV",
+   "start": "JRP",
+   "plugs": "AK BE DF GV HI LQ NZ OU ST WY"
+  },
+  {
+   "raw": "OOBKETBTEJYWHMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.8307,
+   "edits": [
+    [
+     1,
+     "W",
+     "O",
+     "D",
+     "Z",
+     1,
+     0.28
+    ],
+    [
+     4,
+     "L",
+     "K",
+     "Q",
+     "A",
+     2,
+     0.444
+    ],
+    [
+     6,
+     "I",
+     "T",
+     "M",
+     "N",
+     1,
+     1.107
+    ]
+   ],
+   "conditional_score": 33.4039,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "423",
+   "ring": "OYF",
+   "start": "JHG",
+   "plugs": "AS BV CZ EQ FW GL HJ IY KU OX"
+  },
+  {
+   "raw": "WQLLEIBTTMONNMELDUNW",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.8059,
+   "edits": [
+    [
+     2,
+     "O",
+     "Q",
+     "R",
+     "I",
+     1,
+     0.625
+    ],
+    [
+     3,
+     "B",
+     "L",
+     "D",
+     "X",
+     1,
+     0.386
+    ],
+    [
+     20,
+     "G",
+     "W",
+     "I",
+     "U",
+     1,
+     0.795
+    ]
+   ],
+   "conditional_score": 33.3791,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "423",
+   "ring": "GXP",
+   "start": "ZTR",
+   "plugs": "AQ CZ ES FW HX IV KU LT NO PR"
+  },
+  {
+   "raw": "XOBLEJBTYAYJBMELDUNP",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.7512,
+   "edits": [
+    [
+     1,
+     "W",
+     "X",
+     "D",
+     "Z",
+     1,
+     0.389
+    ],
+    [
+     6,
+     "I",
+     "J",
+     "G",
+     "N",
+     1,
+     0.568
+    ],
+    [
+     20,
+     "G",
+     "P",
+     "I",
+     "U",
+     1,
+     0.795
+    ]
+   ],
+   "conditional_score": 33.3244,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "145",
+   "ring": "FYQ",
+   "start": "TZU",
+   "plugs": "AP BQ DU EV FH GW IM JO KT RY"
+  },
+  {
+   "raw": "XBBLEIBJOUPZIMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.7147,
+   "edits": [
+    [
+     1,
+     "W",
+     "X",
+     "G",
+     "Z",
+     1,
+     0.53
+    ],
+    [
+     2,
+     "O",
+     "B",
+     "N",
+     "I",
+     1,
+     0.608
+    ],
+    [
+     8,
+     "T",
+     "J",
+     "P",
+     "R",
+     1,
+     0.577
+    ]
+   ],
+   "conditional_score": 33.2879,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "421",
+   "ring": "EFN",
+   "start": "ABC",
+   "plugs": "AM BF CY DP HZ IS KW OU QT RX"
+  },
+  {
+   "raw": "MXBLEIBTGWJKOMELVUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.688,
+   "edits": [
+    [
+     1,
+     "W",
+     "M",
+     "L",
+     "Z",
+     1,
+     0.754
+    ],
+    [
+     2,
+     "O",
+     "X",
+     "S",
+     "I",
+     1,
+     0.386
+    ],
+    [
+     17,
+     "D",
+     "V",
+     "L",
+     "R",
+     1,
+     0.548
+    ]
+   ],
+   "conditional_score": 33.2612,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "125",
+   "ring": "NES",
+   "start": "SDF",
+   "plugs": "BT CL EM GN IR JK PQ SV UY WZ"
+  },
+  {
+   "raw": "WONLEBBPIDMEMMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.6826,
+   "edits": [
+    [
+     3,
+     "B",
+     "N",
+     "V",
+     "X",
+     1,
+     0.884
+    ],
+    [
+     6,
+     "I",
+     "B",
+     "M",
+     "N",
+     1,
+     1.108
+    ],
+    [
+     8,
+     "T",
+     "P",
+     "Q",
+     "R",
+     2,
+     -0.309
+    ]
+   ],
+   "conditional_score": 33.2558,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "231",
+   "ring": "GAK",
+   "start": "NHZ",
+   "plugs": "BR DU FJ GT HL KV MQ NX OY SW"
+  },
+  {
+   "raw": "UBBLEIBVOUTHIMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.6808,
+   "edits": [
+    [
+     1,
+     "W",
+     "U",
+     "G",
+     "Z",
+     1,
+     0.462
+    ],
+    [
+     2,
+     "O",
+     "B",
+     "N",
+     "I",
+     1,
+     0.608
+    ],
+    [
+     8,
+     "T",
+     "V",
+     "P",
+     "R",
+     1,
+     0.611
+    ]
+   ],
+   "conditional_score": 33.254,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "421",
+   "ring": "EFN",
+   "start": "ABC",
+   "plugs": "AM BF CY DP IS JV KW OU QT RX"
+  },
+  {
+   "raw": "UBBLEIBHOUDJIMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.6664,
+   "edits": [
+    [
+     1,
+     "W",
+     "U",
+     "G",
+     "Z",
+     1,
+     0.462
+    ],
+    [
+     2,
+     "O",
+     "B",
+     "N",
+     "I",
+     1,
+     0.608
+    ],
+    [
+     8,
+     "T",
+     "H",
+     "P",
+     "R",
+     1,
+     0.596
+    ]
+   ],
+   "conditional_score": 33.2396,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "421",
+   "ring": "EFN",
+   "start": "ABC",
+   "plugs": "AM BF CY DP HJ IS KW OU QT RX"
+  },
+  {
+   "raw": "UBBLEIBJOUFVIMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.6468,
+   "edits": [
+    [
+     1,
+     "W",
+     "U",
+     "G",
+     "Z",
+     1,
+     0.462
+    ],
+    [
+     2,
+     "O",
+     "B",
+     "N",
+     "I",
+     1,
+     0.608
+    ],
+    [
+     8,
+     "T",
+     "J",
+     "P",
+     "R",
+     1,
+     0.577
+    ]
+   ],
+   "conditional_score": 33.2201,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "421",
+   "ring": "EFN",
+   "start": "ABC",
+   "plugs": "AM BF CY DP HV IS KW OU QT RX"
+  },
+  {
+   "raw": "RBBLEIBJOUTHIMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.64,
+   "edits": [
+    [
+     1,
+     "W",
+     "R",
+     "G",
+     "Z",
+     1,
+     0.456
+    ],
+    [
+     2,
+     "O",
+     "B",
+     "N",
+     "I",
+     1,
+     0.608
+    ],
+    [
+     8,
+     "T",
+     "J",
+     "P",
+     "R",
+     1,
+     0.577
+    ]
+   ],
+   "conditional_score": 33.2132,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "421",
+   "ring": "EFN",
+   "start": "ABC",
+   "plugs": "AM BF CY DP IS KW OU QT RX VZ"
+  },
+  {
+   "raw": "VOBXEVBTWNNPNMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.5932,
+   "edits": [
+    [
+     1,
+     "W",
+     "V",
+     "C",
+     "Z",
+     2,
+     -0.281
+    ],
+    [
+     4,
+     "L",
+     "X",
+     "E",
+     "A",
+     1,
+     1.025
+    ],
+    [
+     6,
+     "I",
+     "V",
+     "T",
+     "N",
+     1,
+     0.849
+    ]
+   ],
+   "conditional_score": 33.1664,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "213",
+   "ring": "TEQ",
+   "start": "BOI",
+   "plugs": "AQ DX EI FJ GO HM RV SU TY WZ"
+  },
+  {
+   "raw": "JLBSEIBTEUBPDMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.5737,
+   "edits": [
+    [
+     1,
+     "W",
+     "J",
+     "G",
+     "Z",
+     1,
+     0.436
+    ],
+    [
+     2,
+     "O",
+     "L",
+     "E",
+     "I",
+     1,
+     0.868
+    ],
+    [
+     4,
+     "L",
+     "S",
+     "R",
+     "A",
+     1,
+     0.269
+    ]
+   ],
+   "conditional_score": 33.1469,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "523",
+   "ring": "FQM",
+   "start": "UHF",
+   "plugs": "AB CM DZ EF HQ IX KR LU OY TW"
+  },
+  {
+   "raw": "UOBIETBTEJYWHMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.5184,
+   "edits": [
+    [
+     1,
+     "W",
+     "U",
+     "D",
+     "Z",
+     1,
+     0.31
+    ],
+    [
+     4,
+     "L",
+     "I",
+     "Q",
+     "A",
+     2,
+     0.101
+    ],
+    [
+     6,
+     "I",
+     "T",
+     "M",
+     "N",
+     1,
+     1.107
+    ]
+   ],
+   "conditional_score": 33.0916,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "423",
+   "ring": "OYF",
+   "start": "JHG",
+   "plugs": "AC BV EQ FW GL HJ IY KU OX SZ"
+  },
+  {
+   "raw": "WOBLSINTVQNRUMELDCNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.5003,
+   "edits": [
+    [
+     5,
+     "E",
+     "S",
+     "M",
+     "G",
+     1,
+     0.612
+    ],
+    [
+     7,
+     "B",
+     "N",
+     "X",
+     "Q",
+     1,
+     0.624
+    ],
+    [
+     18,
+     "U",
+     "C",
+     "R",
+     "L",
+     1,
+     0.265
+    ]
+   ],
+   "conditional_score": 33.0735,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "523",
+   "ring": "PCZ",
+   "start": "XYZ",
+   "plugs": "AT DM EJ FK HW IY LP NO SX UV"
+  },
+  {
+   "raw": "POBHETBTEJYWHMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.4753,
+   "edits": [
+    [
+     1,
+     "W",
+     "P",
+     "D",
+     "Z",
+     1,
+     0.293
+    ],
+    [
+     4,
+     "L",
+     "H",
+     "Q",
+     "A",
+     2,
+     0.075
+    ],
+    [
+     6,
+     "I",
+     "T",
+     "M",
+     "N",
+     1,
+     1.107
+    ]
+   ],
+   "conditional_score": 33.0485,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "423",
+   "ring": "OYF",
+   "start": "JHG",
+   "plugs": "AZ BV CS EQ FW GL HJ IY KU OX"
+  },
+  {
+   "raw": "WOBLEIBTZCSESMELSEEG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.4534,
+   "edits": [
+    [
+     17,
+     "D",
+     "S",
+     "G",
+     "R",
+     1,
+     0.473
+    ],
+    [
+     18,
+     "U",
+     "E",
+     "S",
+     "L",
+     1,
+     0.386
+    ],
+    [
+     19,
+     "N",
+     "E",
+     "C",
+     "F",
+     1,
+     0.595
+    ]
+   ],
+   "conditional_score": 33.0266,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "521",
+   "ring": "OCM",
+   "start": "DEF",
+   "plugs": "AZ BH DI FX GR JV MT NO QW SY"
+  },
+  {
+   "raw": "LXBLEIBTGZGKOMELVUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.3705,
+   "edits": [
+    [
+     1,
+     "W",
+     "L",
+     "G",
+     "Z",
+     1,
+     0.436
+    ],
+    [
+     2,
+     "O",
+     "X",
+     "S",
+     "I",
+     1,
+     0.386
+    ],
+    [
+     17,
+     "D",
+     "V",
+     "L",
+     "R",
+     1,
+     0.548
+    ]
+   ],
+   "conditional_score": 32.9438,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "125",
+   "ring": "NES",
+   "start": "SDF",
+   "plugs": "BT CL EM GN HW IR JK PQ SV UY"
+  },
+  {
+   "raw": "WOBLXIBTEVCZRMELFUDG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.29,
+   "edits": [
+    [
+     5,
+     "E",
+     "X",
+     "C",
+     "G",
+     1,
+     0.99
+    ],
+    [
+     17,
+     "D",
+     "F",
+     "N",
+     "R",
+     1,
+     0.519
+    ],
+    [
+     19,
+     "N",
+     "D",
+     "G",
+     "F",
+     2,
+     -0.219
+    ]
+   ],
+   "conditional_score": 32.8632,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "143",
+   "ring": "QZA",
+   "start": "IDA",
+   "plugs": "AM CR DX EO FG HW IV KL NY PS"
+  },
+  {
+   "raw": "WOBLEIBGIRYCLMEODUYG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.2776,
+   "edits": [
+    [
+     8,
+     "T",
+     "G",
+     "N",
+     "R",
+     1,
+     0.501
+    ],
+    [
+     16,
+     "L",
+     "O",
+     "Y",
+     "X",
+     1,
+     0.865
+    ],
+    [
+     19,
+     "N",
+     "Y",
+     "V",
+     "F",
+     2,
+     -0.088
+    ]
+   ],
+   "conditional_score": 32.8508,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "421",
+   "ring": "GSO",
+   "start": "KLO",
+   "plugs": "BR CU DX EP FI GO HM JY LZ TV"
+  },
+  {
+   "raw": "WOBLEIBTZCJEJMELJEEG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.273,
+   "edits": [
+    [
+     17,
+     "D",
+     "J",
+     "G",
+     "R",
+     1,
+     0.358
+    ],
+    [
+     18,
+     "U",
+     "E",
+     "J",
+     "L",
+     2,
+     0.321
+    ],
+    [
+     19,
+     "N",
+     "E",
+     "C",
+     "F",
+     1,
+     0.595
+    ]
+   ],
+   "conditional_score": 32.8462,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "521",
+   "ring": "OCM",
+   "start": "DEF",
+   "plugs": "AZ BH DI FX GR JY MT NO QW SV"
+  },
+  {
+   "raw": "WGBLEIBTIWBUHMJLDUNX",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.2289,
+   "edits": [
+    [
+     2,
+     "O",
+     "G",
+     "S",
+     "I",
+     1,
+     0.387
+    ],
+    [
+     15,
+     "E",
+     "J",
+     "D",
+     "K",
+     1,
+     0.276
+    ],
+    [
+     20,
+     "G",
+     "X",
+     "F",
+     "U",
+     1,
+     0.567
+    ]
+   ],
+   "conditional_score": 32.8021,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "235",
+   "ring": "QMO",
+   "start": "TRE",
+   "plugs": "AH BE DX FG IT LU MV PY QZ SW"
+  },
+  {
+   "raw": "WXBLEIBTBCOWGMELMUNH",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.1939,
+   "edits": [
+    [
+     2,
+     "O",
+     "X",
+     "U",
+     "I",
+     1,
+     0.761
+    ],
+    [
+     17,
+     "D",
+     "M",
+     "G",
+     "R",
+     1,
+     0.357
+    ],
+    [
+     20,
+     "G",
+     "H",
+     "E",
+     "U",
+     2,
+     0.075
+    ]
+   ],
+   "conditional_score": 32.7671,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "425",
+   "ring": "CGO",
+   "start": "WSX",
+   "plugs": "BR CF DI EO GJ HV KM NW PT UX"
+  },
+  {
+   "raw": "WOBLEIBTZNTTXDQRDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.1886,
+   "edits": [
+    [
+     14,
+     "M",
+     "D",
+     "E",
+     "N",
+     1,
+     1.008
+    ],
+    [
+     15,
+     "E",
+     "Q",
+     "S",
+     "K",
+     2,
+     0.485
+    ],
+    [
+     16,
+     "L",
+     "R",
+     "S",
+     "X",
+     2,
+     -0.305
+    ]
+   ],
+   "conditional_score": 32.7619,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "513",
+   "ring": "CFY",
+   "start": "GHJ",
+   "plugs": "AL BN DH FX GW IK OS PT QY RV"
+  },
+  {
+   "raw": "SOSLEIBTMKXPYMEMDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.1887,
+   "edits": [
+    [
+     1,
+     "W",
+     "S",
+     "D",
+     "Z",
+     1,
+     0.423
+    ],
+    [
+     3,
+     "B",
+     "S",
+     "U",
+     "X",
+     1,
+     0.374
+    ],
+    [
+     16,
+     "L",
+     "M",
+     "C",
+     "X",
+     2,
+     0.391
+    ]
+   ],
+   "conditional_score": 32.7619,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "231",
+   "ring": "PAV",
+   "start": "DIE",
+   "plugs": "AB DJ FZ HU IM KV LX OR QW ST"
+  },
+  {
+   "raw": "WHBLEIBTZCSMDMQTDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.187,
+   "edits": [
+    [
+     2,
+     "O",
+     "H",
+     "A",
+     "I",
+     1,
+     0.398
+    ],
+    [
+     15,
+     "E",
+     "Q",
+     "J",
+     "K",
+     2,
+     0.087
+    ],
+    [
+     16,
+     "L",
+     "T",
+     "K",
+     "X",
+     1,
+     0.702
+    ]
+   ],
+   "conditional_score": 32.7603,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "132",
+   "ring": "XSY",
+   "start": "KRU",
+   "plugs": "AZ BG CQ EJ HY KM LR OP SW TX"
+  },
+  {
+   "raw": "JLBOEIBTETBPDMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.186,
+   "edits": [
+    [
+     1,
+     "W",
+     "J",
+     "G",
+     "Z",
+     1,
+     0.436
+    ],
+    [
+     2,
+     "O",
+     "L",
+     "A",
+     "I",
+     1,
+     0.433
+    ],
+    [
+     4,
+     "L",
+     "O",
+     "R",
+     "A",
+     1,
+     0.317
+    ]
+   ],
+   "conditional_score": 32.7592,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "523",
+   "ring": "FQM",
+   "start": "UHF",
+   "plugs": "AB CM DZ EF HQ IX KR LU OS TW"
+  },
+  {
+   "raw": "WVBLEIBTZCTMDMQTDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.1796,
+   "edits": [
+    [
+     2,
+     "O",
+     "V",
+     "A",
+     "I",
+     1,
+     0.391
+    ],
+    [
+     15,
+     "E",
+     "Q",
+     "J",
+     "K",
+     2,
+     0.087
+    ],
+    [
+     16,
+     "L",
+     "T",
+     "K",
+     "X",
+     1,
+     0.702
+    ]
+   ],
+   "conditional_score": 32.7528,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "132",
+   "ring": "XSY",
+   "start": "KRU",
+   "plugs": "AZ BG CQ EJ KM LR OP SW TX VY"
+  },
+  {
+   "raw": "WYBLEIBTZCFMDMQTDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.1794,
+   "edits": [
+    [
+     2,
+     "O",
+     "Y",
+     "A",
+     "I",
+     1,
+     0.391
+    ],
+    [
+     15,
+     "E",
+     "Q",
+     "J",
+     "K",
+     2,
+     0.087
+    ],
+    [
+     16,
+     "L",
+     "T",
+     "K",
+     "X",
+     1,
+     0.702
+    ]
+   ],
+   "conditional_score": 32.7526,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "132",
+   "ring": "XSY",
+   "start": "KRU",
+   "plugs": "AZ BG CQ EJ HV KM LR OP SW TX"
+  },
+  {
+   "raw": "SOBLRIBTCQOFHMELXUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.1661,
+   "edits": [
+    [
+     1,
+     "W",
+     "S",
+     "Y",
+     "Z",
+     3,
+     -0.371
+    ],
+    [
+     5,
+     "E",
+     "R",
+     "C",
+     "G",
+     1,
+     1.067
+    ],
+    [
+     17,
+     "D",
+     "X",
+     "N",
+     "R",
+     1,
+     0.47
+    ]
+   ],
+   "conditional_score": 32.7393,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "135",
+   "ring": "ZNV",
+   "start": "AFF",
+   "plugs": "AX BJ CL EZ FS GP HM IY OT RU"
+  },
+  {
+   "raw": "WNBLEIBTFWJICTWLDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.1588,
+   "edits": [
+    [
+     2,
+     "O",
+     "N",
+     "R",
+     "I",
+     1,
+     0.679
+    ],
+    [
+     14,
+     "M",
+     "T",
+     "B",
+     "N",
+     2,
+     -0.083
+    ],
+    [
+     15,
+     "E",
+     "W",
+     "N",
+     "K",
+     1,
+     0.563
+    ]
+   ],
+   "conditional_score": 32.732,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "541",
+   "ring": "QVK",
+   "start": "VFR",
+   "plugs": "AC BS DV EJ GI KL MZ NY PT QW"
+  },
+  {
+   "raw": "WOHLEIBTCRDVTMELDXXG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.1517,
+   "edits": [
+    [
+     3,
+     "B",
+     "H",
+     "Q",
+     "X",
+     1,
+     0.725
+    ],
+    [
+     18,
+     "U",
+     "X",
+     "V",
+     "L",
+     2,
+     0.026
+    ],
+    [
+     19,
+     "N",
+     "X",
+     "S",
+     "F",
+     1,
+     0.401
+    ]
+   ],
+   "conditional_score": 32.7249,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "235",
+   "ring": "PVC",
+   "start": "CDE",
+   "plugs": "AP CM DS EW GX HT IY NV OU QZ"
+  },
+  {
+   "raw": "WOBLQIHTUMRJDMECDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.1494,
+   "edits": [
+    [
+     5,
+     "E",
+     "Q",
+     "X",
+     "G",
+     2,
+     -0.434
+    ],
+    [
+     7,
+     "B",
+     "H",
+     "G",
+     "Q",
+     1,
+     0.745
+    ],
+    [
+     16,
+     "L",
+     "C",
+     "Y",
+     "X",
+     1,
+     0.838
+    ]
+   ],
+   "conditional_score": 32.7227,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "421",
+   "ring": "QKA",
+   "start": "REW",
+   "plugs": "AC BF DZ GJ HK IU MV OW SY TX"
+  },
+  {
+   "raw": "WOILEDBTLKEOVMELKUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.1448,
+   "edits": [
+    [
+     3,
+     "B",
+     "I",
+     "H",
+     "X",
+     2,
+     -0.319
+    ],
+    [
+     6,
+     "I",
+     "D",
+     "M",
+     "N",
+     1,
+     1.107
+    ],
+    [
+     17,
+     "D",
+     "K",
+     "G",
+     "R",
+     1,
+     0.357
+    ]
+   ],
+   "conditional_score": 32.718,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "241",
+   "ring": "SVX",
+   "start": "KRU",
+   "plugs": "AE CF DY GR HK IW LQ MT NV SU"
+  },
+  {
+   "raw": "WOBLEIBTZJSESMELSEEG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.1427,
+   "edits": [
+    [
+     17,
+     "D",
+     "S",
+     "G",
+     "R",
+     1,
+     0.473
+    ],
+    [
+     18,
+     "U",
+     "E",
+     "S",
+     "L",
+     1,
+     0.386
+    ],
+    [
+     19,
+     "N",
+     "E",
+     "J",
+     "F",
+     2,
+     0.284
+    ]
+   ],
+   "conditional_score": 32.716,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "521",
+   "ring": "OCM",
+   "start": "DEF",
+   "plugs": "AZ BH CJ DI FX GR MT NO QW SY"
+  },
+  {
+   "raw": "WOBLEIBGIRVCLMEODUVG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.1382,
+   "edits": [
+    [
+     8,
+     "T",
+     "G",
+     "Q",
+     "R",
+     2,
+     -0.089
+    ],
+    [
+     16,
+     "L",
+     "O",
+     "V",
+     "X",
+     1,
+     0.809
+    ],
+    [
+     19,
+     "N",
+     "V",
+     "S",
+     "F",
+     1,
+     0.418
+    ]
+   ],
+   "conditional_score": 32.7115,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "421",
+   "ring": "GSO",
+   "start": "KLO",
+   "plugs": "BR CU DX EP FI GO HM JV LZ ST"
+  },
+  {
+   "raw": "JLBVEIBTEKBPDMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.134,
+   "edits": [
+    [
+     1,
+     "W",
+     "J",
+     "G",
+     "Z",
+     1,
+     0.436
+    ],
+    [
+     2,
+     "O",
+     "L",
+     "S",
+     "I",
+     1,
+     0.428
+    ],
+    [
+     4,
+     "L",
+     "V",
+     "R",
+     "A",
+     1,
+     0.269
+    ]
+   ],
+   "conditional_score": 32.7072,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "523",
+   "ring": "FQM",
+   "start": "UHF",
+   "plugs": "AB CM DZ EF HQ IX KR LU SV TW"
+  },
+  {
+   "raw": "WOBLMIBKTEAKQMWLDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.1305,
+   "edits": [
+    [
+     5,
+     "E",
+     "M",
+     "H",
+     "G",
+     3,
+     0.057
+    ],
+    [
+     8,
+     "T",
+     "K",
+     "L",
+     "R",
+     1,
+     0.531
+    ],
+    [
+     15,
+     "E",
+     "W",
+     "A",
+     "K",
+     1,
+     0.542
+    ]
+   ],
+   "conditional_score": 32.7038,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "421",
+   "ring": "EGX",
+   "start": "OFF",
+   "plugs": "AW BJ CP DI FG KO LT NR QY UX"
+  },
+  {
+   "raw": "WOBLEIBDWQVPKTELDCNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.1187,
+   "edits": [
+    [
+     8,
+     "T",
+     "D",
+     "X",
+     "R",
+     3,
+     -0.869
+    ],
+    [
+     14,
+     "M",
+     "T",
+     "E",
+     "N",
+     1,
+     1.008
+    ],
+    [
+     18,
+     "U",
+     "C",
+     "Z",
+     "L",
+     1,
+     0.979
+    ]
+   ],
+   "conditional_score": 32.6919,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "125",
+   "ring": "MYG",
+   "start": "WER",
+   "plugs": "AE BK FP GM HX IS NO QZ TY UW"
+  },
+  {
+   "raw": "WOBLSIMTUMRJDMECDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.0847,
+   "edits": [
+    [
+     5,
+     "E",
+     "S",
+     "X",
+     "G",
+     2,
+     -0.213
+    ],
+    [
+     7,
+     "B",
+     "M",
+     "G",
+     "Q",
+     1,
+     0.667
+    ],
+    [
+     16,
+     "L",
+     "C",
+     "Q",
+     "X",
+     1,
+     0.631
+    ]
+   ],
+   "conditional_score": 32.658,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "421",
+   "ring": "QKA",
+   "start": "REW",
+   "plugs": "AC BF DZ GJ HK IU MV OW QS TX"
+  },
+  {
+   "raw": "WOBLEIBTZSJEJMELJEEG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.0792,
+   "edits": [
+    [
+     17,
+     "D",
+     "J",
+     "G",
+     "R",
+     1,
+     0.358
+    ],
+    [
+     18,
+     "U",
+     "E",
+     "J",
+     "L",
+     2,
+     0.321
+    ],
+    [
+     19,
+     "N",
+     "E",
+     "S",
+     "F",
+     1,
+     0.401
+    ]
+   ],
+   "conditional_score": 32.6524,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "521",
+   "ring": "OCM",
+   "start": "DEF",
+   "plugs": "AZ BH CS DI FX GR JY MT NO QW"
+  },
+  {
+   "raw": "UOBLEIBTWHGFIMNLDUZG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.0738,
+   "edits": [
+    [
+     1,
+     "W",
+     "U",
+     "Q",
+     "Z",
+     1,
+     0.648
+    ],
+    [
+     15,
+     "E",
+     "N",
+     "Q",
+     "K",
+     1,
+     0.626
+    ],
+    [
+     19,
+     "N",
+     "Z",
+     "G",
+     "F",
+     2,
+     -0.201
+    ]
+   ],
+   "conditional_score": 32.647,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "421",
+   "ring": "PAQ",
+   "start": "WAS",
+   "plugs": "AN BU DO EK HM JR LX QV TY WZ"
+  },
+  {
+   "raw": "VOBLESBTAWVGSMELDUNQ",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.0547,
+   "edits": [
+    [
+     1,
+     "W",
+     "V",
+     "B",
+     "Z",
+     1,
+     0.687
+    ],
+    [
+     6,
+     "I",
+     "S",
+     "P",
+     "N",
+     2,
+     -0.407
+    ],
+    [
+     20,
+     "G",
+     "Q",
+     "A",
+     "U",
+     1,
+     0.775
+    ]
+   ],
+   "conditional_score": 32.6279,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "135",
+   "ring": "PXQ",
+   "start": "SAU",
+   "plugs": "AP BQ CT DU FZ GO HV IM KW RY"
+  },
+  {
+   "raw": "UBBLEICTOUVHIMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.0296,
+   "edits": [
+    [
+     1,
+     "W",
+     "U",
+     "G",
+     "Z",
+     1,
+     0.462
+    ],
+    [
+     2,
+     "O",
+     "B",
+     "N",
+     "I",
+     1,
+     0.608
+    ],
+    [
+     7,
+     "B",
+     "C",
+     "J",
+     "Q",
+     2,
+     -0.041
+    ]
+   ],
+   "conditional_score": 32.6028,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "421",
+   "ring": "EFN",
+   "start": "ABC",
+   "plugs": "AM BF CY DP IS JT KW OU QV RX"
+  },
+  {
+   "raw": "WXBLEIBTBCKWGMELMUNV",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.0167,
+   "edits": [
+    [
+     2,
+     "O",
+     "X",
+     "U",
+     "I",
+     1,
+     0.761
+    ],
+    [
+     17,
+     "D",
+     "M",
+     "G",
+     "R",
+     1,
+     0.357
+    ],
+    [
+     20,
+     "G",
+     "V",
+     "E",
+     "U",
+     2,
+     -0.102
+    ]
+   ],
+   "conditional_score": 32.59,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "425",
+   "ring": "CGO",
+   "start": "WSX",
+   "plugs": "BR CF DI EO GJ HY KM NW PT UX"
+  },
+  {
+   "raw": "COBLEIBTSZWOKMEDDUNY",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.0146,
+   "edits": [
+    [
+     1,
+     "W",
+     "C",
+     "G",
+     "Z",
+     1,
+     0.44
+    ],
+    [
+     16,
+     "L",
+     "D",
+     "Y",
+     "X",
+     1,
+     0.838
+    ],
+    [
+     20,
+     "G",
+     "Y",
+     "E",
+     "U",
+     2,
+     -0.263
+    ]
+   ],
+   "conditional_score": 32.5878,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "542",
+   "ring": "OGE",
+   "start": "GBT",
+   "plugs": "AH DI EK FT GQ MZ NV PU RY SX"
+  },
+  {
+   "raw": "WDBLEIBTIIJKWMOLDUNV",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 1.0135,
+   "edits": [
+    [
+     2,
+     "O",
+     "D",
+     "J",
+     "I",
+     3,
+     0.136
+    ],
+    [
+     15,
+     "E",
+     "O",
+     "C",
+     "K",
+     1,
+     0.47
+    ],
+    [
+     20,
+     "G",
+     "V",
+     "K",
+     "U",
+     1,
+     0.408
+    ]
+   ],
+   "conditional_score": 32.5867,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "431",
+   "ring": "NPZ",
+   "start": "DSA",
+   "plugs": "BV CT EP FN GI HQ KW LO RS UY"
+  },
+  {
+   "raw": "SLBJEIBTEKBPDMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.9922,
+   "edits": [
+    [
+     1,
+     "W",
+     "S",
+     "G",
+     "Z",
+     1,
+     0.56
+    ],
+    [
+     2,
+     "O",
+     "L",
+     "V",
+     "I",
+     2,
+     0.075
+    ],
+    [
+     4,
+     "L",
+     "J",
+     "R",
+     "A",
+     1,
+     0.357
+    ]
+   ],
+   "conditional_score": 32.5654,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "523",
+   "ring": "FQM",
+   "start": "UHF",
+   "plugs": "AB CM DZ EF HQ IX JS KR LU TW"
+  },
+  {
+   "raw": "WOBLEIBTZCVEVMELVEEG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.9865,
+   "edits": [
+    [
+     17,
+     "D",
+     "V",
+     "G",
+     "R",
+     1,
+     0.378
+    ],
+    [
+     18,
+     "U",
+     "E",
+     "V",
+     "L",
+     2,
+     0.014
+    ],
+    [
+     19,
+     "N",
+     "E",
+     "C",
+     "F",
+     1,
+     0.595
+    ]
+   ],
+   "conditional_score": 32.5597,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "521",
+   "ring": "OCM",
+   "start": "DEF",
+   "plugs": "AZ BH DI FX GR JS MT NO QW VY"
+  },
+  {
+   "raw": "HOBLESBTAWJGSMELDUNQ",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.9839,
+   "edits": [
+    [
+     1,
+     "W",
+     "H",
+     "B",
+     "Z",
+     1,
+     0.616
+    ],
+    [
+     6,
+     "I",
+     "S",
+     "P",
+     "N",
+     2,
+     -0.407
+    ],
+    [
+     20,
+     "G",
+     "Q",
+     "A",
+     "U",
+     1,
+     0.775
+    ]
+   ],
+   "conditional_score": 32.5571,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "135",
+   "ring": "PXQ",
+   "start": "SAU",
+   "plugs": "AP BQ CT DU FZ GO IM JV KW RY"
+  },
+  {
+   "raw": "JOBLESBTAWDGSMELDUNQ",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.9838,
+   "edits": [
+    [
+     1,
+     "W",
+     "J",
+     "B",
+     "Z",
+     1,
+     0.616
+    ],
+    [
+     6,
+     "I",
+     "S",
+     "P",
+     "N",
+     2,
+     -0.407
+    ],
+    [
+     20,
+     "G",
+     "Q",
+     "A",
+     "U",
+     1,
+     0.775
+    ]
+   ],
+   "conditional_score": 32.5571,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "135",
+   "ring": "PXQ",
+   "start": "SAU",
+   "plugs": "AP BQ CT DU FZ GO HJ IM KW RY"
+  },
+  {
+   "raw": "VLBSEIBTEKBPDMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.9801,
+   "edits": [
+    [
+     1,
+     "W",
+     "V",
+     "G",
+     "Z",
+     1,
+     0.521
+    ],
+    [
+     2,
+     "O",
+     "L",
+     "J",
+     "I",
+     3,
+     0.191
+    ],
+    [
+     4,
+     "L",
+     "S",
+     "R",
+     "A",
+     1,
+     0.269
+    ]
+   ],
+   "conditional_score": 32.5534,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "523",
+   "ring": "FQM",
+   "start": "UHF",
+   "plugs": "AB CM DZ EF HQ IX JV KR LU TW"
+  },
+  {
+   "raw": "WJBLEIBTIQLFMUWLDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.9688,
+   "edits": [
+    [
+     2,
+     "O",
+     "J",
+     "S",
+     "I",
+     1,
+     0.439
+    ],
+    [
+     14,
+     "M",
+     "U",
+     "H",
+     "N",
+     3,
+     -0.034
+    ],
+    [
+     15,
+     "E",
+     "W",
+     "N",
+     "K",
+     1,
+     0.563
+    ]
+   ],
+   "conditional_score": 32.542,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "132",
+   "ring": "GTS",
+   "start": "UZT",
+   "plugs": "BY CU EW FZ GL IO JT KM NQ RV"
+  },
+  {
+   "raw": "DOBLEIBTLJNCJKERDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.954,
+   "edits": [
+    [
+     1,
+     "W",
+     "D",
+     "L",
+     "Z",
+     1,
+     0.775
+    ],
+    [
+     14,
+     "M",
+     "K",
+     "E",
+     "N",
+     1,
+     1.092
+    ],
+    [
+     16,
+     "L",
+     "R",
+     "J",
+     "X",
+     3,
+     -0.913
+    ]
+   ],
+   "conditional_score": 32.5272,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "125",
+   "ring": "OYA",
+   "start": "JHG",
+   "plugs": "AB CZ DK EF GV JU LY MX NS TW"
+  },
+  {
+   "raw": "WOBLDIBTEVCZRMELGJNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.9444,
+   "edits": [
+    [
+     5,
+     "E",
+     "D",
+     "C",
+     "G",
+     1,
+     1.094
+    ],
+    [
+     17,
+     "D",
+     "G",
+     "N",
+     "R",
+     1,
+     0.403
+    ],
+    [
+     18,
+     "U",
+     "J",
+     "E",
+     "L",
+     3,
+     -0.553
+    ]
+   ],
+   "conditional_score": 32.5176,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "143",
+   "ring": "QZA",
+   "start": "IDA",
+   "plugs": "AM CR DX EO HW IV JU KL NY PS"
+  },
+  {
+   "raw": "WOBXEIBTQSAPMMEFDUNE",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.9439,
+   "edits": [
+    [
+     4,
+     "L",
+     "X",
+     "M",
+     "A",
+     1,
+     0.501
+    ],
+    [
+     16,
+     "L",
+     "F",
+     "V",
+     "X",
+     1,
+     0.78
+    ],
+    [
+     20,
+     "G",
+     "E",
+     "B",
+     "U",
+     2,
+     -0.337
+    ]
+   ],
+   "conditional_score": 32.5171,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "523",
+   "ring": "QPG",
+   "start": "BEY",
+   "plugs": "AV BK CU DF GS HP IT NO QZ RW"
+  },
+  {
+   "raw": "FXBLEIBTGZJKZMELVUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.9361,
+   "edits": [
+    [
+     1,
+     "W",
+     "F",
+     "M",
+     "Z",
+     2,
+     -0.453
+    ],
+    [
+     2,
+     "O",
+     "X",
+     "E",
+     "I",
+     1,
+     0.841
+    ],
+    [
+     17,
+     "D",
+     "V",
+     "L",
+     "R",
+     1,
+     0.548
+    ]
+   ],
+   "conditional_score": 32.5094,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "125",
+   "ring": "NES",
+   "start": "SDF",
+   "plugs": "BT CL EM GN IR JK OZ PQ SV UY"
+  },
+  {
+   "raw": "COBXEVBTCNNPNMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.9358,
+   "edits": [
+    [
+     1,
+     "W",
+     "C",
+     "V",
+     "Z",
+     3,
+     -0.939
+    ],
+    [
+     4,
+     "L",
+     "X",
+     "E",
+     "A",
+     1,
+     1.025
+    ],
+    [
+     6,
+     "I",
+     "V",
+     "T",
+     "N",
+     1,
+     0.849
+    ]
+   ],
+   "conditional_score": 32.5091,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "213",
+   "ring": "TEQ",
+   "start": "BOI",
+   "plugs": "AQ CZ DX EI FJ GO HM RV SU TY"
+  },
+  {
+   "raw": "XBBLEIPTOUPZIMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.9132,
+   "edits": [
+    [
+     1,
+     "W",
+     "X",
+     "G",
+     "Z",
+     1,
+     0.53
+    ],
+    [
+     2,
+     "O",
+     "B",
+     "N",
+     "I",
+     1,
+     0.608
+    ],
+    [
+     7,
+     "B",
+     "P",
+     "J",
+     "Q",
+     2,
+     -0.225
+    ]
+   ],
+   "conditional_score": 32.4864,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "421",
+   "ring": "EFN",
+   "start": "ABC",
+   "plugs": "AM BF CY DP HZ IS JT KW OU RX"
+  },
+  {
+   "raw": "VOBXERBTEJYWHMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.8863,
+   "edits": [
+    [
+     1,
+     "W",
+     "V",
+     "C",
+     "Z",
+     2,
+     -0.281
+    ],
+    [
+     4,
+     "L",
+     "X",
+     "Q",
+     "A",
+     2,
+     0.061
+    ],
+    [
+     6,
+     "I",
+     "R",
+     "M",
+     "N",
+     1,
+     1.106
+    ]
+   ],
+   "conditional_score": 32.4595,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "423",
+   "ring": "OYF",
+   "start": "JHG",
+   "plugs": "BV CD EQ FW GL HJ IY KU OX RT"
+  },
+  {
+   "raw": "UBBLEIMTOUQQIMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.878,
+   "edits": [
+    [
+     1,
+     "W",
+     "U",
+     "G",
+     "Z",
+     1,
+     0.462
+    ],
+    [
+     2,
+     "O",
+     "B",
+     "N",
+     "I",
+     1,
+     0.608
+    ],
+    [
+     7,
+     "B",
+     "M",
+     "J",
+     "Q",
+     2,
+     -0.192
+    ]
+   ],
+   "conditional_score": 32.4512,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "421",
+   "ring": "EFN",
+   "start": "ABC",
+   "plugs": "AM BF CY DP HQ IS JT KW OU RX"
+  },
+  {
+   "raw": "MXBLEIBTXWKJOMGLDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.873,
+   "edits": [
+    [
+     1,
+     "W",
+     "M",
+     "L",
+     "Z",
+     1,
+     0.754
+    ],
+    [
+     2,
+     "O",
+     "X",
+     "V",
+     "I",
+     2,
+     0.014
+    ],
+    [
+     15,
+     "E",
+     "G",
+     "J",
+     "K",
+     2,
+     0.105
+    ]
+   ],
+   "conditional_score": 32.4462,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "125",
+   "ring": "MXQ",
+   "start": "RWD",
+   "plugs": "BT CL DS EM GN HK IR PQ UY WZ"
+  },
+  {
+   "raw": "WXBLEIBTBCDWGMELMUNY",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.8558,
+   "edits": [
+    [
+     2,
+     "O",
+     "X",
+     "U",
+     "I",
+     1,
+     0.761
+    ],
+    [
+     17,
+     "D",
+     "M",
+     "G",
+     "R",
+     1,
+     0.357
+    ],
+    [
+     20,
+     "G",
+     "Y",
+     "E",
+     "U",
+     2,
+     -0.263
+    ]
+   ],
+   "conditional_score": 32.429,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "425",
+   "ring": "CGO",
+   "start": "WSX",
+   "plugs": "BR CF DI EO GJ KM NW PT UX VY"
+  },
+  {
+   "raw": "UBBLEIPTOUFVIMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.8454,
+   "edits": [
+    [
+     1,
+     "W",
+     "U",
+     "G",
+     "Z",
+     1,
+     0.462
+    ],
+    [
+     2,
+     "O",
+     "B",
+     "N",
+     "I",
+     1,
+     0.608
+    ],
+    [
+     7,
+     "B",
+     "P",
+     "J",
+     "Q",
+     2,
+     -0.225
+    ]
+   ],
+   "conditional_score": 32.4186,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "421",
+   "ring": "EFN",
+   "start": "ABC",
+   "plugs": "AM BF CY DP HV IS JT KW OU RX"
+  },
+  {
+   "raw": "RBBLEIPTOUQHIMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.8385,
+   "edits": [
+    [
+     1,
+     "W",
+     "R",
+     "G",
+     "Z",
+     1,
+     0.456
+    ],
+    [
+     2,
+     "O",
+     "B",
+     "N",
+     "I",
+     1,
+     0.608
+    ],
+    [
+     7,
+     "B",
+     "P",
+     "J",
+     "Q",
+     2,
+     -0.225
+    ]
+   ],
+   "conditional_score": 32.4117,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "421",
+   "ring": "EFN",
+   "start": "ABC",
+   "plugs": "AM BF CY DP IS JT KW OU RX VZ"
+  },
+  {
+   "raw": "WOBLNIBTWQXUAMELAVNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.8351,
+   "edits": [
+    [
+     5,
+     "E",
+     "N",
+     "Q",
+     "G",
+     1,
+     0.942
+    ],
+    [
+     17,
+     "D",
+     "A",
+     "S",
+     "R",
+     1,
+     0.47
+    ],
+    [
+     18,
+     "U",
+     "V",
+     "Y",
+     "L",
+     3,
+     -0.577
+    ]
+   ],
+   "conditional_score": 32.4083,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "412",
+   "ring": "GFK",
+   "start": "WUK",
+   "plugs": "AH BJ DR ES FX GQ KV LU MY OW"
+  },
+  {
+   "raw": "YLBSEIBTEKBPDMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.8244,
+   "edits": [
+    [
+     1,
+     "W",
+     "Y",
+     "G",
+     "Z",
+     1,
+     0.48
+    ],
+    [
+     2,
+     "O",
+     "L",
+     "V",
+     "I",
+     2,
+     0.075
+    ],
+    [
+     4,
+     "L",
+     "S",
+     "R",
+     "A",
+     1,
+     0.269
+    ]
+   ],
+   "conditional_score": 32.3976,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "523",
+   "ring": "FQM",
+   "start": "UHF",
+   "plugs": "AB CM DZ EF HQ IX JY KR LU TW"
+  },
+  {
+   "raw": "WOBLIIBGJDDMEMTLDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.8232,
+   "edits": [
+    [
+     5,
+     "E",
+     "I",
+     "H",
+     "G",
+     3,
+     0.061
+    ],
+    [
+     8,
+     "T",
+     "G",
+     "Z",
+     "R",
+     2,
+     0.468
+    ],
+    [
+     15,
+     "E",
+     "T",
+     "D",
+     "K",
+     1,
+     0.295
+    ]
+   ],
+   "conditional_score": 32.3964,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "513",
+   "ring": "SAZ",
+   "start": "BOK",
+   "plugs": "AE BY CK DN HL JU MT PW RS VX"
+  },
+  {
+   "raw": "BBBLEISTOUZHIMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.8211,
+   "edits": [
+    [
+     1,
+     "W",
+     "B",
+     "G",
+     "Z",
+     1,
+     0.437
+    ],
+    [
+     2,
+     "O",
+     "B",
+     "N",
+     "I",
+     1,
+     0.608
+    ],
+    [
+     7,
+     "B",
+     "S",
+     "J",
+     "Q",
+     2,
+     -0.224
+    ]
+   ],
+   "conditional_score": 32.3943,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "421",
+   "ring": "EFN",
+   "start": "ABC",
+   "plugs": "AM BF CY DP IS JT KW OU QZ RX"
+  },
+  {
+   "raw": "WOBLEGBTLSAEDMEUTUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.8136,
+   "edits": [
+    [
+     6,
+     "I",
+     "G",
+     "X",
+     "N",
+     2,
+     -0.412
+    ],
+    [
+     16,
+     "L",
+     "U",
+     "Q",
+     "X",
+     1,
+     0.636
+    ],
+    [
+     17,
+     "D",
+     "T",
+     "P",
+     "R",
+     1,
+     0.59
+    ]
+   ],
+   "conditional_score": 32.3868,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "532",
+   "ring": "ZGA",
+   "start": "CRU",
+   "plugs": "AC DS EL GX HU IT JO KN RY VZ"
+  },
+  {
+   "raw": "WOBLEIBTZSVEVMELVEEG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.7927,
+   "edits": [
+    [
+     17,
+     "D",
+     "V",
+     "G",
+     "R",
+     1,
+     0.378
+    ],
+    [
+     18,
+     "U",
+     "E",
+     "V",
+     "L",
+     2,
+     0.014
+    ],
+    [
+     19,
+     "N",
+     "E",
+     "S",
+     "F",
+     1,
+     0.401
+    ]
+   ],
+   "conditional_score": 32.3659,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "521",
+   "ring": "OCM",
+   "start": "DEF",
+   "plugs": "AZ BH CS DI FX GR MT NO QW VY"
+  },
+  {
+   "raw": "JLBYEIBTEKBPDMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.7804,
+   "edits": [
+    [
+     1,
+     "W",
+     "J",
+     "G",
+     "Z",
+     1,
+     0.436
+    ],
+    [
+     2,
+     "O",
+     "L",
+     "V",
+     "I",
+     2,
+     0.075
+    ],
+    [
+     4,
+     "L",
+     "Y",
+     "R",
+     "A",
+     1,
+     0.269
+    ]
+   ],
+   "conditional_score": 32.3537,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "523",
+   "ring": "FQM",
+   "start": "UHF",
+   "plugs": "AB CM DZ EF HQ IX KR LU SY TW"
+  },
+  {
+   "raw": "JLBSEIBTEIBPDMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.7805,
+   "edits": [
+    [
+     1,
+     "W",
+     "J",
+     "G",
+     "Z",
+     1,
+     0.436
+    ],
+    [
+     2,
+     "O",
+     "L",
+     "V",
+     "I",
+     2,
+     0.075
+    ],
+    [
+     4,
+     "L",
+     "S",
+     "R",
+     "A",
+     1,
+     0.269
+    ]
+   ],
+   "conditional_score": 32.3537,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "523",
+   "ring": "FQM",
+   "start": "UHF",
+   "plugs": "AB CM DZ EF HQ IX KR LU OV TW"
+  },
+  {
+   "raw": "WOBLXIBTRPSHQMELOUKG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.7777,
+   "edits": [
+    [
+     5,
+     "E",
+     "X",
+     "Z",
+     "G",
+     1,
+     0.789
+    ],
+    [
+     17,
+     "D",
+     "O",
+     "K",
+     "R",
+     2,
+     -0.635
+    ],
+    [
+     19,
+     "N",
+     "K",
+     "C",
+     "F",
+     1,
+     0.624
+    ]
+   ],
+   "conditional_score": 32.351,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "142",
+   "ring": "CFS",
+   "start": "EPS",
+   "plugs": "BV CM EX FS GJ HN IZ OT QR UY"
+  },
+  {
+   "raw": "WOBLEIBTZVSESMELSEEG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.7707,
+   "edits": [
+    [
+     17,
+     "D",
+     "S",
+     "G",
+     "R",
+     1,
+     0.473
+    ],
+    [
+     18,
+     "U",
+     "E",
+     "S",
+     "L",
+     1,
+     0.386
+    ],
+    [
+     19,
+     "N",
+     "E",
+     "V",
+     "F",
+     2,
+     -0.088
+    ]
+   ],
+   "conditional_score": 32.344,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "521",
+   "ring": "OCM",
+   "start": "DEF",
+   "plugs": "AZ BH CV DI FX GR MT NO QW SY"
+  },
+  {
+   "raw": "WOBDNIBTRGNAGMEUDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.7434,
+   "edits": [
+    [
+     4,
+     "L",
+     "D",
+     "K",
+     "A",
+     1,
+     0.281
+    ],
+    [
+     5,
+     "E",
+     "N",
+     "Y",
+     "G",
+     2,
+     -0.321
+    ],
+    [
+     16,
+     "L",
+     "U",
+     "V",
+     "X",
+     1,
+     0.784
+    ]
+   ],
+   "conditional_score": 32.3167,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "215",
+   "ring": "ZMC",
+   "start": "EID",
+   "plugs": "AX BJ CU DV EN FK GP HQ MR YZ"
+  },
+  {
+   "raw": "WPBLEIBSFNBQZMEPDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.7266,
+   "edits": [
+    [
+     2,
+     "O",
+     "P",
+     "Y",
+     "I",
+     3,
+     -0.585
+    ],
+    [
+     8,
+     "T",
+     "S",
+     "E",
+     "R",
+     2,
+     0.472
+    ],
+    [
+     16,
+     "L",
+     "P",
+     "Y",
+     "X",
+     1,
+     0.84
+    ]
+   ],
+   "conditional_score": 32.2998,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "213",
+   "ring": "CGE",
+   "start": "GBT",
+   "plugs": "AD BW CL EK GU HN IP MV QS RZ"
+  },
+  {
+   "raw": "WOYLEIBTXZUWDBELDVNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.6986,
+   "edits": [
+    [
+     3,
+     "B",
+     "Y",
+     "U",
+     "X",
+     1,
+     0.382
+    ],
+    [
+     14,
+     "M",
+     "B",
+     "S",
+     "N",
+     2,
+     -0.494
+    ],
+    [
+     18,
+     "U",
+     "V",
+     "H",
+     "L",
+     1,
+     0.81
+    ]
+   ],
+   "conditional_score": 32.2718,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "142",
+   "ring": "EVC",
+   "start": "XYZ",
+   "plugs": "AS BK CR DW EF HL IU JN OV QX"
+  },
+  {
+   "raw": "WOBLEIBTZJVEVMELVEEG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.6758,
+   "edits": [
+    [
+     17,
+     "D",
+     "V",
+     "G",
+     "R",
+     1,
+     0.378
+    ],
+    [
+     18,
+     "U",
+     "E",
+     "V",
+     "L",
+     2,
+     0.014
+    ],
+    [
+     19,
+     "N",
+     "E",
+     "J",
+     "F",
+     2,
+     0.284
+    ]
+   ],
+   "conditional_score": 32.249,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "521",
+   "ring": "OCM",
+   "start": "DEF",
+   "plugs": "AZ BH CJ DI FX GR MT NO QW VY"
+  },
+  {
+   "raw": "WOBYEIBTMAQWBMEQDUNC",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.6159,
+   "edits": [
+    [
+     4,
+     "L",
+     "Y",
+     "U",
+     "A",
+     1,
+     0.626
+    ],
+    [
+     16,
+     "L",
+     "Q",
+     "U",
+     "X",
+     1,
+     0.375
+    ],
+    [
+     20,
+     "G",
+     "C",
+     "P",
+     "U",
+     2,
+     -0.385
+    ]
+   ],
+   "conditional_score": 32.1891,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "532",
+   "ring": "AKZ",
+   "start": "NML",
+   "plugs": "BT CW DK EL FV HN IU JQ MY RX"
+  },
+  {
+   "raw": "WOBTEIBTMBFDVMELDXMG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.6008,
+   "edits": [
+    [
+     4,
+     "L",
+     "T",
+     "K",
+     "A",
+     1,
+     0.281
+    ],
+    [
+     18,
+     "U",
+     "X",
+     "M",
+     "L",
+     3,
+     -0.314
+    ],
+    [
+     19,
+     "N",
+     "M",
+     "R",
+     "F",
+     1,
+     0.634
+    ]
+   ],
+   "conditional_score": 32.1741,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "423",
+   "ring": "ATC",
+   "start": "QWE",
+   "plugs": "AW BQ CN ER FP GH IU JM LO TX"
+  },
+  {
+   "raw": "WOBLEIBTZVJEJMELJEEG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.5903,
+   "edits": [
+    [
+     17,
+     "D",
+     "J",
+     "G",
+     "R",
+     1,
+     0.358
+    ],
+    [
+     18,
+     "U",
+     "E",
+     "J",
+     "L",
+     2,
+     0.321
+    ],
+    [
+     19,
+     "N",
+     "E",
+     "V",
+     "F",
+     2,
+     -0.088
+    ]
+   ],
+   "conditional_score": 32.1635,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "521",
+   "ring": "OCM",
+   "start": "DEF",
+   "plugs": "AZ BH CV DI FX GR JY MT NO QW"
+  },
+  {
+   "raw": "WNBLEIBJCCPGXMELDUAG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.5806,
+   "edits": [
+    [
+     2,
+     "O",
+     "N",
+     "C",
+     "I",
+     2,
+     -0.285
+    ],
+    [
+     8,
+     "T",
+     "J",
+     "C",
+     "R",
+     1,
+     0.491
+    ],
+    [
+     19,
+     "N",
+     "A",
+     "U",
+     "F",
+     1,
+     0.374
+    ]
+   ],
+   "conditional_score": 32.1538,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "243",
+   "ring": "OCK",
+   "start": "DIE",
+   "plugs": "AU BS CP DK EW GN IY JX OQ RZ"
+  },
+  {
+   "raw": "BOBCEIBTNCRZLMEHDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.5618,
+   "edits": [
+    [
+     1,
+     "W",
+     "B",
+     "K",
+     "Z",
+     2,
+     -0.621
+    ],
+    [
+     4,
+     "L",
+     "C",
+     "W",
+     "A",
+     1,
+     0.544
+    ],
+    [
+     16,
+     "L",
+     "H",
+     "Q",
+     "X",
+     1,
+     0.639
+    ]
+   ],
+   "conditional_score": 32.135,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "241",
+   "ring": "FYO",
+   "start": "DOR",
+   "plugs": "AU BH CK EO FS GV IP LT NW QR"
+  },
+  {
+   "raw": "YOBLEIBTBWULGMRLDUNK",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.5399,
+   "edits": [
+    [
+     1,
+     "W",
+     "Y",
+     "V",
+     "Z",
+     3,
+     -0.786
+    ],
+    [
+     15,
+     "E",
+     "R",
+     "M",
+     "K",
+     1,
+     0.759
+    ],
+    [
+     20,
+     "G",
+     "K",
+     "F",
+     "U",
+     1,
+     0.567
+    ]
+   ],
+   "conditional_score": 32.1132,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "231",
+   "ring": "AGX",
+   "start": "IUZ",
+   "plugs": "CK DJ EV GQ HL IN MY OS TZ UX"
+  },
+  {
+   "raw": "WJBLVINTZXWRRMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.5271,
+   "edits": [
+    [
+     2,
+     "O",
+     "J",
+     "F",
+     "I",
+     2,
+     -0.31
+    ],
+    [
+     5,
+     "E",
+     "V",
+     "C",
+     "G",
+     1,
+     0.982
+    ],
+    [
+     7,
+     "B",
+     "N",
+     "M",
+     "Q",
+     2,
+     -0.145
+    ]
+   ],
+   "conditional_score": 32.1003,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "423",
+   "ring": "AYX",
+   "start": "ZTR",
+   "plugs": "BU CM ET GH IQ JS KP LZ RY VX"
+  },
+  {
+   "raw": "WOBLCIRTUGNRVMELDCNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.5207,
+   "edits": [
+    [
+     5,
+     "E",
+     "C",
+     "M",
+     "G",
+     1,
+     0.539
+    ],
+    [
+     7,
+     "B",
+     "R",
+     "X",
+     "Q",
+     1,
+     0.489
+    ],
+    [
+     18,
+     "U",
+     "C",
+     "N",
+     "L",
+     2,
+     -0.507
+    ]
+   ],
+   "conditional_score": 32.0939,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "523",
+   "ring": "PCZ",
+   "start": "XYZ",
+   "plugs": "AT DM EJ FK GQ HW IY LP NO SX"
+  },
+  {
+   "raw": "JXBLEIBTNKGJOMILDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.5162,
+   "edits": [
+    [
+     1,
+     "W",
+     "J",
+     "G",
+     "Z",
+     1,
+     0.436
+    ],
+    [
+     2,
+     "O",
+     "X",
+     "V",
+     "I",
+     2,
+     0.014
+    ],
+    [
+     15,
+     "E",
+     "I",
+     "J",
+     "K",
+     2,
+     0.066
+    ]
+   ],
+   "conditional_score": 32.0895,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "125",
+   "ring": "MXQ",
+   "start": "RWD",
+   "plugs": "BT CL DS EM GN HW IR KZ PQ UY"
+  },
+  {
+   "raw": "TOBLEIXTOHWWIMVLDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.5141,
+   "edits": [
+    [
+     1,
+     "W",
+     "T",
+     "Q",
+     "Z",
+     1,
+     0.635
+    ],
+    [
+     7,
+     "B",
+     "X",
+     "R",
+     "Q",
+     2,
+     -0.525
+    ],
+    [
+     15,
+     "E",
+     "V",
+     "U",
+     "K",
+     1,
+     0.404
+    ]
+   ],
+   "conditional_score": 32.0873,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "132",
+   "ring": "ZEY",
+   "start": "JRP",
+   "plugs": "AC DW EK GP HN JS LO MQ RX UY"
+  },
+  {
+   "raw": "WSBLVINTZRWRRMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.5115,
+   "edits": [
+    [
+     2,
+     "O",
+     "S",
+     "Z",
+     "I",
+     2,
+     -0.325
+    ],
+    [
+     5,
+     "E",
+     "V",
+     "C",
+     "G",
+     1,
+     0.982
+    ],
+    [
+     7,
+     "B",
+     "N",
+     "M",
+     "Q",
+     2,
+     -0.145
+    ]
+   ],
+   "conditional_score": 32.0848,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "423",
+   "ring": "AYX",
+   "start": "ZTR",
+   "plugs": "BU CM ET GH IQ JO KP LZ RY VX"
+  },
+  {
+   "raw": "LOBLEIBTINJNSWELPUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.5081,
+   "edits": [
+    [
+     1,
+     "W",
+     "L",
+     "N",
+     "Z",
+     2,
+     -0.562
+    ],
+    [
+     14,
+     "M",
+     "W",
+     "E",
+     "N",
+     1,
+     1.008
+    ],
+    [
+     17,
+     "D",
+     "P",
+     "T",
+     "R",
+     2,
+     0.062
+    ]
+   ],
+   "conditional_score": 32.0814,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "423",
+   "ring": "QTS",
+   "start": "HNM",
+   "plugs": "AU BK CE FJ GQ HM IO NV PY TX"
+  },
+  {
+   "raw": "OLBSEIBTEHBPDMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.4995,
+   "edits": [
+    [
+     1,
+     "W",
+     "O",
+     "G",
+     "Z",
+     1,
+     0.436
+    ],
+    [
+     2,
+     "O",
+     "L",
+     "K",
+     "I",
+     2,
+     -0.206
+    ],
+    [
+     4,
+     "L",
+     "S",
+     "R",
+     "A",
+     1,
+     0.269
+    ]
+   ],
+   "conditional_score": 32.0727,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "523",
+   "ring": "FQM",
+   "start": "UHF",
+   "plugs": "AB CM DZ EF HQ IX JO KR LU TW"
+  },
+  {
+   "raw": "GXBLEIBTGHNKOMELVUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.472,
+   "edits": [
+    [
+     1,
+     "W",
+     "G",
+     "M",
+     "Z",
+     2,
+     -0.462
+    ],
+    [
+     2,
+     "O",
+     "X",
+     "S",
+     "I",
+     1,
+     0.386
+    ],
+    [
+     17,
+     "D",
+     "V",
+     "L",
+     "R",
+     1,
+     0.548
+    ]
+   ],
+   "conditional_score": 32.0452,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "125",
+   "ring": "NES",
+   "start": "SDF",
+   "plugs": "BT CL EM GN HZ IR JK PQ SV UY"
+  },
+  {
+   "raw": "WOBLEOBTMZCWVKELDQNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.4629,
+   "edits": [
+    [
+     6,
+     "I",
+     "O",
+     "C",
+     "N",
+     2,
+     -0.138
+    ],
+    [
+     14,
+     "M",
+     "K",
+     "E",
+     "N",
+     1,
+     1.092
+    ],
+    [
+     18,
+     "U",
+     "Q",
+     "C",
+     "L",
+     2,
+     -0.491
+    ]
+   ],
+   "conditional_score": 32.0362,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "215",
+   "ring": "SYO",
+   "start": "QWE",
+   "plugs": "AE BS FN GO HQ IZ JT KU PR WX"
+  },
+  {
+   "raw": "WOILEJBTLKEOVMELKUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.4301,
+   "edits": [
+    [
+     3,
+     "B",
+     "I",
+     "H",
+     "X",
+     2,
+     -0.319
+    ],
+    [
+     6,
+     "I",
+     "J",
+     "M",
+     "N",
+     1,
+     1.211
+    ],
+    [
+     17,
+     "D",
+     "K",
+     "O",
+     "R",
+     2,
+     -0.462
+    ]
+   ],
+   "conditional_score": 32.0033,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "241",
+   "ring": "SVX",
+   "start": "KRU",
+   "plugs": "AE CF GR HK IW JY LQ MT NV SU"
+  },
+  {
+   "raw": "WOBLVOOTZDWRRMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.4202,
+   "edits": [
+    [
+     5,
+     "E",
+     "V",
+     "C",
+     "G",
+     1,
+     0.982
+    ],
+    [
+     6,
+     "I",
+     "O",
+     "F",
+     "N",
+     2,
+     -0.094
+    ],
+    [
+     7,
+     "B",
+     "O",
+     "M",
+     "Q",
+     2,
+     -0.468
+    ]
+   ],
+   "conditional_score": 31.9935,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "423",
+   "ring": "AYX",
+   "start": "ZTR",
+   "plugs": "BU CM ET GH IS KP LZ OQ RY VX"
+  },
+  {
+   "raw": "WOBLVIBTOBOWRYELDYNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.41,
+   "edits": [
+    [
+     5,
+     "E",
+     "V",
+     "S",
+     "G",
+     2,
+     -0.532
+    ],
+    [
+     14,
+     "M",
+     "Y",
+     "I",
+     "N",
+     1,
+     0.664
+    ],
+    [
+     18,
+     "U",
+     "Y",
+     "D",
+     "L",
+     1,
+     0.278
+    ]
+   ],
+   "conditional_score": 31.9833,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "412",
+   "ring": "NEX",
+   "start": "REW",
+   "plugs": "BX CO DH EG FL IJ MP RS TY UZ"
+  },
+  {
+   "raw": "WOBLEIBAIBMVKMOLWUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.4095,
+   "edits": [
+    [
+     8,
+     "T",
+     "A",
+     "G",
+     "R",
+     1,
+     0.358
+    ],
+    [
+     15,
+     "E",
+     "O",
+     "Z",
+     "K",
+     2,
+     -0.363
+    ],
+    [
+     17,
+     "D",
+     "W",
+     "A",
+     "R",
+     1,
+     0.415
+    ]
+   ],
+   "conditional_score": 31.9828,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "432",
+   "ring": "NFP",
+   "start": "VFR",
+   "plugs": "BW CX DS EY GH IZ JM KR LO PT"
+  },
+  {
+   "raw": "WOBLNIBTRUNFMFEPDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.383,
+   "edits": [
+    [
+     5,
+     "E",
+     "N",
+     "O",
+     "G",
+     1,
+     0.522
+    ],
+    [
+     14,
+     "M",
+     "F",
+     "D",
+     "N",
+     1,
+     0.276
+    ],
+    [
+     16,
+     "L",
+     "P",
+     "W",
+     "X",
+     2,
+     -0.415
+    ]
+   ],
+   "conditional_score": 31.9563,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "541",
+   "ring": "FZM",
+   "start": "RHL",
+   "plugs": "AN BI CT FY GP HQ JR MW OU SV"
+  },
+  {
+   "raw": "WOCLEIBPQNXARMELPUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.3825,
+   "edits": [
+    [
+     3,
+     "B",
+     "C",
+     "S",
+     "X",
+     2,
+     -0.107
+    ],
+    [
+     8,
+     "T",
+     "P",
+     "W",
+     "R",
+     1,
+     0.427
+    ],
+    [
+     17,
+     "D",
+     "P",
+     "T",
+     "R",
+     2,
+     0.062
+    ]
+   ],
+   "conditional_score": 31.9557,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "412",
+   "ring": "KMQ",
+   "start": "BGT",
+   "plugs": "BN DM FR GJ IP KZ LX OS QY UV"
+  },
+  {
+   "raw": "WOBLDIBTUMRGDMECDUNQ",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.3767,
+   "edits": [
+    [
+     5,
+     "E",
+     "D",
+     "X",
+     "G",
+     2,
+     -0.059
+    ],
+    [
+     16,
+     "L",
+     "C",
+     "Y",
+     "X",
+     1,
+     0.838
+    ],
+    [
+     20,
+     "G",
+     "Q",
+     "B",
+     "U",
+     2,
+     -0.402
+    ]
+   ],
+   "conditional_score": 31.95,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "421",
+   "ring": "QKA",
+   "start": "REW",
+   "plugs": "AC BF DZ HK IU JQ MV OW SY TX"
+  },
+  {
+   "raw": "WVBLEIBTGBWKVZELQUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.3472,
+   "edits": [
+    [
+     2,
+     "O",
+     "V",
+     "H",
+     "I",
+     2,
+     -0.199
+    ],
+    [
+     14,
+     "M",
+     "Z",
+     "E",
+     "N",
+     1,
+     1.01
+    ],
+    [
+     17,
+     "D",
+     "Q",
+     "M",
+     "R",
+     2,
+     -0.464
+    ]
+   ],
+   "conditional_score": 31.9204,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "142",
+   "ring": "MFT",
+   "start": "RHL",
+   "plugs": "BW CX DL EN FG HP JK MZ OS TY"
+  },
+  {
+   "raw": "WOBNEIBTAPSGBMEZDUNC",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.3372,
+   "edits": [
+    [
+     4,
+     "L",
+     "N",
+     "Y",
+     "A",
+     2,
+     0.059
+    ],
+    [
+     16,
+     "L",
+     "Z",
+     "Q",
+     "X",
+     1,
+     0.632
+    ],
+    [
+     20,
+     "G",
+     "C",
+     "B",
+     "U",
+     2,
+     -0.353
+    ]
+   ],
+   "conditional_score": 31.9105,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "143",
+   "ring": "SNO",
+   "start": "XYZ",
+   "plugs": "AK BR CX EU FY HI JP NV OQ WZ"
+  },
+  {
+   "raw": "WOBLEIBTRDEUIJELDAHG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.324,
+   "edits": [
+    [
+     14,
+     "M",
+     "J",
+     "R",
+     "N",
+     1,
+     0.417
+    ],
+    [
+     18,
+     "U",
+     "A",
+     "N",
+     "L",
+     2,
+     -0.508
+    ],
+    [
+     19,
+     "N",
+     "H",
+     "J",
+     "F",
+     2,
+     0.415
+    ]
+   ],
+   "conditional_score": 31.8972,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "412",
+   "ring": "ZXG",
+   "start": "HNM",
+   "plugs": "AZ CP DU FV GK JQ LY MX NR OW"
+  },
+  {
+   "raw": "WOBLESBTXGDQOPELDUNH",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.3227,
+   "edits": [
+    [
+     6,
+     "I",
+     "S",
+     "R",
+     "N",
+     1,
+     0.266
+    ],
+    [
+     14,
+     "M",
+     "P",
+     "A",
+     "N",
+     2,
+     -0.545
+    ],
+    [
+     20,
+     "G",
+     "H",
+     "W",
+     "U",
+     1,
+     0.602
+    ]
+   ],
+   "conditional_score": 31.8959,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "235",
+   "ring": "QSK",
+   "start": "GBT",
+   "plugs": "AR CX DU EH FI JO KQ LM SZ TY"
+  },
+  {
+   "raw": "WOILEYBTLKEOVMELKUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.3165,
+   "edits": [
+    [
+     3,
+     "B",
+     "I",
+     "H",
+     "X",
+     2,
+     -0.319
+    ],
+    [
+     6,
+     "I",
+     "Y",
+     "M",
+     "N",
+     1,
+     1.106
+    ],
+    [
+     17,
+     "D",
+     "K",
+     "M",
+     "R",
+     2,
+     -0.47
+    ]
+   ],
+   "conditional_score": 31.8898,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "241",
+   "ring": "SVX",
+   "start": "KRU",
+   "plugs": "AE CF DJ GR HK IW LQ MT NV SU"
+  },
+  {
+   "raw": "WOBLEIRTIVOGLDELDUXG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.3069,
+   "edits": [
+    [
+     7,
+     "B",
+     "R",
+     "X",
+     "Q",
+     1,
+     0.489
+    ],
+    [
+     14,
+     "M",
+     "D",
+     "J",
+     "N",
+     3,
+     -0.583
+    ],
+    [
+     19,
+     "N",
+     "X",
+     "S",
+     "F",
+     1,
+     0.401
+    ]
+   ],
+   "conditional_score": 31.8801,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "421",
+   "ring": "GSO",
+   "start": "KLO",
+   "plugs": "BV CU DH EP FI GO JX LZ QR ST"
+  },
+  {
+   "raw": "WLNLEIBTOHGAWMELDUNV",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.3022,
+   "edits": [
+    [
+     2,
+     "O",
+     "L",
+     "S",
+     "I",
+     1,
+     0.428
+    ],
+    [
+     3,
+     "B",
+     "N",
+     "S",
+     "X",
+     2,
+     -0.024
+    ],
+    [
+     20,
+     "G",
+     "V",
+     "E",
+     "U",
+     2,
+     -0.102
+    ]
+   ],
+   "conditional_score": 31.8754,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "143",
+   "ring": "VPA",
+   "start": "SIL",
+   "plugs": "AJ BN FS GW HR IK LO PU QT VX"
+  },
+  {
+   "raw": "VOBLEIYTPBYMBMELDQNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.3,
+   "edits": [
+    [
+     1,
+     "W",
+     "V",
+     "U",
+     "Z",
+     3,
+     -0.316
+    ],
+    [
+     7,
+     "B",
+     "Y",
+     "W",
+     "Q",
+     2,
+     -0.132
+    ],
+    [
+     18,
+     "U",
+     "Q",
+     "H",
+     "L",
+     1,
+     0.748
+    ]
+   ],
+   "conditional_score": 31.8733,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "241",
+   "ring": "VKE",
+   "start": "CDE",
+   "plugs": "BK CJ DF EW GI LO MQ NX PV RU"
+  },
+  {
+   "raw": "WOBLEIBTRDEUIJELDATG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.1959,
+   "edits": [
+    [
+     14,
+     "M",
+     "J",
+     "R",
+     "N",
+     1,
+     0.417
+    ],
+    [
+     18,
+     "U",
+     "A",
+     "N",
+     "L",
+     2,
+     -0.508
+    ],
+    [
+     19,
+     "N",
+     "T",
+     "J",
+     "F",
+     2,
+     0.287
+    ]
+   ],
+   "conditional_score": 31.7692,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "412",
+   "ring": "ZXG",
+   "start": "HNM",
+   "plugs": "AZ CP DU FS GK JQ LY MX NR OW"
+  },
+  {
+   "raw": "WOBLEIBTRDEUIJELDARG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.1958,
+   "edits": [
+    [
+     14,
+     "M",
+     "J",
+     "R",
+     "N",
+     1,
+     0.417
+    ],
+    [
+     18,
+     "U",
+     "A",
+     "N",
+     "L",
+     2,
+     -0.508
+    ],
+    [
+     19,
+     "N",
+     "R",
+     "J",
+     "F",
+     2,
+     0.287
+    ]
+   ],
+   "conditional_score": 31.769,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "412",
+   "ring": "ZXG",
+   "start": "HNM",
+   "plugs": "AZ CP DU GK JQ LY MX NR OW SV"
+  },
+  {
+   "raw": "WOBLEIBGIRSCLMEODUSG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.1915,
+   "edits": [
+    [
+     8,
+     "T",
+     "G",
+     "N",
+     "R",
+     1,
+     0.501
+    ],
+    [
+     16,
+     "L",
+     "O",
+     "S",
+     "X",
+     2,
+     -0.222
+    ],
+    [
+     19,
+     "N",
+     "S",
+     "V",
+     "F",
+     2,
+     -0.087
+    ]
+   ],
+   "conditional_score": 31.7647,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "421",
+   "ring": "GSO",
+   "start": "KLO",
+   "plugs": "BR CU DX EP FI GO HM JS LZ TV"
+  },
+  {
+   "raw": "XOBLEIBTBFBDLMQLDUQG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.1774,
+   "edits": [
+    [
+     1,
+     "W",
+     "X",
+     "R",
+     "Z",
+     2,
+     0.203
+    ],
+    [
+     15,
+     "E",
+     "Q",
+     "X",
+     "K",
+     1,
+     0.98
+    ],
+    [
+     19,
+     "N",
+     "Q",
+     "O",
+     "F",
+     3,
+     -1.006
+    ]
+   ],
+   "conditional_score": 31.7506,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "512",
+   "ring": "AFZ",
+   "start": "CSX",
+   "plugs": "AC DU EW FL HK IZ MR NO PY QT"
+  },
+  {
+   "raw": "WLCLEIBTCJQCXMHLDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.1732,
+   "edits": [
+    [
+     2,
+     "O",
+     "L",
+     "N",
+     "I",
+     1,
+     0.641
+    ],
+    [
+     3,
+     "B",
+     "C",
+     "H",
+     "X",
+     2,
+     -0.123
+    ],
+    [
+     15,
+     "E",
+     "H",
+     "Z",
+     "K",
+     2,
+     -0.345
+    ]
+   ],
+   "conditional_score": 31.7464,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "415",
+   "ring": "QOY",
+   "start": "CSX",
+   "plugs": "AK BR DF ES GZ HP IW MQ OV TY"
+  },
+  {
+   "raw": "WOYEEIBOUVTEIMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.1289,
+   "edits": [
+    [
+     3,
+     "B",
+     "Y",
+     "D",
+     "X",
+     1,
+     0.392
+    ],
+    [
+     4,
+     "L",
+     "E",
+     "P",
+     "A",
+     2,
+     0.049
+    ],
+    [
+     8,
+     "T",
+     "O",
+     "Q",
+     "R",
+     2,
+     -0.312
+    ]
+   ],
+   "conditional_score": 31.7021,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "142",
+   "ring": "XPT",
+   "start": "FDS",
+   "plugs": "AF CP DE GH IN MR QU SX TZ VW"
+  },
+  {
+   "raw": "QOBLELBTQUPGHMELDUNZ",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.1062,
+   "edits": [
+    [
+     1,
+     "W",
+     "Q",
+     "H",
+     "Z",
+     2,
+     0.125
+    ],
+    [
+     6,
+     "I",
+     "L",
+     "V",
+     "N",
+     3,
+     -0.854
+    ],
+    [
+     20,
+     "G",
+     "Z",
+     "A",
+     "U",
+     1,
+     0.835
+    ]
+   ],
+   "conditional_score": 31.6794,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "423",
+   "ring": "TAS",
+   "start": "WSX",
+   "plugs": "AW BS DI ET GR HN JM KO LV UX"
+  },
+  {
+   "raw": "JOBLEIYTCBYMEMELDQNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.0938,
+   "edits": [
+    [
+     1,
+     "W",
+     "J",
+     "U",
+     "Z",
+     3,
+     -0.522
+    ],
+    [
+     7,
+     "B",
+     "Y",
+     "W",
+     "Q",
+     2,
+     -0.132
+    ],
+    [
+     18,
+     "U",
+     "Q",
+     "H",
+     "L",
+     1,
+     0.748
+    ]
+   ],
+   "conditional_score": 31.667,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "241",
+   "ring": "VKE",
+   "start": "CDE",
+   "plugs": "BK CV DF EW GI JP LO MQ NX RU"
+  },
+  {
+   "raw": "AOWLWIBTRZWZTMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.0913,
+   "edits": [
+    [
+     1,
+     "W",
+     "A",
+     "D",
+     "Z",
+     1,
+     0.423
+    ],
+    [
+     3,
+     "B",
+     "W",
+     "O",
+     "X",
+     2,
+     -0.47
+    ],
+    [
+     5,
+     "E",
+     "W",
+     "F",
+     "G",
+     2,
+     0.138
+    ]
+   ],
+   "conditional_score": 31.6645,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "145",
+   "ring": "VPA",
+   "start": "GBT",
+   "plugs": "AJ CM EX FK GS IZ LP OV TW UY"
+  },
+  {
+   "raw": "WOBLIIBYUDJWZMELTUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.0436,
+   "edits": [
+    [
+     5,
+     "E",
+     "I",
+     "J",
+     "G",
+     2,
+     -0.186
+    ],
+    [
+     8,
+     "T",
+     "Y",
+     "F",
+     "R",
+     1,
+     0.645
+    ],
+    [
+     17,
+     "D",
+     "T",
+     "O",
+     "R",
+     2,
+     -0.416
+    ]
+   ],
+   "conditional_score": 31.6168,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "413",
+   "ring": "QPO",
+   "start": "WUK",
+   "plugs": "CF DO GR HY IN JP KZ LV QW SU"
+  },
+  {
+   "raw": "LOBLYIBTDRAZIEELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.0325,
+   "edits": [
+    [
+     1,
+     "W",
+     "L",
+     "J",
+     "Z",
+     3,
+     -0.831
+    ],
+    [
+     5,
+     "E",
+     "Y",
+     "Q",
+     "G",
+     1,
+     0.948
+    ],
+    [
+     14,
+     "M",
+     "E",
+     "B",
+     "N",
+     2,
+     -0.084
+    ]
+   ],
+   "conditional_score": 31.6057,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "235",
+   "ring": "NFM",
+   "start": "LAU",
+   "plugs": "AP BX CT DR EK FN GZ JQ LV OW"
+  },
+  {
+   "raw": "WOYEEIBOUTVEIMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.0215,
+   "edits": [
+    [
+     3,
+     "B",
+     "Y",
+     "D",
+     "X",
+     1,
+     0.392
+    ],
+    [
+     4,
+     "L",
+     "E",
+     "P",
+     "A",
+     2,
+     0.049
+    ],
+    [
+     8,
+     "T",
+     "O",
+     "B",
+     "R",
+     2,
+     -0.42
+    ]
+   ],
+   "conditional_score": 31.5947,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "142",
+   "ring": "XPT",
+   "start": "FDS",
+   "plugs": "AF CP DE GH IN MR QU SX TW VZ"
+  },
+  {
+   "raw": "WOBLNIBTUMRYDMECDUNQ",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.0138,
+   "edits": [
+    [
+     5,
+     "E",
+     "N",
+     "X",
+     "G",
+     2,
+     -0.476
+    ],
+    [
+     16,
+     "L",
+     "C",
+     "S",
+     "X",
+     2,
+     -0.305
+    ],
+    [
+     20,
+     "G",
+     "Q",
+     "I",
+     "U",
+     1,
+     0.795
+    ]
+   ],
+   "conditional_score": 31.5871,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "421",
+   "ring": "QKA",
+   "start": "REW",
+   "plugs": "AC BF DZ GY HK IU JQ MV OW TX"
+  },
+  {
+   "raw": "WOBLNIBXPVNFWMELJUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.0092,
+   "edits": [
+    [
+     5,
+     "E",
+     "N",
+     "Z",
+     "G",
+     1,
+     0.777
+    ],
+    [
+     8,
+     "T",
+     "X",
+     "V",
+     "R",
+     2,
+     -0.306
+    ],
+    [
+     17,
+     "D",
+     "J",
+     "O",
+     "R",
+     2,
+     -0.461
+    ]
+   ],
+   "conditional_score": 31.5824,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "145",
+   "ring": "GSV",
+   "start": "KRU",
+   "plugs": "AF BG CZ DE HX KO LN MV QU RT"
+  },
+  {
+   "raw": "XRBMEIBTYUKKBMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": 0.0069,
+   "edits": [
+    [
+     1,
+     "W",
+     "X",
+     "R",
+     "Z",
+     2,
+     0.203
+    ],
+    [
+     2,
+     "O",
+     "R",
+     "F",
+     "I",
+     2,
+     -0.408
+    ],
+    [
+     4,
+     "L",
+     "M",
+     "C",
+     "A",
+     2,
+     0.212
+    ]
+   ],
+   "conditional_score": 31.5801,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "523",
+   "ring": "VAE",
+   "start": "ABC",
+   "plugs": "AN CZ DO FT GM IQ KR LX PV UY"
+  },
+  {
+   "raw": "AOBOEIBTGKWKOMELQUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.002,
+   "edits": [
+    [
+     1,
+     "W",
+     "A",
+     "M",
+     "Z",
+     2,
+     -0.183
+    ],
+    [
+     4,
+     "L",
+     "O",
+     "S",
+     "A",
+     2,
+     -0.167
+    ],
+    [
+     17,
+     "D",
+     "Q",
+     "Z",
+     "R",
+     2,
+     0.348
+    ]
+   ],
+   "conditional_score": 31.5713,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "142",
+   "ring": "MFT",
+   "start": "RHL",
+   "plugs": "AS BW CX DL EN FG HP JK OV TY"
+  },
+  {
+   "raw": "WOBLEIBFCRQVEMVLGUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.0041,
+   "edits": [
+    [
+     8,
+     "T",
+     "F",
+     "M",
+     "R",
+     2,
+     -0.212
+    ],
+    [
+     15,
+     "E",
+     "V",
+     "Q",
+     "K",
+     1,
+     0.629
+    ],
+    [
+     17,
+     "D",
+     "G",
+     "M",
+     "R",
+     2,
+     -0.421
+    ]
+   ],
+   "conditional_score": 31.5691,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "425",
+   "ring": "KNT",
+   "start": "TRE",
+   "plugs": "AP CN DL FI GY HW JM KV QR SU"
+  },
+  {
+   "raw": "WOBLIIBTUDZWZMELHUKG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.0151,
+   "edits": [
+    [
+     5,
+     "E",
+     "I",
+     "J",
+     "G",
+     2,
+     -0.186
+    ],
+    [
+     17,
+     "D",
+     "H",
+     "O",
+     "R",
+     2,
+     -0.453
+    ],
+    [
+     19,
+     "N",
+     "K",
+     "C",
+     "F",
+     1,
+     0.624
+    ]
+   ],
+   "conditional_score": 31.5581,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "413",
+   "ring": "QPO",
+   "start": "WUK",
+   "plugs": "DO FY GR HT IN JP KZ LV QW SU"
+  },
+  {
+   "raw": "JLBSEIBTEKBPDMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.0156,
+   "edits": [
+    [
+     1,
+     "W",
+     "J",
+     "G",
+     "Z",
+     1,
+     0.436
+    ],
+    [
+     2,
+     "O",
+     "L",
+     "Y",
+     "I",
+     3,
+     -0.721
+    ],
+    [
+     4,
+     "L",
+     "S",
+     "R",
+     "A",
+     1,
+     0.269
+    ]
+   ],
+   "conditional_score": 31.5576,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "523",
+   "ring": "FQM",
+   "start": "UHF",
+   "plugs": "AB CM DZ EF HQ IX KR LU TW VY"
+  },
+  {
+   "raw": "OLBLEIBTXBRFKYELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.0178,
+   "edits": [
+    [
+     1,
+     "W",
+     "O",
+     "E",
+     "Z",
+     3,
+     -0.934
+    ],
+    [
+     2,
+     "O",
+     "L",
+     "N",
+     "I",
+     1,
+     0.641
+    ],
+    [
+     14,
+     "M",
+     "Y",
+     "D",
+     "N",
+     1,
+     0.275
+    ]
+   ],
+   "conditional_score": 31.5555,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "243",
+   "ring": "FGZ",
+   "start": "SIE",
+   "plugs": "AJ BP CR ES FT HL IM KU NY WX"
+  },
+  {
+   "raw": "NOBLEIBWBCBRGMLLDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.0436,
+   "edits": [
+    [
+     1,
+     "W",
+     "N",
+     "H",
+     "Z",
+     2,
+     -0.135
+    ],
+    [
+     8,
+     "T",
+     "W",
+     "H",
+     "R",
+     2,
+     -0.299
+    ],
+    [
+     15,
+     "E",
+     "L",
+     "A",
+     "K",
+     1,
+     0.391
+    ]
+   ],
+   "conditional_score": 31.5296,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "543",
+   "ring": "EQV",
+   "start": "YXA",
+   "plugs": "AW BS EP FM GR IV JU KZ NX OQ"
+  },
+  {
+   "raw": "WOTLEIBTTYPKMMYLDUNJ",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.0622,
+   "edits": [
+    [
+     3,
+     "B",
+     "T",
+     "Z",
+     "X",
+     2,
+     -0.322
+    ],
+    [
+     15,
+     "E",
+     "Y",
+     "I",
+     "K",
+     2,
+     -0.177
+    ],
+    [
+     20,
+     "G",
+     "J",
+     "W",
+     "U",
+     1,
+     0.437
+    ]
+   ],
+   "conditional_score": 31.5111,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "542",
+   "ring": "QNO",
+   "start": "RTZ",
+   "plugs": "AD CW EF GU HK IY JQ LZ MO PX"
+  },
+  {
+   "raw": "BOBLEITTGKWKOMELZUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.0802,
+   "edits": [
+    [
+     1,
+     "W",
+     "B",
+     "M",
+     "Z",
+     2,
+     -0.461
+    ],
+    [
+     7,
+     "B",
+     "T",
+     "Z",
+     "Q",
+     1,
+     0.685
+    ],
+    [
+     17,
+     "D",
+     "Z",
+     "Q",
+     "R",
+     2,
+     -0.304
+    ]
+   ],
+   "conditional_score": 31.4931,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "142",
+   "ring": "MFT",
+   "start": "RHL",
+   "plugs": "BW CX DL EN FG HP JK OV QZ TY"
+  },
+  {
+   "raw": "WOBLYIJTUMRJDMECDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.081,
+   "edits": [
+    [
+     5,
+     "E",
+     "Y",
+     "X",
+     "G",
+     2,
+     -0.45
+    ],
+    [
+     7,
+     "B",
+     "J",
+     "G",
+     "Q",
+     1,
+     0.674
+    ],
+    [
+     16,
+     "L",
+     "C",
+     "S",
+     "X",
+     2,
+     -0.305
+    ]
+   ],
+   "conditional_score": 31.4922,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "421",
+   "ring": "QKA",
+   "start": "REW",
+   "plugs": "AC BF DZ GJ HK IU MV OW QY TX"
+  },
+  {
+   "raw": "WOBLEIBTZSYEYMELYEEG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.0817,
+   "edits": [
+    [
+     17,
+     "D",
+     "Y",
+     "G",
+     "R",
+     1,
+     0.379
+    ],
+    [
+     18,
+     "U",
+     "E",
+     "Y",
+     "L",
+     3,
+     -0.861
+    ],
+    [
+     19,
+     "N",
+     "E",
+     "S",
+     "F",
+     1,
+     0.401
+    ]
+   ],
+   "conditional_score": 31.4915,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "521",
+   "ring": "OCM",
+   "start": "DEF",
+   "plugs": "AZ BH CS DI FX GR JV MT NO QW"
+  },
+  {
+   "raw": "WOBLEJBNHSTHKMELYUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.112,
+   "edits": [
+    [
+     6,
+     "I",
+     "J",
+     "A",
+     "N",
+     2,
+     -0.103
+    ],
+    [
+     8,
+     "T",
+     "N",
+     "D",
+     "R",
+     2,
+     -0.388
+    ],
+    [
+     17,
+     "D",
+     "Y",
+     "G",
+     "R",
+     1,
+     0.379
+    ]
+   ],
+   "conditional_score": 31.4613,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "432",
+   "ring": "KZF",
+   "start": "GUT",
+   "plugs": "AH CR DW EZ FT JN KO MY QS UV"
+  },
+  {
+   "raw": "LOBLEIBTFJEWKMELCXNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.1128,
+   "edits": [
+    [
+     1,
+     "W",
+     "L",
+     "A",
+     "Z",
+     3,
+     -0.917
+    ],
+    [
+     17,
+     "D",
+     "C",
+     "G",
+     "R",
+     1,
+     0.53
+    ],
+    [
+     18,
+     "U",
+     "X",
+     "R",
+     "L",
+     1,
+     0.273
+    ]
+   ],
+   "conditional_score": 31.4604,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "415",
+   "ring": "ZCK",
+   "start": "FDS",
+   "plugs": "AF BS CY EM GQ HO JU KN RW VX"
+  },
+  {
+   "raw": "WOBLIIBHUDMWZMELYUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.1236,
+   "edits": [
+    [
+     5,
+     "E",
+     "I",
+     "J",
+     "G",
+     2,
+     -0.186
+    ],
+    [
+     8,
+     "T",
+     "H",
+     "S",
+     "R",
+     1,
+     0.476
+    ],
+    [
+     17,
+     "D",
+     "Y",
+     "O",
+     "R",
+     2,
+     -0.414
+    ]
+   ],
+   "conditional_score": 31.4496,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "413",
+   "ring": "QPO",
+   "start": "WUK",
+   "plugs": "CF DO GR IN JP KZ LV QW SU TY"
+  },
+  {
+   "raw": "MOBLRDBTLWINMMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.1526,
+   "edits": [
+    [
+     1,
+     "W",
+     "M",
+     "X",
+     "Z",
+     2,
+     -0.454
+    ],
+    [
+     5,
+     "E",
+     "R",
+     "Z",
+     "G",
+     1,
+     0.882
+    ],
+    [
+     6,
+     "I",
+     "D",
+     "J",
+     "N",
+     3,
+     -0.581
+    ]
+   ],
+   "conditional_score": 31.4206,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "143",
+   "ring": "YKA",
+   "start": "BNM",
+   "plugs": "BL DU FW GQ HO IR JX KT MZ VY"
+  },
+  {
+   "raw": "WCBLEIBTFLLDLGMLDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.1587,
+   "edits": [
+    [
+     2,
+     "O",
+     "C",
+     "B",
+     "I",
+     2,
+     -0.422
+    ],
+    [
+     14,
+     "M",
+     "G",
+     "L",
+     "N",
+     2,
+     -0.363
+    ],
+    [
+     15,
+     "E",
+     "M",
+     "Q",
+     "K",
+     1,
+     0.626
+    ]
+   ],
+   "conditional_score": 31.4145,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "523",
+   "ring": "CSO",
+   "start": "GFD",
+   "plugs": "AF BU DV HX IL JK MT OQ PY RS"
+  },
+  {
+   "raw": "DOBLEIBTTLJELMEKDUAG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.1635,
+   "edits": [
+    [
+     1,
+     "W",
+     "D",
+     "I",
+     "Z",
+     2,
+     -0.424
+    ],
+    [
+     16,
+     "L",
+     "K",
+     "T",
+     "X",
+     3,
+     -0.114
+    ],
+    [
+     19,
+     "N",
+     "A",
+     "U",
+     "F",
+     1,
+     0.374
+    ]
+   ],
+   "conditional_score": 31.4098,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "431",
+   "ring": "KZQ",
+   "start": "ROT",
+   "plugs": "AJ CU DM EY GT HK LX OW PV RS"
+  },
+  {
+   "raw": "WOBLEIBGIRJCLMEODUJG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.1648,
+   "edits": [
+    [
+     8,
+     "T",
+     "G",
+     "N",
+     "R",
+     1,
+     0.501
+    ],
+    [
+     16,
+     "L",
+     "O",
+     "J",
+     "X",
+     3,
+     -0.766
+    ],
+    [
+     19,
+     "N",
+     "J",
+     "V",
+     "F",
+     2,
+     0.1
+    ]
+   ],
+   "conditional_score": 31.4084,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "421",
+   "ring": "GSO",
+   "start": "KLO",
+   "plugs": "BR CU DX EP FI GO HM LZ SY TV"
+  },
+  {
+   "raw": "WDBLEIBTDJTFDMELIUNI",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.1855,
+   "edits": [
+    [
+     2,
+     "O",
+     "D",
+     "E",
+     "I",
+     1,
+     0.841
+    ],
+    [
+     17,
+     "D",
+     "I",
+     "O",
+     "R",
+     2,
+     -0.46
+    ],
+    [
+     20,
+     "G",
+     "I",
+     "D",
+     "U",
+     2,
+     -0.566
+    ]
+   ],
+   "conditional_score": 31.3877,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "425",
+   "ring": "PCK",
+   "start": "SEE",
+   "plugs": "AN BT CU FL GV HX IO MS PR QZ"
+  },
+  {
+   "raw": "WOBLEIBTGVGKTSELDUHV",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.1954,
+   "edits": [
+    [
+     14,
+     "M",
+     "S",
+     "U",
+     "N",
+     2,
+     0.003
+    ],
+    [
+     19,
+     "N",
+     "H",
+     "V",
+     "F",
+     2,
+     0.097
+    ],
+    [
+     20,
+     "G",
+     "V",
+     "C",
+     "U",
+     2,
+     -0.296
+    ]
+   ],
+   "conditional_score": 31.3778,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "412",
+   "ring": "MYE",
+   "start": "DOR",
+   "plugs": "AP BV CG DM EF IL KU NW OY QX"
+  },
+  {
+   "raw": "WOBLEIBTZJYEYMELYEEG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.1986,
+   "edits": [
+    [
+     17,
+     "D",
+     "Y",
+     "G",
+     "R",
+     1,
+     0.379
+    ],
+    [
+     18,
+     "U",
+     "E",
+     "Y",
+     "L",
+     3,
+     -0.861
+    ],
+    [
+     19,
+     "N",
+     "E",
+     "J",
+     "F",
+     2,
+     0.284
+    ]
+   ],
+   "conditional_score": 31.3747,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "521",
+   "ring": "OCM",
+   "start": "DEF",
+   "plugs": "AZ BH CJ DI FX GR MT NO QW SV"
+  },
+  {
+   "raw": "WOBSEIJTZIFCDSELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.232,
+   "edits": [
+    [
+     4,
+     "L",
+     "S",
+     "Q",
+     "A",
+     2,
+     0.062
+    ],
+    [
+     7,
+     "B",
+     "J",
+     "Y",
+     "Q",
+     2,
+     -0.243
+    ],
+    [
+     14,
+     "M",
+     "S",
+     "H",
+     "N",
+     3,
+     -0.051
+    ]
+   ],
+   "conditional_score": 31.3412,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "125",
+   "ring": "SQE",
+   "start": "EWQ",
+   "plugs": "BK CP DJ EQ FR GZ HI LN OV WX"
+  },
+  {
+   "raw": "NOBLEIBTDXXEVMELBUNE",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.2425,
+   "edits": [
+    [
+     1,
+     "W",
+     "N",
+     "P",
+     "Z",
+     2,
+     -0.436
+    ],
+    [
+     17,
+     "D",
+     "B",
+     "W",
+     "R",
+     1,
+     0.454
+    ],
+    [
+     20,
+     "G",
+     "E",
+     "Y",
+     "U",
+     2,
+     -0.26
+    ]
+   ],
+   "conditional_score": 31.3307,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "512",
+   "ring": "FYQ",
+   "start": "XYZ",
+   "plugs": "AQ BI ER FS GJ HU KN MX TZ VY"
+  },
+  {
+   "raw": "WOBLERBTYFESCXELDUYG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.2511,
+   "edits": [
+    [
+     6,
+     "I",
+     "R",
+     "P",
+     "N",
+     2,
+     -0.406
+    ],
+    [
+     14,
+     "M",
+     "X",
+     "Q",
+     "N",
+     2,
+     -0.407
+    ],
+    [
+     19,
+     "N",
+     "Y",
+     "P",
+     "F",
+     1,
+     0.562
+    ]
+   ],
+   "conditional_score": 31.3221,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "523",
+   "ring": "CQA",
+   "start": "QWE",
+   "plugs": "AC BW DM GV IK LR OT QU SZ XY"
+  },
+  {
+   "raw": "WOBNEIBTQSJPMMEFDUNE",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.2625,
+   "edits": [
+    [
+     4,
+     "L",
+     "N",
+     "M",
+     "A",
+     1,
+     0.556
+    ],
+    [
+     16,
+     "L",
+     "F",
+     "A",
+     "X",
+     2,
+     -0.481
+    ],
+    [
+     20,
+     "G",
+     "E",
+     "B",
+     "U",
+     2,
+     -0.337
+    ]
+   ],
+   "conditional_score": 31.3107,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "523",
+   "ring": "QPG",
+   "start": "BEY",
+   "plugs": "BK CU DF GS HP IT JV NO QZ RW"
+  },
+  {
+   "raw": "MOBLEIBTFJEWKMELYXNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.2644,
+   "edits": [
+    [
+     1,
+     "W",
+     "M",
+     "A",
+     "Z",
+     3,
+     -0.917
+    ],
+    [
+     17,
+     "D",
+     "Y",
+     "G",
+     "R",
+     1,
+     0.379
+    ],
+    [
+     18,
+     "U",
+     "X",
+     "R",
+     "L",
+     1,
+     0.273
+    ]
+   ],
+   "conditional_score": 31.3088,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "415",
+   "ring": "ZCK",
+   "start": "FDS",
+   "plugs": "AF BS CZ EM GQ HO JU KN RW VX"
+  },
+  {
+   "raw": "WOBLEIBTZYCECMELCEEG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.2786,
+   "edits": [
+    [
+     17,
+     "D",
+     "C",
+     "G",
+     "R",
+     1,
+     0.53
+    ],
+    [
+     18,
+     "U",
+     "E",
+     "C",
+     "L",
+     2,
+     -0.497
+    ],
+    [
+     19,
+     "N",
+     "E",
+     "Y",
+     "F",
+     2,
+     -0.312
+    ]
+   ],
+   "conditional_score": 31.2946,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "521",
+   "ring": "OCM",
+   "start": "DEF",
+   "plugs": "AZ BH CY DI FX GR MT NO QW SV"
+  },
+  {
+   "raw": "WOBLPIFTLEYEZMELDZNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.2789,
+   "edits": [
+    [
+     5,
+     "E",
+     "P",
+     "K",
+     "G",
+     2,
+     -0.618
+    ],
+    [
+     7,
+     "B",
+     "F",
+     "W",
+     "Q",
+     2,
+     -0.096
+    ],
+    [
+     18,
+     "U",
+     "Z",
+     "R",
+     "L",
+     1,
+     0.435
+    ]
+   ],
+   "conditional_score": 31.2943,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "521",
+   "ring": "CPN",
+   "start": "GUT",
+   "plugs": "AR BC EW FT GJ HQ KV LM SX UY"
+  },
+  {
+   "raw": "IOBLEIBTFJEWKMELZXNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.2804,
+   "edits": [
+    [
+     1,
+     "W",
+     "I",
+     "A",
+     "Z",
+     3,
+     -0.917
+    ],
+    [
+     17,
+     "D",
+     "Z",
+     "G",
+     "R",
+     1,
+     0.363
+    ],
+    [
+     18,
+     "U",
+     "X",
+     "R",
+     "L",
+     1,
+     0.273
+    ]
+   ],
+   "conditional_score": 31.2928,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "415",
+   "ring": "ZCK",
+   "start": "FDS",
+   "plugs": "AF BS EM GQ HO JU KN RW VX YZ"
+  },
+  {
+   "raw": "GOBLEIBTQETAZSELDUNL",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.2823,
+   "edits": [
+    [
+     1,
+     "W",
+     "G",
+     "H",
+     "Z",
+     2,
+     -0.135
+    ],
+    [
+     14,
+     "M",
+     "S",
+     "B",
+     "N",
+     2,
+     -0.084
+    ],
+    [
+     20,
+     "G",
+     "L",
+     "N",
+     "U",
+     2,
+     -0.064
+    ]
+   ],
+   "conditional_score": 31.2909,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "213",
+   "ring": "OZP",
+   "start": "RWD",
+   "plugs": "AZ BM CX DP EW FH KL OQ RV TU"
+  },
+  {
+   "raw": "WOBLEILTBKIZOSELDUCG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.304,
+   "edits": [
+    [
+     7,
+     "B",
+     "L",
+     "H",
+     "Q",
+     3,
+     -0.973
+    ],
+    [
+     14,
+     "M",
+     "S",
+     "R",
+     "N",
+     1,
+     0.266
+    ],
+    [
+     19,
+     "N",
+     "C",
+     "S",
+     "F",
+     1,
+     0.403
+    ]
+   ],
+   "conditional_score": 31.2693,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "135",
+   "ring": "MFK",
+   "start": "SIM",
+   "plugs": "AY BZ CL DP ET IV JR MQ NU SX"
+  },
+  {
+   "raw": "WSBLEIBTGLWKSZELQUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.3075,
+   "edits": [
+    [
+     2,
+     "O",
+     "S",
+     "Y",
+     "I",
+     3,
+     -0.853
+    ],
+    [
+     14,
+     "M",
+     "Z",
+     "E",
+     "N",
+     1,
+     1.01
+    ],
+    [
+     17,
+     "D",
+     "Q",
+     "M",
+     "R",
+     2,
+     -0.464
+    ]
+   ],
+   "conditional_score": 31.2658,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "142",
+   "ring": "MFT",
+   "start": "RHL",
+   "plugs": "BW CX DL EN FG HP JK MZ SV TY"
+  },
+  {
+   "raw": "WOBLZZTTYUPIZMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.3202,
+   "edits": [
+    [
+     5,
+     "E",
+     "Z",
+     "P",
+     "G",
+     1,
+     0.564
+    ],
+    [
+     6,
+     "I",
+     "Z",
+     "X",
+     "N",
+     2,
+     -0.44
+    ],
+    [
+     7,
+     "B",
+     "T",
+     "M",
+     "Q",
+     2,
+     -0.444
+    ]
+   ],
+   "conditional_score": 31.253,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "135",
+   "ring": "YNP",
+   "start": "ASD",
+   "plugs": "AI BW CT DN EV GP HO KM LZ SX"
+  },
+  {
+   "raw": "WOQLEIBTYBKAEMOLDUNQ",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.3559,
+   "edits": [
+    [
+     3,
+     "B",
+     "Q",
+     "T",
+     "X",
+     3,
+     -0.924
+    ],
+    [
+     15,
+     "E",
+     "O",
+     "X",
+     "K",
+     1,
+     0.97
+    ],
+    [
+     20,
+     "G",
+     "Q",
+     "B",
+     "U",
+     2,
+     -0.402
+    ]
+   ],
+   "conditional_score": 31.2173,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "423",
+   "ring": "CSX",
+   "start": "BNM",
+   "plugs": "BE DL FG HQ JR KN MZ OW PX UV"
+  },
+  {
+   "raw": "OOBLEIBTUDVKAMELDURN",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.3628,
+   "edits": [
+    [
+     1,
+     "W",
+     "O",
+     "C",
+     "Z",
+     2,
+     -0.48
+    ],
+    [
+     19,
+     "N",
+     "R",
+     "P",
+     "F",
+     1,
+     0.565
+    ],
+    [
+     20,
+     "G",
+     "N",
+     "C",
+     "U",
+     2,
+     -0.448
+    ]
+   ],
+   "conditional_score": 31.2104,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "435",
+   "ring": "SKY",
+   "start": "CDE",
+   "plugs": "AI BJ CK DV EO MS NY QR TZ UX"
+  },
+  {
+   "raw": "DOBSEIBTEKTRQMBLDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.3985,
+   "edits": [
+    [
+     1,
+     "W",
+     "D",
+     "U",
+     "Z",
+     3,
+     -0.45
+    ],
+    [
+     4,
+     "L",
+     "S",
+     "N",
+     "A",
+     2,
+     -0.594
+    ],
+    [
+     15,
+     "E",
+     "B",
+     "M",
+     "K",
+     1,
+     0.646
+    ]
+   ],
+   "conditional_score": 31.1748,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "132",
+   "ring": "QTO",
+   "start": "DFG",
+   "plugs": "CT EW FV GS HK JU MQ NX OP RY"
+  },
+  {
+   "raw": "WOBGEIBTSZTOKMEDDUNY",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.3988,
+   "edits": [
+    [
+     4,
+     "L",
+     "G",
+     "H",
+     "A",
+     3,
+     -0.974
+    ],
+    [
+     16,
+     "L",
+     "D",
+     "Y",
+     "X",
+     1,
+     0.838
+    ],
+    [
+     20,
+     "G",
+     "Y",
+     "E",
+     "U",
+     2,
+     -0.263
+    ]
+   ],
+   "conditional_score": 31.1744,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "542",
+   "ring": "OGE",
+   "start": "GBT",
+   "plugs": "CW DI EK FT GQ MZ NV PU RY SX"
+  },
+  {
+   "raw": "WOVFEFBTLHYNLMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.4265,
+   "edits": [
+    [
+     3,
+     "B",
+     "V",
+     "T",
+     "X",
+     3,
+     -0.451
+    ],
+    [
+     4,
+     "L",
+     "F",
+     "V",
+     "A",
+     2,
+     -0.342
+    ],
+    [
+     6,
+     "I",
+     "F",
+     "G",
+     "N",
+     1,
+     0.366
+    ]
+   ],
+   "conditional_score": 31.1467,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "523",
+   "ring": "MKP",
+   "start": "ABC",
+   "plugs": "AH BC DN EZ GW IQ LX MV PR TU"
+  },
+  {
+   "raw": "WOBLEIBTQCYAOOELDURM",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.4602,
+   "edits": [
+    [
+     14,
+     "M",
+     "O",
+     "C",
+     "N",
+     2,
+     -0.402
+    ],
+    [
+     19,
+     "N",
+     "R",
+     "K",
+     "F",
+     2,
+     -0.625
+    ],
+    [
+     20,
+     "G",
+     "M",
+     "F",
+     "U",
+     1,
+     0.567
+    ]
+   ],
+   "conditional_score": 31.1131,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "231",
+   "ring": "VQY",
+   "start": "DSA",
+   "plugs": "AO BM CF DG HI KT LR PW SV YZ"
+  },
+  {
+   "raw": "QOBLEIJTGKWKOMELSUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.4662,
+   "edits": [
+    [
+     1,
+     "W",
+     "Q",
+     "M",
+     "Z",
+     2,
+     -0.118
+    ],
+    [
+     7,
+     "B",
+     "J",
+     "S",
+     "Q",
+     3,
+     -0.81
+    ],
+    [
+     17,
+     "D",
+     "S",
+     "Z",
+     "R",
+     2,
+     0.462
+    ]
+   ],
+   "conditional_score": 31.107,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "142",
+   "ring": "MFT",
+   "start": "RHL",
+   "plugs": "BW CX DL EN FG HP JK OV QS TY"
+  },
+  {
+   "raw": "LXBLEIBTGJEKHMELVUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.4713,
+   "edits": [
+    [
+     1,
+     "W",
+     "L",
+     "M",
+     "Z",
+     2,
+     -0.463
+    ],
+    [
+     2,
+     "O",
+     "X",
+     "W",
+     "I",
+     2,
+     -0.556
+    ],
+    [
+     17,
+     "D",
+     "V",
+     "L",
+     "R",
+     1,
+     0.548
+    ]
+   ],
+   "conditional_score": 31.1019,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "125",
+   "ring": "NES",
+   "start": "SDF",
+   "plugs": "BT CL EM GN HO IR JK PQ SV UY"
+  },
+  {
+   "raw": "XOBLOIBTMBXXVMETDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.4956,
+   "edits": [
+    [
+     1,
+     "W",
+     "X",
+     "B",
+     "Z",
+     1,
+     0.695
+    ],
+    [
+     5,
+     "E",
+     "O",
+     "Y",
+     "G",
+     2,
+     -0.321
+    ],
+    [
+     16,
+     "L",
+     "T",
+     "E",
+     "X",
+     3,
+     -0.869
+    ]
+   ],
+   "conditional_score": 31.0777,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "125",
+   "ring": "KAC",
+   "start": "SPE",
+   "plugs": "AC BY EQ GS HX JR KW LO MU PT"
+  },
+  {
+   "raw": "WOKEETBTGFCRUMELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.5237,
+   "edits": [
+    [
+     3,
+     "B",
+     "K",
+     "W",
+     "X",
+     2,
+     -0.412
+    ],
+    [
+     4,
+     "L",
+     "E",
+     "F",
+     "A",
+     2,
+     -0.432
+    ],
+    [
+     6,
+     "I",
+     "T",
+     "K",
+     "N",
+     1,
+     0.32
+    ]
+   ],
+   "conditional_score": 31.0495,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "541",
+   "ring": "OKA",
+   "start": "ZTR",
+   "plugs": "BE CL DF HN JO KM QY RW TX UZ"
+  },
+  {
+   "raw": "LXBLEIBTGXJKWMELVUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.5575,
+   "edits": [
+    [
+     1,
+     "W",
+     "L",
+     "F",
+     "Z",
+     3,
+     -0.907
+    ],
+    [
+     2,
+     "O",
+     "X",
+     "H",
+     "I",
+     2,
+     -0.199
+    ],
+    [
+     17,
+     "D",
+     "V",
+     "L",
+     "R",
+     1,
+     0.548
+    ]
+   ],
+   "conditional_score": 31.0158,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "125",
+   "ring": "NES",
+   "start": "SDF",
+   "plugs": "BT CL EM GN IR JK OW PQ SV UY"
+  },
+  {
+   "raw": "WOBLEIBTZVYEYMELYEEG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.5706,
+   "edits": [
+    [
+     17,
+     "D",
+     "Y",
+     "G",
+     "R",
+     1,
+     0.379
+    ],
+    [
+     18,
+     "U",
+     "E",
+     "Y",
+     "L",
+     3,
+     -0.861
+    ],
+    [
+     19,
+     "N",
+     "E",
+     "V",
+     "F",
+     2,
+     -0.088
+    ]
+   ],
+   "conditional_score": 31.0027,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "521",
+   "ring": "OCM",
+   "start": "DEF",
+   "plugs": "AZ BH CV DI FX GR JS MT NO QW"
+  },
+  {
+   "raw": "WOWLEIBBGKYPOMELZUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.6022,
+   "edits": [
+    [
+     3,
+     "B",
+     "W",
+     "Q",
+     "X",
+     1,
+     0.632
+    ],
+    [
+     8,
+     "T",
+     "B",
+     "X",
+     "R",
+     3,
+     -0.931
+    ],
+    [
+     17,
+     "D",
+     "Z",
+     "Q",
+     "R",
+     2,
+     -0.304
+    ]
+   ],
+   "conditional_score": 30.971,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "142",
+   "ring": "MFT",
+   "start": "RHL",
+   "plugs": "BY CX DL EN FG HP JK OV QZ ST"
+  },
+  {
+   "raw": "WOBQEIBTCNGLVMELDJUG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.6085,
+   "edits": [
+    [
+     4,
+     "L",
+     "Q",
+     "O",
+     "A",
+     2,
+     -0.47
+    ],
+    [
+     18,
+     "U",
+     "J",
+     "V",
+     "L",
+     2,
+     0.182
+    ],
+    [
+     19,
+     "N",
+     "U",
+     "B",
+     "F",
+     2,
+     -0.321
+    ]
+   ],
+   "conditional_score": 30.9648,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "512",
+   "ring": "PXF",
+   "start": "ABC",
+   "plugs": "AX BP CO DS GT HI JL NW QU VY"
+  },
+  {
+   "raw": "NOBLEZBTQRFKCDELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.6132,
+   "edits": [
+    [
+     1,
+     "W",
+     "N",
+     "D",
+     "Z",
+     1,
+     0.28
+    ],
+    [
+     6,
+     "I",
+     "Z",
+     "J",
+     "N",
+     3,
+     -0.533
+    ],
+    [
+     14,
+     "M",
+     "D",
+     "O",
+     "N",
+     2,
+     -0.36
+    ]
+   ],
+   "conditional_score": 30.9601,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "435",
+   "ring": "SQE",
+   "start": "TZU",
+   "plugs": "AE BF GU IK JX LR MZ NQ OY PS"
+  },
+  {
+   "raw": "WOBLEIBGIRTCLMEODUTG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.6399,
+   "edits": [
+    [
+     8,
+     "T",
+     "G",
+     "D",
+     "R",
+     2,
+     -0.153
+    ],
+    [
+     16,
+     "L",
+     "O",
+     "T",
+     "X",
+     3,
+     -0.774
+    ],
+    [
+     19,
+     "N",
+     "T",
+     "J",
+     "F",
+     2,
+     0.287
+    ]
+   ],
+   "conditional_score": 30.9333,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "421",
+   "ring": "GSO",
+   "start": "KLO",
+   "plugs": "BR CU DX EP FI GO HM JT LZ VY"
+  },
+  {
+   "raw": "WOBLNIBXPVNFWMJLDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.6635,
+   "edits": [
+    [
+     5,
+     "E",
+     "N",
+     "R",
+     "G",
+     1,
+     0.299
+    ],
+    [
+     8,
+     "T",
+     "X",
+     "V",
+     "R",
+     2,
+     -0.306
+    ],
+    [
+     15,
+     "E",
+     "J",
+     "R",
+     "K",
+     2,
+     -0.656
+    ]
+   ],
+   "conditional_score": 30.9097,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "145",
+   "ring": "GSV",
+   "start": "KRU",
+   "plugs": "AF BG CZ DJ HX KO LN MV QU RT"
+  },
+  {
+   "raw": "QOBLEIBTMTLQGMEKDUHG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.6712,
+   "edits": [
+    [
+     1,
+     "W",
+     "Q",
+     "O",
+     "Z",
+     2,
+     -0.117
+    ],
+    [
+     16,
+     "L",
+     "K",
+     "G",
+     "X",
+     2,
+     0.041
+    ],
+    [
+     19,
+     "N",
+     "H",
+     "M",
+     "F",
+     3,
+     -0.596
+    ]
+   ],
+   "conditional_score": 30.9021,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "241",
+   "ring": "AKF",
+   "start": "VFR",
+   "plugs": "AB CR DG ES IK JX MZ NV PY QU"
+  },
+  {
+   "raw": "WOBLEJBTPQPRVMEMNUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.6862,
+   "edits": [
+    [
+     6,
+     "I",
+     "J",
+     "X",
+     "N",
+     2,
+     -0.051
+    ],
+    [
+     16,
+     "L",
+     "M",
+     "T",
+     "X",
+     3,
+     -0.001
+    ],
+    [
+     17,
+     "D",
+     "N",
+     "K",
+     "R",
+     2,
+     -0.634
+    ]
+   ],
+   "conditional_score": 30.887,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "143",
+   "ring": "SCN",
+   "start": "DIE",
+   "plugs": "AN BU CE FL HS IT MV PX QW RY"
+  },
+  {
+   "raw": "WOBLEFHTOIVWXMOLDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.6887,
+   "edits": [
+    [
+     6,
+     "I",
+     "F",
+     "Z",
+     "N",
+     2,
+     -0.329
+    ],
+    [
+     7,
+     "B",
+     "H",
+     "J",
+     "Q",
+     2,
+     -0.016
+    ],
+    [
+     15,
+     "E",
+     "O",
+     "V",
+     "K",
+     2,
+     -0.343
+    ]
+   ],
+   "conditional_score": 30.8845,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "125",
+   "ring": "EZX",
+   "start": "RTZ",
+   "plugs": "AK BQ CX DV GR HP IW LY MZ NO"
+  },
+  {
+   "raw": "VOBPEIBTGCIVJMELDUNZ",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.698,
+   "edits": [
+    [
+     1,
+     "W",
+     "V",
+     "T",
+     "Z",
+     3,
+     -0.23
+    ],
+    [
+     4,
+     "L",
+     "P",
+     "S",
+     "A",
+     2,
+     -0.241
+    ],
+    [
+     20,
+     "G",
+     "Z",
+     "Q",
+     "U",
+     2,
+     -0.228
+    ]
+   ],
+   "conditional_score": 30.8753,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "132",
+   "ring": "AGZ",
+   "start": "CDE",
+   "plugs": "AD CY EJ FG HN IK LW PZ QX RS"
+  },
+  {
+   "raw": "DOBLEIBSGKWKOMELQUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.7323,
+   "edits": [
+    [
+     1,
+     "W",
+     "D",
+     "M",
+     "Z",
+     2,
+     -0.395
+    ],
+    [
+     8,
+     "T",
+     "S",
+     "K",
+     "R",
+     2,
+     -0.399
+    ],
+    [
+     17,
+     "D",
+     "Q",
+     "T",
+     "R",
+     2,
+     0.062
+    ]
+   ],
+   "conditional_score": 30.841,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "142",
+   "ring": "MFT",
+   "start": "RHL",
+   "plugs": "BW CX DL EN FG HP JK OV SY TZ"
+  },
+  {
+   "raw": "WOBFEIBTHICCAMGLDULG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.7448,
+   "edits": [
+    [
+     4,
+     "L",
+     "F",
+     "C",
+     "A",
+     2,
+     -0.455
+    ],
+    [
+     15,
+     "E",
+     "G",
+     "L",
+     "K",
+     2,
+     0.118
+    ],
+    [
+     19,
+     "N",
+     "L",
+     "T",
+     "F",
+     3,
+     -0.408
+    ]
+   ],
+   "conditional_score": 30.8284,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "142",
+   "ring": "QSE",
+   "start": "CRU",
+   "plugs": "BV CN DW FQ GZ JT KY MX PU RS"
+  },
+  {
+   "raw": "WOBGEIBTQSVPMMEFDUNE",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.7472,
+   "edits": [
+    [
+     4,
+     "L",
+     "G",
+     "M",
+     "A",
+     1,
+     0.503
+    ],
+    [
+     16,
+     "L",
+     "F",
+     "J",
+     "X",
+     3,
+     -0.912
+    ],
+    [
+     20,
+     "G",
+     "E",
+     "B",
+     "U",
+     2,
+     -0.337
+    ]
+   ],
+   "conditional_score": 30.826,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "523",
+   "ring": "QPG",
+   "start": "BEY",
+   "plugs": "AJ BK CU DF GS HP IT NO QZ RW"
+  },
+  {
+   "raw": "XZBLEIBTGBWKZMELQUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.7506,
+   "edits": [
+    [
+     1,
+     "W",
+     "X",
+     "M",
+     "Z",
+     2,
+     -0.247
+    ],
+    [
+     2,
+     "O",
+     "Z",
+     "H",
+     "I",
+     2,
+     -0.192
+    ],
+    [
+     17,
+     "D",
+     "Q",
+     "V",
+     "R",
+     2,
+     -0.312
+    ]
+   ],
+   "conditional_score": 30.8227,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "142",
+   "ring": "MFT",
+   "start": "RHL",
+   "plugs": "BW CX DL EN FG HP JK OS TY VZ"
+  },
+  {
+   "raw": "WOBLEKBTAPFXJAELDURG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.7541,
+   "edits": [
+    [
+     6,
+     "I",
+     "K",
+     "A",
+     "N",
+     2,
+     -0.213
+    ],
+    [
+     14,
+     "M",
+     "A",
+     "K",
+     "N",
+     1,
+     0.318
+    ],
+    [
+     19,
+     "N",
+     "R",
+     "Z",
+     "F",
+     3,
+     -0.859
+    ]
+   ],
+   "conditional_score": 30.8192,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "125",
+   "ring": "PVZ",
+   "start": "WUK",
+   "plugs": "AI CW DQ FN GH JO KM LS RV UZ"
+  },
+  {
+   "raw": "WOBLEIBTQTQTWMQLDQVG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.758,
+   "edits": [
+    [
+     15,
+     "E",
+     "Q",
+     "D",
+     "K",
+     1,
+     0.295
+    ],
+    [
+     18,
+     "U",
+     "Q",
+     "O",
+     "L",
+     3,
+     -0.866
+    ],
+    [
+     19,
+     "N",
+     "V",
+     "G",
+     "F",
+     2,
+     -0.187
+    ]
+   ],
+   "conditional_score": 30.8152,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "412",
+   "ring": "CEN",
+   "start": "RHK",
+   "plugs": "AV DN EI FO HP JY KL QZ RU ST"
+  },
+  {
+   "raw": "EOBLBIBTELQUIMELLUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.8122,
+   "edits": [
+    [
+     1,
+     "W",
+     "E",
+     "R",
+     "Z",
+     2,
+     0.287
+    ],
+    [
+     5,
+     "E",
+     "B",
+     "S",
+     "G",
+     2,
+     -0.517
+    ],
+    [
+     17,
+     "D",
+     "L",
+     "U",
+     "R",
+     2,
+     -0.582
+    ]
+   ],
+   "conditional_score": 30.7611,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "532",
+   "ring": "OQS",
+   "start": "RWD",
+   "plugs": "AE CU DF GP IN JM LO QY RV ST"
+  },
+  {
+   "raw": "COBLEJBTHSTHKMELGUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.8216,
+   "edits": [
+    [
+     1,
+     "W",
+     "C",
+     "X",
+     "Z",
+     2,
+     -0.446
+    ],
+    [
+     6,
+     "I",
+     "J",
+     "A",
+     "N",
+     2,
+     -0.103
+    ],
+    [
+     17,
+     "D",
+     "G",
+     "Y",
+     "R",
+     2,
+     -0.273
+    ]
+   ],
+   "conditional_score": 30.7517,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "432",
+   "ring": "KZF",
+   "start": "GUT",
+   "plugs": "AH CD EZ FT JN KO MY QS RW UV"
+  },
+  {
+   "raw": "IOBLEIFTOUNVHMELMUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.8234,
+   "edits": [
+    [
+     1,
+     "W",
+     "I",
+     "E",
+     "Z",
+     3,
+     -0.934
+    ],
+    [
+     7,
+     "B",
+     "F",
+     "R",
+     "Q",
+     2,
+     -0.462
+    ],
+    [
+     17,
+     "D",
+     "M",
+     "P",
+     "R",
+     1,
+     0.573
+    ]
+   ],
+   "conditional_score": 30.7499,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "235",
+   "ring": "FAE",
+   "start": "EZS",
+   "plugs": "AL BU CF EP GN HM IO JS WX YZ"
+  },
+  {
+   "raw": "DOBYEIBTGZIPVMELDUNV",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.8251,
+   "edits": [
+    [
+     1,
+     "W",
+     "D",
+     "T",
+     "Z",
+     3,
+     -0.352
+    ],
+    [
+     4,
+     "L",
+     "Y",
+     "S",
+     "A",
+     2,
+     -0.245
+    ],
+    [
+     20,
+     "G",
+     "V",
+     "Q",
+     "U",
+     2,
+     -0.228
+    ]
+   ],
+   "conditional_score": 30.7482,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "132",
+   "ring": "AGZ",
+   "start": "CDE",
+   "plugs": "AD EJ FG HN IK LW PV QX RS YZ"
+  },
+  {
+   "raw": "ROBFEIBTGKWKOMELQUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.8455,
+   "edits": [
+    [
+     1,
+     "W",
+     "R",
+     "M",
+     "Z",
+     2,
+     -0.417
+    ],
+    [
+     4,
+     "L",
+     "F",
+     "Z",
+     "A",
+     3,
+     -0.826
+    ],
+    [
+     17,
+     "D",
+     "Q",
+     "A",
+     "R",
+     1,
+     0.398
+    ]
+   ],
+   "conditional_score": 30.7278,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "142",
+   "ring": "MFT",
+   "start": "RHL",
+   "plugs": "AZ BW CX DL EN FG HP JK OV TY"
+  },
+  {
+   "raw": "WOBLEHBTPQMRVMEMNUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.8651,
+   "edits": [
+    [
+     6,
+     "I",
+     "H",
+     "X",
+     "N",
+     2,
+     -0.23
+    ],
+    [
+     16,
+     "L",
+     "M",
+     "T",
+     "X",
+     3,
+     -0.001
+    ],
+    [
+     17,
+     "D",
+     "N",
+     "K",
+     "R",
+     2,
+     -0.634
+    ]
+   ],
+   "conditional_score": 30.7082,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "143",
+   "ring": "SCN",
+   "start": "DIE",
+   "plugs": "AN BU CE FL HJ IT MV PX QW RY"
+  },
+  {
+   "raw": "XOBCEIBTGPIVMMELDUNY",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.8671,
+   "edits": [
+    [
+     1,
+     "W",
+     "X",
+     "T",
+     "Z",
+     3,
+     -0.21
+    ],
+    [
+     4,
+     "L",
+     "C",
+     "S",
+     "A",
+     2,
+     -0.245
+    ],
+    [
+     20,
+     "G",
+     "Y",
+     "Q",
+     "U",
+     2,
+     -0.412
+    ]
+   ],
+   "conditional_score": 30.7062,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "132",
+   "ring": "AGZ",
+   "start": "CDE",
+   "plugs": "AD CZ EJ FG HN IK LW PY QX RS"
+  },
+  {
+   "raw": "WLCLEIBTCAQCXMHLDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.9188,
+   "edits": [
+    [
+     2,
+     "O",
+     "L",
+     "W",
+     "I",
+     2,
+     -0.451
+    ],
+    [
+     3,
+     "B",
+     "C",
+     "H",
+     "X",
+     2,
+     -0.123
+    ],
+    [
+     15,
+     "E",
+     "H",
+     "Z",
+     "K",
+     2,
+     -0.345
+    ]
+   ],
+   "conditional_score": 30.6544,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "415",
+   "ring": "QOY",
+   "start": "CSX",
+   "plugs": "AK BR DF ES GZ HP IW JV MQ TY"
+  },
+  {
+   "raw": "WOBLIIBTUDZWZMELHUIG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.9283,
+   "edits": [
+    [
+     5,
+     "E",
+     "I",
+     "J",
+     "G",
+     2,
+     -0.186
+    ],
+    [
+     17,
+     "D",
+     "H",
+     "O",
+     "R",
+     2,
+     -0.453
+    ],
+    [
+     19,
+     "N",
+     "I",
+     "Y",
+     "F",
+     2,
+     -0.29
+    ]
+   ],
+   "conditional_score": 30.6449,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "413",
+   "ring": "QPO",
+   "start": "WUK",
+   "plugs": "CY DO GR HT IN JP KZ LV QW SU"
+  },
+  {
+   "raw": "WOBLEDBIONZMDMELDUOG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.9497,
+   "edits": [
+    [
+     6,
+     "I",
+     "D",
+     "H",
+     "N",
+     3,
+     -0.05
+    ],
+    [
+     8,
+     "T",
+     "I",
+     "U",
+     "R",
+     2,
+     -0.577
+    ],
+    [
+     19,
+     "N",
+     "O",
+     "I",
+     "F",
+     2,
+     -0.323
+    ]
+   ],
+   "conditional_score": 30.6235,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "235",
+   "ring": "NCF",
+   "start": "DOR",
+   "plugs": "AL DP FG JV KT MS NY OR QU XZ"
+  },
+  {
+   "raw": "WOBLEIBTQFYAOOELDUZM",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -0.9904,
+   "edits": [
+    [
+     14,
+     "M",
+     "O",
+     "F",
+     "N",
+     2,
+     -0.344
+    ],
+    [
+     19,
+     "N",
+     "Z",
+     "K",
+     "F",
+     2,
+     -0.604
+    ],
+    [
+     20,
+     "G",
+     "M",
+     "J",
+     "U",
+     2,
+     -0.042
+    ]
+   ],
+   "conditional_score": 30.5828,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "231",
+   "ring": "VQY",
+   "start": "DSA",
+   "plugs": "AO BM CJ DG HI KT LR PW SV YZ"
+  },
+  {
+   "raw": "WOBQEIBTCNGLFMELDJTG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.0046,
+   "edits": [
+    [
+     4,
+     "L",
+     "Q",
+     "O",
+     "A",
+     2,
+     -0.47
+    ],
+    [
+     18,
+     "U",
+     "J",
+     "F",
+     "L",
+     2,
+     -0.183
+    ],
+    [
+     19,
+     "N",
+     "T",
+     "B",
+     "F",
+     2,
+     -0.352
+    ]
+   ],
+   "conditional_score": 30.5686,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "512",
+   "ring": "PXF",
+   "start": "ABC",
+   "plugs": "AX BP CO DS FY GT HI JL NW QU"
+  },
+  {
+   "raw": "WOBLEIBTMCOFAMOMKUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.0228,
+   "edits": [
+    [
+     15,
+     "E",
+     "O",
+     "P",
+     "K",
+     3,
+     -0.992
+    ],
+    [
+     16,
+     "L",
+     "M",
+     "C",
+     "X",
+     2,
+     0.391
+    ],
+    [
+     17,
+     "D",
+     "K",
+     "B",
+     "R",
+     2,
+     -0.422
+    ]
+   ],
+   "conditional_score": 30.5504,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "245",
+   "ring": "KSN",
+   "start": "FGH",
+   "plugs": "AJ BO CI DK FU GV HT LQ RW XZ"
+  },
+  {
+   "raw": "WOBLEABTXGQERKELDFNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.031,
+   "edits": [
+    [
+     6,
+     "I",
+     "A",
+     "Z",
+     "N",
+     2,
+     -0.347
+    ],
+    [
+     14,
+     "M",
+     "K",
+     "S",
+     "N",
+     2,
+     -0.196
+    ],
+    [
+     18,
+     "U",
+     "F",
+     "C",
+     "L",
+     2,
+     -0.488
+    ]
+   ],
+   "conditional_score": 30.5423,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "231",
+   "ring": "YNS",
+   "start": "UHF",
+   "plugs": "AY BG CX DW FO JV LT MP NR UZ"
+  },
+  {
+   "raw": "MOBLEIBTGKWKOSELQUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.119,
+   "edits": [
+    [
+     1,
+     "W",
+     "M",
+     "S",
+     "Z",
+     2,
+     -0.542
+    ],
+    [
+     14,
+     "M",
+     "S",
+     "V",
+     "N",
+     3,
+     -0.924
+    ],
+    [
+     17,
+     "D",
+     "Q",
+     "Z",
+     "R",
+     2,
+     0.348
+    ]
+   ],
+   "conditional_score": 30.4542,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "142",
+   "ring": "MFT",
+   "start": "RHL",
+   "plugs": "BW CX DL EN FG HP JK MS OV TY"
+  },
+  {
+   "raw": "WOBLESBTPQNRVMEMNUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.1209,
+   "edits": [
+    [
+     6,
+     "I",
+     "S",
+     "X",
+     "N",
+     2,
+     -0.486
+    ],
+    [
+     16,
+     "L",
+     "M",
+     "T",
+     "X",
+     3,
+     -0.001
+    ],
+    [
+     17,
+     "D",
+     "N",
+     "K",
+     "R",
+     2,
+     -0.634
+    ]
+   ],
+   "conditional_score": 30.4523,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "143",
+   "ring": "SCN",
+   "start": "DIE",
+   "plugs": "AN BU CE FL IT JS MV PX QW RY"
+  },
+  {
+   "raw": "COBHEIBTXHBZZMELDUNC",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.1338,
+   "edits": [
+    [
+     1,
+     "W",
+     "C",
+     "A",
+     "Z",
+     3,
+     -0.904
+    ],
+    [
+     4,
+     "L",
+     "H",
+     "N",
+     "A",
+     2,
+     -0.567
+    ],
+    [
+     20,
+     "G",
+     "C",
+     "K",
+     "U",
+     1,
+     0.338
+    ]
+   ],
+   "conditional_score": 30.4394,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "532",
+   "ring": "KGZ",
+   "start": "CVB",
+   "plugs": "BZ CM EV FK GO HX IN PQ TW UY"
+  },
+  {
+   "raw": "WORLEIBTBJYVWMHLDUNV",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.1507,
+   "edits": [
+    [
+     3,
+     "B",
+     "R",
+     "W",
+     "X",
+     2,
+     -0.414
+    ],
+    [
+     15,
+     "E",
+     "H",
+     "W",
+     "K",
+     2,
+     -0.534
+    ],
+    [
+     20,
+     "G",
+     "V",
+     "O",
+     "U",
+     2,
+     -0.202
+    ]
+   ],
+   "conditional_score": 30.4225,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "235",
+   "ring": "OYM",
+   "start": "ABC",
+   "plugs": "AV BY CR DN EK FI HT OQ PZ UW"
+  },
+  {
+   "raw": "HSBLEIBTGCWKSMELQUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.1678,
+   "edits": [
+    [
+     1,
+     "W",
+     "H",
+     "M",
+     "Z",
+     2,
+     -0.463
+    ],
+    [
+     2,
+     "O",
+     "S",
+     "T",
+     "I",
+     2,
+     -0.249
+    ],
+    [
+     17,
+     "D",
+     "Q",
+     "O",
+     "R",
+     2,
+     -0.455
+    ]
+   ],
+   "conditional_score": 30.4054,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "142",
+   "ring": "MFT",
+   "start": "RHL",
+   "plugs": "BW CX DL EN FG HP JK OZ SV TY"
+  },
+  {
+   "raw": "DOPLEIBTDLQQEMEBDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.1807,
+   "edits": [
+    [
+     1,
+     "W",
+     "D",
+     "S",
+     "Z",
+     2,
+     -0.469
+    ],
+    [
+     3,
+     "B",
+     "P",
+     "R",
+     "X",
+     3,
+     -1.1
+    ],
+    [
+     16,
+     "L",
+     "B",
+     "D",
+     "X",
+     1,
+     0.388
+    ]
+   ],
+   "conditional_score": 30.3925,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "425",
+   "ring": "ZQK",
+   "start": "DSA",
+   "plugs": "AP BO FX HS IY JQ KT NV RZ UW"
+  },
+  {
+   "raw": "WBBLEIBTFCVCLBELDUNC",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.2338,
+   "edits": [
+    [
+     2,
+     "O",
+     "B",
+     "X",
+     "I",
+     2,
+     -0.484
+    ],
+    [
+     14,
+     "M",
+     "B",
+     "P",
+     "N",
+     2,
+     -0.365
+    ],
+    [
+     20,
+     "G",
+     "C",
+     "P",
+     "U",
+     2,
+     -0.385
+    ]
+   ],
+   "conditional_score": 30.3395,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "542",
+   "ring": "VTC",
+   "start": "KRU",
+   "plugs": "AP BJ CN ET FG HZ IR LM QW XY"
+  },
+  {
+   "raw": "WOBLEIDTDTORSMESYUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.2428,
+   "edits": [
+    [
+     7,
+     "B",
+     "D",
+     "Y",
+     "Q",
+     2,
+     -0.236
+    ],
+    [
+     16,
+     "L",
+     "S",
+     "N",
+     "X",
+     2,
+     -0.593
+    ],
+    [
+     17,
+     "D",
+     "Y",
+     "O",
+     "R",
+     2,
+     -0.414
+    ]
+   ],
+   "conditional_score": 30.3304,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "543",
+   "ring": "KXV",
+   "start": "OFF",
+   "plugs": "BD CM EN FV GL HZ PR ST UY WX"
+  },
+  {
+   "raw": "LOBLEIBZGKWKOMELQUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.2537,
+   "edits": [
+    [
+     1,
+     "W",
+     "L",
+     "M",
+     "Z",
+     2,
+     -0.463
+    ],
+    [
+     8,
+     "T",
+     "Z",
+     "X",
+     "R",
+     3,
+     -0.481
+    ],
+    [
+     17,
+     "D",
+     "Q",
+     "Y",
+     "R",
+     2,
+     -0.309
+    ]
+   ],
+   "conditional_score": 30.3195,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "142",
+   "ring": "MFT",
+   "start": "RHL",
+   "plugs": "BW CX DL EN FG HP JK OV ST YZ"
+  },
+  {
+   "raw": "WOBLESDTJMGQXMEQDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.2539,
+   "edits": [
+    [
+     6,
+     "I",
+     "S",
+     "L",
+     "N",
+     2,
+     -0.373
+    ],
+    [
+     7,
+     "B",
+     "D",
+     "V",
+     "Q",
+     2,
+     -0.28
+    ],
+    [
+     16,
+     "L",
+     "Q",
+     "G",
+     "X",
+     2,
+     -0.601
+    ]
+   ],
+   "conditional_score": 30.3194,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "543",
+   "ring": "MGK",
+   "start": "BGT",
+   "plugs": "BH CF DK ET GM IS JP LX RW UV"
+  },
+  {
+   "raw": "WOBLEDKTQMRPSMEZDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.2836,
+   "edits": [
+    [
+     6,
+     "I",
+     "D",
+     "Q",
+     "N",
+     2,
+     -0.405
+    ],
+    [
+     7,
+     "B",
+     "K",
+     "M",
+     "Q",
+     2,
+     -0.46
+    ],
+    [
+     16,
+     "L",
+     "Z",
+     "W",
+     "X",
+     2,
+     -0.419
+    ]
+   ],
+   "conditional_score": 30.2896,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "423",
+   "ring": "CKO",
+   "start": "CRU",
+   "plugs": "AB CK EO GJ HI LW NY PV QR ST"
+  },
+  {
+   "raw": "XOBQEIBTEHGOKMEQDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.2935,
+   "edits": [
+    [
+     1,
+     "W",
+     "X",
+     "M",
+     "Z",
+     2,
+     -0.247
+    ],
+    [
+     4,
+     "L",
+     "Q",
+     "P",
+     "A",
+     2,
+     0.05
+    ],
+    [
+     16,
+     "L",
+     "Q",
+     "R",
+     "X",
+     3,
+     -1.097
+    ]
+   ],
+   "conditional_score": 30.2797,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "241",
+   "ring": "EKZ",
+   "start": "ABC",
+   "plugs": "AK BT CF EH GV IJ NS OY PX RZ"
+  },
+  {
+   "raw": "WOBQEIBTCNGLYMELDJZG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.3024,
+   "edits": [
+    [
+     4,
+     "L",
+     "Q",
+     "O",
+     "A",
+     2,
+     -0.47
+    ],
+    [
+     18,
+     "U",
+     "J",
+     "Y",
+     "L",
+     3,
+     -0.496
+    ],
+    [
+     19,
+     "N",
+     "Z",
+     "B",
+     "F",
+     2,
+     -0.336
+    ]
+   ],
+   "conditional_score": 30.2708,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "512",
+   "ring": "PXF",
+   "start": "ABC",
+   "plugs": "AX BP CO DS FV GT HI JL NW QU"
+  },
+  {
+   "raw": "WOKLEIBTDUTSXAELDANG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.3026,
+   "edits": [
+    [
+     3,
+     "B",
+     "K",
+     "R",
+     "X",
+     3,
+     -1.083
+    ],
+    [
+     14,
+     "M",
+     "A",
+     "R",
+     "N",
+     1,
+     0.266
+    ],
+    [
+     18,
+     "U",
+     "A",
+     "X",
+     "L",
+     2,
+     -0.486
+    ]
+   ],
+   "conditional_score": 30.2706,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "421",
+   "ring": "VCF",
+   "start": "SIL",
+   "plugs": "AJ BC DW EH FT IK MN OY QS UV"
+  },
+  {
+   "raw": "WLCLEIBTCVQCXMHLDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.317,
+   "edits": [
+    [
+     2,
+     "O",
+     "L",
+     "Q",
+     "I",
+     3,
+     -0.849
+    ],
+    [
+     3,
+     "B",
+     "C",
+     "H",
+     "X",
+     2,
+     -0.123
+    ],
+    [
+     15,
+     "E",
+     "H",
+     "Z",
+     "K",
+     2,
+     -0.345
+    ]
+   ],
+   "conditional_score": 30.2563,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "415",
+   "ring": "QOY",
+   "start": "CSX",
+   "plugs": "AK BR DF ES GZ HP IW JO MQ TY"
+  },
+  {
+   "raw": "ROBLEIBTWTEWSMEWYUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.3418,
+   "edits": [
+    [
+     1,
+     "W",
+     "R",
+     "F",
+     "Z",
+     3,
+     -0.836
+    ],
+    [
+     16,
+     "L",
+     "W",
+     "N",
+     "X",
+     2,
+     -0.593
+    ],
+    [
+     17,
+     "D",
+     "Y",
+     "T",
+     "R",
+     2,
+     0.087
+    ]
+   ],
+   "conditional_score": 30.2315,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "543",
+   "ring": "KXV",
+   "start": "OFF",
+   "plugs": "BW CM DX EN FV GL JQ PR ST UY"
+  },
+  {
+   "raw": "TQBLEIBTRFFAIMELDUNE",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.3498,
+   "edits": [
+    [
+     1,
+     "W",
+     "T",
+     "O",
+     "Z",
+     2,
+     -0.437
+    ],
+    [
+     2,
+     "O",
+     "Q",
+     "W",
+     "I",
+     2,
+     -0.488
+    ],
+    [
+     20,
+     "G",
+     "E",
+     "C",
+     "U",
+     2,
+     -0.425
+    ]
+   ],
+   "conditional_score": 30.2234,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "215",
+   "ring": "VKY",
+   "start": "WSX",
+   "plugs": "AZ BM CI DK FX GP HQ JT OR VY"
+  },
+  {
+   "raw": "WOBLEIBTQFYAOOELDCZG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.3621,
+   "edits": [
+    [
+     14,
+     "M",
+     "O",
+     "F",
+     "N",
+     2,
+     -0.344
+    ],
+    [
+     18,
+     "U",
+     "C",
+     "Q",
+     "L",
+     2,
+     -0.414
+    ],
+    [
+     19,
+     "N",
+     "Z",
+     "K",
+     "F",
+     2,
+     -0.604
+    ]
+   ],
+   "conditional_score": 30.2112,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "231",
+   "ring": "VQY",
+   "start": "DSA",
+   "plugs": "AO BM CU DG HI KT LR PW SV YZ"
+  },
+  {
+   "raw": "OOBLEIBTPZXPWMEZDJNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.3751,
+   "edits": [
+    [
+     1,
+     "W",
+     "O",
+     "F",
+     "Z",
+     3,
+     -0.907
+    ],
+    [
+     16,
+     "L",
+     "Z",
+     "E",
+     "X",
+     3,
+     -0.866
+    ],
+    [
+     18,
+     "U",
+     "J",
+     "R",
+     "L",
+     1,
+     0.398
+    ]
+   ],
+   "conditional_score": 30.1981,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "435",
+   "ring": "QET",
+   "start": "IDA",
+   "plugs": "BU CD EH IV JR KO LP MX QZ TW"
+  },
+  {
+   "raw": "WOBLEDBIONRMDMELDUOG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.3895,
+   "edits": [
+    [
+     6,
+     "I",
+     "D",
+     "C",
+     "N",
+     2,
+     -0.49
+    ],
+    [
+     8,
+     "T",
+     "I",
+     "U",
+     "R",
+     2,
+     -0.577
+    ],
+    [
+     19,
+     "N",
+     "O",
+     "I",
+     "F",
+     2,
+     -0.323
+    ]
+   ],
+   "conditional_score": 30.1837,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "235",
+   "ring": "NCF",
+   "start": "DOR",
+   "plugs": "AL CH DP FG KT MS NY OR QU XZ"
+  },
+  {
+   "raw": "WOBLEIBPARWHFZELDDNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.442,
+   "edits": [
+    [
+     8,
+     "T",
+     "P",
+     "V",
+     "R",
+     2,
+     -0.312
+    ],
+    [
+     14,
+     "M",
+     "Z",
+     "J",
+     "N",
+     3,
+     -0.575
+    ],
+    [
+     18,
+     "U",
+     "D",
+     "W",
+     "L",
+     2,
+     -0.555
+    ]
+   ],
+   "conditional_score": 30.1312,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "543",
+   "ring": "GPX",
+   "start": "UZT",
+   "plugs": "AY CI DF EG HW JL MU NS OR PX"
+  },
+  {
+   "raw": "WYBLEIBCUYBZKMELDUDG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.4461,
+   "edits": [
+    [
+     2,
+     "O",
+     "Y",
+     "X",
+     "I",
+     2,
+     -0.486
+    ],
+    [
+     8,
+     "T",
+     "C",
+     "M",
+     "R",
+     2,
+     -0.446
+    ],
+    [
+     19,
+     "N",
+     "D",
+     "T",
+     "F",
+     3,
+     -0.514
+    ]
+   ],
+   "conditional_score": 30.1272,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "541",
+   "ring": "OXS",
+   "start": "ZTR",
+   "plugs": "BS CM ER FQ HT IW JN KP VX YZ"
+  },
+  {
+   "raw": "WOBLEDBIONUMDMELDUOG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.4803,
+   "edits": [
+    [
+     6,
+     "I",
+     "D",
+     "J",
+     "N",
+     3,
+     -0.581
+    ],
+    [
+     8,
+     "T",
+     "I",
+     "U",
+     "R",
+     2,
+     -0.577
+    ],
+    [
+     19,
+     "N",
+     "O",
+     "I",
+     "F",
+     2,
+     -0.323
+    ]
+   ],
+   "conditional_score": 30.0929,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "235",
+   "ring": "NCF",
+   "start": "DOR",
+   "plugs": "AL DP FG HJ KT MS NY OR QU XZ"
+  },
+  {
+   "raw": "WOBLEHBTAQNASQELDMNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.4931,
+   "edits": [
+    [
+     6,
+     "I",
+     "H",
+     "F",
+     "N",
+     2,
+     -0.186
+    ],
+    [
+     14,
+     "M",
+     "Q",
+     "V",
+     "N",
+     3,
+     -0.916
+    ],
+    [
+     18,
+     "U",
+     "M",
+     "Q",
+     "L",
+     2,
+     -0.391
+    ]
+   ],
+   "conditional_score": 30.0802,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "521",
+   "ring": "ZEG",
+   "start": "HJK",
+   "plugs": "BJ CF DY HI KM LX NT OR PU SZ"
+  },
+  {
+   "raw": "WOBQEIBTNGAYKVELDUXG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.5159,
+   "edits": [
+    [
+     4,
+     "L",
+     "Q",
+     "O",
+     "A",
+     2,
+     -0.47
+    ],
+    [
+     14,
+     "M",
+     "V",
+     "C",
+     "N",
+     2,
+     -0.487
+    ],
+    [
+     19,
+     "N",
+     "X",
+     "A",
+     "F",
+     2,
+     -0.559
+    ]
+   ],
+   "conditional_score": 30.0573,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "512",
+   "ring": "VZC",
+   "start": "JRP",
+   "plugs": "AD BC EY FQ GZ IS JV KO LW PT"
+  },
+  {
+   "raw": "WOBLOIBTUMRSDMECDUNQ",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.5217,
+   "edits": [
+    [
+     5,
+     "E",
+     "O",
+     "X",
+     "G",
+     2,
+     -0.476
+    ],
+    [
+     16,
+     "L",
+     "C",
+     "G",
+     "X",
+     2,
+     -0.603
+    ],
+    [
+     20,
+     "G",
+     "Q",
+     "Z",
+     "U",
+     3,
+     -0.443
+    ]
+   ],
+   "conditional_score": 30.0516,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "421",
+   "ring": "QKA",
+   "start": "REW",
+   "plugs": "AC BF DZ GS HK IU JQ MV OW TX"
+  },
+  {
+   "raw": "WLOLEIBTOLTOKMPLDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.5366,
+   "edits": [
+    [
+     2,
+     "O",
+     "L",
+     "F",
+     "I",
+     2,
+     -0.333
+    ],
+    [
+     3,
+     "B",
+     "O",
+     "P",
+     "X",
+     3,
+     -0.846
+    ],
+    [
+     15,
+     "E",
+     "P",
+     "Z",
+     "K",
+     2,
+     -0.357
+    ]
+   ],
+   "conditional_score": 30.0366,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "415",
+   "ring": "QOY",
+   "start": "CSX",
+   "plugs": "AK BR CO DF ES GZ IW JV MQ TY"
+  },
+  {
+   "raw": "WLOLEIBTOLMOKMPLDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.5366,
+   "edits": [
+    [
+     2,
+     "O",
+     "L",
+     "F",
+     "I",
+     2,
+     -0.333
+    ],
+    [
+     3,
+     "B",
+     "O",
+     "P",
+     "X",
+     3,
+     -0.846
+    ],
+    [
+     15,
+     "E",
+     "P",
+     "Z",
+     "K",
+     2,
+     -0.357
+    ]
+   ],
+   "conditional_score": 30.0366,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "415",
+   "ring": "QOY",
+   "start": "CSX",
+   "plugs": "AK BR CO DF ES GZ HJ IW MQ TY"
+  },
+  {
+   "raw": "WLOLEIBTOLAOKMPLDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.5366,
+   "edits": [
+    [
+     2,
+     "O",
+     "L",
+     "F",
+     "I",
+     2,
+     -0.333
+    ],
+    [
+     3,
+     "B",
+     "O",
+     "P",
+     "X",
+     3,
+     -0.846
+    ],
+    [
+     15,
+     "E",
+     "P",
+     "Z",
+     "K",
+     2,
+     -0.357
+    ]
+   ],
+   "conditional_score": 30.0366,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "415",
+   "ring": "QOY",
+   "start": "CSX",
+   "plugs": "AK BR CO DF ES GZ HV IW MQ TY"
+  },
+  {
+   "raw": "WOBLEIBTQJYAOOELDUWM",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.6065,
+   "edits": [
+    [
+     14,
+     "M",
+     "O",
+     "J",
+     "N",
+     3,
+     -0.484
+    ],
+    [
+     19,
+     "N",
+     "W",
+     "K",
+     "F",
+     2,
+     -0.634
+    ],
+    [
+     20,
+     "G",
+     "M",
+     "C",
+     "U",
+     2,
+     -0.488
+    ]
+   ],
+   "conditional_score": 29.9668,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "231",
+   "ring": "VQY",
+   "start": "DSA",
+   "plugs": "AO BM DG FJ HI KT LR PW SV YZ"
+  },
+  {
+   "raw": "WOBLEHBTYHYAZVELDUAG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.7555,
+   "edits": [
+    [
+     6,
+     "I",
+     "H",
+     "Q",
+     "N",
+     2,
+     -0.168
+    ],
+    [
+     14,
+     "M",
+     "V",
+     "J",
+     "N",
+     3,
+     -0.577
+    ],
+    [
+     19,
+     "N",
+     "A",
+     "M",
+     "F",
+     3,
+     -1.01
+    ]
+   ],
+   "conditional_score": 29.8178,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "413",
+   "ring": "EQN",
+   "start": "XYZ",
+   "plugs": "AG BF CY ES HR IT LQ MN PU VW"
+  },
+  {
+   "raw": "MOPLEIBTXNIWOMELDUNR",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.7712,
+   "edits": [
+    [
+     1,
+     "W",
+     "M",
+     "J",
+     "Z",
+     3,
+     -0.831
+    ],
+    [
+     3,
+     "B",
+     "P",
+     "T",
+     "X",
+     3,
+     -0.924
+    ],
+    [
+     20,
+     "G",
+     "R",
+     "J",
+     "U",
+     2,
+     -0.016
+    ]
+   ],
+   "conditional_score": 29.8021,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "241",
+   "ring": "KAP",
+   "start": "WAS",
+   "plugs": "AV CL DI EZ GQ HT JY KW MS PR"
+  },
+  {
+   "raw": "WOBLEDBIONLMDMELDUOG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.8219,
+   "edits": [
+    [
+     6,
+     "I",
+     "D",
+     "V",
+     "N",
+     3,
+     -0.922
+    ],
+    [
+     8,
+     "T",
+     "I",
+     "U",
+     "R",
+     2,
+     -0.577
+    ],
+    [
+     19,
+     "N",
+     "O",
+     "I",
+     "F",
+     2,
+     -0.323
+    ]
+   ],
+   "conditional_score": 29.7514,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "235",
+   "ring": "NCF",
+   "start": "DOR",
+   "plugs": "AL DP FG HV KT MS NY OR QU XZ"
+  },
+  {
+   "raw": "IOBLEIFTOUVVMDELDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.8258,
+   "edits": [
+    [
+     1,
+     "W",
+     "I",
+     "E",
+     "Z",
+     3,
+     -0.934
+    ],
+    [
+     7,
+     "B",
+     "F",
+     "R",
+     "Q",
+     2,
+     -0.462
+    ],
+    [
+     14,
+     "M",
+     "D",
+     "F",
+     "N",
+     2,
+     -0.429
+    ]
+   ],
+   "conditional_score": 29.7475,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "235",
+   "ring": "FAE",
+   "start": "EZS",
+   "plugs": "AL BU CF DH EP GN IO JS WX YZ"
+  },
+  {
+   "raw": "WOBLEIBTPGECBOELDUWC",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.9046,
+   "edits": [
+    [
+     14,
+     "M",
+     "O",
+     "V",
+     "N",
+     3,
+     -0.789
+    ],
+    [
+     19,
+     "N",
+     "W",
+     "M",
+     "F",
+     3,
+     -1.01
+    ],
+    [
+     20,
+     "G",
+     "C",
+     "T",
+     "U",
+     2,
+     -0.106
+    ]
+   ],
+   "conditional_score": 29.6687,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "135",
+   "ring": "NVZ",
+   "start": "VFR",
+   "plugs": "BC FU GM HJ IS KT LQ NW PV RY"
+  },
+  {
+   "raw": "MOPLEIBTXNIWOMELDYNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -1.9373,
+   "edits": [
+    [
+     1,
+     "W",
+     "M",
+     "U",
+     "Z",
+     3,
+     -0.522
+    ],
+    [
+     3,
+     "B",
+     "P",
+     "T",
+     "X",
+     3,
+     -0.924
+    ],
+    [
+     18,
+     "U",
+     "Y",
+     "C",
+     "L",
+     2,
+     -0.491
+    ]
+   ],
+   "conditional_score": 29.636,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "241",
+   "ring": "KAP",
+   "start": "WAS",
+   "plugs": "AV CL DI EZ GQ HT KW MS PR UY"
+  },
+  {
+   "raw": "WOBXZIBTJDAPVMEBDUNG",
+   "correct": 12,
+   "wrong": 3,
+   "log_gain": -2.0278,
+   "edits": [
+    [
+     4,
+     "L",
+     "X",
+     "H",
+     "A",
+     3,
+     -0.98
+    ],
+    [
+     5,
+     "E",
+     "Z",
+     "B",
+     "G",
+     2,
+     -0.148
+    ],
+    [
+     16,
+     "L",
+     "B",
+     "J",
+     "X",
+     3,
+     -0.9
+    ]
+   ],
+   "conditional_score": 29.5455,
+   "guess": "WOBLEIBT.....MELDUNG",
+   "order": "145",
+   "ring": "CAT",
+   "start": "OPQ",
+   "plugs": "AG CN DM EF HL IJ KO PX QU RS"
+  },
+  {
+   "raw": "WOBLUIBZTAGENMULDUTG",
+   "correct": 11,
+   "wrong": 3,
+   "log_gain": -1.7066,
+   "edits": [
+    [
+     13,
+     "S",
+     "N",
+     "Q",
+     "P",
+     2,
+     -0.245
+    ],
+    [
+     15,
+     "E",
+     "U",
+     "G",
+     "K",
+     2,
+     -0.604
+    ],
+    [
+     19,
+     "N",
+     "T",
+     "Z",
+     "F",
+     3,
+     -0.858
+    ]
+   ],
+   "conditional_score": 26.7711,
+   "guess": "WO......TAGESMELDUNG",
+   "order": "532",
+   "ring": "NVG",
+   "start": "TZU",
+   "plugs": "AW BC EJ GL HY IS KZ MQ NP TX"
+  }
+ ]
+}

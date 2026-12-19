@@ -1,0 +1,31 @@
+{
+  "target": "JBIYH",
+  "tag": "gb2",
+  "orders": "ALL",
+  "ref": "B",
+  "ct": "NVYMIVLOGGKTDKKOYXWRDLBHRRZYPILVVXOGBEFXAXCWBNGILRWARXO",
+  "paths": "no",
+  "bench": true,
+  "steps": 11600,
+  "batch": 4096,
+  "nt": 240,
+  "reps": 16,
+  "tl": 1,
+  "temp": 118.0,
+  "end": 0.15,
+  "seed": 11176,
+  "keep": 10000,
+  "wu": 8,
+  "wb": 8,
+  "until": "2026-12-19T00:18:15+00:00",
+  "pause": 0,
+  "guide": 134,
+  "quad": "q-.22-.36-.1-.24-.38-.38-25-.15",
+  "qhash": "cf8048d7978c85365a2628d164fd850e4313f3eec484c1673c817a4ce4c69f46",
+  "kernel": "3188c21bdc47705bc43d91b6df1a156e4584d7372e402172b5183bcc6ade5606",
+  "src": {
+    "search.py": "8cae3be22c97b6bbc66edb3d33d40d63be32613878552c195a17638bcc787506",
+    "paths.py": "be4b6dc51c4251c83831735fc76ae4e1eb55028355d94e18d84366e4d7213d3e",
+    "sa.cl": "2ccc5ba3fc23de5be8ba8672174966f079016b50e2b85af4a77eee93382d2cf0"
+  }
+}

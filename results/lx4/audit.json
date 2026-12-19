@@ -1,0 +1,68 @@
+{
+  "hyp": "WOBLEIBTTAGESMELDUNG",
+  "normalized": 18,
+  "counts": {
+    "all": {
+      "combinations": 12662,
+      "distinct_second_groups": 7731,
+      "fraction": 0.4398611743286299,
+      "observed_matches": 1
+    },
+    "ring": {
+      "combinations": 3120,
+      "distinct_second_groups": 2122,
+      "fraction": 0.1207328174783796,
+      "observed_matches": 0
+    },
+    "ring+wheel": {
+      "combinations": 3105,
+      "distinct_second_groups": 2110,
+      "fraction": 0.12005006827492035,
+      "observed_matches": 0
+    }
+  },
+  "approx_expectation": 0.27736516247012954,
+  "candidates": [
+    {
+      "status": "UNVERIFIED HYPOTHESIS ONLY",
+      "w": "421",
+      "ring": "YIK",
+      "start": "QQS",
+      "ind": "OGD PKN",
+      "ref": "B",
+      "plugs": "AV BO DK EH IP JW LN MR QS UZ",
+      "pt": "WKBLEIBTTALESMEIDUNG",
+      "ct": "ZIXAGNQRKOHBPNKXRLFU",
+      "guess": "WOBLEIBTTAGESMELDUNG",
+      "guess_cipher": "ZAXAGNQRKOYBPNKARLFU",
+      "differences": [
+        {
+          "position": 2,
+          "raw": "K",
+          "guess": "O",
+          "recorded_cipher": "I",
+          "guess_cipher": "A"
+        },
+        {
+          "position": 11,
+          "raw": "L",
+          "guess": "G",
+          "recorded_cipher": "H",
+          "guess_cipher": "Y"
+        },
+        {
+          "position": 16,
+          "raw": "I",
+          "guess": "L",
+          "recorded_cipher": "X",
+          "guess_cipher": "A"
+        }
+      ],
+      "ring_overlap": [
+        "I"
+      ],
+      "compatible_wheel": true,
+      "copies": 3
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+[
+  {
+    "verified_solution": false,
+    "observed_grid": {
+      "label": "KLJBO",
+      "meaning": "Five-letter system label excluded from rotor stream",
+      "historical_status": "Not determined by replay. Separate provenance and independence check required.",
+      "machine": "Service Enigma I, slow to fast, windows pre-keypress, standard double step",
+      "reflector": "B",
+      "wheels": "I IV II",
+      "ring_letters": "PJG",
+      "ring_numbers": "16 10 07",
+      "stecker": "BZ CH EW GT IY JO LX MQ PU RV",
+      "clear_display": "RGN",
+      "encrypted_indicator": "KUI",
+      "derived_start": "XVN",
+      "tested_start": "XVN",
+      "regenerated_indicator": "KUI",
+      "indicator_match": true,
+      "stored_ciphertext": "YNGZOWCIRESGVEVKFGCNXDTLIKINLBOYL-NTNYBD-NWK-A-UVV",
+      "source_slots": 50,
+      "legible_letters": 46,
+      "unknown_slots": [
+        34,
+        41,
+        45,
+        47
+      ],
+      "raw_decryption": "WOBLEIBTABENDMHLDAXGFRVGEROEMFUEN-SELOAR-YLH-U-LAE",
+      "tested_plaintext": "WOBLEIBTABENDMHLDAXGFRVGEROEMFUEN-SELOAR-YLH-U-LAE",
+      "regenerated_ciphertext": "YNGZOWCIRESGVEVKFGCNXDTLIKINLBOYL-NTNYBD-NWK-A-UVV",
+      "disagreements": [],
+      "full_body_byte_match": false,
+      "full_supplied_test_passed": false,
+      "validation": "observed slots only",
+      "body_ascii_sha256": "4d82bfddcb4ef29549cd17adb220089828b7284a7fa7a8e309190fb4baad6549",
+      "replay_ascii_sha256": "4d82bfddcb4ef29549cd17adb220089828b7284a7fa7a8e309190fb4baad6549",
+      "implementations": [
+        "machine.py",
+        "py-enigma 1.0.2"
+      ],
+      "facsimile": "sources/spruch/03071941-087-in.pdf",
+      "facsimile_sha256": "e61641c35220125df30dc0b615c6f9d98e3dbe79d961f27c171ebf45609f78cd"
+    },
+    "hypothesis_1_to_33": {
+      "label": "KLJBO",
+      "meaning": "Five-letter system label excluded from rotor stream",
+      "historical_status": "Not determined by replay. Separate provenance and independence check required.",
+      "machine": "Service Enigma I, slow to fast, windows pre-keypress, standard double step",
+      "reflector": "B",
+      "wheels": "I IV II",
+      "ring_letters": "PJG",
+      "ring_numbers": "16 10 07",
+      "stecker": "BZ CH EW GT IY JO LX MQ PU RV",
+      "clear_display": "RGN",
+      "encrypted_indicator": "KUI",
+      "derived_start": "XVN",
+      "tested_start": "XVN",
+      "regenerated_indicator": "KUI",
+      "indicator_match": true,
+      "stored_ciphertext": "YNGZOWCIRESGVEVKFGCNXDTLIKINLBOYL-NTNYBD-NWK-A-UVV",
+      "source_slots": 50,
+      "legible_letters": 46,
+      "unknown_slots": [
+        34,
+        41,
+        45,
+        47
+      ],
+      "raw_decryption": "WOBLEIBTABENDMHLDAXGFRVGEROEMFUEN-SELOAR-YLH-U-LAE",
+      "tested_plaintext": "WOBLEIBTABENDMELDUNGFRAGEROEMFUEN-SELOAR-YLH-U-LAE",
+      "regenerated_ciphertext": "YNGZOWCIRESGVEXKFBLNXDMLIKINLBOYL-NTNYBD-NWK-A-UVV",
+      "disagreements": [
+        {
+          "slot": 15,
+          "recorded": "V",
+          "produced": "X",
+          "raw": "H",
+          "proposed": "E"
+        },
+        {
+          "slot": 18,
+          "recorded": "G",
+          "produced": "B",
+          "raw": "A",
+          "proposed": "U"
+        },
+        {
+          "slot": 19,
+          "recorded": "C",
+          "produced": "L",
+          "raw": "X",
+          "proposed": "N"
+        },
+        {
+          "slot": 23,
+          "recorded": "T",
+          "produced": "M",
+          "raw": "V",
+          "proposed": "A"
+        }
+      ],
+      "full_body_byte_match": false,
+      "full_supplied_test_passed": false,
+      "validation": "fails",
+      "body_ascii_sha256": "4d82bfddcb4ef29549cd17adb220089828b7284a7fa7a8e309190fb4baad6549",
+      "replay_ascii_sha256": "7f2722e3861fe31732c2f2e289c9a30af36e07fbdad966bb7fd9b8765260500b",
+      "implementations": [
+        "machine.py",
+        "py-enigma 1.0.2"
+      ],
+      "facsimile": "sources/spruch/03071941-087-in.pdf",
+      "facsimile_sha256": "e61641c35220125df30dc0b615c6f9d98e3dbe79d961f27c171ebf45609f78cd"
+    },
+    "missing_letters_inferred": false,
+    "keyboard_shape": "row4",
+    "overlapping_ring_letters": [
+      "J"
+    ],
+    "speculative_omit_41": {
+      "cipher": "YNGZOWCIRESGVEVKFGCNXDTLIKINLBOYL-NTNYBDNWK-A-UVV",
+      "text": "WOBLEIBTABENDMHLDAXGFRVGEROEMFUEN-SELOARMKO-B-NQA",
+      "reason": "If hole 41 was a spurious marker, NWK produces MKO at 41-43. This changes the grid."
+    }
+  },
+  {
+    "verified_solution": false,
+    "observed_grid": {
+      "label": "KLJBO",
+      "meaning": "Five-letter system label excluded from rotor stream",
+      "historical_status": "Not determined by replay. Separate provenance and independence check required.",
+      "machine": "Service Enigma I, slow to fast, windows pre-keypress, standard double step",
+      "reflector": "B",
+      "wheels": "I IV II",
+      "ring_letters": "QVF",
+      "ring_numbers": "17 22 06",
+      "stecker": "BZ CH EW GT IY JO LX MQ PU RV",
+      "clear_display": "RGN",
+      "encrypted_indicator": "KUI",
+      "derived_start": "YHM",
+      "tested_start": "YHM",
+      "regenerated_indicator": "KUI",
+      "indicator_match": true,
+      "stored_ciphertext": "YNGZOWCIRESGVEVKFGCNXDTLIKINLBOYL-NTNYBD-NWK-A-UVV",
+      "source_slots": 50,
+      "legible_letters": 46,
+      "unknown_slots": [
+        34,
+        41,
+        45,
+        47
+      ],
+      "raw_decryption": "WOBLEIBTABENDMHLDVXGFRVGEROEMFUEN-SELOAR-YLD-M-EOM",
+      "tested_plaintext": "WOBLEIBTABENDMHLDVXGFRVGEROEMFUEN-SELOAR-YLD-M-EOM",
+      "regenerated_ciphertext": "YNGZOWCIRESGVEVKFGCNXDTLIKINLBOYL-NTNYBD-NWK-A-UVV",
+      "disagreements": [],
+      "full_body_byte_match": false,
+      "full_supplied_test_passed": false,
+      "validation": "observed slots only",
+      "body_ascii_sha256": "4d82bfddcb4ef29549cd17adb220089828b7284a7fa7a8e309190fb4baad6549",
+      "replay_ascii_sha256": "4d82bfddcb4ef29549cd17adb220089828b7284a7fa7a8e309190fb4baad6549",
+      "implementations": [
+        "machine.py",
+        "py-enigma 1.0.2"
+      ],
+      "facsimile": "sources/spruch/03071941-087-in.pdf",
+      "facsimile_sha256": "e61641c35220125df30dc0b615c6f9d98e3dbe79d961f27c171ebf45609f78cd"
+    },
+    "hypothesis_1_to_33": {
+      "label": "KLJBO",
+      "meaning": "Five-letter system label excluded from rotor stream",
+      "historical_status": "Not determined by replay. Separate provenance and independence check required.",
+      "machine": "Service Enigma I, slow to fast, windows pre-keypress, standard double step",
+      "reflector": "B",
+      "wheels": "I IV II",
+      "ring_letters": "QVF",
+      "ring_numbers": "17 22 06",
+      "stecker": "BZ CH EW GT IY JO LX MQ PU RV",
+      "clear_display": "RGN",
+      "encrypted_indicator": "KUI",
+      "derived_start": "YHM",
+      "tested_start": "YHM",
+      "regenerated_indicator": "KUI",
+      "indicator_match": true,
+      "stored_ciphertext": "YNGZOWCIRESGVEVKFGCNXDTLIKINLBOYL-NTNYBD-NWK-A-UVV",
+      "source_slots": 50,
+      "legible_letters": 46,
+      "unknown_slots": [
+        34,
+        41,
+        45,
+        47
+      ],
+      "raw_decryption": "WOBLEIBTABENDMHLDVXGFRVGEROEMFUEN-SELOAR-YLD-M-EOM",
+      "tested_plaintext": "WOBLEIBTABENDMELDUNGFRAGEROEMFUEN-SELOAR-YLD-M-EOM",
+      "regenerated_ciphertext": "YNGZOWCIRESGVEXKFZLNXDMLIKINLBOYL-NTNYBD-NWK-A-UVV",
+      "disagreements": [
+        {
+          "slot": 15,
+          "recorded": "V",
+          "produced": "X",
+          "raw": "H",
+          "proposed": "E"
+        },
+        {
+          "slot": 18,
+          "recorded": "G",
+          "produced": "Z",
+          "raw": "V",
+          "proposed": "U"
+        },
+        {
+          "slot": 19,
+          "recorded": "C",
+          "produced": "L",
+          "raw": "X",
+          "proposed": "N"
+        },
+        {
+          "slot": 23,
+          "recorded": "T",
+          "produced": "M",
+          "raw": "V",
+          "proposed": "A"
+        }
+      ],
+      "full_body_byte_match": false,
+      "full_supplied_test_passed": false,
+      "validation": "fails",
+      "body_ascii_sha256": "4d82bfddcb4ef29549cd17adb220089828b7284a7fa7a8e309190fb4baad6549",
+      "replay_ascii_sha256": "84215e8a9afa8a5a33dadf3d8b98f8be6e40f2ee2d5f4d00e11f531c778c437e",
+      "implementations": [
+        "machine.py",
+        "py-enigma 1.0.2"
+      ],
+      "facsimile": "sources/spruch/03071941-087-in.pdf",
+      "facsimile_sha256": "e61641c35220125df30dc0b615c6f9d98e3dbe79d961f27c171ebf45609f78cd"
+    },
+    "missing_letters_inferred": false,
+    "keyboard_shape": null,
+    "overlapping_ring_letters": [],
+    "speculative_omit_41": {
+      "cipher": "YNGZOWCIRESGVEVKFGCNXDTLIKINLBOYL-NTNYBDNWK-A-UVV",
+      "text": "WOBLEIBTABENDMHLDVXGFRVGEROEMFUEN-SELOARMKO-B-XAO",
+      "reason": "If hole 41 was a spurious marker, NWK produces MKO at 41-43. This changes the grid."
+    }
+  }
+]

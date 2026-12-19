@@ -1,0 +1,7 @@
+2026-12-18T22:10:09+00:00 Namespace(target='JBIYH', tag='lanes-jb', orders='ALL', ref='B', ct='NVYMIVLOGGKTDKKOYXWRDLBHRRZYPILVVXOGBEFXAXCWBNGILRWARXO', paths='no', bench=True, steps=10700, batch=8192, nt=240, reps=16, tl=1, temp=104.0, end=0.15, seed=97941, keep=10000, wu=8, wb=8, model='n-.17-.36-.15-.17-.08-28-.3', until='2026-12-19T00:18:15+00:00', pause=0, guide=3078, quad='q-.22-.36-.1-.24-.38-.38-25-.15', ind='BSB NTK')
+2026-12-18T22:10:13+00:00 NVIDIA GeForce RTX 2080 SUPER -DNT=240 -DREPS=16 -DLEN=55 -DTL=1 -DTABLE=local 46423
+2026-12-18T22:10:16+00:00 NVIDIA GeForce RTX 2080 SUPER shared 47384 private 0 -DNT=240 -DREPS=16 -DLEN=55 -DTL=1 -DTABLE=local
+All-lane cross-check 8189 61 0.0215 seconds; 8189 same winners; (131024, 4744, 4842, 0.379366397857666)
+True board restarts [] retained at []
+All-lane cross-check 8192 10700 2.9441 seconds; 8192 same winners; (130412, 4728, 4810, 0.5140774250030518)
+True board restarts [0] retained at [6326]

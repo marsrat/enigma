@@ -1,0 +1,6 @@
+2026-12-18T21:06:54+00:00 {'target': 'EHSTQ', 'tag': 'ejbench', 'orders': 'ALL', 'ref': 'B', 'ct': 'JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP', 'paths': 'physical', 'bench': True, 'steps': 8900, 'batch': 8192, 'nt': 128, 'reps': 8, 'tl': 1, 'temp': 116.0, 'end': 0.15, 'seed': 826714, 'keep': 135000, 'wu': 8, 'wb': 8, 'model': 'n-.17-.36-.15-.17-.08-28-.3', 'until': '2026-12-19T00:18:15+00:00', 'pause': 0, 'keys': 'keyboard', 'ind': 'EFT BEU', 'banned': '', 'unique': True, 'adjacent': None, 'trials': 3, 'rings': None, 'radius': -1, 'minrad': 0, 'bonus': 255, 'period': 8, 'guide': 134, 'quad': 'q-.22-.36-.1-.24-.38-.38-25-.15'}
+grid 60 orders x 60 starts x 15600 rings = 56160000
+2026-12-18T21:06:57+00:00 NVIDIA GeForce RTX 2080 SUPER shared 45232 private 0 -DNT=128 -DREPS=8 -DLEN=52 -DTL=1 -DTABLE=local
+0.6413s, 47.30 Gchar/s, 4396.1s sweep, exact header 8181, max 306568 target 305957 123 AZY ABC AV BH EK FL JX OT PW QR SU YZ DIRFEHRSXMUNUKEPXFEXHRWAXMPAGSXQMNFYYLAMTXKFZTOOPRBZ False
+0.6419s, 47.25 Gchar/s, 4400.4s sweep, exact header 8185, max 306568 target 305862 123 AZY ABC AI BL DN EV GQ JX KR OP SU WY NASAODWOXDYNUVUNOWASXQUESTCAGSUSPYYIEFEIJUINXWORZAFE False
+0.6360s, 47.69 Gchar/s, 4360.3s sweep, exact header 8185, max 306568 target 305942 123 AZY ABC AR CF DW EX GM IZ JL NO ST VY IMKLFXHSXFSQLIXBYUBINSSKEISEKECVERITKFSEBESXKOLPUUKR False

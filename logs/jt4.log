@@ -1,0 +1,16 @@
+2026-12-18T20:57:05+00:00 58 controls 50 headers as recorded Namespace(tag='jt4', model='n-.17-.36-.15-.17-.08-28-.3', proposals=['0,8,194', '134,8,211', '134,8,269', '6,8,223', '3206,8,220'], temps=[103, 116, 135], n=52, holes=[], reps=48, steps=8500, batch=8, threads=2, seed=79807, until='2026-12-19T00:18:15+00:00')
+2026-12-18T20:57:08+00:00 0,8,194 103 3.41 58 exact leads 29.0 raw 29.0 near 32.833 any near 32.833 any exact 29.0 header rate 0.6591 single rate 0.13685
+2026-12-18T20:57:11+00:00 0,8,194 116 3.18 58 exact leads 26.667 raw 26.667 near 31.167 any near 31.167 any exact 26.667 header rate 0.6408 single rate 0.1171
+2026-12-18T20:57:15+00:00 0,8,194 135 3.33 58 exact leads 26.167 raw 26.167 near 29.667 any near 29.667 any exact 26.167 header rate 0.6336 single rate 0.1171
+2026-12-18T20:57:19+00:00 134,8,211 103 3.97 58 exact leads 31.667 raw 31.667 near 36.0 any near 36.0 any exact 31.667 header rate 0.6555 single rate 0.16128
+2026-12-18T20:57:23+00:00 134,8,211 116 3.71 58 exact leads 31.833 raw 31.833 near 36.5 any near 36.5 any exact 31.833 header rate 0.6721 single rate 0.18858
+2026-12-18T20:57:27+00:00 134,8,211 135 4.03 58 exact leads 31.667 raw 31.667 near 35.833 any near 35.833 any exact 31.833 header rate 0.648 single rate 0.1699
+2026-12-18T20:57:30+00:00 134,8,269 103 3.87 58 exact leads 32.5 raw 32.5 near 37.167 any near 37.167 any exact 32.5 header rate 0.8218 single rate 0.15409
+2026-12-18T20:57:34+00:00 134,8,269 116 3.99 58 exact leads 33.167 raw 33.167 near 37.333 any near 37.5 any exact 33.167 header rate 0.8362 single rate 0.16523
+2026-12-18T20:57:38+00:00 134,8,269 135 4.05 58 exact leads 32.167 raw 32.167 near 37.0 any near 37.0 any exact 32.167 header rate 0.8265 single rate 0.15984
+2026-12-18T20:57:43+00:00 6,8,223 103 4.34 58 exact leads 33.667 raw 33.667 near 38.333 any near 38.333 any exact 33.667 header rate 0.7216 single rate 0.17529
+2026-12-18T20:57:47+00:00 6,8,223 116 4.57 58 exact leads 33.333 raw 33.333 near 37.5 any near 37.5 any exact 33.5 header rate 0.7001 single rate 0.18139
+2026-12-18T20:57:52+00:00 6,8,223 135 4.48 58 exact leads 32.0 raw 32.0 near 37.333 any near 37.333 any exact 32.0 header rate 0.7101 single rate 0.17924
+2026-12-18T20:57:57+00:00 3206,8,220 103 5.32 58 exact leads 32.667 raw 32.667 near 37.333 any near 37.333 any exact 32.667 header rate 0.6713 single rate 0.17241
+2026-12-18T20:58:02+00:00 3206,8,220 116 4.86 58 exact leads 33.5 raw 33.5 near 38.5 any near 38.5 any exact 33.5 header rate 0.6717 single rate 0.18678
+2026-12-18T20:58:07+00:00 3206,8,220 135 5.12 58 exact leads 33.333 raw 33.333 near 38.333 any near 38.333 any exact 33.333 header rate 0.6595 single rate 0.18283

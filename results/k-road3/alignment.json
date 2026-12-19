@@ -1,0 +1,812 @@
+{
+  "local": 14414,
+  "expanded": 214842,
+  "paths_with_header": 3080,
+  "all_realizations": 3139,
+  "counts": {
+    "ring": 675,
+    "straight": 24,
+    "K4start": 25,
+    "K4grid": 3,
+    "mirror": 2,
+    "grid-mirror": 1
+  },
+  "target": "KLJBO",
+  "verified_solution": false,
+  "observed": {
+    "ind": "RGN KUI",
+    "ct": "YNGZOWCIRESGVEVKFGCNXDTLIKINLBOYL-NTNYBD-NWK-A-UVV",
+    "n": 50,
+    "holes": [
+      34,
+      41,
+      45,
+      47
+    ]
+  },
+  "winner": {
+    "w": "513",
+    "ring": "OEZ",
+    "start": "ZFX",
+    "plugs": "BL CR DX ES GK HJ IW NY OU VZ",
+    "id": 411734,
+    "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRUHM-AUOPQN-DYN-G-BSQ",
+    "word_omitted": 7.4191,
+    "in_grid": true,
+    "shape": "slope3",
+    "mirror": true
+  },
+  "alternatives": {
+    "literal": {
+      "count": 1,
+      "top": [
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRUHM-AUOPQN-DYN-G-BSQ",
+          "score": 7.419,
+          "mode": "literal"
+        }
+      ]
+    },
+    "offset": {
+      "count": 14060,
+      "top": [
+        {
+          "raw": "DROLLBAHNDREILZGESSEQSSEQSULXRUHM-AUOPQN-DYN-G-BSQ",
+          "score": 17.617,
+          "mode": "offset",
+          "offset": 2,
+          "first": 21,
+          "last": 21
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSLESSEQSULXRUHM-AUOPQN-DYN-G-BSQ",
+          "score": 13.164,
+          "mode": "offset",
+          "offset": 5,
+          "first": 20,
+          "last": 21
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSRINRUHM-AUOPQN-DYN-G-BSQ",
+          "score": 12.595,
+          "mode": "offset",
+          "offset": -4,
+          "first": 27,
+          "last": 29
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEESSEQSULXRUHM-AUOPQN-DYN-G-BSQ",
+          "score": 11.948,
+          "mode": "offset",
+          "offset": 5,
+          "first": 21,
+          "last": 21
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSLEKSEQSULXRUHM-AUOPQN-DYN-G-BSQ",
+          "score": 11.588,
+          "mode": "offset",
+          "offset": 5,
+          "first": 20,
+          "last": 22
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSTLXRUHM-AUOPQN-DYN-G-BSQ",
+          "score": 11.483,
+          "mode": "offset",
+          "offset": 1,
+          "first": 27,
+          "last": 27
+        },
+        {
+          "raw": "DROLLBAHNDREILAGESSEFSSEQSULXRUHM-AUOPQN-DYN-G-BSQ",
+          "score": 11.097,
+          "mode": "offset",
+          "offset": 6,
+          "first": 15,
+          "last": 15
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRUHM-AQTMUN-DYN-G-BSQ",
+          "score": 10.875,
+          "mode": "offset",
+          "offset": 9,
+          "first": 36,
+          "last": 39
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRUHE-ZZLIQN-DYN-G-BSQ",
+          "score": 10.857,
+          "mode": "offset",
+          "offset": -9,
+          "first": 33,
+          "last": 38
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSTWXRUHM-AUOPQN-DYN-G-BSQ",
+          "score": 10.853,
+          "mode": "offset",
+          "offset": 8,
+          "first": 27,
+          "last": 28
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSNLRXRIT-DQBXAN-DYN-G-BSQ",
+          "score": 10.698,
+          "mode": "offset",
+          "offset": -3,
+          "first": 27,
+          "last": 39
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSZGERUHM-AUOPQN-DYN-G-BSQ",
+          "score": 10.406,
+          "mode": "offset",
+          "offset": -5,
+          "first": 27,
+          "last": 29
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSTLXWCHM-AUOPQN-DYN-G-BSQ",
+          "score": 10.294,
+          "mode": "offset",
+          "offset": 10,
+          "first": 27,
+          "last": 31
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSNLRXRIT-DQBXAF-DYN-G-BSQ",
+          "score": 9.993,
+          "mode": "offset",
+          "offset": -3,
+          "first": 27,
+          "last": 40
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSNLRXRIT-DQBXAF-IYN-G-BSQ",
+          "score": 9.993,
+          "mode": "offset",
+          "offset": -3,
+          "first": 27,
+          "last": 42
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSNLRXRIT-DQBXAF-IBN-G-BSQ",
+          "score": 9.993,
+          "mode": "offset",
+          "offset": -3,
+          "first": 27,
+          "last": 43
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSNLRXRIT-DQBXAF-IBY-G-BSQ",
+          "score": 9.993,
+          "mode": "offset",
+          "offset": -3,
+          "first": 27,
+          "last": 44
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSNLRXRIT-DQBXAF-IBY-L-BSQ",
+          "score": 9.993,
+          "mode": "offset",
+          "offset": -3,
+          "first": 27,
+          "last": 46
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSNLRXRIT-DQBXAF-IBY-L-CSQ",
+          "score": 9.993,
+          "mode": "offset",
+          "offset": -3,
+          "first": 27,
+          "last": 48
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSNLRXRIT-DQBXAF-IBY-L-CLQ",
+          "score": 9.993,
+          "mode": "offset",
+          "offset": -3,
+          "first": 27,
+          "last": 49
+        }
+      ]
+    },
+    "exchange": {
+      "count": 21,
+      "top": [
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRUHM-ANBNDT-DYN-B-KJX",
+          "score": 7.751,
+          "mode": "exchange",
+          "groups": [
+            8,
+            10
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRUHM-AUOPQN-BKC-Q-VBW",
+          "score": 7.419,
+          "mode": "exchange",
+          "groups": [
+            9,
+            10
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRUHM-AFDWVP-OBM-G-BSQ",
+          "score": 6.587,
+          "mode": "exchange",
+          "groups": [
+            8,
+            9
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRSPN-DQDGNO-DYN-G-BSQ",
+          "score": 6.023,
+          "mode": "exchange",
+          "groups": [
+            7,
+            8
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRCPA-BUOPQN-DVF-G-BSQ",
+          "score": 5.277,
+          "mode": "exchange",
+          "groups": [
+            7,
+            9
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRHMJ-WUOPQN-DYN-R-XER",
+          "score": 4.229,
+          "mode": "exchange",
+          "groups": [
+            7,
+            10
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZYQHEBFSSEQSULXRUHM-AUOPQN-GPW-G-BSQ",
+          "score": 3.141,
+          "mode": "exchange",
+          "groups": [
+            4,
+            9
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZILTKWFSSEQSULXRUHM-AUOPQN-DYN-E-TZD",
+          "score": 2.364,
+          "mode": "exchange",
+          "groups": [
+            4,
+            10
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZDDFODFSSEQSULXRUHM-ACGNHV-DYN-G-BSQ",
+          "score": 1.22,
+          "mode": "exchange",
+          "groups": [
+            4,
+            8
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQYSIHNUHM-AUOPQN-AGN-G-BSQ",
+          "score": 0.987,
+          "mode": "exchange",
+          "groups": [
+            6,
+            9
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFRGISSULXRUHM-AUOPQN-DYN-V-LSR",
+          "score": 0.482,
+          "mode": "exchange",
+          "groups": [
+            5,
+            10
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZPKYOAFSSEQSULXRPJM-EUOPQN-DYN-G-BSQ",
+          "score": 0.354,
+          "mode": "exchange",
+          "groups": [
+            4,
+            7
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEVNQHESULXRUHM-AUOPQN-OCX-G-BSQ",
+          "score": -0.641,
+          "mode": "exchange",
+          "groups": [
+            5,
+            9
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQIAYIHUHM-AUOPQN-DYN-F-EGN",
+          "score": -0.809,
+          "mode": "exchange",
+          "groups": [
+            6,
+            10
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEHFQXFSULXRUHM-ADOPQW-DYN-G-BSQ",
+          "score": -0.82,
+          "mode": "exchange",
+          "groups": [
+            5,
+            8
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQDTLXWUHM-ACAVRW-DYN-G-BSQ",
+          "score": -1.771,
+          "mode": "exchange",
+          "groups": [
+            6,
+            8
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEEKIXFQZGEYUHM-AUOPQN-DYN-G-BSQ",
+          "score": -1.786,
+          "mode": "exchange",
+          "groups": [
+            5,
+            6
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQPJZWHWGN-VUOPQN-DYN-G-BSQ",
+          "score": -1.92,
+          "mode": "exchange",
+          "groups": [
+            6,
+            7
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEMNQWTSULXRIRU-LUOPQN-DYN-G-BSQ",
+          "score": -2.99,
+          "mode": "exchange",
+          "groups": [
+            5,
+            7
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZQWNTLUMUTBSULXRUHM-AUOPQN-DYN-G-BSQ",
+          "score": -3.424,
+          "mode": "exchange",
+          "groups": [
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "permute": {
+      "count": 119,
+      "top": [
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRUHM-ANBNDT-OBM-Q-VBW",
+          "score": 7.751,
+          "mode": "permute",
+          "press_groups": [
+            6,
+            7,
+            10,
+            8,
+            9
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRUHM-ANBNDT-DYN-B-KJX",
+          "score": 7.751,
+          "mode": "permute",
+          "press_groups": [
+            6,
+            7,
+            10,
+            9,
+            8
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRUHM-AUOPQN-BKC-Q-VBW",
+          "score": 7.419,
+          "mode": "permute",
+          "press_groups": [
+            6,
+            7,
+            8,
+            10,
+            9
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRUHM-AFDWVP-OBM-G-BSQ",
+          "score": 6.587,
+          "mode": "permute",
+          "press_groups": [
+            6,
+            7,
+            9,
+            8,
+            10
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRUHM-AFDWVP-BKC-B-KJX",
+          "score": 6.587,
+          "mode": "permute",
+          "press_groups": [
+            6,
+            7,
+            9,
+            10,
+            8
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRSPN-DNBNDT-DVF-Q-VBW",
+          "score": 6.409,
+          "mode": "permute",
+          "press_groups": [
+            6,
+            8,
+            10,
+            7,
+            9
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRSPN-DNBNDT-DYN-R-XER",
+          "score": 6.409,
+          "mode": "permute",
+          "press_groups": [
+            6,
+            8,
+            10,
+            9,
+            7
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRSPN-DQDGNO-DYN-G-BSQ",
+          "score": 6.023,
+          "mode": "permute",
+          "press_groups": [
+            6,
+            8,
+            7,
+            9,
+            10
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRSPN-DQDGNO-BKC-Q-VBW",
+          "score": 6.023,
+          "mode": "permute",
+          "press_groups": [
+            6,
+            8,
+            7,
+            10,
+            9
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRCPA-BNBNDT-DVF-B-KJX",
+          "score": 5.632,
+          "mode": "permute",
+          "press_groups": [
+            6,
+            9,
+            10,
+            7,
+            8
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRCPA-BNBNDT-OBM-R-XER",
+          "score": 5.632,
+          "mode": "permute",
+          "press_groups": [
+            6,
+            9,
+            10,
+            8,
+            7
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRCPA-BUOPQN-DVF-G-BSQ",
+          "score": 5.277,
+          "mode": "permute",
+          "press_groups": [
+            6,
+            9,
+            8,
+            7,
+            10
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRCPA-BUOPQN-BKC-R-XER",
+          "score": 5.277,
+          "mode": "permute",
+          "press_groups": [
+            6,
+            9,
+            8,
+            10,
+            7
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRCPA-BQDGNO-OBM-G-BSQ",
+          "score": 5.263,
+          "mode": "permute",
+          "press_groups": [
+            6,
+            9,
+            7,
+            8,
+            10
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRCPA-BQDGNO-BKC-B-KJX",
+          "score": 5.263,
+          "mode": "permute",
+          "press_groups": [
+            6,
+            9,
+            7,
+            10,
+            8
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRSPN-DFDWVP-DVF-G-BSQ",
+          "score": 5.217,
+          "mode": "permute",
+          "press_groups": [
+            6,
+            8,
+            9,
+            7,
+            10
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRSPN-DFDWVP-BKC-R-XER",
+          "score": 5.217,
+          "mode": "permute",
+          "press_groups": [
+            6,
+            8,
+            9,
+            10,
+            7
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRHMJ-WUOPQN-DVF-Q-VBW",
+          "score": 4.229,
+          "mode": "permute",
+          "press_groups": [
+            6,
+            10,
+            8,
+            7,
+            9
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRHMJ-WUOPQN-DYN-R-XER",
+          "score": 4.229,
+          "mode": "permute",
+          "press_groups": [
+            6,
+            10,
+            8,
+            9,
+            7
+          ]
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRHMJ-WQDGNO-OBM-Q-VBW",
+          "score": 4.203,
+          "mode": "permute",
+          "press_groups": [
+            6,
+            10,
+            7,
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    "single": {
+      "count": 740,
+      "top": [
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSNLRXRIT-DQBXAF-IBY-L-CLG",
+          "score": 9.993,
+          "mode": "offset",
+          "offset": -3,
+          "first": 27,
+          "last": 50
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRUHE-ZZLIRL-ZLZ-Q-PXX",
+          "score": 9.566,
+          "mode": "offset",
+          "offset": -9,
+          "first": 33,
+          "last": 50
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRUHM-AUJHKI-WLU-J-CUB",
+          "score": 9.447,
+          "mode": "offset",
+          "offset": -6,
+          "first": 37,
+          "last": 50
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSTLXWCPA-BNBNDT-XGA-N-NIA",
+          "score": 9.312,
+          "mode": "offset",
+          "offset": 10,
+          "first": 27,
+          "last": 50
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRUHM-AUISUN-KVI-Q-PZL",
+          "score": 8.752,
+          "mode": "offset",
+          "offset": 2,
+          "first": 37,
+          "last": 50
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSEEJMEUN-AIKMSN-BJD-S-QXT",
+          "score": 8.75,
+          "mode": "offset",
+          "offset": -8,
+          "first": 27,
+          "last": 50
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRUHM-AQISUN-KVI-Q-PZL",
+          "score": 8.74,
+          "mode": "offset",
+          "offset": 2,
+          "first": 36,
+          "last": 50
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRUHM-OQISUN-KVI-Q-PZL",
+          "score": 8.609,
+          "mode": "offset",
+          "offset": 2,
+          "first": 34,
+          "last": 50
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRUHM-AUOPUN-KVI-Q-PZL",
+          "score": 8.59,
+          "mode": "offset",
+          "offset": 2,
+          "first": 39,
+          "last": 50
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRUHM-AUONDT-XGA-N-NIA",
+          "score": 8.558,
+          "mode": "offset",
+          "offset": 10,
+          "first": 38,
+          "last": 50
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRUHM-AQTMUB-STS-F-FDI",
+          "score": 8.486,
+          "mode": "offset",
+          "offset": 9,
+          "first": 36,
+          "last": 50
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRUHM-AUOSUN-KVI-Q-PZL",
+          "score": 8.442,
+          "mode": "offset",
+          "offset": 2,
+          "first": 38,
+          "last": 50
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULRXRIT-DQBXAF-IBY-L-CLG",
+          "score": 8.331,
+          "mode": "offset",
+          "offset": -3,
+          "first": 28,
+          "last": 50
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRUHM-LDDKRJ-BRH-R-XLI",
+          "score": 8.33,
+          "mode": "offset",
+          "offset": 3,
+          "first": 34,
+          "last": 50
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRUHM-ADDKRJ-BRH-R-XLI",
+          "score": 8.293,
+          "mode": "offset",
+          "offset": 3,
+          "first": 36,
+          "last": 50
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRUHM-AUOPSN-BJD-S-QXT",
+          "score": 8.277,
+          "mode": "offset",
+          "offset": -8,
+          "first": 39,
+          "last": 50
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRUHR-LWVGGJ-ANR-Y-BTU",
+          "score": 8.277,
+          "mode": "offset",
+          "offset": -7,
+          "first": 33,
+          "last": 50
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRUHM-AZLIRL-ZLZ-Q-PXX",
+          "score": 8.216,
+          "mode": "offset",
+          "offset": -9,
+          "first": 36,
+          "last": 50
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRUHM-ZZLIRL-ZLZ-Q-PXX",
+          "score": 8.203,
+          "mode": "offset",
+          "offset": -9,
+          "first": 34,
+          "last": 50
+        },
+        {
+          "raw": "DROLLBAHNDREILZGESSEFSSEQSULXRUHM-AUOKRJ-BRH-R-XLI",
+          "score": 8.168,
+          "mode": "offset",
+          "offset": 3,
+          "first": 38,
+          "last": 50
+        }
+      ]
+    }
+  },
+  "note": "Post-selection matches. The fragment is also present in the ranking corpus. No acceptance of the reading."
+}

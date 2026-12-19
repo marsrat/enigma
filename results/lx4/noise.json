@@ -1,0 +1,47 @@
+{
+ "matches": 1,
+ "unique": 1,
+ "ranked": [
+  {
+   "raw": "WKBLEIBTTALESMEIDUNG",
+   "correct": 17,
+   "wrong": 3,
+   "log_gain": -0.6616,
+   "edits": [
+    [
+     2,
+     "O",
+     "K",
+     "A",
+     "I",
+     1,
+     0.611
+    ],
+    [
+     11,
+     "G",
+     "L",
+     "Y",
+     "H",
+     3,
+     -0.858
+    ],
+    [
+     16,
+     "L",
+     "I",
+     "A",
+     "X",
+     2,
+     -0.414
+    ]
+   ],
+   "conditional_score": 46.3895,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "421",
+   "ring": "YIK",
+   "start": "QQS",
+   "plugs": "AV BO DK EH IP JW LN MR QS UZ"
+  }
+ ]
+}

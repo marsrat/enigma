@@ -1,0 +1,5 @@
+2026-12-18T19:49:22+00:00 Namespace(target='JBIYH', tag='qb1', orders='ALL', ref='B', ct=None, paths='no', bench=True, steps=9800, batch=8192, nt=320, reps=16, tl=0, temp=95.0, end=0.15, seed=7173, keep=10000, wu=8, wb=8, model='q-.22-.36-.1-.24-.38-.38-25-.15', until='2026-12-19T00:18:15+00:00', pause=0) NVYMIVLOGGKTDKKOYXWRDLBHRRZYPILVVXOGBEFXAXCWBNGILRWARXO
+2026-12-18T19:49:23+00:00 NVIDIA GeForce RTX 2080 SUPER shared 38844 private 0 -DNT=320 -DREPS=16 -DLEN=55 -DTL=0 -DTABLE=global
+4.7488s batch, 14.88 Gchar/s, 15894.1s sweep, max 7085 at 381773, target 6667 at 379289
+RANRODBERMEGEHVSTZNFERUNNUHLRDWIQAXDIVJBBENEIDRSSIBHNFL AH BL CZ DX EF JV MQ NW TY
+Quantiles [6681.     6930.09   7015.809  7084.1809 7085.    ]

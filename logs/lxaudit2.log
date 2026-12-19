@@ -1,0 +1,12 @@
+Hypothesis from H.Dv.g.14 (1940) ch. X sec. 28 for practice keys. Eight-day descending blocks, applied to a selection of July 1941 keys.
+days [25, 28, 29, 31] rings RVADSOMJWUHP duplicate letters {} P(no overlap | independent, within-day distinct) 0.078111
+days [18, 20] rings AGMEXT duplicate letters {} P(no overlap | independent, within-day distinct) 0.681154
+days [8, 9, 10, 11, 12, 13, 14] rings PKFNAVJQHEXSYCMGTOLWB duplicate letters {} P(no overlap | independent, within-day distinct) 1.49474e-05
+days [5, 6, 7] rings WHJIRDBUL duplicate letters {} P(no overlap | independent, within-day distinct) 0.29866
+
+ lx6 WOBLEIBTABENDMELDUNG observations 19 distinct normalized path/board pairs 7
+Body hits by mismatches {3: 7}
+all {'combinations': 4862, 'distinct_second_groups': 4225, 'fraction': 0.2403846153846154, 'observed_matches': 0}
+ring {'combinations': 1470, 'distinct_second_groups': 1416, 'fraction': 0.08056440600819299, 'observed_matches': 0}
+ring+wheel {'combinations': 15, 'distinct_second_groups': 15, 'fraction': 0.0008534365043240783, 'observed_matches': 0}
+Approx expected matches for an unrelated crib under independent uniform non-self letters 0.277365

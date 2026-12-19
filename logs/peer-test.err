@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\Users\splei\.t3\scratch\2026-12-18-break-at-least-1-of-16f1a983\src\peer.py", line 104, in <module>
+    if sys.argv[1]=='test':test()
+                           ^^^^^^
+  File "C:\Users\splei\.t3\scratch\2026-12-18-break-at-least-1-of-16f1a983\src\peer.py", line 93, in test
+    start,text=process(w,r,b,m)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\splei\.t3\scratch\2026-12-18-break-at-least-1-of-16f1a983\src\peer.py", line 41, in process
+    assert ids[i]==index(w,display(r[i]),decoded,len(m['ct']))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

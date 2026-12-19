@@ -1,0 +1,41 @@
+{
+  "label": "KLJBO",
+  "meaning": "Five-letter system label excluded from rotor stream",
+  "historical_status": "Not determined by replay. Separate provenance and independence check required.",
+  "machine": "Service Enigma I, slow to fast, windows pre-keypress, standard double step",
+  "reflector": "B",
+  "wheels": "II IV I",
+  "ring_letters": "IWE",
+  "ring_numbers": "09 23 05",
+  "stecker": "AC BG DL EI FQ HV JN OY RW TX",
+  "clear_display": "RGN",
+  "encrypted_indicator": "KUI",
+  "derived_start": "ZTD",
+  "tested_start": "ZTD",
+  "regenerated_indicator": "KUI",
+  "indicator_match": true,
+  "stored_ciphertext": "YNGZOWCIRESGVEVKFGCNXDTLIKINLBOYL-NTNYBD-NWK-A-UVV",
+  "source_slots": 50,
+  "legible_letters": 46,
+  "unknown_slots": [
+    34,
+    41,
+    45,
+    47
+  ],
+  "raw_decryption": "XMMTXFEWSDRINGENDERARTESLIESSESTA-QIGEFL-WLE-J-OBI",
+  "tested_plaintext": "XMMTXFEWSDRINGENDERARTESLIESSESTA-QIGEFL-WLE-J-OBI",
+  "regenerated_ciphertext": "YNGZOWCIRESGVEVKFGCNXDTLIKINLBOYL-NTNYBD-NWK-A-UVV",
+  "disagreements": [],
+  "full_body_byte_match": false,
+  "full_supplied_test_passed": false,
+  "validation": "observed slots only",
+  "body_ascii_sha256": "4d82bfddcb4ef29549cd17adb220089828b7284a7fa7a8e309190fb4baad6549",
+  "replay_ascii_sha256": "4d82bfddcb4ef29549cd17adb220089828b7284a7fa7a8e309190fb4baad6549",
+  "implementations": [
+    "machine.py",
+    "py-enigma 1.0.2"
+  ],
+  "facsimile": "sources/spruch/03071941-087-in.pdf",
+  "facsimile_sha256": "e61641c35220125df30dc0b615c6f9d98e3dbe79d961f27c171ebf45609f78cd"
+}

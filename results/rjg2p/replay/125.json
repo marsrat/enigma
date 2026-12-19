@@ -1,0 +1,67 @@
+{
+ "order": "125",
+ "input_digest": "e4d8c07a06650fcf342f85c52a0d53cf32c12c5913aa02cb5cadd58e99e56502",
+ "checked": 34390,
+ "top": {
+  "language": {
+   "value": 22.85470199584961,
+   "order": "125",
+   "ring": "TUF",
+   "start": "EWQ",
+   "plug": "AE DF GT IJ KM LV NZ QX RS WY",
+   "gaps": [
+    1,
+    64
+   ],
+   "raw": "K-MASSEJTEZYHARTPG-YGSGIZIZMSEHEINRIQHNPZXIVXISSMERPNLIANDSNUSPVK-WJRETQTSTUXNROMANGRANNILEFASSTASSLDGKBI-KKG"
+  },
+  "word": {
+   "value": 13.5447998046875,
+   "order": "125",
+   "ring": "ZMD",
+   "start": "GFD",
+   "plug": "AR BC DH FP GT IU LM NY OX QS",
+   "gaps": [
+    103,
+    103
+   ],
+   "raw": "IXINANUCSGFYEVOSI-XAQAIESSXKRGOHIOTLBULOQUEPAQTAEYXURNXSGHXAXERBUGEFSTANDINGAJINRGVOMAXYIRWETQBTEICHOUK---ZDR"
+  },
+  "repeat": {
+   "value": 23.810150146484375,
+   "order": "125",
+   "ring": "OJD",
+   "start": "XYZ",
+   "plug": "AB CX DQ EJ GT HV KO MR PS UZ",
+   "gaps": [
+    15,
+    103
+   ],
+   "raw": "FINIWSTCXEINSZZ-FB-IXERTAREPAYOUELORXDIQKYXVHKLEYULOVPUNNXZWOVPUNNTINJXLUVGXRHLRDZLHKWMZUENROEXWINSLENDL--CTQ"
+  },
+  "quad": {
+   "value": 6.92842435836792,
+   "order": "125",
+   "ring": "MFU",
+   "start": "LKJ",
+   "plug": "BO CV DH FI GQ KT LX MP NU WY",
+   "gaps": [
+    86,
+    93
+   ],
+   "raw": "SSMPEWORAZOGENXIM-HUZEAATGESQUVMEFGLLICGYTRITMELUDZCIEKUNTESIQXKNMXZWALDSTAJAEFTRAFWEG-EJWONEE-SQXSOEUXTA-FGW"
+  },
+  "objective": {
+   "value": 12401.0,
+   "order": "125",
+   "ring": "BKZ",
+   "start": "BGT",
+   "plug": "AR BT CW EM FS GN HK LQ OV XZ",
+   "gaps": [
+    34,
+    83
+   ],
+   "raw": "YGERLECXEINUNCORE-YXDEEMEUCISSPXGK-RURAXUBFSPRAREPSCHNHSRXALIXRCMELIESTLXVHAXTREINXP-EBINMNGBUSGLENSTAEDN-ZQE"
+  }
+ }
+}

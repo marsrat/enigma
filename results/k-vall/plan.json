@@ -1,0 +1,186 @@
+{
+ "target": "KLJBO",
+ "ref": "B",
+ "blocked": 0,
+ "thin": 0,
+ "ct": "YNGZOWCIRESGVEVKFGCNXDTLIKINLBOYL-NTNYBD-NWK-A-UVV",
+ "ind": "RGN KUI",
+ "tasks": [
+  {
+   "crib": "VERPFLEGUNGELAM",
+   "at": 1,
+   "k": 15,
+   "ct": "YNGZOWCIRESGVEV",
+   "edges": 15,
+   "loop": 2
+  },
+  {
+   "crib": "VERPFLEGUNGELAM",
+   "at": 14,
+   "k": 15,
+   "ct": "EVKFGCNXDTLIKIN",
+   "edges": 15,
+   "loop": 2
+  },
+  {
+   "crib": "VERPFLEGUNG.LAM",
+   "at": 1,
+   "k": 15,
+   "ct": "YNGZOWCIRESGVEV",
+   "edges": 14,
+   "loop": 2
+  },
+  {
+   "crib": "VERPFLEGUNG.LAM",
+   "at": 14,
+   "k": 15,
+   "ct": "EVKFGCNXDTLIKIN",
+   "edges": 14,
+   "loop": 2
+  },
+  {
+   "crib": "VERPFLEGUNGKLAM",
+   "at": 1,
+   "k": 15,
+   "ct": "YNGZOWCIRESGVEV",
+   "edges": 15,
+   "loop": 2
+  },
+  {
+   "crib": "VERPFLEGUNGKLAM",
+   "at": 14,
+   "k": 15,
+   "ct": "EVKFGCNXDTLIKIN",
+   "edges": 15,
+   "loop": 2
+  },
+  {
+   "crib": "VERPFLEGUNGSLA",
+   "at": 1,
+   "k": 14,
+   "ct": "YNGZOWCIRESGVE",
+   "edges": 14,
+   "loop": 2
+  },
+  {
+   "crib": "VERPFLEGUNGSLA",
+   "at": 14,
+   "k": 14,
+   "ct": "EVKFGCNXDTLIKI",
+   "edges": 14,
+   "loop": 2
+  },
+  {
+   "crib": "VERPFLEGUNGSLAGER",
+   "at": 1,
+   "k": 17,
+   "ct": "YNGZOWCIRESGVEVKF",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "VERPFLEGUNGSLAGER",
+   "at": 14,
+   "k": 17,
+   "ct": "EVKFGCNXDTLIKINLB",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "VERPFLEGUNGSAMT",
+   "at": 1,
+   "k": 15,
+   "ct": "YNGZOWCIRESGVEV",
+   "edges": 15,
+   "loop": 2
+  },
+  {
+   "crib": "VERPFLEGUNGSAMT",
+   "at": 14,
+   "k": 15,
+   "ct": "EVKFGCNXDTLIKIN",
+   "edges": 15,
+   "loop": 2
+  },
+  {
+   "crib": "HOLT.........VERPFLEGUNG",
+   "at": 1,
+   "k": 24,
+   "ct": "YNGZOWCIRESGVEVKFGCNXDTL",
+   "edges": 15,
+   "loop": 2
+  },
+  {
+   "crib": "HOLT.........VERPFLEGUNG",
+   "at": 14,
+   "k": 24,
+   "ct": "EVKFGCNXDTLIKINLBOYL-NTN",
+   "edges": 14,
+   "loop": 0
+  },
+  {
+   "crib": "HOLT.........VERPFLEGUNG.LAM",
+   "at": 1,
+   "k": 28,
+   "ct": "YNGZOWCIRESGVEVKFGCNXDTLIKIN",
+   "edges": 18,
+   "loop": 2
+  },
+  {
+   "crib": "HOLT.........VERPFLEGUNG.LAM",
+   "at": 14,
+   "k": 28,
+   "ct": "EVKFGCNXDTLIKINLBOYL-NTNYBD-",
+   "edges": 16,
+   "loop": 0
+  },
+  {
+   "crib": "HOLT.........VERPFLEGUNGKLAM",
+   "at": 1,
+   "k": 28,
+   "ct": "YNGZOWCIRESGVEVKFGCNXDTLIKIN",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "HOLT.........VERPFLEGUNGKLAM",
+   "at": 14,
+   "k": 28,
+   "ct": "EVKFGCNXDTLIKINLBOYL-NTNYBD-",
+   "edges": 17,
+   "loop": 3
+  },
+  {
+   "crib": "HOLT.........VERPFLEGUNGELAM",
+   "at": 1,
+   "k": 28,
+   "ct": "YNGZOWCIRESGVEVKFGCNXDTLIKIN",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "HOLT.........VERPFLEGUNGELAM",
+   "at": 14,
+   "k": 28,
+   "ct": "EVKFGCNXDTLIKINLBOYL-NTNYBD-",
+   "edges": 17,
+   "loop": 3
+  },
+  {
+   "crib": "WIEVIELTONNENVERPFLEGUNG",
+   "at": 1,
+   "k": 24,
+   "ct": "YNGZOWCIRESGVEVKFGCNXDTL",
+   "edges": 24,
+   "loop": 2
+  },
+  {
+   "crib": "WIEVIELTONNENVERPFLEGUNG",
+   "at": 14,
+   "k": 24,
+   "ct": "EVKFGCNXDTLIKINLBOYL-NTN",
+   "edges": 23,
+   "loop": 2
+  }
+ ]
+}

@@ -1,0 +1,3252 @@
+{
+ "status": "CONJECTURAL DIAGNOSTICS ONLY",
+ "results": [
+  {
+   "order": "142",
+   "ring": "PJG",
+   "start": "XVN",
+   "plugs": "BZ CH EW GT IY JO LX MQ PU RV",
+   "original": {
+    "label": "KLJBO",
+    "meaning": "Five-letter system label excluded from rotor stream",
+    "historical_status": "Not determined by replay. Separate provenance and independence check required.",
+    "machine": "Service Enigma I, slow to fast, windows pre-keypress, standard double step",
+    "reflector": "B",
+    "wheels": "I IV II",
+    "ring_letters": "PJG",
+    "ring_numbers": "16 10 07",
+    "stecker": "BZ CH EW GT IY JO LX MQ PU RV",
+    "clear_display": "RGN",
+    "encrypted_indicator": "KUI",
+    "derived_start": "XVN",
+    "tested_start": "XVN",
+    "regenerated_indicator": "KUI",
+    "indicator_match": true,
+    "stored_ciphertext": "YNGZOWCIRESGVEVKFGCNXDTLIKINLBOYL-NTNYBD-NWK-A-UVV",
+    "source_slots": 50,
+    "legible_letters": 46,
+    "unknown_slots": [
+     34,
+     41,
+     45,
+     47
+    ],
+    "raw_decryption": "WOBLEIBTABENDMHLDAXGFRVGEROEMFUEN-SELOAR-YLH-U-LAE",
+    "tested_plaintext": "WOBLEIBTABENDMHLDAXGFRVGEROEMFUEN-SELOAR-YLH-U-LAE",
+    "regenerated_ciphertext": "YNGZOWCIRESGVEVKFGCNXDTLIKINLBOYL-NTNYBD-NWK-A-UVV",
+    "disagreements": [],
+    "full_body_byte_match": false,
+    "full_supplied_test_passed": false,
+    "validation": "observed slots only",
+    "body_ascii_sha256": "4d82bfddcb4ef29549cd17adb220089828b7284a7fa7a8e309190fb4baad6549",
+    "replay_ascii_sha256": "4d82bfddcb4ef29549cd17adb220089828b7284a7fa7a8e309190fb4baad6549",
+    "implementations": [
+     "machine.py",
+     "py-enigma 1.0.2"
+    ],
+    "facsimile": "sources/spruch/03071941-087-in.pdf",
+    "facsimile_sha256": "e61641c35220125df30dc0b615c6f9d98e3dbe79d961f27c171ebf45609f78cd"
+   },
+   "proposed_stem": "WOBLEIBTABENDMELDUNGFRAGEROEMFUENFSEQSARMKORPS",
+   "observed_matches_first40": 33,
+   "observed_first40": 39,
+   "conjectural_holes": {
+    "34": {
+     "conditional_plain": "F",
+     "conditional_cipher": "S"
+    },
+    "41": {
+     "conditional_plain": "M",
+     "conditional_cipher": "N"
+    },
+    "45": {
+     "conditional_plain": "P",
+     "conditional_cipher": "F"
+    }
+   },
+   "signature_guesses": [
+    {
+     "conjecture": "WOBLEIBTABENDMELDUNGFRAGEROEMFUENFSEQSARMKORPSXQUX",
+     "encoded": "YNGZOWCIRESGVEXKFBLNXDMLIKINLBOYLSNTMTBDNWKMFBDVLQ",
+     "length": 50,
+     "observed_mismatches": [
+      15,
+      18,
+      19,
+      23,
+      37,
+      38,
+      42,
+      43,
+      44,
+      46,
+      48,
+      49,
+      50
+     ]
+    },
+    {
+     "conjecture": "WOBLEIBTABENDMELDUNGFRAGEROEMFUENFSEQSARMKORPSXQU",
+     "encoded": "YNGZOWCIRESGVEXKFBLNXDMLIKINLBOYLSNTMTBDNWKMFBDVL",
+     "length": 49,
+     "observed_mismatches": [
+      15,
+      18,
+      19,
+      23,
+      37,
+      38,
+      42,
+      43,
+      44,
+      46,
+      48,
+      49
+     ]
+    },
+    {
+     "conjecture": "WOBLEIBTABENDMELDUNGFRAGEROEMFUENFSEQSARMKORPSQU",
+     "encoded": "YNGZOWCIRESGVEXKFBLNXDMLIKINLBOYLSNTMTBDNWKMFBLL",
+     "length": 48,
+     "observed_mismatches": [
+      15,
+      18,
+      19,
+      23,
+      37,
+      38,
+      42,
+      43,
+      44,
+      46,
+      48
+     ]
+    },
+    {
+     "conjecture": "WOBLEIBTABENDMELDUNGFRAGEROEMFUENFSEQSARMKORPSQUX",
+     "encoded": "YNGZOWCIRESGVEXKFBLNXDMLIKINLBOYLSNTMTBDNWKMFBLLH",
+     "length": 49,
+     "observed_mismatches": [
+      15,
+      18,
+      19,
+      23,
+      37,
+      38,
+      42,
+      43,
+      44,
+      46,
+      48,
+      49
+     ]
+    },
+    {
+     "conjecture": "WOBLEIBTABENDMELDUNGFRAGEROEMFUENFSEQSARMKORPSXIBX",
+     "encoded": "YNGZOWCIRESGVEXKFBLNXDMLIKINLBOYLSNTMTBDNWKMFBDWGQ",
+     "length": 50,
+     "observed_mismatches": [
+      15,
+      18,
+      19,
+      23,
+      37,
+      38,
+      42,
+      43,
+      44,
+      46,
+      48,
+      49,
+      50
+     ]
+    },
+    {
+     "conjecture": "WOBLEIBTABENDMELDUNGFRAGEROEMFUENFSEQSARMKORPSXIB",
+     "encoded": "YNGZOWCIRESGVEXKFBLNXDMLIKINLBOYLSNTMTBDNWKMFBDWG",
+     "length": 49,
+     "observed_mismatches": [
+      15,
+      18,
+      19,
+      23,
+      37,
+      38,
+      42,
+      43,
+      44,
+      46,
+      48,
+      49
+     ]
+    },
+    {
+     "conjecture": "WOBLEIBTABENDMELDUNGFRAGEROEMFUENFSEQSARMKORPSQUAB",
+     "encoded": "YNGZOWCIRESGVEXKFBLNXDMLIKINLBOYLSNTMTBDNWKMFBLLVL",
+     "length": 50,
+     "observed_mismatches": [
+      15,
+      18,
+      19,
+      23,
+      37,
+      38,
+      42,
+      43,
+      44,
+      46,
+      48,
+      50
+     ]
+    },
+    {
+     "conjecture": "WOBLEIBTABENDMELDUNGFRAGEROEMFUENFSEQSARMKORPSXABT",
+     "encoded": "YNGZOWCIRESGVEXKFBLNXDMLIKINLBOYLSNTMTBDNWKMFBDPGU",
+     "length": 50,
+     "observed_mismatches": [
+      15,
+      18,
+      19,
+      23,
+      37,
+      38,
+      42,
+      43,
+      44,
+      46,
+      48,
+      49,
+      50
+     ]
+    },
+    {
+     "conjecture": "WOBLEIBTABENDMELDUNGFRAGEROEMFUENFSEQSARMKORPSABTQ",
+     "encoded": "YNGZOWCIRESGVEXKFBLNXDMLIKINLBOYLSNTMTBDNWKMFBVYYX",
+     "length": 50,
+     "observed_mismatches": [
+      15,
+      18,
+      19,
+      23,
+      37,
+      38,
+      42,
+      43,
+      44,
+      46,
+      48,
+      49,
+      50
+     ]
+    },
+    {
+     "conjecture": "WOBLEIBTABENDMELDUNGFRAGEROEMFUENFSEQSARMKORPSXQXX",
+     "encoded": "YNGZOWCIRESGVEXKFBLNXDMLIKINLBOYLSNTMTBDNWKMFBDVHQ",
+     "length": 50,
+     "observed_mismatches": [
+      15,
+      18,
+      19,
+      23,
+      37,
+      38,
+      42,
+      43,
+      44,
+      46,
+      48,
+      49,
+      50
+     ]
+    },
+    {
+     "conjecture": "WOBLEIBTABENDMELDUNGFRAGEROEMFUENFSEQSARMKORPSXXQU",
+     "encoded": "YNGZOWCIRESGVEXKFBLNXDMLIKINLBOYLSNTMTBDNWKMFBDHIT",
+     "length": 50,
+     "observed_mismatches": [
+      15,
+      18,
+      19,
+      23,
+      37,
+      38,
+      42,
+      43,
+      44,
+      46,
+      48,
+      49,
+      50
+     ]
+    }
+   ],
+   "gap_moves": [
+    {
+     "last_ten_cipher": "NWKAUVV---",
+     "last_ten_output": "MKOTDLA---",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      48,
+      49,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKAUV-V--",
+     "last_ten_output": "MKOTDL-Q--",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      47,
+      49,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKAUV--V-",
+     "last_ten_output": "MKOTDL--A-",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      47,
+      48,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKAUV---V",
+     "last_ten_output": "MKOTDL---E",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      47,
+      48,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKAU-VV--",
+     "last_ten_output": "MKOTD-AQ--",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      46,
+      49,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKAU-V-V-",
+     "last_ten_output": "MKOTD-A-A-",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      46,
+      48,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKAU-V--V",
+     "last_ten_output": "MKOTD-A--E",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      46,
+      48,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKAU--VV-",
+     "last_ten_output": "MKOTD--QA-",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      46,
+      47,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKAU--V-V",
+     "last_ten_output": "MKOTD--Q-E",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      46,
+      47,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKAU---VV",
+     "last_ten_output": "MKOTD---AE",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      46,
+      47,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKA-UVV--",
+     "last_ten_output": "MKOT-AAQ--",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      45,
+      49,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKA-UV-V-",
+     "last_ten_output": "MKOT-AA-A-",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      45,
+      48,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKA-UV--V",
+     "last_ten_output": "MKOT-AA--E",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      45,
+      48,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKA-U-VV-",
+     "last_ten_output": "MKOT-A-QA-",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      45,
+      47,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKA-U-V-V",
+     "last_ten_output": "MKOT-A-Q-E",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      45,
+      47,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKA-U--VV",
+     "last_ten_output": "MKOT-A--AE",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      45,
+      47,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKA--UVV-",
+     "last_ten_output": "MKOT--NQA-",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      45,
+      46,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKA--UV-V",
+     "last_ten_output": "MKOT--NQ-E",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      45,
+      46,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKA--U-VV",
+     "last_ten_output": "MKOT--N-AE",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      45,
+      46,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKA---UVV",
+     "last_ten_output": "MKOT---LAE",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      45,
+      46,
+      47
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWK-AUVV--",
+     "last_ten_output": "MKO-BAAQ--",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      44,
+      49,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWK-AUV-V-",
+     "last_ten_output": "MKO-BAA-A-",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      44,
+      48,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWK-AUV--V",
+     "last_ten_output": "MKO-BAA--E",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      44,
+      48,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWK-AU-VV-",
+     "last_ten_output": "MKO-BA-QA-",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      44,
+      47,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWK-AU-V-V",
+     "last_ten_output": "MKO-BA-Q-E",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      44,
+      47,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWK-AU--VV",
+     "last_ten_output": "MKO-BA--AE",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      44,
+      47,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWK-A-UVV-",
+     "last_ten_output": "MKO-B-NQA-",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      44,
+      46,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWK-A-UV-V",
+     "last_ten_output": "MKO-B-NQ-E",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      44,
+      46,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWK-A-U-VV",
+     "last_ten_output": "MKO-B-N-AE",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      44,
+      46,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWK-A--UVV",
+     "last_ten_output": "MKO-B--LAE",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      44,
+      46,
+      47
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWK--AUVV-",
+     "last_ten_output": "MKO--UNQA-",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      44,
+      45,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWK--AUV-V",
+     "last_ten_output": "MKO--UNQ-E",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      44,
+      45,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWK--AU-VV",
+     "last_ten_output": "MKO--UN-AE",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      44,
+      45,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWK--A-UVV",
+     "last_ten_output": "MKO--U-LAE",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      44,
+      45,
+      47
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWK---AUVV",
+     "last_ten_output": "MKO---VLAE",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      44,
+      45,
+      46
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW-KAUVV--",
+     "last_ten_output": "MK-HBAAQ--",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      49,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW-KAUV-V-",
+     "last_ten_output": "MK-HBAA-A-",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      48,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW-KAUV--V",
+     "last_ten_output": "MK-HBAA--E",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      48,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW-KAU-VV-",
+     "last_ten_output": "MK-HBA-QA-",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      47,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW-KAU-V-V",
+     "last_ten_output": "MK-HBA-Q-E",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      47,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW-KAU--VV",
+     "last_ten_output": "MK-HBA--AE",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      47,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW-KA-UVV-",
+     "last_ten_output": "MK-HB-NQA-",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      46,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW-KA-UV-V",
+     "last_ten_output": "MK-HB-NQ-E",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      46,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW-KA-U-VV",
+     "last_ten_output": "MK-HB-N-AE",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      46,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW-KA--UVV",
+     "last_ten_output": "MK-HB--LAE",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      46,
+      47
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW-K-AUVV-",
+     "last_ten_output": "MK-H-UNQA-",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      45,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW-K-AUV-V",
+     "last_ten_output": "MK-H-UNQ-E",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      45,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW-K-AU-VV",
+     "last_ten_output": "MK-H-UN-AE",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      45,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW-K-A-UVV",
+     "last_ten_output": "MK-H-U-LAE",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      45,
+      47
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW-K--AUVV",
+     "last_ten_output": "MK-H--VLAE",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      45,
+      46
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW--KAUVV-",
+     "last_ten_output": "MK--OUNQA-",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      44,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW--KAUV-V",
+     "last_ten_output": "MK--OUNQ-E",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      44,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW--KAU-VV",
+     "last_ten_output": "MK--OUN-AE",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      44,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW--KA-UVV",
+     "last_ten_output": "MK--OU-LAE",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      44,
+      47
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW--K-AUVV",
+     "last_ten_output": "MK--O-VLAE",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      44,
+      46
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW---KAUVV",
+     "last_ten_output": "MK---DVLAE",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      44,
+      45
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-WKAUVV--",
+     "last_ten_output": "M-LHBAAQ--",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      49,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-WKAUV-V-",
+     "last_ten_output": "M-LHBAA-A-",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      48,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-WKAUV--V",
+     "last_ten_output": "M-LHBAA--E",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      48,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-WKAU-VV-",
+     "last_ten_output": "M-LHBA-QA-",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      47,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-WKAU-V-V",
+     "last_ten_output": "M-LHBA-Q-E",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      47,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-WKAU--VV",
+     "last_ten_output": "M-LHBA--AE",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      47,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-WKA-UVV-",
+     "last_ten_output": "M-LHB-NQA-",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      46,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-WKA-UV-V",
+     "last_ten_output": "M-LHB-NQ-E",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      46,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-WKA-U-VV",
+     "last_ten_output": "M-LHB-N-AE",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      46,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-WKA--UVV",
+     "last_ten_output": "M-LHB--LAE",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      46,
+      47
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-WK-AUVV-",
+     "last_ten_output": "M-LH-UNQA-",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      45,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-WK-AUV-V",
+     "last_ten_output": "M-LH-UNQ-E",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      45,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-WK-AU-VV",
+     "last_ten_output": "M-LH-UN-AE",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      45,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-WK-A-UVV",
+     "last_ten_output": "M-LH-U-LAE",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      45,
+      47
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-WK--AUVV",
+     "last_ten_output": "M-LH--VLAE",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      45,
+      46
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-W-KAUVV-",
+     "last_ten_output": "M-L-OUNQA-",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      44,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-W-KAUV-V",
+     "last_ten_output": "M-L-OUNQ-E",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      44,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-W-KAU-VV",
+     "last_ten_output": "M-L-OUN-AE",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      44,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-W-KA-UVV",
+     "last_ten_output": "M-L-OU-LAE",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      44,
+      47
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-W-K-AUVV",
+     "last_ten_output": "M-L-O-VLAE",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      44,
+      46
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-W--KAUVV",
+     "last_ten_output": "M-L--DVLAE",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      44,
+      45
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N--WKAUVV-",
+     "last_ten_output": "M--ZOUNQA-",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      43,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N--WKAUV-V",
+     "last_ten_output": "M--ZOUNQ-E",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      43,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N--WKAU-VV",
+     "last_ten_output": "M--ZOUN-AE",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      43,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N--WKA-UVV",
+     "last_ten_output": "M--ZOU-LAE",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      43,
+      47
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N--WK-AUVV",
+     "last_ten_output": "M--ZO-VLAE",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      43,
+      46
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N--W-KAUVV",
+     "last_ten_output": "M--Z-DVLAE",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      43,
+      45
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N---WKAUVV",
+     "last_ten_output": "M---XDVLAE",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      43,
+      44
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NWKAUVV--",
+     "last_ten_output": "-YLHBAAQ--",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      49,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NWKAUV-V-",
+     "last_ten_output": "-YLHBAA-A-",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      48,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NWKAUV--V",
+     "last_ten_output": "-YLHBAA--E",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      48,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NWKAU-VV-",
+     "last_ten_output": "-YLHBA-QA-",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      47,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NWKAU-V-V",
+     "last_ten_output": "-YLHBA-Q-E",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      47,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NWKAU--VV",
+     "last_ten_output": "-YLHBA--AE",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      47,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NWKA-UVV-",
+     "last_ten_output": "-YLHB-NQA-",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      46,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NWKA-UV-V",
+     "last_ten_output": "-YLHB-NQ-E",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      46,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NWKA-U-VV",
+     "last_ten_output": "-YLHB-N-AE",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      46,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NWKA--UVV",
+     "last_ten_output": "-YLHB--LAE",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      46,
+      47
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NWK-AUVV-",
+     "last_ten_output": "-YLH-UNQA-",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      45,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NWK-AUV-V",
+     "last_ten_output": "-YLH-UNQ-E",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      45,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NWK-AU-VV",
+     "last_ten_output": "-YLH-UN-AE",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      45,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NWK-A-UVV",
+     "last_ten_output": "-YLH-U-LAE",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      45,
+      47
+     ],
+     "is_original": true
+    },
+    {
+     "last_ten_cipher": "-NWK--AUVV",
+     "last_ten_output": "-YLH--VLAE",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      45,
+      46
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NW-KAUVV-",
+     "last_ten_output": "-YL-OUNQA-",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      44,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NW-KAUV-V",
+     "last_ten_output": "-YL-OUNQ-E",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      44,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NW-KAU-VV",
+     "last_ten_output": "-YL-OUN-AE",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      44,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NW-KA-UVV",
+     "last_ten_output": "-YL-OU-LAE",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      44,
+      47
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NW-K-AUVV",
+     "last_ten_output": "-YL-O-VLAE",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      44,
+      46
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NW--KAUVV",
+     "last_ten_output": "-YL--DVLAE",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      44,
+      45
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-N-WKAUVV-",
+     "last_ten_output": "-Y-ZOUNQA-",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      43,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-N-WKAUV-V",
+     "last_ten_output": "-Y-ZOUNQ-E",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      43,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-N-WKAU-VV",
+     "last_ten_output": "-Y-ZOUN-AE",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      43,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-N-WKA-UVV",
+     "last_ten_output": "-Y-ZOU-LAE",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      43,
+      47
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-N-WK-AUVV",
+     "last_ten_output": "-Y-ZO-VLAE",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      43,
+      46
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-N-W-KAUVV",
+     "last_ten_output": "-Y-Z-DVLAE",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      43,
+      45
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-N--WKAUVV",
+     "last_ten_output": "-Y--XDVLAE",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      43,
+      44
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "--NWKAUVV-",
+     "last_ten_output": "--JZOUNQA-",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      42,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "--NWKAUV-V",
+     "last_ten_output": "--JZOUNQ-E",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      42,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "--NWKAU-VV",
+     "last_ten_output": "--JZOUN-AE",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      42,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "--NWKA-UVV",
+     "last_ten_output": "--JZOU-LAE",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      42,
+      47
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "--NWK-AUVV",
+     "last_ten_output": "--JZO-VLAE",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      42,
+      46
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "--NW-KAUVV",
+     "last_ten_output": "--JZ-DVLAE",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      42,
+      45
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "--N-WKAUVV",
+     "last_ten_output": "--J-XDVLAE",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      42,
+      44
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "---NWKAUVV",
+     "last_ten_output": "---IXDVLAE",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      42,
+      43
+     ],
+     "is_original": false
+    }
+   ],
+   "omit41_result": "WOBLEIBTABENDMHLDAXGFRVGEROEMFUEN-SELOARMKO-B-NQA",
+   "cross_date_tests": {
+    "LXACA": {
+     "ind": "OGD PKN",
+     "derived": "JRH",
+     "raw": "WEPEKFRIQNUYWRYKDPKD",
+     "warning": "Cross-date sensitivity only"
+    },
+    "RXPSB": {
+     "ind": "ZDN QMF",
+     "derived": "SYE",
+     "raw": "KAAHECLYXZUTIUXDP-AIPCSGFEBWRTGJUPBPAEUKEUIUQBBIMKKFBVMVRYJRDYOHOTYGLGNKECWQAXQIXGINWBBWYWOBAJQFWOAPBWX-XIQ",
+     "warning": "Cross-date sensitivity only"
+    },
+    "EHSTQ": {
+     "ind": "EFT BEU",
+     "derived": "AHR",
+     "raw": "IBSQLXCCVZBFXCLEFRBXGRVBMLZRNFCMCIBAHNMIKQZOAIYAFDAU",
+     "warning": "Cross-date sensitivity only"
+    }
+   }
+  },
+  {
+   "order": "142",
+   "ring": "QVF",
+   "start": "YHM",
+   "plugs": "BZ CH EW GT IY JO LX MQ PU RV",
+   "original": {
+    "label": "KLJBO",
+    "meaning": "Five-letter system label excluded from rotor stream",
+    "historical_status": "Not determined by replay. Separate provenance and independence check required.",
+    "machine": "Service Enigma I, slow to fast, windows pre-keypress, standard double step",
+    "reflector": "B",
+    "wheels": "I IV II",
+    "ring_letters": "QVF",
+    "ring_numbers": "17 22 06",
+    "stecker": "BZ CH EW GT IY JO LX MQ PU RV",
+    "clear_display": "RGN",
+    "encrypted_indicator": "KUI",
+    "derived_start": "YHM",
+    "tested_start": "YHM",
+    "regenerated_indicator": "KUI",
+    "indicator_match": true,
+    "stored_ciphertext": "YNGZOWCIRESGVEVKFGCNXDTLIKINLBOYL-NTNYBD-NWK-A-UVV",
+    "source_slots": 50,
+    "legible_letters": 46,
+    "unknown_slots": [
+     34,
+     41,
+     45,
+     47
+    ],
+    "raw_decryption": "WOBLEIBTABENDMHLDVXGFRVGEROEMFUEN-SELOAR-YLD-M-EOM",
+    "tested_plaintext": "WOBLEIBTABENDMHLDVXGFRVGEROEMFUEN-SELOAR-YLD-M-EOM",
+    "regenerated_ciphertext": "YNGZOWCIRESGVEVKFGCNXDTLIKINLBOYL-NTNYBD-NWK-A-UVV",
+    "disagreements": [],
+    "full_body_byte_match": false,
+    "full_supplied_test_passed": false,
+    "validation": "observed slots only",
+    "body_ascii_sha256": "4d82bfddcb4ef29549cd17adb220089828b7284a7fa7a8e309190fb4baad6549",
+    "replay_ascii_sha256": "4d82bfddcb4ef29549cd17adb220089828b7284a7fa7a8e309190fb4baad6549",
+    "implementations": [
+     "machine.py",
+     "py-enigma 1.0.2"
+    ],
+    "facsimile": "sources/spruch/03071941-087-in.pdf",
+    "facsimile_sha256": "e61641c35220125df30dc0b615c6f9d98e3dbe79d961f27c171ebf45609f78cd"
+   },
+   "proposed_stem": "WOBLEIBTABENDMELDUNGFRAGEROEMFUENFSEQSARMKORPS",
+   "observed_matches_first40": 33,
+   "observed_first40": 39,
+   "conjectural_holes": {
+    "34": {
+     "conditional_plain": "F",
+     "conditional_cipher": "S"
+    },
+    "41": {
+     "conditional_plain": "M",
+     "conditional_cipher": "N"
+    },
+    "45": {
+     "conditional_plain": "P",
+     "conditional_cipher": "F"
+    }
+   },
+   "signature_guesses": [
+    {
+     "conjecture": "WOBLEIBTABENDMELDUNGFRAGEROEMFUENFSEQSARMKORPSXQUX",
+     "encoded": "YNGZOWCIRESGVEXKFZLNXDMLIKINLBOYLSNTMTBDNWKHFWUKHU",
+     "length": 50,
+     "observed_mismatches": [
+      15,
+      18,
+      19,
+      23,
+      37,
+      38,
+      42,
+      43,
+      44,
+      46,
+      48,
+      49,
+      50
+     ]
+    },
+    {
+     "conjecture": "WOBLEIBTABENDMELDUNGFRAGEROEMFUENFSEQSARMKORPSXQU",
+     "encoded": "YNGZOWCIRESGVEXKFZLNXDMLIKINLBOYLSNTMTBDNWKHFWUKH",
+     "length": 49,
+     "observed_mismatches": [
+      15,
+      18,
+      19,
+      23,
+      37,
+      38,
+      42,
+      43,
+      44,
+      46,
+      48,
+      49
+     ]
+    },
+    {
+     "conjecture": "WOBLEIBTABENDMELDUNGFRAGEROEMFUENFSEQSARMKORPSQU",
+     "encoded": "YNGZOWCIRESGVEXKFZLNXDMLIKINLBOYLSNTMTBDNWKHFWVE",
+     "length": 48,
+     "observed_mismatches": [
+      15,
+      18,
+      19,
+      23,
+      37,
+      38,
+      42,
+      43,
+      44,
+      46,
+      48
+     ]
+    },
+    {
+     "conjecture": "WOBLEIBTABENDMELDUNGFRAGEROEMFUENFSEQSARMKORPSQUX",
+     "encoded": "YNGZOWCIRESGVEXKFZLNXDMLIKINLBOYLSNTMTBDNWKHFWVEY",
+     "length": 49,
+     "observed_mismatches": [
+      15,
+      18,
+      19,
+      23,
+      37,
+      38,
+      42,
+      43,
+      44,
+      46,
+      48,
+      49
+     ]
+    },
+    {
+     "conjecture": "WOBLEIBTABENDMELDUNGFRAGEROEMFUENFSEQSARMKORPSXIBX",
+     "encoded": "YNGZOWCIRESGVEXKFZLNXDMLIKINLBOYLSNTMTBDNWKHFWUSJU",
+     "length": 50,
+     "observed_mismatches": [
+      15,
+      18,
+      19,
+      23,
+      37,
+      38,
+      42,
+      43,
+      44,
+      46,
+      48,
+      49,
+      50
+     ]
+    },
+    {
+     "conjecture": "WOBLEIBTABENDMELDUNGFRAGEROEMFUENFSEQSARMKORPSXIB",
+     "encoded": "YNGZOWCIRESGVEXKFZLNXDMLIKINLBOYLSNTMTBDNWKHFWUSJ",
+     "length": 49,
+     "observed_mismatches": [
+      15,
+      18,
+      19,
+      23,
+      37,
+      38,
+      42,
+      43,
+      44,
+      46,
+      48,
+      49
+     ]
+    },
+    {
+     "conjecture": "WOBLEIBTABENDMELDUNGFRAGEROEMFUENFSEQSARMKORPSQUAB",
+     "encoded": "YNGZOWCIRESGVEXKFZLNXDMLIKINLBOYLSNTMTBDNWKHFWVENG",
+     "length": 50,
+     "observed_mismatches": [
+      15,
+      18,
+      19,
+      23,
+      37,
+      38,
+      42,
+      43,
+      44,
+      46,
+      48,
+      49,
+      50
+     ]
+    },
+    {
+     "conjecture": "WOBLEIBTABENDMELDUNGFRAGEROEMFUENFSEQSARMKORPSXABT",
+     "encoded": "YNGZOWCIRESGVEXKFZLNXDMLIKINLBOYLSNTMTBDNWKHFWUVJY",
+     "length": 50,
+     "observed_mismatches": [
+      15,
+      18,
+      19,
+      23,
+      37,
+      38,
+      42,
+      43,
+      44,
+      46,
+      48,
+      49,
+      50
+     ]
+    },
+    {
+     "conjecture": "WOBLEIBTABENDMELDUNGFRAGEROEMFUENFSEQSARMKORPSABTQ",
+     "encoded": "YNGZOWCIRESGVEXKFZLNXDMLIKINLBOYLSNTMTBDNWKHFWGOQW",
+     "length": 50,
+     "observed_mismatches": [
+      15,
+      18,
+      19,
+      23,
+      37,
+      38,
+      42,
+      43,
+      44,
+      46,
+      48,
+      49,
+      50
+     ]
+    },
+    {
+     "conjecture": "WOBLEIBTABENDMELDUNGFRAGEROEMFUENFSEQSARMKORPSXQXX",
+     "encoded": "YNGZOWCIRESGVEXKFZLNXDMLIKINLBOYLSNTMTBDNWKHFWUKYU",
+     "length": 50,
+     "observed_mismatches": [
+      15,
+      18,
+      19,
+      23,
+      37,
+      38,
+      42,
+      43,
+      44,
+      46,
+      48,
+      49,
+      50
+     ]
+    },
+    {
+     "conjecture": "WOBLEIBTABENDMELDUNGFRAGEROEMFUENFSEQSARMKORPSXXQU",
+     "encoded": "YNGZOWCIRESGVEXKFZLNXDMLIKINLBOYLSNTMTBDNWKHFWUNTX",
+     "length": 50,
+     "observed_mismatches": [
+      15,
+      18,
+      19,
+      23,
+      37,
+      38,
+      42,
+      43,
+      44,
+      46,
+      48,
+      49,
+      50
+     ]
+    }
+   ],
+   "gap_moves": [
+    {
+     "last_ten_cipher": "NWKAUVV---",
+     "last_ten_output": "MKOGDQQ---",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      48,
+      49,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKAUV-V--",
+     "last_ten_output": "MKOGDQ-A--",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      47,
+      49,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKAUV--V-",
+     "last_ten_output": "MKOGDQ--O-",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      47,
+      48,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKAUV---V",
+     "last_ten_output": "MKOGDQ---M",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      47,
+      48,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKAU-VV--",
+     "last_ten_output": "MKOGD-QA--",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      46,
+      49,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKAU-V-V-",
+     "last_ten_output": "MKOGD-Q-O-",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      46,
+      48,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKAU-V--V",
+     "last_ten_output": "MKOGD-Q--M",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      46,
+      48,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKAU--VV-",
+     "last_ten_output": "MKOGD--AO-",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      46,
+      47,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKAU--V-V",
+     "last_ten_output": "MKOGD--A-M",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      46,
+      47,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKAU---VV",
+     "last_ten_output": "MKOGD---OM",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      46,
+      47,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKA-UVV--",
+     "last_ten_output": "MKOG-EQA--",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      45,
+      49,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKA-UV-V-",
+     "last_ten_output": "MKOG-EQ-O-",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      45,
+      48,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKA-UV--V",
+     "last_ten_output": "MKOG-EQ--M",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      45,
+      48,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKA-U-VV-",
+     "last_ten_output": "MKOG-E-AO-",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      45,
+      47,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKA-U-V-V",
+     "last_ten_output": "MKOG-E-A-M",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      45,
+      47,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKA-U--VV",
+     "last_ten_output": "MKOG-E--OM",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      45,
+      47,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKA--UVV-",
+     "last_ten_output": "MKOG--XAO-",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      45,
+      46,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKA--UV-V",
+     "last_ten_output": "MKOG--XA-M",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      45,
+      46,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKA--U-VV",
+     "last_ten_output": "MKOG--X-OM",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      45,
+      46,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWKA---UVV",
+     "last_ten_output": "MKOG---EOM",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      45,
+      46,
+      47
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWK-AUVV--",
+     "last_ten_output": "MKO-BEQA--",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      44,
+      49,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWK-AUV-V-",
+     "last_ten_output": "MKO-BEQ-O-",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      44,
+      48,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWK-AUV--V",
+     "last_ten_output": "MKO-BEQ--M",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      44,
+      48,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWK-AU-VV-",
+     "last_ten_output": "MKO-BE-AO-",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      44,
+      47,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWK-AU-V-V",
+     "last_ten_output": "MKO-BE-A-M",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      44,
+      47,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWK-AU--VV",
+     "last_ten_output": "MKO-BE--OM",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      44,
+      47,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWK-A-UVV-",
+     "last_ten_output": "MKO-B-XAO-",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      44,
+      46,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWK-A-UV-V",
+     "last_ten_output": "MKO-B-XA-M",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      44,
+      46,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWK-A-U-VV",
+     "last_ten_output": "MKO-B-X-OM",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      44,
+      46,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWK-A--UVV",
+     "last_ten_output": "MKO-B--EOM",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      44,
+      46,
+      47
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWK--AUVV-",
+     "last_ten_output": "MKO--MXAO-",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      44,
+      45,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWK--AUV-V",
+     "last_ten_output": "MKO--MXA-M",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      44,
+      45,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWK--AU-VV",
+     "last_ten_output": "MKO--MX-OM",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      44,
+      45,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWK--A-UVV",
+     "last_ten_output": "MKO--M-EOM",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      44,
+      45,
+      47
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NWK---AUVV",
+     "last_ten_output": "MKO---GEOM",
+     "known_MKORPS_matches": 3,
+     "holes": [
+      44,
+      45,
+      46
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW-KAUVV--",
+     "last_ten_output": "MK-DBEQA--",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      49,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW-KAUV-V-",
+     "last_ten_output": "MK-DBEQ-O-",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      48,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW-KAUV--V",
+     "last_ten_output": "MK-DBEQ--M",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      48,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW-KAU-VV-",
+     "last_ten_output": "MK-DBE-AO-",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      47,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW-KAU-V-V",
+     "last_ten_output": "MK-DBE-A-M",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      47,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW-KAU--VV",
+     "last_ten_output": "MK-DBE--OM",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      47,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW-KA-UVV-",
+     "last_ten_output": "MK-DB-XAO-",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      46,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW-KA-UV-V",
+     "last_ten_output": "MK-DB-XA-M",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      46,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW-KA-U-VV",
+     "last_ten_output": "MK-DB-X-OM",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      46,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW-KA--UVV",
+     "last_ten_output": "MK-DB--EOM",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      46,
+      47
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW-K-AUVV-",
+     "last_ten_output": "MK-D-MXAO-",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      45,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW-K-AUV-V",
+     "last_ten_output": "MK-D-MXA-M",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      45,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW-K-AU-VV",
+     "last_ten_output": "MK-D-MX-OM",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      45,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW-K-A-UVV",
+     "last_ten_output": "MK-D-M-EOM",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      45,
+      47
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW-K--AUVV",
+     "last_ten_output": "MK-D--GEOM",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      45,
+      46
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW--KAUVV-",
+     "last_ten_output": "MK--OMXAO-",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      44,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW--KAUV-V",
+     "last_ten_output": "MK--OMXA-M",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      44,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW--KAU-VV",
+     "last_ten_output": "MK--OMX-OM",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      44,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW--KA-UVV",
+     "last_ten_output": "MK--OM-EOM",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      44,
+      47
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW--K-AUVV",
+     "last_ten_output": "MK--O-GEOM",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      44,
+      46
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "NW---KAUVV",
+     "last_ten_output": "MK---XGEOM",
+     "known_MKORPS_matches": 2,
+     "holes": [
+      43,
+      44,
+      45
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-WKAUVV--",
+     "last_ten_output": "M-LDBEQA--",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      49,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-WKAUV-V-",
+     "last_ten_output": "M-LDBEQ-O-",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      48,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-WKAUV--V",
+     "last_ten_output": "M-LDBEQ--M",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      48,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-WKAU-VV-",
+     "last_ten_output": "M-LDBE-AO-",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      47,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-WKAU-V-V",
+     "last_ten_output": "M-LDBE-A-M",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      47,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-WKAU--VV",
+     "last_ten_output": "M-LDBE--OM",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      47,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-WKA-UVV-",
+     "last_ten_output": "M-LDB-XAO-",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      46,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-WKA-UV-V",
+     "last_ten_output": "M-LDB-XA-M",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      46,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-WKA-U-VV",
+     "last_ten_output": "M-LDB-X-OM",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      46,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-WKA--UVV",
+     "last_ten_output": "M-LDB--EOM",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      46,
+      47
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-WK-AUVV-",
+     "last_ten_output": "M-LD-MXAO-",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      45,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-WK-AUV-V",
+     "last_ten_output": "M-LD-MXA-M",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      45,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-WK-AU-VV",
+     "last_ten_output": "M-LD-MX-OM",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      45,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-WK-A-UVV",
+     "last_ten_output": "M-LD-M-EOM",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      45,
+      47
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-WK--AUVV",
+     "last_ten_output": "M-LD--GEOM",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      45,
+      46
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-W-KAUVV-",
+     "last_ten_output": "M-L-OMXAO-",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      44,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-W-KAUV-V",
+     "last_ten_output": "M-L-OMXA-M",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      44,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-W-KAU-VV",
+     "last_ten_output": "M-L-OMX-OM",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      44,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-W-KA-UVV",
+     "last_ten_output": "M-L-OM-EOM",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      44,
+      47
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-W-K-AUVV",
+     "last_ten_output": "M-L-O-GEOM",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      44,
+      46
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N-W--KAUVV",
+     "last_ten_output": "M-L--XGEOM",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      44,
+      45
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N--WKAUVV-",
+     "last_ten_output": "M--POMXAO-",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      43,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N--WKAUV-V",
+     "last_ten_output": "M--POMXA-M",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      43,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N--WKAU-VV",
+     "last_ten_output": "M--POMX-OM",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      43,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N--WKA-UVV",
+     "last_ten_output": "M--POM-EOM",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      43,
+      47
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N--WK-AUVV",
+     "last_ten_output": "M--PO-GEOM",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      43,
+      46
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N--W-KAUVV",
+     "last_ten_output": "M--P-XGEOM",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      43,
+      45
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "N---WKAUVV",
+     "last_ten_output": "M---XXGEOM",
+     "known_MKORPS_matches": 1,
+     "holes": [
+      42,
+      43,
+      44
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NWKAUVV--",
+     "last_ten_output": "-YLDBEQA--",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      49,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NWKAUV-V-",
+     "last_ten_output": "-YLDBEQ-O-",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      48,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NWKAUV--V",
+     "last_ten_output": "-YLDBEQ--M",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      48,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NWKAU-VV-",
+     "last_ten_output": "-YLDBE-AO-",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      47,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NWKAU-V-V",
+     "last_ten_output": "-YLDBE-A-M",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      47,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NWKAU--VV",
+     "last_ten_output": "-YLDBE--OM",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      47,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NWKA-UVV-",
+     "last_ten_output": "-YLDB-XAO-",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      46,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NWKA-UV-V",
+     "last_ten_output": "-YLDB-XA-M",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      46,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NWKA-U-VV",
+     "last_ten_output": "-YLDB-X-OM",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      46,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NWKA--UVV",
+     "last_ten_output": "-YLDB--EOM",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      46,
+      47
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NWK-AUVV-",
+     "last_ten_output": "-YLD-MXAO-",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      45,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NWK-AUV-V",
+     "last_ten_output": "-YLD-MXA-M",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      45,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NWK-AU-VV",
+     "last_ten_output": "-YLD-MX-OM",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      45,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NWK-A-UVV",
+     "last_ten_output": "-YLD-M-EOM",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      45,
+      47
+     ],
+     "is_original": true
+    },
+    {
+     "last_ten_cipher": "-NWK--AUVV",
+     "last_ten_output": "-YLD--GEOM",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      45,
+      46
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NW-KAUVV-",
+     "last_ten_output": "-YL-OMXAO-",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      44,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NW-KAUV-V",
+     "last_ten_output": "-YL-OMXA-M",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      44,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NW-KAU-VV",
+     "last_ten_output": "-YL-OMX-OM",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      44,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NW-KA-UVV",
+     "last_ten_output": "-YL-OM-EOM",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      44,
+      47
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NW-K-AUVV",
+     "last_ten_output": "-YL-O-GEOM",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      44,
+      46
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-NW--KAUVV",
+     "last_ten_output": "-YL--XGEOM",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      44,
+      45
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-N-WKAUVV-",
+     "last_ten_output": "-Y-POMXAO-",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      43,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-N-WKAUV-V",
+     "last_ten_output": "-Y-POMXA-M",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      43,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-N-WKAU-VV",
+     "last_ten_output": "-Y-POMX-OM",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      43,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-N-WKA-UVV",
+     "last_ten_output": "-Y-POM-EOM",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      43,
+      47
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-N-WK-AUVV",
+     "last_ten_output": "-Y-PO-GEOM",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      43,
+      46
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-N-W-KAUVV",
+     "last_ten_output": "-Y-P-XGEOM",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      43,
+      45
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "-N--WKAUVV",
+     "last_ten_output": "-Y--XXGEOM",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      43,
+      44
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "--NWKAUVV-",
+     "last_ten_output": "--JPOMXAO-",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      42,
+      50
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "--NWKAUV-V",
+     "last_ten_output": "--JPOMXA-M",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      42,
+      49
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "--NWKAU-VV",
+     "last_ten_output": "--JPOMX-OM",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      42,
+      48
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "--NWKA-UVV",
+     "last_ten_output": "--JPOM-EOM",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      42,
+      47
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "--NWK-AUVV",
+     "last_ten_output": "--JPO-GEOM",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      42,
+      46
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "--NW-KAUVV",
+     "last_ten_output": "--JP-XGEOM",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      42,
+      45
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "--N-WKAUVV",
+     "last_ten_output": "--J-XXGEOM",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      42,
+      44
+     ],
+     "is_original": false
+    },
+    {
+     "last_ten_cipher": "---NWKAUVV",
+     "last_ten_output": "---XXXGEOM",
+     "known_MKORPS_matches": 0,
+     "holes": [
+      41,
+      42,
+      43
+     ],
+     "is_original": false
+    }
+   ],
+   "omit41_result": "WOBLEIBTABENDMHLDVXGFRVGEROEMFUEN-SELOARMKO-B-XAO",
+   "cross_date_tests": {
+    "LXACA": {
+     "ind": "OGD PKN",
+     "derived": "ILX",
+     "raw": "APBDIGTPTMLWVLWJBHPP",
+     "warning": "Cross-date sensitivity only"
+    },
+    "RXPSB": {
+     "ind": "ZDN QMF",
+     "derived": "JPA",
+     "raw": "VNIBSBMWMZUCQITHY-QCYCIQHDHJIHTOBBOKRVDUCBTOZTWGLRRJZOYOMRTNFMOUCUQXBWNPLUMMYDHUCBQFWAEKXGODXIXZJWGWMTJ-EVJ",
+     "warning": "Cross-date sensitivity only"
+    },
+    "EHSTQ": {
+     "ind": "EFT BEU",
+     "derived": "ASB",
+     "raw": "RXPSMPTLRSKRAWTMNCNFXJGFZLOWOWMHXFASJSDWKUNYWUGDRWBH",
+     "warning": "Cross-date sensitivity only"
+    }
+   }
+  }
+ ]
+}

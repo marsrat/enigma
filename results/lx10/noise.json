@@ -1,0 +1,1597 @@
+{
+ "matches": 37,
+ "unique": 32,
+ "ranked": [
+  {
+   "raw": "WKBLEIBTTALESMEIDUNG",
+   "correct": 17,
+   "wrong": 3,
+   "log_gain": -0.6616,
+   "edits": [
+    [
+     2,
+     "O",
+     "K",
+     "A",
+     "I",
+     1,
+     0.611
+    ],
+    [
+     11,
+     "G",
+     "L",
+     "Y",
+     "H",
+     3,
+     -0.858
+    ],
+    [
+     16,
+     "L",
+     "I",
+     "A",
+     "X",
+     2,
+     -0.414
+    ]
+   ],
+   "conditional_score": 46.3895,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "421",
+   "ring": "YIK",
+   "start": "QQS",
+   "plugs": "AV BO DK EH IP JW LN MR QS UZ"
+  },
+  {
+   "raw": "WOGLEIBTTAGVSMBLAUNG",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": 1.6264,
+   "edits": [
+    [
+     3,
+     "B",
+     "G",
+     "Y",
+     "X",
+     1,
+     0.915
+    ],
+    [
+     12,
+     "E",
+     "V",
+     "X",
+     "B",
+     1,
+     0.489
+    ],
+    [
+     15,
+     "E",
+     "B",
+     "I",
+     "K",
+     2,
+     -0.181
+    ],
+    [
+     17,
+     "D",
+     "A",
+     "N",
+     "R",
+     1,
+     0.403
+    ]
+   ],
+   "conditional_score": 43.7241,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "314",
+   "ring": "AHK",
+   "start": "JJC",
+   "plugs": "AQ DZ EM FO GY HP IS LX NW UV"
+  },
+  {
+   "raw": "WMBLDIBTIAGESMGLDUNG",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": 1.5036,
+   "edits": [
+    [
+     2,
+     "O",
+     "M",
+     "D",
+     "I",
+     1,
+     0.328
+    ],
+    [
+     5,
+     "E",
+     "D",
+     "M",
+     "G",
+     1,
+     0.683
+    ],
+    [
+     9,
+     "T",
+     "I",
+     "X",
+     "K",
+     1,
+     0.971
+    ],
+    [
+     15,
+     "E",
+     "G",
+     "W",
+     "K",
+     2,
+     -0.478
+    ]
+   ],
+   "conditional_score": 43.6013,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "342",
+   "ring": "IGL",
+   "start": "LGA",
+   "plugs": "AY BD CL EN FO GP JK MV RW TX"
+  },
+  {
+   "raw": "WJBLEEBTTAGESMELZUNF",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": 1.4248,
+   "edits": [
+    [
+     2,
+     "O",
+     "J",
+     "U",
+     "I",
+     1,
+     0.799
+    ],
+    [
+     6,
+     "I",
+     "E",
+     "R",
+     "N",
+     1,
+     0.269
+    ],
+    [
+     17,
+     "D",
+     "Z",
+     "Q",
+     "R",
+     2,
+     -0.304
+    ],
+    [
+     20,
+     "G",
+     "F",
+     "X",
+     "U",
+     1,
+     0.661
+    ]
+   ],
+   "conditional_score": 43.5224,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "315",
+   "ring": "RWB",
+   "start": "CWV",
+   "plugs": "AU CG DE FZ HT IL KQ NW PX RS"
+  },
+  {
+   "raw": "WOBLEIVTUAGEZMELDTNG",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": 0.9257,
+   "edits": [
+    [
+     7,
+     "B",
+     "V",
+     "Z",
+     "Q",
+     1,
+     0.792
+    ],
+    [
+     9,
+     "T",
+     "U",
+     "Z",
+     "K",
+     2,
+     -0.154
+    ],
+    [
+     13,
+     "S",
+     "Z",
+     "W",
+     "P",
+     1,
+     0.416
+    ],
+    [
+     18,
+     "U",
+     "T",
+     "M",
+     "L",
+     3,
+     -0.128
+    ]
+   ],
+   "conditional_score": 43.0234,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "243",
+   "ring": "HAG",
+   "start": "JDR",
+   "plugs": "AS BE CD FR GO IV JL TY UW XZ"
+  },
+  {
+   "raw": "WOBLEHBTTYGHSIELDUNG",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": 0.6923,
+   "edits": [
+    [
+     6,
+     "I",
+     "H",
+     "K",
+     "N",
+     1,
+     0.441
+    ],
+    [
+     10,
+     "A",
+     "Y",
+     "J",
+     "O",
+     1,
+     1.015
+    ],
+    [
+     12,
+     "E",
+     "H",
+     "L",
+     "B",
+     2,
+     -0.461
+    ],
+    [
+     14,
+     "M",
+     "I",
+     "Z",
+     "N",
+     2,
+     -0.302
+    ]
+   ],
+   "conditional_score": 42.7899,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "153",
+   "ring": "HUN",
+   "start": "FWD",
+   "plugs": "AT BM CZ EW HU IP JS KQ OX RY"
+  },
+  {
+   "raw": "WOBSEIBTTAGKSBGLDUNG",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": 0.6157,
+   "edits": [
+    [
+     4,
+     "L",
+     "S",
+     "M",
+     "A",
+     1,
+     0.501
+    ],
+    [
+     12,
+     "E",
+     "K",
+     "Z",
+     "B",
+     1,
+     0.702
+    ],
+    [
+     14,
+     "M",
+     "B",
+     "Z",
+     "N",
+     2,
+     -0.307
+    ],
+    [
+     15,
+     "E",
+     "G",
+     "V",
+     "K",
+     2,
+     -0.28
+    ]
+   ],
+   "conditional_score": 42.7133,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "415",
+   "ring": "RYX",
+   "start": "BDX",
+   "plugs": "AB CL DE GX IY KO NP QU SZ TW"
+  },
+  {
+   "raw": "WOBVEIOTTDGESMELDUJG",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": 0.1997,
+   "edits": [
+    [
+     4,
+     "L",
+     "V",
+     "Z",
+     "A",
+     3,
+     -0.826
+    ],
+    [
+     7,
+     "B",
+     "O",
+     "X",
+     "Q",
+     1,
+     0.487
+    ],
+    [
+     10,
+     "A",
+     "D",
+     "M",
+     "O",
+     1,
+     0.547
+    ],
+    [
+     19,
+     "N",
+     "J",
+     "G",
+     "F",
+     2,
+     -0.008
+    ]
+   ],
+   "conditional_score": 42.2973,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "315",
+   "ring": "BZW",
+   "start": "SGD",
+   "plugs": "AB CO DU FN GZ HV IM JT LR XY"
+  },
+  {
+   "raw": "WOBBEIBTTAGESMFLGUTG",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": -0.1929,
+   "edits": [
+    [
+     4,
+     "L",
+     "B",
+     "R",
+     "A",
+     1,
+     0.273
+    ],
+    [
+     15,
+     "E",
+     "F",
+     "W",
+     "K",
+     2,
+     -0.288
+    ],
+    [
+     17,
+     "D",
+     "G",
+     "C",
+     "R",
+     1,
+     0.507
+    ],
+    [
+     19,
+     "N",
+     "T",
+     "E",
+     "F",
+     3,
+     -0.685
+    ]
+   ],
+   "conditional_score": 41.9047,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "241",
+   "ring": "VJT",
+   "start": "ZLF",
+   "plugs": "AO BQ CX DF EN HR IV JZ KP LY"
+  },
+  {
+   "raw": "JKBLEIBTTALESMEIDUNG",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": -0.2251,
+   "edits": [
+    [
+     1,
+     "W",
+     "J",
+     "G",
+     "Z",
+     1,
+     0.436
+    ],
+    [
+     2,
+     "O",
+     "K",
+     "A",
+     "I",
+     1,
+     0.611
+    ],
+    [
+     11,
+     "G",
+     "L",
+     "Y",
+     "H",
+     3,
+     -0.858
+    ],
+    [
+     16,
+     "L",
+     "I",
+     "A",
+     "X",
+     2,
+     -0.414
+    ]
+   ],
+   "conditional_score": 41.8725,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "421",
+   "ring": "YIK",
+   "start": "QQS",
+   "plugs": "AV BO CW DK EH IP LN MR QS UZ"
+  },
+  {
+   "raw": "WOBLEIBTYNGESMETDUNZ",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": -0.2686,
+   "edits": [
+    [
+     9,
+     "T",
+     "Y",
+     "Z",
+     "K",
+     2,
+     -0.361
+    ],
+    [
+     10,
+     "A",
+     "N",
+     "J",
+     "O",
+     1,
+     0.932
+    ],
+    [
+     16,
+     "L",
+     "T",
+     "W",
+     "X",
+     2,
+     -0.421
+    ],
+    [
+     20,
+     "G",
+     "Z",
+     "D",
+     "U",
+     2,
+     -0.419
+    ]
+   ],
+   "conditional_score": 41.829,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "152",
+   "ring": "ISY",
+   "start": "TTK",
+   "plugs": "BD CR EH FT IZ JU LX MP QY VW"
+  },
+  {
+   "raw": "WOBLEBBTUXGESMEVDUNG",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": -0.3629,
+   "edits": [
+    [
+     6,
+     "I",
+     "B",
+     "O",
+     "N",
+     2,
+     -0.354
+    ],
+    [
+     9,
+     "T",
+     "U",
+     "D",
+     "K",
+     1,
+     0.391
+    ],
+    [
+     10,
+     "A",
+     "X",
+     "L",
+     "O",
+     3,
+     -0.784
+    ],
+    [
+     16,
+     "L",
+     "V",
+     "D",
+     "X",
+     1,
+     0.384
+    ]
+   ],
+   "conditional_score": 41.7348,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "452",
+   "ring": "LDK",
+   "start": "MBP",
+   "plugs": "AN CO EJ GP HZ IW KS LY MT RU"
+  },
+  {
+   "raw": "AOBLEXBTTAQESMEWDUNG",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": -0.4443,
+   "edits": [
+    [
+     1,
+     "W",
+     "A",
+     "T",
+     "Z",
+     3,
+     -0.148
+    ],
+    [
+     6,
+     "I",
+     "X",
+     "W",
+     "N",
+     2,
+     -0.556
+    ],
+    [
+     11,
+     "G",
+     "Q",
+     "N",
+     "H",
+     3,
+     -0.124
+    ],
+    [
+     16,
+     "L",
+     "W",
+     "D",
+     "X",
+     1,
+     0.384
+    ]
+   ],
+   "conditional_score": 41.6533,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "534",
+   "ring": "EPZ",
+   "start": "ENU",
+   "plugs": "BX CQ DO ET FS GN HU IY MR PV"
+  },
+  {
+   "raw": "YKBLEIBTTALESMEIDUNG",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": -0.6328,
+   "edits": [
+    [
+     1,
+     "W",
+     "Y",
+     "O",
+     "Z",
+     2,
+     -0.357
+    ],
+    [
+     2,
+     "O",
+     "K",
+     "A",
+     "I",
+     1,
+     0.611
+    ],
+    [
+     11,
+     "G",
+     "L",
+     "J",
+     "H",
+     3,
+     -0.472
+    ],
+    [
+     16,
+     "L",
+     "I",
+     "A",
+     "X",
+     2,
+     -0.414
+    ]
+   ],
+   "conditional_score": 41.4649,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "421",
+   "ring": "YIK",
+   "start": "QQS",
+   "plugs": "AV BO DK EH IP JY LN MR QS UZ"
+  },
+  {
+   "raw": "WYBYXMBTTAGESMELDUNG",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": -0.6692,
+   "edits": [
+    [
+     2,
+     "O",
+     "Y",
+     "L",
+     "I",
+     2,
+     -0.428
+    ],
+    [
+     4,
+     "L",
+     "Y",
+     "O",
+     "A",
+     2,
+     -0.472
+    ],
+    [
+     5,
+     "E",
+     "X",
+     "F",
+     "G",
+     2,
+     -0.069
+    ],
+    [
+     6,
+     "I",
+     "M",
+     "D",
+     "N",
+     1,
+     0.3
+    ]
+   ],
+   "conditional_score": 41.4285,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "245",
+   "ring": "JPM",
+   "start": "EZM",
+   "plugs": "AH CL EX FO GV IR JP MT NS QZ"
+  },
+  {
+   "raw": "WOBOERBTTWXESMELDUNG",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": -0.7321,
+   "edits": [
+    [
+     4,
+     "L",
+     "O",
+     "M",
+     "A",
+     1,
+     0.539
+    ],
+    [
+     6,
+     "I",
+     "R",
+     "H",
+     "N",
+     3,
+     -0.051
+    ],
+    [
+     10,
+     "A",
+     "W",
+     "Z",
+     "O",
+     2,
+     -0.133
+    ],
+    [
+     11,
+     "G",
+     "X",
+     "M",
+     "H",
+     4,
+     -1.087
+    ]
+   ],
+   "conditional_score": 41.3655,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "231",
+   "ring": "LXP",
+   "start": "IQI",
+   "plugs": "AN CW DJ EU GH IS KX LQ MP RT"
+  },
+  {
+   "raw": "DOBLEIBTTAMLSMELDUNX",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": -0.7333,
+   "edits": [
+    [
+     1,
+     "W",
+     "D",
+     "A",
+     "Z",
+     3,
+     -0.811
+    ],
+    [
+     11,
+     "G",
+     "M",
+     "X",
+     "H",
+     2,
+     -0.478
+    ],
+    [
+     12,
+     "E",
+     "L",
+     "H",
+     "B",
+     1,
+     0.985
+    ],
+    [
+     20,
+     "G",
+     "X",
+     "P",
+     "U",
+     2,
+     -0.429
+    ]
+   ],
+   "conditional_score": 41.3643,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "215",
+   "ring": "ULA",
+   "start": "ZYA",
+   "plugs": "BX DS EW FH GM IV JK NZ OY QR"
+  },
+  {
+   "raw": "WOBSHIBTTAGENMELDYNG",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": -0.7512,
+   "edits": [
+    [
+     4,
+     "L",
+     "S",
+     "M",
+     "A",
+     1,
+     0.501
+    ],
+    [
+     5,
+     "E",
+     "H",
+     "K",
+     "G",
+     2,
+     -0.602
+    ],
+    [
+     13,
+     "S",
+     "N",
+     "R",
+     "P",
+     1,
+     0.28
+    ],
+    [
+     18,
+     "U",
+     "Y",
+     "T",
+     "L",
+     3,
+     -0.931
+    ]
+   ],
+   "conditional_score": 41.3465,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "453",
+   "ring": "GGA",
+   "start": "ZUO",
+   "plugs": "AW BT CO EI FV GH KM LR NQ SU"
+  },
+  {
+   "raw": "WOVLEXBTTAGESMELIUNX",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": -0.7995,
+   "edits": [
+    [
+     3,
+     "B",
+     "V",
+     "I",
+     "X",
+     2,
+     -0.201
+    ],
+    [
+     6,
+     "I",
+     "X",
+     "Q",
+     "N",
+     2,
+     -0.407
+    ],
+    [
+     17,
+     "D",
+     "I",
+     "X",
+     "R",
+     3,
+     -0.968
+    ],
+    [
+     20,
+     "G",
+     "X",
+     "A",
+     "U",
+     1,
+     0.777
+    ]
+   ],
+   "conditional_score": 41.2982,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "135",
+   "ring": "BHB",
+   "start": "UYY",
+   "plugs": "BF CY EW HT IU JX KM LZ OS RV"
+  },
+  {
+   "raw": "QOALEIBTTAGESMEIDENG",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": -0.8723,
+   "edits": [
+    [
+     1,
+     "W",
+     "Q",
+     "K",
+     "Z",
+     2,
+     -0.229
+    ],
+    [
+     3,
+     "B",
+     "A",
+     "V",
+     "X",
+     1,
+     0.84
+    ],
+    [
+     16,
+     "L",
+     "I",
+     "R",
+     "X",
+     3,
+     -0.978
+    ],
+    [
+     18,
+     "U",
+     "E",
+     "I",
+     "L",
+     2,
+     -0.505
+    ]
+   ],
+   "conditional_score": 41.2253,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "142",
+   "ring": "HVG",
+   "start": "MHG",
+   "plugs": "AM CY DV EN FL GP JZ OS QW TX"
+  },
+  {
+   "raw": "HOBLEIBKTVGESXELDUNG",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": -0.9485,
+   "edits": [
+    [
+     1,
+     "W",
+     "H",
+     "O",
+     "Z",
+     2,
+     -0.461
+    ],
+    [
+     8,
+     "T",
+     "K",
+     "W",
+     "R",
+     1,
+     0.425
+    ],
+    [
+     10,
+     "A",
+     "V",
+     "X",
+     "O",
+     2,
+     -0.483
+    ],
+    [
+     14,
+     "M",
+     "X",
+     "F",
+     "N",
+     2,
+     -0.429
+    ]
+   ],
+   "conditional_score": 41.1492,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "143",
+   "ring": "RSZ",
+   "start": "FZQ",
+   "plugs": "CE DN FV GQ HW JR KL PZ SY TU"
+  },
+  {
+   "raw": "WOBLEIBTTVTESXELCUNG",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": -1.0787,
+   "edits": [
+    [
+     10,
+     "A",
+     "V",
+     "X",
+     "O",
+     2,
+     -0.483
+    ],
+    [
+     11,
+     "G",
+     "T",
+     "W",
+     "H",
+     3,
+     -0.75
+    ],
+    [
+     14,
+     "M",
+     "X",
+     "R",
+     "N",
+     1,
+     0.266
+    ],
+    [
+     17,
+     "D",
+     "C",
+     "M",
+     "R",
+     2,
+     -0.111
+    ]
+   ],
+   "conditional_score": 41.019,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "143",
+   "ring": "RSZ",
+   "start": "FZQ",
+   "plugs": "CE DN FV GQ HR JM KL PZ SY TU"
+  },
+  {
+   "raw": "CKBLEIBTTALESMEIDUNG",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": -1.115,
+   "edits": [
+    [
+     1,
+     "W",
+     "C",
+     "O",
+     "Z",
+     2,
+     -0.453
+    ],
+    [
+     2,
+     "O",
+     "K",
+     "A",
+     "I",
+     1,
+     0.611
+    ],
+    [
+     11,
+     "G",
+     "L",
+     "Y",
+     "H",
+     3,
+     -0.858
+    ],
+    [
+     16,
+     "L",
+     "I",
+     "A",
+     "X",
+     2,
+     -0.414
+    ]
+   ],
+   "conditional_score": 40.9826,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "421",
+   "ring": "YIK",
+   "start": "QQS",
+   "plugs": "AV BO CJ DK EH IP LN MR QS UZ"
+  },
+  {
+   "raw": "WOBLEIBTTGTEHMELDUKG",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": -1.1915,
+   "edits": [
+    [
+     10,
+     "A",
+     "G",
+     "S",
+     "O",
+     3,
+     -1.043
+    ],
+    [
+     11,
+     "G",
+     "T",
+     "O",
+     "H",
+     4,
+     -0.875
+    ],
+    [
+     13,
+     "S",
+     "H",
+     "R",
+     "P",
+     1,
+     0.279
+    ],
+    [
+     19,
+     "N",
+     "K",
+     "R",
+     "F",
+     1,
+     0.446
+    ]
+   ],
+   "conditional_score": 40.9061,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "425",
+   "ring": "YOI",
+   "start": "XYU",
+   "plugs": "BH CY DQ FR GX IW KU LZ OP ST"
+  },
+  {
+   "raw": "TOALEIBTTAGESMEIDENG",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": -1.2388,
+   "edits": [
+    [
+     1,
+     "W",
+     "T",
+     "K",
+     "Z",
+     2,
+     -0.595
+    ],
+    [
+     3,
+     "B",
+     "A",
+     "V",
+     "X",
+     1,
+     0.84
+    ],
+    [
+     16,
+     "L",
+     "I",
+     "R",
+     "X",
+     3,
+     -0.978
+    ],
+    [
+     18,
+     "U",
+     "E",
+     "I",
+     "L",
+     2,
+     -0.505
+    ]
+   ],
+   "conditional_score": 40.8588,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "142",
+   "ring": "HVG",
+   "start": "MHG",
+   "plugs": "AM CZ DV EN FL GP JY OS QW TX"
+  },
+  {
+   "raw": "WOCVEIBTTCGESMELDZNG",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": -1.24,
+   "edits": [
+    [
+     3,
+     "B",
+     "C",
+     "E",
+     "X",
+     3,
+     -0.544
+    ],
+    [
+     4,
+     "L",
+     "V",
+     "B",
+     "A",
+     3,
+     -0.853
+    ],
+    [
+     10,
+     "A",
+     "C",
+     "G",
+     "O",
+     1,
+     0.367
+    ],
+    [
+     18,
+     "U",
+     "Z",
+     "A",
+     "L",
+     2,
+     -0.21
+    ]
+   ],
+   "conditional_score": 40.8576,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "352",
+   "ring": "XBA",
+   "start": "BIX",
+   "plugs": "AP BF CR DU GO HS JX LQ TV YZ"
+  },
+  {
+   "raw": "LOALEIBTTAGESMEIDENG",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": -1.2672,
+   "edits": [
+    [
+     1,
+     "W",
+     "L",
+     "K",
+     "Z",
+     2,
+     -0.624
+    ],
+    [
+     3,
+     "B",
+     "A",
+     "V",
+     "X",
+     1,
+     0.84
+    ],
+    [
+     16,
+     "L",
+     "I",
+     "R",
+     "X",
+     3,
+     -0.978
+    ],
+    [
+     18,
+     "U",
+     "E",
+     "I",
+     "L",
+     2,
+     -0.505
+    ]
+   ],
+   "conditional_score": 40.8305,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "142",
+   "ring": "HVG",
+   "start": "MHG",
+   "plugs": "AM CJ DV EN FL GP OS QW TX YZ"
+  },
+  {
+   "raw": "WOULEIBTOAGEXMELDUMG",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": -1.3393,
+   "edits": [
+    [
+     3,
+     "B",
+     "U",
+     "E",
+     "X",
+     3,
+     -0.833
+    ],
+    [
+     9,
+     "T",
+     "O",
+     "C",
+     "K",
+     1,
+     0.47
+    ],
+    [
+     13,
+     "S",
+     "X",
+     "V",
+     "P",
+     3,
+     -0.679
+    ],
+    [
+     19,
+     "N",
+     "M",
+     "Q",
+     "F",
+     3,
+     -0.298
+    ]
+   ],
+   "conditional_score": 40.7583,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "134",
+   "ring": "PMW",
+   "start": "RMJ",
+   "plugs": "AC BJ FO GS HK IM LV NY PT QW"
+  },
+  {
+   "raw": "VOBLEIBETAIGSMELDUNG",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": -1.4099,
+   "edits": [
+    [
+     1,
+     "W",
+     "V",
+     "B",
+     "Z",
+     1,
+     0.687
+    ],
+    [
+     8,
+     "T",
+     "E",
+     "B",
+     "R",
+     2,
+     -0.382
+    ],
+    [
+     11,
+     "G",
+     "I",
+     "K",
+     "H",
+     3,
+     -0.907
+    ],
+    [
+     12,
+     "E",
+     "G",
+     "A",
+     "B",
+     3,
+     -0.807
+    ]
+   ],
+   "conditional_score": 40.6878,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "213",
+   "ring": "NBN",
+   "start": "WOC",
+   "plugs": "AM CW DH EL GR IJ KZ QY ST VX"
+  },
+  {
+   "raw": "WOBLEIBKTVMESXELDUNG",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": -1.7596,
+   "edits": [
+    [
+     8,
+     "T",
+     "K",
+     "M",
+     "R",
+     2,
+     -0.469
+    ],
+    [
+     10,
+     "A",
+     "V",
+     "X",
+     "O",
+     2,
+     -0.483
+    ],
+    [
+     11,
+     "G",
+     "M",
+     "W",
+     "H",
+     3,
+     -1.073
+    ],
+    [
+     14,
+     "M",
+     "X",
+     "R",
+     "N",
+     1,
+     0.266
+    ]
+   ],
+   "conditional_score": 40.3381,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "143",
+   "ring": "RSZ",
+   "start": "FZQ",
+   "plugs": "CE DN FV GQ HM JR KL PZ SY TU"
+  },
+  {
+   "raw": "LOKLEIBTTBGESMXLDUNG",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": -1.8064,
+   "edits": [
+    [
+     1,
+     "W",
+     "L",
+     "V",
+     "Z",
+     3,
+     -0.952
+    ],
+    [
+     3,
+     "B",
+     "K",
+     "I",
+     "X",
+     2,
+     -0.538
+    ],
+    [
+     10,
+     "A",
+     "B",
+     "R",
+     "O",
+     2,
+     -0.417
+    ],
+    [
+     15,
+     "E",
+     "X",
+     "L",
+     "K",
+     2,
+     0.101
+    ]
+   ],
+   "conditional_score": 40.2913,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "513",
+   "ring": "UIE",
+   "start": "HSL",
+   "plugs": "AS BZ DT EO FR HI JQ LP MV WX"
+  },
+  {
+   "raw": "WOBLEABTTAGESMXLDBPG",
+   "correct": 16,
+   "wrong": 4,
+   "log_gain": -1.9018,
+   "edits": [
+    [
+     6,
+     "I",
+     "A",
+     "W",
+     "N",
+     2,
+     -0.556
+    ],
+    [
+     15,
+     "E",
+     "X",
+     "F",
+     "K",
+     2,
+     -0.395
+    ],
+    [
+     18,
+     "U",
+     "B",
+     "Q",
+     "L",
+     2,
+     -0.391
+    ],
+    [
+     19,
+     "N",
+     "P",
+     "K",
+     "F",
+     2,
+     -0.56
+    ]
+   ],
+   "conditional_score": 40.1958,
+   "guess": "WOBLEIBTTAGESMELDUNG",
+   "order": "413",
+   "ring": "NIM",
+   "start": "LQH",
+   "plugs": "AJ BR CL EZ FS IY KU MV OQ TX"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\Users\splei\.t3\scratch\2026-12-18-break-at-least-1-of-16f1a983\src\wire.py", line 141, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "C:\Users\splei\.t3\scratch\2026-12-18-break-at-least-1-of-16f1a983\src\wire.py", line 127, in main
+    args=p.parse_args();alg=Wire(args.size,args.err);end=dt.datetime.fromisoformat(args.until).timestamp()
+                            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\splei\.t3\scratch\2026-12-18-break-at-least-1-of-16f1a983\src\wire.py", line 20, in __init__
+    assert self.channel.shape==(26,)*4 and self.channel.flags.c_contiguous
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

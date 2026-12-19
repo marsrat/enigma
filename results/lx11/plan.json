@@ -1,0 +1,5243 @@
+{
+ "target": "LXACA",
+ "ref": "B",
+ "ind": "OGD PKN",
+ "ct": "ZIXAGNQRKOHBPNKXRLFU",
+ "orders": "ALL",
+ "seed": 91853,
+ "edges": 14,
+ "lines": [
+  "# Post-encipherment loss, first slot at every possible offset.",
+  "2 * WOBLEIBTZAHLENMELDUNG",
+  "2 * WOBLEIBTROEMEINSBERTA",
+  "2 * WOBLEIBTTAGESMELDUNGFRAGE",
+  "2 * WOBLEIBTZAHLENMELDUNGFRAGE",
+  "2 * WOBLEIBTROEMEINSBERTAFRAGE",
+  ""
+ ],
+ "loss": "one post-keying segment",
+ "tasks": [
+  {
+   "mask": "WOBLEIBT.AG.........F.AGE",
+   "sub": "ZIXAGNQRKOH-----BPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    53,
+    54,
+    55,
+    56,
+    57
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "...L.IB..AHLENMELDU.G",
+   "sub": "-ZIXAGNQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    0,
+    1,
+    2
+   ],
+   "new": 15,
+   "left": 175
+  },
+  {
+   "mask": "..BLE.BT........BERTAF.AGE",
+   "sub": "ZIXAGNQR------KOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    92,
+    93,
+    94
+   ],
+   "new": 5,
+   "left": 5
+  },
+  {
+   "mask": "W..LE..TZA.LENMELD..G",
+   "sub": "Z-IXAGNQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    1,
+    2
+   ],
+   "new": 13,
+   "left": 100
+  },
+  {
+   "mask": ".OBLEI...OE.EI.SBER.A",
+   "sub": "ZIXAGNQ-RKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    28,
+    29
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "WOBL..BTR.EME..SB..TA",
+   "sub": "ZIXAGNQRKOHBP-NKXRLFU",
+   "loop": 2,
+   "uses": [
+    34,
+    35
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": ".OB.EIBTR..MEIN.BER..",
+   "sub": "ZIXAGNQRKOHBPNKXRLF-U",
+   "loop": 2,
+   "uses": [
+    40,
+    41
+   ],
+   "new": 4,
+   "left": 6
+  },
+  {
+   "mask": "WO.L......GE.MELDU..F.AGE",
+   "sub": "ZIXA-----GNQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    46,
+    47
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "WO.LEIBTT......LDU.GF.A..",
+   "sub": "ZIXAGNQRK-----OHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    51,
+    52
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "..BLE.BTTA.E.MEL......AGE",
+   "sub": "ZIXAGNQRKOHBPNKX-----RLFU",
+   "loop": 2,
+   "uses": [
+    58,
+    59
+   ],
+   "new": 5,
+   "left": 9
+  },
+  {
+   "mask": "WOBLE.B.......ME.DU.GF.AG.",
+   "sub": "ZIXAGNQ------RKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    70,
+    71
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": ".OBL.I.......INSB.RTA..AGE",
+   "sub": "ZIXAGN------QRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    90,
+    91
+   ],
+   "new": 5,
+   "left": 9
+  },
+  {
+   "mask": "WO.LEIBT...MEINS.......A.E",
+   "sub": "ZIXAGNQRKOHBPNKX------RLFU",
+   "loop": 2,
+   "uses": [
+    100,
+    101
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "..B.EIB.R.EMEINSB.......GE",
+   "sub": "ZIXAGNQRKOHBPNKXR------LFU",
+   "loop": 2,
+   "uses": [
+    101,
+    102
+   ],
+   "new": 5,
+   "left": 9
+  },
+  {
+   "mask": "WO.LEI.TR..MEI.SBE.......E",
+   "sub": "ZIXAGNQRKOHBPNKXRL------FU",
+   "loop": 2,
+   "uses": [
+    102,
+    103
+   ],
+   "new": 5,
+   "left": 9
+  },
+  {
+   "mask": "W..LEIBT.OE.E..SBERT.",
+   "sub": "Z-IXAGNQRKOHBPNKXRLFU",
+   "loop": 5,
+   "uses": [
+    22,
+    23
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "..BLE.BTT.GES.ELDU......E",
+   "sub": "ZIXAGNQRKOHBPNKXRL-----FU",
+   "loop": 5,
+   "uses": [
+    60,
+    61
+   ],
+   "new": 12,
+   "left": 103
+  },
+  {
+   "mask": ".OB..IBT.AHL.NMEL.U.G",
+   "sub": "ZIX-AGNQRKOHBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    3,
+    4
+   ],
+   "new": 12,
+   "left": 94
+  },
+  {
+   "mask": "..BL..BTZA.LE.MELD.NG",
+   "sub": "ZIXA-GNQRKOHBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    4,
+    5
+   ],
+   "new": 13,
+   "left": 94
+  },
+  {
+   "mask": "WOBLEIB..A.LE..ELDU..",
+   "sub": "ZIXAGNQRKOHBPNKXRLF-U",
+   "loop": 0,
+   "uses": [
+    19,
+    20
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": ".OBLEIB.R..MEI.S.ER.A",
+   "sub": "ZIXAGNQRK-OHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    30,
+    31
+   ],
+   "new": 4,
+   "left": 6
+  },
+  {
+   "mask": ".O.L.IBT.AG.SMELD......GE",
+   "sub": "ZIXAGNQRKOHBPNKXR-----LFU",
+   "loop": 0,
+   "uses": [
+    59,
+    60
+   ],
+   "new": 13,
+   "left": 109
+  },
+  {
+   "mask": "WOBLEIB.ZA.LE.ME.........E",
+   "sub": "ZIXAGNQRKOHBPNKXRL------FU",
+   "loop": 0,
+   "uses": [
+    81,
+    82
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": ".......T.OEME.N.BERTAF.A.E",
+   "sub": "------ZIXAGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    84,
+    85
+   ],
+   "new": 5,
+   "left": 14
+  },
+  {
+   "mask": "W.......ROEMEINS.ER.A..AG.",
+   "sub": "Z------IXAGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    85,
+    86
+   ],
+   "new": 5,
+   "left": 5
+  },
+  {
+   "mask": ".O.......OE.EI.SB.RTAF.AGE",
+   "sub": "ZI------XAGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    86,
+    87
+   ],
+   "new": 5,
+   "left": 9
+  },
+  {
+   "mask": ".OB.EIBT.OEM...SB.RTA",
+   "sub": "ZIX-AGNQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    24
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "WOBL.I.T.OEMEI..BE..A",
+   "sub": "ZIXA-GNQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    25
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "WOBLE.B...EMEI.SBE.T.",
+   "sub": "ZIXAG-NQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    26
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "WOBL.I.T.O.ME..SBER.A",
+   "sub": "ZIXAGN-QRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    27
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "W.BL..BT.O.MEI.SBERT.",
+   "sub": "ZIXAGNQR-KOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    29
+   ],
+   "new": 5,
+   "left": 9
+  },
+  {
+   "mask": "WOBL.IB.R.E..I.SB.RTA",
+   "sub": "ZIXAGNQRKOHB-PNKXRLFU",
+   "loop": 2,
+   "uses": [
+    33
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": ".OB.EI..R.EMEI.SBER.A",
+   "sub": "ZIXAGNQRKOHBPN-KXRLFU",
+   "loop": 2,
+   "uses": [
+    35
+   ],
+   "new": 5,
+   "left": 9
+  },
+  {
+   "mask": "WOB.EI..R.EMEIN.B..TA",
+   "sub": "ZIXAGNQRKOHBPNK-XRLFU",
+   "loop": 2,
+   "uses": [
+    36
+   ],
+   "new": 4,
+   "left": 3
+  },
+  {
+   "mask": "W..LEIBTR.EM.INS.E.T.",
+   "sub": "ZIXAGNQRKOHBPNKX-RLFU",
+   "loop": 2,
+   "uses": [
+    37
+   ],
+   "new": 5,
+   "left": 6
+  },
+  {
+   "mask": "WO.LEIB.R.EM.I.SB.R.A",
+   "sub": "ZIXAGNQRKOHBPNKXR-LFU",
+   "loop": 2,
+   "uses": [
+    38
+   ],
+   "new": 5,
+   "left": 9
+  },
+  {
+   "mask": "...LEIB.R.EMEIN.BE.TA",
+   "sub": "ZIXAGNQRKOHBPNKXRL-FU",
+   "loop": 2,
+   "uses": [
+    39
+   ],
+   "new": 5,
+   "left": 9
+  },
+  {
+   "mask": "W.BLEI.TR.E..INSB.RT.",
+   "sub": "ZIXAGNQRKOHBPNKXRLFU-",
+   "loop": 2,
+   "uses": [
+    41
+   ],
+   "new": 5,
+   "left": 5
+  },
+  {
+   "mask": "W.BLE......ESMELDU.GF.A..",
+   "sub": "ZIXAGN-----QRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    48
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "WOBLEIB.....SME.DU.G..A..",
+   "sub": "ZIXAGNQ-----RKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    49
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "WOBLEI.......MEL...GF.AGE",
+   "sub": "ZIXAGNQR-----KOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    50
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "..BL.IBTTAGESM.....G..A.E",
+   "sub": "ZIXAGNQRKOHBPN-----KXRLFU",
+   "loop": 2,
+   "uses": [
+    56
+   ],
+   "new": 5,
+   "left": 9
+  },
+  {
+   "mask": ".OBLE..TT..ESME.....F.AGE",
+   "sub": "ZIXAGNQRKOHBPNK-----XRLFU",
+   "loop": 2,
+   "uses": [
+    57
+   ],
+   "new": 5,
+   "left": 9
+  },
+  {
+   "mask": "...L......HLENMELDU..F.AGE",
+   "sub": "ZIXA------GNQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    67
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "WOBLE......LENM..D..G..AGE",
+   "sub": "ZIXAG------NQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    68
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": ".O.LEI......E..ELDU.GF.AGE",
+   "sub": "ZIXAGN------QRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    69
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "WOBL.IBTZ......E.DU....AGE",
+   "sub": "ZIXAGNQRK------OHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    72
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "WOBLEIBTZA........U..F.A.E",
+   "sub": "ZIXAGNQRKO------HBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    73
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": ".OBL.IBT.A.LE.MEL......AG.",
+   "sub": "ZIXAGNQRKOHBPNKXR------LFU",
+   "loop": 2,
+   "uses": [
+    80
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": ".OBLE......ME.N.BER.AF.A.E",
+   "sub": "ZIXAG------NQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    89
+   ],
+   "new": 5,
+   "left": 9
+  },
+  {
+   "mask": "W..LEIB......IN.BER.AF.A.E",
+   "sub": "ZIXAGNQ------RKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    91
+   ],
+   "new": 5,
+   "left": 9
+  },
+  {
+   "mask": "WO.LEIB.R......SB..TA..AGE",
+   "sub": "ZIXAGNQRK------OHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    93
+   ],
+   "new": 5,
+   "left": 5
+  },
+  {
+   "mask": "WO.LEI..R.E.......RTAF.AGE",
+   "sub": "ZIXAGNQRKOHB------PNKXRLFU",
+   "loop": 2,
+   "uses": [
+    96
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "W..LE..TR.EME......TAF.AGE",
+   "sub": "ZIXAGNQRKOHBP------NKXRLFU",
+   "loop": 2,
+   "uses": [
+    97
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "W.BLEIBTR.EM........AF.AG.",
+   "sub": "ZIXAGNQRKOHBPN------KXRLFU",
+   "loop": 2,
+   "uses": [
+    98
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "WO.LEI..R.E.EIN......F.AGE",
+   "sub": "ZIXAGNQRKOHBPNK------XRLFU",
+   "loop": 2,
+   "uses": [
+    99
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": ".OB..IBTR.EMEINS..R......E",
+   "sub": "ZIXAGNQRKOHBPNKXRLF------U",
+   "loop": 2,
+   "uses": [
+    103
+   ],
+   "new": 5,
+   "left": 9
+  },
+  {
+   "mask": "W..LEI.TR.E..INSBERT......",
+   "sub": "ZIXAGNQRKOHBPNKXRLFU------",
+   "loop": 2,
+   "uses": [
+    104
+   ],
+   "new": 5,
+   "left": 9
+  },
+  {
+   "mask": ".OB.EIB.ZA.L.N..LDUNG",
+   "sub": "ZIXAGNQRKOHB-PNKXRLFU",
+   "loop": 3,
+   "uses": [
+    12
+   ],
+   "new": 5,
+   "left": 6
+  },
+  {
+   "mask": ".OBL.IB..A.LE.MELDU.G",
+   "sub": "ZIXAGNQRKOHBP-NKXRLFU",
+   "loop": 3,
+   "uses": [
+    13
+   ],
+   "new": 5,
+   "left": 9
+  },
+  {
+   "mask": "WOB.EIBT.A.LE.M.LDU..",
+   "sub": "ZIXAGNQRKOHBPNK-XRLFU",
+   "loop": 3,
+   "uses": [
+    15
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": ".OBLEI.T.OEME...BER.A",
+   "sub": "-ZIXAGNQRKOHBPNKXRLFU",
+   "loop": 5,
+   "uses": [
+    21
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": ".....IBTTAG..MEL...GF.AGE",
+   "sub": "-----ZIXAGNQRKOHBPNKXRLFU",
+   "loop": 5,
+   "uses": [
+    42
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "W.....BTTA.ESM.LDU..F..GE",
+   "sub": "Z-----IXAGNQRKOHBPNKXRLFU",
+   "loop": 5,
+   "uses": [
+    43
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "W......TTA.ES.ELDU.GF..GE",
+   "sub": "ZI-----XAGNQRKOHBPNKXRLFU",
+   "loop": 5,
+   "uses": [
+    44
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": ".OB..IBT.A.ESMEL.UN.....E",
+   "sub": "ZIXAGNQRKOHBPNKXRLF-----U",
+   "loop": 5,
+   "uses": [
+    61
+   ],
+   "new": 12,
+   "left": 89
+  },
+  {
+   "mask": "W.B......OEM.IN..ERT.F.AGE",
+   "sub": "ZIX------AGNQRKOHBPNKXRLFU",
+   "loop": 5,
+   "uses": [
+    87
+   ],
+   "new": 5,
+   "left": 9
+  },
+  {
+   "mask": ".OBL......E.EIN.BE.TAF..GE",
+   "sub": "ZIXA------GNQRKOHBPNKXRLFU",
+   "loop": 5,
+   "uses": [
+    88
+   ],
+   "new": 5,
+   "left": 5
+  },
+  {
+   "mask": "..BLEI.T.A.LEN.ELDUN.",
+   "sub": "ZIXAGN-QRKOHBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    6
+   ],
+   "new": 13,
+   "left": 91
+  },
+  {
+   "mask": "..BLEIBT.AHLE..ELD.N.",
+   "sub": "ZIXAGNQR-KOHBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    8
+   ],
+   "new": 12,
+   "left": 102
+  },
+  {
+   "mask": "WOBLE.B.Z..LE.ME.DU.G",
+   "sub": "ZIXAGNQRKOHBPNKX-RLFU",
+   "loop": 6,
+   "uses": [
+    16
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "WOBLEIB..A.L...EL.UNG",
+   "sub": "ZIXAGNQRKOHBPNKXR-LFU",
+   "loop": 6,
+   "uses": [
+    17
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": ".O.LE.BTZ.H.ENME..UNG",
+   "sub": "ZI-XAGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    2
+   ],
+   "new": 13,
+   "left": 95
+  },
+  {
+   "mask": ".O..E.B.Z.HLENM.LDUNG",
+   "sub": "ZIXAG-NQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    5
+   ],
+   "new": 12,
+   "left": 84
+  },
+  {
+   "mask": "..BL.IB.ZAHLEN..LD.NG",
+   "sub": "ZIXAGNQ-RKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    7
+   ],
+   "new": 12,
+   "left": 93
+  },
+  {
+   "mask": "..BL.IBTZ.HLENM.LDU..",
+   "sub": "ZIXAGNQRK-OHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    9
+   ],
+   "new": 13,
+   "left": 102
+  },
+  {
+   "mask": "..BLEIBTZA.LEN.E...NG",
+   "sub": "ZIXAGNQRKO-HBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    10
+   ],
+   "new": 13,
+   "left": 101
+  },
+  {
+   "mask": "WOB.EI.T.A.LE..ELD.NG",
+   "sub": "ZIXAGNQRKOHBPNKXRL-FU",
+   "loop": 0,
+   "uses": [
+    18
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "W.B.....TAGESMELD.....AGE",
+   "sub": "ZIX-----AGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    45
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "..BL.IB.T.GESM.LDUNG.....",
+   "sub": "ZIXAGNQRKOHBPNKXRLFU-----",
+   "loop": 0,
+   "uses": [
+    62
+   ],
+   "new": 13,
+   "left": 103
+  },
+  {
+   "mask": "WO..E.B.ZA.LE.MELDUN......",
+   "sub": "ZIXAGNQRKOHBPNKXRLFU------",
+   "loop": 0,
+   "uses": [
+    83
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "....EIBTZAH..N.ELDUNG",
+   "sub": "-ZIXAGNQRKOHBPNKXRLFU",
+   "loop": 3,
+   "uses": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "new": 14,
+   "left": 161
+  },
+  {
+   "mask": "W...EIBTZ.HLENM.L.UN.",
+   "sub": "Z-IXAGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    1,
+    2,
+    3
+   ],
+   "new": 11,
+   "left": 89
+  },
+  {
+   "mask": "W.BLEI.T...MEI..BERTA",
+   "sub": "ZIXAGNQRKOHBPN-KXRLFU",
+   "loop": 2,
+   "uses": [
+    35,
+    36
+   ],
+   "new": 4,
+   "left": 5
+  },
+  {
+   "mask": "WO.LEIBT..GES..L......AGE",
+   "sub": "ZIXAGNQRKOHBPNKX-----RLFU",
+   "loop": 2,
+   "uses": [
+    58,
+    59
+   ],
+   "new": 5,
+   "left": 4
+  },
+  {
+   "mask": "W..L.......MEINS..RTAF.AGE",
+   "sub": "ZIXA------GNQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    88,
+    89
+   ],
+   "new": 3,
+   "left": 2
+  },
+  {
+   "mask": ".O..EI.TZAHLE.ME.DUN.",
+   "sub": "ZI-XAGNQRKOHBPNKXRLFU",
+   "loop": 3,
+   "uses": [
+    2,
+    3
+   ],
+   "new": 12,
+   "left": 83
+  },
+  {
+   "mask": "WOBLE..TZA.L..M.LD.NG",
+   "sub": "ZIXAGNQRKOHB-PNKXRLFU",
+   "loop": 3,
+   "uses": [
+    12,
+    13
+   ],
+   "new": 4,
+   "left": 2
+  },
+  {
+   "mask": ".O.L..BT.AHLENMELD.N.",
+   "sub": "ZIXA-GNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    4,
+    5
+   ],
+   "new": 11,
+   "left": 83
+  },
+  {
+   "mask": ".OB.E..TZAH.EN.ELD.NG",
+   "sub": "ZIXAG-NQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    5,
+    6
+   ],
+   "new": 11,
+   "left": 73
+  },
+  {
+   "mask": ".O..EI..ZAHLENM.L.UNG",
+   "sub": "ZIXAGN-QRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    6,
+    7
+   ],
+   "new": 10,
+   "left": 81
+  },
+  {
+   "mask": "WO..EIBT..EMEI.SB..TA",
+   "sub": "ZIXAGNQR-KOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    29,
+    30
+   ],
+   "new": 5,
+   "left": 4
+  },
+  {
+   "mask": "WOBL..BTR.EME.N..ER.A",
+   "sub": "ZIXAGNQRKOHBPNK-XRLFU",
+   "loop": 0,
+   "uses": [
+    36,
+    37
+   ],
+   "new": 3,
+   "left": 0
+  },
+  {
+   "mask": ".OBLEIBTTAG.S.EL..N......",
+   "sub": "ZIXAGNQRKOHBPNKXRLF-----U",
+   "loop": 0,
+   "uses": [
+    61,
+    62
+   ],
+   "new": 9,
+   "left": 80
+  },
+  {
+   "mask": "WOB.......EME.NSBER.AF.A..",
+   "sub": "ZIX------AGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    87,
+    88
+   ],
+   "new": 5,
+   "left": 4
+  },
+  {
+   "mask": "WOB.EIBT.......SBER..F.A.E",
+   "sub": "ZIXAGNQR------KOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    92,
+    93
+   ],
+   "new": 4,
+   "left": 1
+  },
+  {
+   "mask": "W.BLEIBTR.E..I..B.RTA",
+   "sub": "ZIXAGNQRK-OHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    30
+   ],
+   "new": 3,
+   "left": 3
+  },
+  {
+   "mask": "WOB.EIB.R...EIN..ERTA",
+   "sub": "ZIXAGNQRKOHBPNKX-RLFU",
+   "loop": 2,
+   "uses": [
+    37
+   ],
+   "new": 4,
+   "left": 2
+  },
+  {
+   "mask": "WOB.EI..R...EINSB.RTA",
+   "sub": "ZIXAGNQRKOHBPNKXR-LFU",
+   "loop": 2,
+   "uses": [
+    38
+   ],
+   "new": 4,
+   "left": 5
+  },
+  {
+   "mask": "WOB.EI.TR..M.INS.E.TA",
+   "sub": "ZIXAGNQRKOHBPNKXRL-FU",
+   "loop": 2,
+   "uses": [
+    39
+   ],
+   "new": 4,
+   "left": 5
+  },
+  {
+   "mask": "W.B.EI.TR.E.EINSB.R.A",
+   "sub": "ZIXAGNQRKOHBPNKXRLF-U",
+   "loop": 2,
+   "uses": [
+    40
+   ],
+   "new": 3,
+   "left": 3
+  },
+  {
+   "mask": "WO.L.IBT..EMEI.S.ERT.",
+   "sub": "ZIXAGNQRKOHBPNKXRLFU-",
+   "loop": 2,
+   "uses": [
+    41
+   ],
+   "new": 3,
+   "left": 2
+  },
+  {
+   "mask": ".OBLEI.TT..ES..LD.....AGE",
+   "sub": "ZIXAGNQRKOHBPNKXR-----LFU",
+   "loop": 2,
+   "uses": [
+    59
+   ],
+   "new": 11,
+   "left": 98
+  },
+  {
+   "mask": "WOBL.I.TR...E.NSB......AGE",
+   "sub": "ZIXAGNQRKOHBPNKXR------LFU",
+   "loop": 2,
+   "uses": [
+    101
+   ],
+   "new": 4,
+   "left": 5
+  },
+  {
+   "mask": "WOBL.IBTR.E..INSB.......G.",
+   "sub": "ZIXAGNQRKOHBPNKXRL------FU",
+   "loop": 2,
+   "uses": [
+    102
+   ],
+   "new": 4,
+   "left": 5
+  },
+  {
+   "mask": "W.BLEIB.R.E..INSBE.......E",
+   "sub": "ZIXAGNQRKOHBPNKXRLF------U",
+   "loop": 2,
+   "uses": [
+    103
+   ],
+   "new": 4,
+   "left": 5
+  },
+  {
+   "mask": "W.BL.IB.R..MEINSBE.T......",
+   "sub": "ZIXAGNQRKOHBPNKXRLFU------",
+   "loop": 2,
+   "uses": [
+    104
+   ],
+   "new": 4,
+   "left": 5
+  },
+  {
+   "mask": ".OB.E.B..AHLEN.ELD.NG",
+   "sub": "ZIX-AGNQRKOHBPNKXRLFU",
+   "loop": 3,
+   "uses": [
+    3
+   ],
+   "new": 11,
+   "left": 83
+  },
+  {
+   "mask": "WOB.E......M.I.SBERT.F.AG.",
+   "sub": "ZIXAG------NQRKOHBPNKXRLFU",
+   "loop": 5,
+   "uses": [
+    89
+   ],
+   "new": 5,
+   "left": 4
+  },
+  {
+   "mask": "WOB.E.B......I.SBERT.F.AG.",
+   "sub": "ZIXAGNQ------RKOHBPNKXRLFU",
+   "loop": 5,
+   "uses": [
+    91
+   ],
+   "new": 5,
+   "left": 4
+  },
+  {
+   "mask": ".OB.EI.T.A..ENMELDU.G",
+   "sub": "ZIXAGNQR-KOHBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    8
+   ],
+   "new": 12,
+   "left": 90
+  },
+  {
+   "mask": ".OB.E.B.Z.HLENMELD.N.",
+   "sub": "ZIXAGNQ-RKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    7
+   ],
+   "new": 10,
+   "left": 83
+  },
+  {
+   "mask": ".O.LEIBTZ.HLE...LD.NG",
+   "sub": "ZIXAGNQRK-OHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    9
+   ],
+   "new": 12,
+   "left": 90
+  },
+  {
+   "mask": ".O..E.BT.A.LENMELDUN.",
+   "sub": "ZIXAGNQRKO-HBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    10
+   ],
+   "new": 13,
+   "left": 88
+  },
+  {
+   "mask": "W...EIBTZA..E.MELD.NG",
+   "sub": "ZIXAGNQRKOHBP-NKXRLFU",
+   "loop": 0,
+   "uses": [
+    13
+   ],
+   "new": 4,
+   "left": 5
+  },
+  {
+   "mask": "WO..EI.TT..ESM.....GF.AGE",
+   "sub": "ZIXAGNQRKOHBPN-----KXRLFU",
+   "loop": 0,
+   "uses": [
+    56
+   ],
+   "new": 5,
+   "left": 4
+  },
+  {
+   "mask": "W...EIBTTAGESME.....F.A..",
+   "sub": "ZIXAGNQRKOHBPNK-----XRLFU",
+   "loop": 0,
+   "uses": [
+    57
+   ],
+   "new": 5,
+   "left": 4
+  },
+  {
+   "mask": ".O.L.I.TTAGESM.LDU.....G.",
+   "sub": "ZIXAGNQRKOHBPNKXRL-----FU",
+   "loop": 0,
+   "uses": [
+    60
+   ],
+   "new": 11,
+   "left": 92
+  },
+  {
+   "mask": ".O..EI.TTA.ESMELDU.G.....",
+   "sub": "ZIXAGNQRKOHBPNKXRLFU-----",
+   "loop": 0,
+   "uses": [
+    62
+   ],
+   "new": 14,
+   "left": 89
+  },
+  {
+   "mask": "......B.ROEM.INSBER.AF..G.",
+   "sub": "------ZIXAGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    84
+   ],
+   "new": 5,
+   "left": 9
+  },
+  {
+   "mask": "W......TR.E..IN.BERTA..AGE",
+   "sub": "Z------IXAGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    85
+   ],
+   "new": 3,
+   "left": 2
+  },
+  {
+   "mask": "WO......R.EM.INSBERT.F...E",
+   "sub": "ZI------XAGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    86
+   ],
+   "new": 5,
+   "left": 4
+  },
+  {
+   "mask": "WO..EI......EINSBE.TAF.A..",
+   "sub": "ZIXAGN------QRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    90
+   ],
+   "new": 4,
+   "left": 5
+  },
+  {
+   "mask": "WOBL.I.T.......SBERTAF..G.",
+   "sub": "ZIXAGNQRK------OHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    93
+   ],
+   "new": 4,
+   "left": 1
+  },
+  {
+   "mask": "WOBL..BTR...EI.SBERT.",
+   "sub": "ZIXAGNQRK-OHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    30,
+    31,
+    32
+   ],
+   "new": 2,
+   "left": 1
+  },
+  {
+   "mask": "WOBL.I..TAGESME.......AG.",
+   "sub": "ZIXAGNQRKOHBPNK-----XRLFU",
+   "loop": 2,
+   "uses": [
+    57,
+    58,
+    59
+   ],
+   "new": 3,
+   "left": 1
+  },
+  {
+   "mask": "W..LE.BTR........ERTAF.AGE",
+   "sub": "ZIXAGNQRK------OHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    93,
+    94,
+    95
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "..BLE.BTZ..L.NMELDUN.",
+   "sub": "-ZIXAGNQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    0,
+    1
+   ],
+   "new": 14,
+   "left": 147
+  },
+  {
+   "mask": "W..L..BTZAHL..MELD.NG",
+   "sub": "Z-IXAGNQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    1,
+    2
+   ],
+   "new": 9,
+   "left": 80
+  },
+  {
+   "mask": "WO.LEIBTR.E..I..BERT.",
+   "sub": "ZIXAGNQRKOHBPN-KXRLFU",
+   "loop": 2,
+   "uses": [
+    35,
+    36
+   ],
+   "new": 4,
+   "left": 1
+  },
+  {
+   "mask": "..BLEIBT..EMEIN...RTA",
+   "sub": "ZIXAGNQRKOHBPNKX-RLFU",
+   "loop": 2,
+   "uses": [
+    37,
+    38
+   ],
+   "new": 2,
+   "left": 0
+  },
+  {
+   "mask": "WOBL.I.TR.EMEI.SB..T.",
+   "sub": "ZIXAGNQRKOHBPNKXR-LFU",
+   "loop": 2,
+   "uses": [
+    38,
+    39
+   ],
+   "new": 3,
+   "left": 2
+  },
+  {
+   "mask": ".OBLEIBTZ..LE..EL.U.G",
+   "sub": "ZIXAGNQRKOHBP-NKXRLFU",
+   "loop": 3,
+   "uses": [
+    13,
+    14
+   ],
+   "new": 3,
+   "left": 2
+  },
+  {
+   "mask": ".OBLEI....GESMELDU......E",
+   "sub": "ZIXAGNQRKOHBPNKXRL-----FU",
+   "loop": 5,
+   "uses": [
+    60,
+    61
+   ],
+   "new": 10,
+   "left": 82
+  },
+  {
+   "mask": "W.BLE.......EINSBE.T.F..GE",
+   "sub": "ZIXAG------NQRKOHBPNKXRLFU",
+   "loop": 5,
+   "uses": [
+    89,
+    90
+   ],
+   "new": 3,
+   "left": 1
+  },
+  {
+   "mask": ".O.LEIB..A.LEN.ELDU.G",
+   "sub": "ZIXAGNQ-RKOHBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    7,
+    8
+   ],
+   "new": 10,
+   "left": 73
+  },
+  {
+   "mask": "WOBL..BT..E.EINSBE..A",
+   "sub": "ZIXAGNQRKOHBPNKXRL-FU",
+   "loop": 0,
+   "uses": [
+    39,
+    40
+   ],
+   "new": 4,
+   "left": 1
+  },
+  {
+   "mask": "WOB.E.BTTAG.S.EL......A.E",
+   "sub": "ZIXAGNQRKOHBPNKX-----RLFU",
+   "loop": 0,
+   "uses": [
+    58,
+    59
+   ],
+   "new": 3,
+   "left": 1
+  },
+  {
+   "mask": "WOBLEIB.......NS..RTAF..G.",
+   "sub": "ZIXAGNQ------RKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    91,
+    92
+   ],
+   "new": 3,
+   "left": 1
+  },
+  {
+   "mask": ".OB.E.BTR.EME.NSBER.......",
+   "sub": "ZIXAGNQRKOHBPNKXRLF------U",
+   "loop": 0,
+   "uses": [
+    103,
+    104
+   ],
+   "new": 3,
+   "left": 2
+  },
+  {
+   "mask": "WOBLEIB..OEM....B.RTA",
+   "sub": "ZIXAGNQR-KOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    29
+   ],
+   "new": 3,
+   "left": 1
+  },
+  {
+   "mask": "WO..EIB.R..M.INSBER.A",
+   "sub": "ZIXAGNQRKOHBPNKXRLF-U",
+   "loop": 2,
+   "uses": [
+    40
+   ],
+   "new": 3,
+   "left": 0
+  },
+  {
+   "mask": "WOBL..B.TAGES......GF.AG.",
+   "sub": "ZIXAGNQRKOHBPN-----KXRLFU",
+   "loop": 2,
+   "uses": [
+    56
+   ],
+   "new": 3,
+   "left": 1
+  },
+  {
+   "mask": ".OBLEIB.T.GE.M.LD.....AG.",
+   "sub": "ZIXAGNQRKOHBPNKXR-----LFU",
+   "loop": 2,
+   "uses": [
+    59
+   ],
+   "new": 10,
+   "left": 88
+  },
+  {
+   "mask": "W.BL......E..I.SBERTA..AGE",
+   "sub": "ZIXA------GNQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    88
+   ],
+   "new": 2,
+   "left": 0
+  },
+  {
+   "mask": "W.BLEI......E.N..ERTA..AGE",
+   "sub": "ZIXAGN------QRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    90
+   ],
+   "new": 3,
+   "left": 2
+  },
+  {
+   "mask": ".OBLEI.T......NS..RTAF.AG.",
+   "sub": "ZIXAGNQR------KOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    92
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "WO.LE.BTR.EM.INSB......A..",
+   "sub": "ZIXAGNQRKOHBPNKXR------LFU",
+   "loop": 2,
+   "uses": [
+    101
+   ],
+   "new": 3,
+   "left": 2
+  },
+  {
+   "mask": "WOBLEIBT..E..INS..RT......",
+   "sub": "ZIXAGNQRKOHBPNKXRLFU------",
+   "loop": 2,
+   "uses": [
+    104
+   ],
+   "new": 3,
+   "left": 2
+  },
+  {
+   "mask": ".O.LEIBT.A.LEN.E.D.NG",
+   "sub": "ZI-XAGNQRKOHBPNKXRLFU",
+   "loop": 3,
+   "uses": [
+    2
+   ],
+   "new": 10,
+   "left": 73
+  },
+  {
+   "mask": ".OBL.I.TZ.HL..ME.DUNG",
+   "sub": "ZIXA-GNQRKOHBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    4
+   ],
+   "new": 10,
+   "left": 73
+  },
+  {
+   "mask": ".OBLE.BT.A.L.N.EL.UNG",
+   "sub": "ZIXAG-NQRKOHBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    5
+   ],
+   "new": 9,
+   "left": 64
+  },
+  {
+   "mask": ".OBLE...Z.H.E.MELDUNG",
+   "sub": "ZIXAGNQRK-OHBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    9
+   ],
+   "new": 10,
+   "left": 80
+  },
+  {
+   "mask": ".OBLE.BTTA.E.M.L.UNG.....",
+   "sub": "ZIXAGNQRKOHBPNKXRLFU-----",
+   "loop": 6,
+   "uses": [
+    62
+   ],
+   "new": 9,
+   "left": 80
+  },
+  {
+   "mask": ".OB.EIBTZ..L.NM..DUNG",
+   "sub": "ZIX-AGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    3
+   ],
+   "new": 10,
+   "left": 73
+  },
+  {
+   "mask": ".OBL.I.TZAHL..MEL..NG",
+   "sub": "ZIXAGN-QRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    6
+   ],
+   "new": 10,
+   "left": 71
+  },
+  {
+   "mask": ".OBL...T.AHL.N.ELDUNG",
+   "sub": "ZIXAGNQR-KOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    8
+   ],
+   "new": 11,
+   "left": 79
+  },
+  {
+   "mask": ".OBLEI..ZA.L.NM.LD.NG",
+   "sub": "ZIXAGNQRKO-HBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    10
+   ],
+   "new": 11,
+   "left": 77
+  },
+  {
+   "mask": ".OBLEI.TZA.L.NME..UN.",
+   "sub": "ZIXAGNQRKOHB-PNKXRLFU",
+   "loop": 0,
+   "uses": [
+    12
+   ],
+   "new": 2,
+   "left": 0
+  },
+  {
+   "mask": "WOB.E...R.EMEIN.BERT.",
+   "sub": "ZIXAGNQRKOHBPNKXRLFU-",
+   "loop": 0,
+   "uses": [
+    41
+   ],
+   "new": 2,
+   "left": 0
+  },
+  {
+   "mask": ".O.LEI.TT.GESM..DUN.....E",
+   "sub": "ZIXAGNQRKOHBPNKXRLF-----U",
+   "loop": 0,
+   "uses": [
+    61
+   ],
+   "new": 9,
+   "left": 71
+  },
+  {
+   "mask": "......BTR.E.EINSB..TA..AGE",
+   "sub": "------ZIXAGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    84
+   ],
+   "new": 5,
+   "left": 4
+  },
+  {
+   "mask": "W......TROEM..NS...TAF.AGE",
+   "sub": "Z------IXAGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    85
+   ],
+   "new": 2,
+   "left": 0
+  },
+  {
+   "mask": "WO......RO.ME.NSBE..AF.AG.",
+   "sub": "ZI------XAGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    86
+   ],
+   "new": 3,
+   "left": 1
+  },
+  {
+   "mask": "WOB......O.ME..SBE.TAF..GE",
+   "sub": "ZIX------AGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    87
+   ],
+   "new": 3,
+   "left": 1
+  },
+  {
+   "mask": "WOBLE.....EME.NSBE......GE",
+   "sub": "ZIXAGNQRKOHBPNKXRL------FU",
+   "loop": 0,
+   "uses": [
+    102
+   ],
+   "new": 3,
+   "left": 2
+  },
+  {
+   "mask": ".OBLEI.TR.EMEI...ER.A",
+   "sub": "ZIXAGNQRKOHBPN-KXRLFU",
+   "loop": 2,
+   "uses": [
+    35,
+    36,
+    37
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": ".OBL.I.TZ...ENM.LDUNG",
+   "sub": "ZIXAGNQRK-OHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    9,
+    10,
+    11
+   ],
+   "new": 7,
+   "left": 73
+  },
+  {
+   "mask": "WOBLEIBTR.EME..S.E...",
+   "sub": "ZIXAGNQRKOHBPNKXRL-FU",
+   "loop": 0,
+   "uses": [
+    39,
+    40,
+    41
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "..B.EIBTTAGESME........GE",
+   "sub": "ZIXAGNQRKOHBPNKX-----RLFU",
+   "loop": 0,
+   "uses": [
+    58,
+    59,
+    60
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": ".O.LEIBTTA.E.MELD.......E",
+   "sub": "ZIXAGNQRKOHBPNKXR-----LFU",
+   "loop": 0,
+   "uses": [
+    59,
+    60,
+    61
+   ],
+   "new": 9,
+   "left": 79
+  },
+  {
+   "mask": "WOB.EI.TR..ME...BERTA",
+   "sub": "ZIXAGNQRK-OHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    30,
+    31
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "WO.L.IB.......NSBE.TA..AGE",
+   "sub": "ZIXAGNQ------RKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    91,
+    92
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "..B.EI.TZAHLE.ME..UNG",
+   "sub": "-ZIXAGNQRKOHBPNKXRLFU",
+   "loop": 3,
+   "uses": [
+    0,
+    1
+   ],
+   "new": 14,
+   "left": 133
+  },
+  {
+   "mask": "W..L.IB.ZAHLEN...DUNG",
+   "sub": "Z-IXAGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    1,
+    2
+   ],
+   "new": 9,
+   "left": 71
+  },
+  {
+   "mask": "W.B..IBTZAH.EN...DUNG",
+   "sub": "ZIX-AGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    3,
+    4
+   ],
+   "new": 10,
+   "left": 63
+  },
+  {
+   "mask": ".OB.EI.T..HLENMEL.UN.",
+   "sub": "ZIXAGNQR-KOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    8,
+    9
+   ],
+   "new": 9,
+   "left": 70
+  },
+  {
+   "mask": "WOBL.IBT.A.LE..E.DUN.",
+   "sub": "ZIXAGNQRKOHBP-NKXRLFU",
+   "loop": 0,
+   "uses": [
+    13,
+    14
+   ],
+   "new": 2,
+   "left": 0
+  },
+  {
+   "mask": "WOBLEIBT..EM...S.ERT.",
+   "sub": "ZIXAGNQR-KOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    29,
+    30
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "W..LEIBT.AGE.ME.DUN......",
+   "sub": "ZIXAGNQRKOHBPNKXRLF-----U",
+   "loop": 0,
+   "uses": [
+    61,
+    62
+   ],
+   "new": 12,
+   "left": 59
+  },
+  {
+   "mask": ".......TRO.MEI.SBERT.F..GE",
+   "sub": "------ZIXAGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    84,
+    85
+   ],
+   "new": 3,
+   "left": 1
+  },
+  {
+   "mask": "W.B.......EMEINS.ERT...AGE",
+   "sub": "ZIX------AGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    87,
+    88
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": ".O.LE..TZAHLEN..LDUN.",
+   "sub": "ZI-XAGNQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    2
+   ],
+   "new": 7,
+   "left": 66
+  },
+  {
+   "mask": ".OBL.......M.INSBE.TA..AGE",
+   "sub": "ZIXAG------NQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    89
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "WO.LEI......E..SBER.A..AGE",
+   "sub": "ZIXAGN------QRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    90
+   ],
+   "new": 2,
+   "left": 0
+  },
+  {
+   "mask": "W.BLEIBTR...EI..B......AGE",
+   "sub": "ZIXAGNQRKOHBPNKXR------LFU",
+   "loop": 2,
+   "uses": [
+    101
+   ],
+   "new": 2,
+   "left": 0
+  },
+  {
+   "mask": "WO.LEIB.R.EMEI...E......GE",
+   "sub": "ZIXAGNQRKOHBPNKXRL------FU",
+   "loop": 2,
+   "uses": [
+    102
+   ],
+   "new": 2,
+   "left": 0
+  },
+  {
+   "mask": "WO.LEIB...EM.IN.BER......E",
+   "sub": "ZIXAGNQRKOHBPNKXRLF------U",
+   "loop": 2,
+   "uses": [
+    103
+   ],
+   "new": 2,
+   "left": 0
+  },
+  {
+   "mask": "WOBLEIBTR.E.EI....RT......",
+   "sub": "ZIXAGNQRKOHBPNKXRLFU------",
+   "loop": 2,
+   "uses": [
+    104
+   ],
+   "new": 2,
+   "left": 0
+  },
+  {
+   "mask": ".OBLEIBTTA.E.M.....GF..G.",
+   "sub": "ZIXAGNQRKOHBPN-----KXRLFU",
+   "loop": 5,
+   "uses": [
+    56
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": ".OB.EIBTTAGESM......F..G.",
+   "sub": "ZIXAGNQRKOHBPNK-----XRLFU",
+   "loop": 5,
+   "uses": [
+    57
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "..BL.IB..AH.ENMELDUN.",
+   "sub": "ZIXA-GNQRKOHBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    4
+   ],
+   "new": 9,
+   "left": 64
+  },
+  {
+   "mask": ".OB.EI.TZA.LE.M.L.UNG",
+   "sub": "ZIXAGNQRKO-HBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    10
+   ],
+   "new": 8,
+   "left": 69
+  },
+  {
+   "mask": ".OB.E.BTZAHLE.ME.DU..",
+   "sub": "ZIXAG-NQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    5
+   ],
+   "new": 10,
+   "left": 54
+  },
+  {
+   "mask": "..BLEI.TZ..LENME.DU.G",
+   "sub": "ZIXAGN-QRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    6
+   ],
+   "new": 11,
+   "left": 60
+  },
+  {
+   "mask": ".OBLEIB.ZA...NM..DUNG",
+   "sub": "ZIXAGNQ-RKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    7
+   ],
+   "new": 10,
+   "left": 63
+  },
+  {
+   "mask": "WOB.E.B.R.E.E.NSB.RTA",
+   "sub": "ZIXAGNQRKOHBPNKXR-LFU",
+   "loop": 0,
+   "uses": [
+    38
+   ],
+   "new": 2,
+   "left": 0
+  },
+  {
+   "mask": "W....IBTT.GE.MELDU.....GE",
+   "sub": "ZIXAGNQRKOHBPNKXRL-----FU",
+   "loop": 0,
+   "uses": [
+    60
+   ],
+   "new": 10,
+   "left": 72
+  },
+  {
+   "mask": ".OBLEIBT..GE.ME.DU.G.....",
+   "sub": "ZIXAGNQRKOHBPNKXRLFU-----",
+   "loop": 0,
+   "uses": [
+    62
+   ],
+   "new": 8,
+   "left": 72
+  },
+  {
+   "mask": ".O......ROEMEIN.B.RT.F..GE",
+   "sub": "ZI------XAGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    86
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "WO...I..Z.HLENMEL.UNG",
+   "sub": "ZI-XAGNQRKOHBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    2,
+    3,
+    4
+   ],
+   "new": 10,
+   "left": 56
+  },
+  {
+   "mask": "..BLEIBT.AH.ENM..D.NG",
+   "sub": "-ZIXAGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    0,
+    1
+   ],
+   "new": 12,
+   "left": 121
+  },
+  {
+   "mask": "W..LEI.T.AG.SMELD.....A.E",
+   "sub": "ZIXAGNQRKOHBPNKXR-----LFU",
+   "loop": 2,
+   "uses": [
+    59
+   ],
+   "new": 10,
+   "left": 69
+  },
+  {
+   "mask": "W.B.E..TZA.LEN.ELD.NG",
+   "sub": "ZIX-AGNQRKOHBPNKXRLFU",
+   "loop": 3,
+   "uses": [
+    3
+   ],
+   "new": 10,
+   "left": 53
+  },
+  {
+   "mask": "W.BLEI.T.A.E.MEL.U.....GE",
+   "sub": "ZIXAGNQRKOHBPNKXRL-----FU",
+   "loop": 5,
+   "uses": [
+    60
+   ],
+   "new": 10,
+   "left": 62
+  },
+  {
+   "mask": "W.B..I..ZAHLENMELDU..",
+   "sub": "Z-IXAGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    1
+   ],
+   "new": 9,
+   "left": 62
+  },
+  {
+   "mask": "..BL.I.T.AHLEN..LDUNG",
+   "sub": "ZIXA-GNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    4
+   ],
+   "new": 8,
+   "left": 56
+  },
+  {
+   "mask": "W...E.BT.AHLENM.LDU.G",
+   "sub": "ZIXAG-NQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    5
+   ],
+   "new": 9,
+   "left": 45
+  },
+  {
+   "mask": "W..LEI.TZAH..NM.LDUN.",
+   "sub": "ZIXAGN-QRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    6
+   ],
+   "new": 9,
+   "left": 51
+  },
+  {
+   "mask": "W..LEIB.ZA.L.NME.D.NG",
+   "sub": "ZIXAGNQ-RKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    7
+   ],
+   "new": 8,
+   "left": 55
+  },
+  {
+   "mask": ".O.LEIBT.AHL.NM...UNG",
+   "sub": "ZIXAGNQR-KOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    8
+   ],
+   "new": 9,
+   "left": 61
+  },
+  {
+   "mask": ".OBLEIB.Z.HL.NME...NG",
+   "sub": "ZIXAGNQRK-OHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    9
+   ],
+   "new": 9,
+   "left": 64
+  },
+  {
+   "mask": ".O.LE..TZA.LENMEL.U.G",
+   "sub": "ZIXAGNQRKO-HBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    10
+   ],
+   "new": 8,
+   "left": 61
+  },
+  {
+   "mask": "W.BL.I.TT..ESMELD.N.....E",
+   "sub": "ZIXAGNQRKOHBPNKXRLF-----U",
+   "loop": 0,
+   "uses": [
+    61
+   ],
+   "new": 11,
+   "left": 48
+  },
+  {
+   "mask": "W.B.EI.T.AGES.ELD.NG.....",
+   "sub": "ZIXAGNQRKOHBPNKXRLFU-----",
+   "loop": 0,
+   "uses": [
+    62
+   ],
+   "new": 12,
+   "left": 60
+  },
+  {
+   "mask": "......BT.O..EINS.ERTAF.AG.",
+   "sub": "------ZIXAGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    84
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "W..LEIBT.....NMELDUNG",
+   "sub": "ZIXAGNQR-KOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "new": 9,
+   "left": 52
+  },
+  {
+   "mask": "W.BLE....AHLENMEL..NG",
+   "sub": "ZIXAG-NQRKOHBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "new": 7,
+   "left": 38
+  },
+  {
+   "mask": "WO..E.B.ZA..E.MELDUNG",
+   "sub": "ZI-XAGNQRKOHBPNKXRLFU",
+   "loop": 3,
+   "uses": [
+    2,
+    3
+   ],
+   "new": 9,
+   "left": 47
+  },
+  {
+   "mask": "W.B..IB..AHL..MELDUNG",
+   "sub": "ZIXAGNQ-RKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    7,
+    8
+   ],
+   "new": 9,
+   "left": 46
+  },
+  {
+   "mask": "W.B.EIBTTAG.S..LDU......E",
+   "sub": "ZIXAGNQRKOHBPNKXRL-----FU",
+   "loop": 0,
+   "uses": [
+    60,
+    61
+   ],
+   "new": 9,
+   "left": 53
+  },
+  {
+   "mask": ".O.LE..TZAHLE.M.LDUN.",
+   "sub": "-ZIXAGNQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    0
+   ],
+   "new": 13,
+   "left": 108
+  },
+  {
+   "mask": "W.BL.IBTTAGESM..D.....A..",
+   "sub": "ZIXAGNQRKOHBPNKXR-----LFU",
+   "loop": 2,
+   "uses": [
+    59
+   ],
+   "new": 9,
+   "left": 60
+  },
+  {
+   "mask": "W.B.E.BT.AHLEN.ELD.N.",
+   "sub": "Z-IXAGNQRKOHBPNKXRLFU",
+   "loop": 3,
+   "uses": [
+    1
+   ],
+   "new": 10,
+   "left": 52
+  },
+  {
+   "mask": "W.B.EI...AH.ENMELDU.G",
+   "sub": "ZIX-AGNQRKOHBPNKXRLFU",
+   "loop": 3,
+   "uses": [
+    3
+   ],
+   "new": 9,
+   "left": 44
+  },
+  {
+   "mask": "W.B.EI.TZ.H.E.MEL.UNG",
+   "sub": "ZIXAGN-QRKOHBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    6
+   ],
+   "new": 7,
+   "left": 44
+  },
+  {
+   "mask": "W..L.IBTZAHL.N.E.DU.G",
+   "sub": "ZIXA-GNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    4
+   ],
+   "new": 8,
+   "left": 48
+  },
+  {
+   "mask": "W...EIBTZ.H.EN.EL.UNG",
+   "sub": "ZIXAGNQRK-OHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    9
+   ],
+   "new": 10,
+   "left": 54
+  },
+  {
+   "mask": "W.B.EIBT.A.LENM..DU.G",
+   "sub": "ZIXAGNQRKO-HBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    10
+   ],
+   "new": 9,
+   "left": 52
+  },
+  {
+   "mask": "W...EIB.TAGESMEL.U......E",
+   "sub": "ZIXAGNQRKOHBPNKXRLF-----U",
+   "loop": 0,
+   "uses": [
+    61
+   ],
+   "new": 7,
+   "left": 41
+  },
+  {
+   "mask": "W.BLE.BTTA.ES.E.D.NG.....",
+   "sub": "ZIXAGNQRKOHBPNKXRLFU-----",
+   "loop": 0,
+   "uses": [
+    62
+   ],
+   "new": 9,
+   "left": 51
+  },
+  {
+   "mask": "WO..EIBT.AHLENM.LD...",
+   "sub": "ZI-XAGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    2,
+    3
+   ],
+   "new": 9,
+   "left": 38
+  },
+  {
+   "mask": "W.BLEI..ZA..E.MELDUN.",
+   "sub": "ZIXAGNQRKO-HBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    10,
+    11
+   ],
+   "new": 7,
+   "left": 45
+  },
+  {
+   "mask": ".O.LEIBTZ..LE.MEL..NG",
+   "sub": "-ZIXAGNQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    0
+   ],
+   "new": 12,
+   "left": 96
+  },
+  {
+   "mask": "W..LEIB.TA..SMELD.....AG.",
+   "sub": "ZIXAGNQRKOHBPNKXR-----LFU",
+   "loop": 2,
+   "uses": [
+    59
+   ],
+   "new": 8,
+   "left": 52
+  },
+  {
+   "mask": "W.B.EIBTZA.LE.ME.D..G",
+   "sub": "ZIX-AGNQRKOHBPNKXRLFU",
+   "loop": 3,
+   "uses": [
+    3
+   ],
+   "new": 6,
+   "left": 38
+  },
+  {
+   "mask": "W.BLE.BTZ.HLE.M.L.U.G",
+   "sub": "ZIXAG-NQRKOHBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    5
+   ],
+   "new": 5,
+   "left": 33
+  },
+  {
+   "mask": "W.B.EIBT...LE..ELDUNG",
+   "sub": "Z-IXAGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    1
+   ],
+   "new": 9,
+   "left": 43
+  },
+  {
+   "mask": "W.BL.I.TZ..LENM.LD.NG",
+   "sub": "ZIXA-GNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    4
+   ],
+   "new": 8,
+   "left": 40
+  },
+  {
+   "mask": "W..L.I.T.AHLENM.LDU.G",
+   "sub": "ZIXAGN-QRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    6
+   ],
+   "new": 7,
+   "left": 37
+  },
+  {
+   "mask": "W.B.EIB.Z.H.ENME.DU.G",
+   "sub": "ZIXAGNQ-RKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    7
+   ],
+   "new": 7,
+   "left": 39
+  },
+  {
+   "mask": "W.BL..BT.AHLENM.LD..G",
+   "sub": "ZIXAGNQR-KOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    8
+   ],
+   "new": 9,
+   "left": 43
+  },
+  {
+   "mask": "W.B...BTZ.HL.NME.DUNG",
+   "sub": "ZIXAGNQRK-OHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    9
+   ],
+   "new": 8,
+   "left": 46
+  },
+  {
+   "mask": "W.BLEIB.TAGE..E.DU.....G.",
+   "sub": "ZIXAGNQRKOHBPNKXRL-----FU",
+   "loop": 0,
+   "uses": [
+    60
+   ],
+   "new": 9,
+   "left": 44
+  },
+  {
+   "mask": "WO.L.IBTTA.E..EL.UN.....E",
+   "sub": "ZIXAGNQRKOHBPNKXRLF-----U",
+   "loop": 0,
+   "uses": [
+    61
+   ],
+   "new": 6,
+   "left": 35
+  },
+  {
+   "mask": "W.B.EIB.TAG..MELD.NG.....",
+   "sub": "ZIXAGNQRKOHBPNKXRLFU-----",
+   "loop": 0,
+   "uses": [
+    62
+   ],
+   "new": 8,
+   "left": 43
+  },
+  {
+   "mask": "WOB...BTZ.HLEN.EL.U.G",
+   "sub": "ZIX-AGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    3,
+    4,
+    5
+   ],
+   "new": 8,
+   "left": 30
+  },
+  {
+   "mask": "W.BL..BTZA..ENME..UNG",
+   "sub": "ZIXA-GNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    4,
+    5
+   ],
+   "new": 7,
+   "left": 33
+  },
+  {
+   "mask": "WO.L.IBTZA..EN..LD.NG",
+   "sub": "ZIXAGNQRKO-HBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    10,
+    11
+   ],
+   "new": 8,
+   "left": 37
+  },
+  {
+   "mask": "WOB....TTAGESMEL.UN......",
+   "sub": "ZIXAGNQRKOHBPNKXRLF-----U",
+   "loop": 0,
+   "uses": [
+    61,
+    62
+   ],
+   "new": 7,
+   "left": 28
+  },
+  {
+   "mask": "W.BL.I.TZ...ENMEL.UNG",
+   "sub": "Z-IXAGNQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    1
+   ],
+   "new": 9,
+   "left": 34
+  },
+  {
+   "mask": "WO.L.IBTZ..L.NM.LD.NG",
+   "sub": "ZI-XAGNQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    2
+   ],
+   "new": 7,
+   "left": 31
+  },
+  {
+   "mask": "W.BLE.BTZAHL...E.DU.G",
+   "sub": "ZIXAG-NQRKOHBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    5
+   ],
+   "new": 6,
+   "left": 27
+  },
+  {
+   "mask": "W.BLEI.T.AH.E.ME..UNG",
+   "sub": "ZIXAGNQR-KOHBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    8
+   ],
+   "new": 6,
+   "left": 37
+  },
+  {
+   "mask": ".O.L..B.ZAHLENME.DUN.",
+   "sub": "-ZIXAGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    0
+   ],
+   "new": 9,
+   "left": 87
+  },
+  {
+   "mask": ".OB..I.TZAHLENME.D.N.",
+   "sub": "ZIXAGN-QRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    6
+   ],
+   "new": 6,
+   "left": 31
+  },
+  {
+   "mask": "W..L.IB.ZAH.ENMEL.UN.",
+   "sub": "ZIXAGNQ-RKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    7
+   ],
+   "new": 7,
+   "left": 32
+  },
+  {
+   "mask": "W..LEI..Z.HLENME.DU.G",
+   "sub": "ZIXAGNQRK-OHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    9
+   ],
+   "new": 9,
+   "left": 37
+  },
+  {
+   "mask": "W.B...BTT.G.SMELD.....AGE",
+   "sub": "ZIXAGNQRKOHBPNKXR-----LFU",
+   "loop": 0,
+   "uses": [
+    59
+   ],
+   "new": 7,
+   "left": 45
+  },
+  {
+   "mask": "WO.L..BTTA.ESM.L.U.....GE",
+   "sub": "ZIXAGNQRKOHBPNKXRL-----FU",
+   "loop": 0,
+   "uses": [
+    60
+   ],
+   "new": 9,
+   "left": 35
+  },
+  {
+   "mask": "W..LEIB.TAG.SMEL..NG.....",
+   "sub": "ZIXAGNQRKOHBPNKXRLFU-----",
+   "loop": 0,
+   "uses": [
+    62
+   ],
+   "new": 6,
+   "left": 37
+  },
+  {
+   "mask": "WO.L...TZA...NMELDUNG",
+   "sub": "ZIXA-GNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    4,
+    5,
+    6
+   ],
+   "new": 6,
+   "left": 27
+  },
+  {
+   "mask": "WOB..IBTZA.L...ELDUN.",
+   "sub": "ZIX-AGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    3,
+    4
+   ],
+   "new": 8,
+   "left": 22
+  },
+  {
+   "mask": "W.BL..BTZ..LE.MELD.NG",
+   "sub": "ZIXAGNQRK-OHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    9,
+    10
+   ],
+   "new": 6,
+   "left": 31
+  },
+  {
+   "mask": "W.B.EIB.TA.ES.ELD......GE",
+   "sub": "ZIXAGNQRKOHBPNKXR-----LFU",
+   "loop": 0,
+   "uses": [
+    59,
+    60
+   ],
+   "new": 6,
+   "left": 39
+  },
+  {
+   "mask": "W.BLE...ZAHLEN..L.UNG",
+   "sub": "Z-IXAGNQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    1
+   ],
+   "new": 7,
+   "left": 27
+  },
+  {
+   "mask": "WO.L.IBTZ.H.ENM.LDU..",
+   "sub": "ZI-XAGNQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    2
+   ],
+   "new": 6,
+   "left": 25
+  },
+  {
+   "mask": ".OB..IB.ZA.LEN..LDUNG",
+   "sub": "-ZIXAGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    0
+   ],
+   "new": 13,
+   "left": 74
+  },
+  {
+   "mask": "W..LE.B.ZAH.E.MELDUN.",
+   "sub": "ZIXAG-NQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    5
+   ],
+   "new": 6,
+   "left": 21
+  },
+  {
+   "mask": "WOB.EI.T.AHL..ME.D.NG",
+   "sub": "ZIXAGN-QRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    6
+   ],
+   "new": 6,
+   "left": 25
+  },
+  {
+   "mask": "WO.LEIB.Z.HL...ELDUN.",
+   "sub": "ZIXAGNQ-RKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    7
+   ],
+   "new": 6,
+   "left": 26
+  },
+  {
+   "mask": "WO..E.BT.AHLEN.E.D.NG",
+   "sub": "ZIXAGNQR-KOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    8
+   ],
+   "new": 9,
+   "left": 28
+  },
+  {
+   "mask": "WO..E.B.ZA.LEN.EL.UNG",
+   "sub": "ZIXAGNQRKO-HBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    10
+   ],
+   "new": 5,
+   "left": 32
+  },
+  {
+   "mask": "WO.LEIB..AGES.E..U.....GE",
+   "sub": "ZIXAGNQRKOHBPNKXRL-----FU",
+   "loop": 0,
+   "uses": [
+    60
+   ],
+   "new": 7,
+   "left": 28
+  },
+  {
+   "mask": "WOB.EI.T..G..MELDUN.....E",
+   "sub": "ZIXAGNQRKOHBPNKXRLF-----U",
+   "loop": 0,
+   "uses": [
+    61
+   ],
+   "new": 6,
+   "left": 22
+  },
+  {
+   "mask": "W..LE.BTT.GESM.LDU.G.....",
+   "sub": "ZIXAGNQRKOHBPNKXRLFU-----",
+   "loop": 0,
+   "uses": [
+    62
+   ],
+   "new": 5,
+   "left": 32
+  },
+  {
+   "mask": "WO.LE...ZAHLEN...DUNG",
+   "sub": "ZIXAG-NQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    5,
+    6,
+    7
+   ],
+   "new": 7,
+   "left": 14
+  },
+  {
+   "mask": ".OB..IB.ZAHLENME...NG",
+   "sub": "ZIX-AGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    3,
+    4
+   ],
+   "new": 4,
+   "left": 18
+  },
+  {
+   "mask": "WO..EIBTZA..E.ME.D.NG",
+   "sub": "ZIXAGNQRKO-HBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    10,
+    11
+   ],
+   "new": 5,
+   "left": 27
+  },
+  {
+   "mask": "W.BLE.B.ZA..E.M.LDUNG",
+   "sub": "Z-IXAGNQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    1
+   ],
+   "new": 5,
+   "left": 22
+  },
+  {
+   "mask": "WO.LEI.T.AH.E.MEL..NG",
+   "sub": "ZI-XAGNQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    2
+   ],
+   "new": 7,
+   "left": 18
+  },
+  {
+   "mask": ".OB.E.BTZAHL.NMEL.U..",
+   "sub": "-ZIXAGNQRKOHBPNKXRLFU",
+   "loop": 3,
+   "uses": [
+    0
+   ],
+   "new": 10,
+   "left": 64
+  },
+  {
+   "mask": "WOB.EIB.ZA.LE...L.UNG",
+   "sub": "ZIXAGNQ-RKOHBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    7
+   ],
+   "new": 4,
+   "left": 22
+  },
+  {
+   "mask": "WO.L.IBT.AH...M.LDUNG",
+   "sub": "ZIXA-GNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    4
+   ],
+   "new": 5,
+   "left": 22
+  },
+  {
+   "mask": "WOB.EI.TZ..L...ELDUNG",
+   "sub": "ZIXAGN-QRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    6
+   ],
+   "new": 6,
+   "left": 19
+  },
+  {
+   "mask": "WO.L.IBT.A..ENMEL..NG",
+   "sub": "ZIXAGNQR-KOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    8
+   ],
+   "new": 6,
+   "left": 22
+  },
+  {
+   "mask": "WO.L..BTZ.HLEN..L.UNG",
+   "sub": "ZIXAGNQRK-OHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    9
+   ],
+   "new": 6,
+   "left": 25
+  },
+  {
+   "mask": "WO...IBTTAGE..ELD.....AG.",
+   "sub": "ZIXAGNQRKOHBPNKXR-----LFU",
+   "loop": 0,
+   "uses": [
+    59
+   ],
+   "new": 7,
+   "left": 32
+  },
+  {
+   "mask": "WOB.E.BT.AGES.EL.U.....G.",
+   "sub": "ZIXAGNQRKOHBPNKXRL-----FU",
+   "loop": 0,
+   "uses": [
+    60
+   ],
+   "new": 6,
+   "left": 22
+  },
+  {
+   "mask": "WOB.EI...AGES.E.DUN.....E",
+   "sub": "ZIXAGNQRKOHBPNKXRLF-----U",
+   "loop": 0,
+   "uses": [
+    61
+   ],
+   "new": 6,
+   "left": 16
+  },
+  {
+   "mask": "WO.L.IBTT.G.S.ELDU.G.....",
+   "sub": "ZIXAGNQRKOHBPNKXRLFU-----",
+   "loop": 0,
+   "uses": [
+    62
+   ],
+   "new": 8,
+   "left": 24
+  },
+  {
+   "mask": "WOBL....ZAHL.NMELDU..",
+   "sub": "ZIXA-GNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "new": 5,
+   "left": 17
+  },
+  {
+   "mask": "WOBL.IB....LE.ME.DUNG",
+   "sub": "ZIXAGNQ-RKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "new": 5,
+   "left": 17
+  },
+  {
+   "mask": "WOBL..B.TAGE.M.LDU......E",
+   "sub": "ZIXAGNQRKOHBPNKXRL-----FU",
+   "loop": 5,
+   "uses": [
+    60,
+    61
+   ],
+   "new": 6,
+   "left": 16
+  },
+  {
+   "mask": "WO..EI..ZAH.E.MELDU.G",
+   "sub": "ZIXAGN-QRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    6,
+    7
+   ],
+   "new": 5,
+   "left": 14
+  },
+  {
+   "mask": "WO.LEIB.Z.HL.N.EL..NG",
+   "sub": "ZI-XAGNQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    2
+   ],
+   "new": 5,
+   "left": 13
+  },
+  {
+   "mask": "WO.LE..T.AGESM.LD.....AG.",
+   "sub": "ZIXAGNQRKOHBPNKXR-----LFU",
+   "loop": 2,
+   "uses": [
+    59
+   ],
+   "new": 6,
+   "left": 26
+  },
+  {
+   "mask": "W.BLE.B.ZAHL.NME...NG",
+   "sub": "Z-IXAGNQRKOHBPNKXRLFU",
+   "loop": 3,
+   "uses": [
+    1
+   ],
+   "new": 6,
+   "left": 16
+  },
+  {
+   "mask": "WOB.E...ZAHL.NMELDU..",
+   "sub": "ZIX-AGNQRKOHBPNKXRLFU",
+   "loop": 3,
+   "uses": [
+    3
+   ],
+   "new": 5,
+   "left": 13
+  },
+  {
+   "mask": ".OB..I.T..H.ENMELDUNG",
+   "sub": "-ZIXAGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    0
+   ],
+   "new": 10,
+   "left": 54
+  },
+  {
+   "mask": "WO..E.BT.AHLE.MEL.UN.",
+   "sub": "ZIXAG-NQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    5
+   ],
+   "new": 3,
+   "left": 11
+  },
+  {
+   "mask": "WO.LEI.T.AHL..M.LDU.G",
+   "sub": "ZIXAGNQR-KOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    8
+   ],
+   "new": 5,
+   "left": 17
+  },
+  {
+   "mask": "WO..EIB.Z.H.ENMELD.N.",
+   "sub": "ZIXAGNQRK-OHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    9
+   ],
+   "new": 5,
+   "left": 20
+  },
+  {
+   "mask": "WOB...BTZ..L.NME.DUNG",
+   "sub": "ZIXAGNQRKO-HBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    10
+   ],
+   "new": 5,
+   "left": 22
+  },
+  {
+   "mask": "WOB.EIBT.AGES..L..N.....E",
+   "sub": "ZIXAGNQRKOHBPNKXRLF-----U",
+   "loop": 0,
+   "uses": [
+    61
+   ],
+   "new": 5,
+   "left": 11
+  },
+  {
+   "mask": "WO..EI.TT.G.SME.DUNG.....",
+   "sub": "ZIXAGNQRKOHBPNKXRLFU-----",
+   "loop": 0,
+   "uses": [
+    62
+   ],
+   "new": 6,
+   "left": 18
+  },
+  {
+   "mask": "WOBL.IBT.A...NMEL.U.G",
+   "sub": "ZIXAGNQRKO-HBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    10,
+    11,
+    12
+   ],
+   "new": 5,
+   "left": 17
+  },
+  {
+   "mask": "W..LE..T.AHL.NMELDU.G",
+   "sub": "Z-IXAGNQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    1,
+    2
+   ],
+   "new": 4,
+   "left": 12
+  },
+  {
+   "mask": "WOBL..BTZ.HL.NM.LDU..",
+   "sub": "ZIXA-GNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    4,
+    5
+   ],
+   "new": 3,
+   "left": 14
+  },
+  {
+   "mask": "WOB.EIB.Z..LE.MELDU..",
+   "sub": "ZIXAGNQRK-OHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    9,
+    10
+   ],
+   "new": 6,
+   "left": 14
+  },
+  {
+   "mask": "WO.LEI.T..GE.ME.D.....AGE",
+   "sub": "ZIXAGNQRKOHBPNKXR-----LFU",
+   "loop": 2,
+   "uses": [
+    59
+   ],
+   "new": 6,
+   "left": 20
+  },
+  {
+   "mask": "WO.LEIB.ZAHL...E.DUN.",
+   "sub": "ZI-XAGNQRKOHBPNKXRLFU",
+   "loop": 3,
+   "uses": [
+    2
+   ],
+   "new": 4,
+   "left": 9
+  },
+  {
+   "mask": "WOBLE.B.ZA..EN.ELD..G",
+   "sub": "ZIXAGNQ-RKOHBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    7
+   ],
+   "new": 5,
+   "left": 12
+  },
+  {
+   "mask": ".OB.EI..ZAHL.NM.LD.NG",
+   "sub": "-ZIXAGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    0
+   ],
+   "new": 8,
+   "left": 46
+  },
+  {
+   "mask": "WOB.E..TZ.H.ENM.L.UNG",
+   "sub": "ZIX-AGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    3
+   ],
+   "new": 4,
+   "left": 9
+  },
+  {
+   "mask": "WOB.E.BTZ..LEN..LDUN.",
+   "sub": "ZIXAG-NQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    5
+   ],
+   "new": 4,
+   "left": 7
+  },
+  {
+   "mask": "WOBL.I.TZAHLEN..L.U..",
+   "sub": "ZIXAGN-QRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    6
+   ],
+   "new": 5,
+   "left": 9
+  },
+  {
+   "mask": "WO.L.IBT.A.LEN..LDUN.",
+   "sub": "ZIXAGNQR-KOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    8
+   ],
+   "new": 4,
+   "left": 13
+  },
+  {
+   "mask": "WO.L.I.TT.GES.E.DU.....GE",
+   "sub": "ZIXAGNQRKOHBPNKXRL-----FU",
+   "loop": 0,
+   "uses": [
+    60
+   ],
+   "new": 4,
+   "left": 12
+  },
+  {
+   "mask": "WOBL..B.TAG.SMEL..N.....E",
+   "sub": "ZIXAGNQRKOHBPNKXRLF-----U",
+   "loop": 0,
+   "uses": [
+    61
+   ],
+   "new": 3,
+   "left": 8
+  },
+  {
+   "mask": "WOB..IBT.AGES..LD.NG.....",
+   "sub": "ZIXAGNQRKOHBPNKXRLFU-----",
+   "loop": 0,
+   "uses": [
+    62
+   ],
+   "new": 5,
+   "left": 13
+  },
+  {
+   "mask": "WOB.E.B...HLE.M.LDUNG",
+   "sub": "ZIXAGNQ-RKOHBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    7,
+    8,
+    9
+   ],
+   "new": 3,
+   "left": 9
+  },
+  {
+   "mask": "WO..EIBT..HLE.M..DUNG",
+   "sub": "ZI-XAGNQRKOHBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    2,
+    3
+   ],
+   "new": 3,
+   "left": 6
+  },
+  {
+   "mask": "W.BLEI..Z..LE.MELDUN.",
+   "sub": "ZIXAGN-QRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    6,
+    7
+   ],
+   "new": 4,
+   "left": 5
+  },
+  {
+   "mask": "WOB.E..TTAGESM..D......GE",
+   "sub": "ZIXAGNQRKOHBPNKXR-----LFU",
+   "loop": 0,
+   "uses": [
+    59,
+    60
+   ],
+   "new": 6,
+   "left": 14
+  },
+  {
+   "mask": "WO.LE.BTTA..SME.DU......E",
+   "sub": "ZIXAGNQRKOHBPNKXRL-----FU",
+   "loop": 0,
+   "uses": [
+    60,
+    61
+   ],
+   "new": 4,
+   "left": 8
+  },
+  {
+   "mask": "WOBL.IBTT.GESME...N......",
+   "sub": "ZIXAGNQRKOHBPNKXRLF-----U",
+   "loop": 0,
+   "uses": [
+    61,
+    62
+   ],
+   "new": 4,
+   "left": 4
+  },
+  {
+   "mask": ".OBL.IB..AHL.N.EL.UNG",
+   "sub": "-ZIXAGNQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    0
+   ],
+   "new": 7,
+   "left": 39
+  },
+  {
+   "mask": "WOB.E.B..A..ENME.DUNG",
+   "sub": "ZIX-AGNQRKOHBPNKXRLFU",
+   "loop": 3,
+   "uses": [
+    3
+   ],
+   "new": 2,
+   "left": 7
+  },
+  {
+   "mask": ".OBL.IB..A.LEN.ELD.NG",
+   "sub": "ZIXA-GNQRKOHBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    4
+   ],
+   "new": 4,
+   "left": 10
+  },
+  {
+   "mask": "WOBL..BT.A..EN.ELDU.G",
+   "sub": "ZIXAGNQR-KOHBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    8
+   ],
+   "new": 3,
+   "left": 10
+  },
+  {
+   "mask": "W.BL.IB.Z.HL.NM..DUNG",
+   "sub": "Z-IXAGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    1
+   ],
+   "new": 3,
+   "left": 9
+  },
+  {
+   "mask": ".OB.E.BTZAH..NM.LDU.G",
+   "sub": "ZIXAG-NQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    5
+   ],
+   "new": 3,
+   "left": 4
+  },
+  {
+   "mask": "WOBLEI..Z.HL.N.EL.U.G",
+   "sub": "ZIXAGNQRK-OHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    9
+   ],
+   "new": 5,
+   "left": 9
+  },
+  {
+   "mask": "WOBL.IBTZA.L..MEL..N.",
+   "sub": "ZIXAGNQRKO-HBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    10
+   ],
+   "new": 5,
+   "left": 12
+  },
+  {
+   "mask": "W.BL.IBTT..E.MELDUN......",
+   "sub": "ZIXAGNQRKOHBPNKXRLFU-----",
+   "loop": 0,
+   "uses": [
+    62
+   ],
+   "new": 3,
+   "left": 10
+  },
+  {
+   "mask": "WOBL...T..H.ENME.DUNG",
+   "sub": "ZIXA-GNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    4,
+    5,
+    6
+   ],
+   "new": 3,
+   "left": 7
+  },
+  {
+   "mask": "WOB..IB.ZAHLE.M.L.U.G",
+   "sub": "ZIX-AGNQRKOHBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    3,
+    4
+   ],
+   "new": 2,
+   "left": 5
+  },
+  {
+   "mask": "WOB.E..TZA..EN..LDUNG",
+   "sub": "ZIXAGNQRKO-HBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    10,
+    11
+   ],
+   "new": 3,
+   "left": 9
+  },
+  {
+   "mask": "WO.LE..TZ.HLE.M.LD.NG",
+   "sub": "ZIXAG-NQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    5,
+    6
+   ],
+   "new": 2,
+   "left": 2
+  },
+  {
+   "mask": "WO.LEIB..AH.ENM..DUN.",
+   "sub": "ZIXAGNQ-RKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    7,
+    8
+   ],
+   "new": 4,
+   "left": 5
+  },
+  {
+   "mask": "WOBLE.BT..HLEN.E.DU..",
+   "sub": "ZIXAGNQR-KOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    8,
+    9
+   ],
+   "new": 5,
+   "left": 5
+  },
+  {
+   "mask": "WOB.EIBTZ..L.N.EL.U.G",
+   "sub": "ZIXAGNQRK-OHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    9,
+    10
+   ],
+   "new": 2,
+   "left": 7
+  },
+  {
+   "mask": "WOBLEI.T.AG.SME..U......E",
+   "sub": "ZIXAGNQRKOHBPNKXRL-----FU",
+   "loop": 0,
+   "uses": [
+    60,
+    61
+   ],
+   "new": 3,
+   "left": 5
+  },
+  {
+   "mask": "WOBLE.B..A..SMELDUN......",
+   "sub": "ZIXAGNQRKOHBPNKXRLF-----U",
+   "loop": 0,
+   "uses": [
+    61,
+    62
+   ],
+   "new": 3,
+   "left": 1
+  },
+  {
+   "mask": ".OBL..BT..HLE..ELDUNG",
+   "sub": "-ZIXAGNQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    0
+   ],
+   "new": 6,
+   "left": 33
+  },
+  {
+   "mask": "WO.LEIBTZA.LE.M.L.U..",
+   "sub": "ZI-XAGNQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    2
+   ],
+   "new": 4,
+   "left": 2
+  },
+  {
+   "mask": "W.BLEIBT.AH.E.ME..UN.",
+   "sub": "Z-IXAGNQRKOHBPNKXRLFU",
+   "loop": 3,
+   "uses": [
+    1
+   ],
+   "new": 4,
+   "left": 5
+  },
+  {
+   "mask": "WOB.EI.T.A.LENM.LD..G",
+   "sub": "ZIXAGN-QRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    6
+   ],
+   "new": 3,
+   "left": 2
+  },
+  {
+   "mask": "WOB.E.B..A.ESME.D.....AGE",
+   "sub": "ZIXAGNQRKOHBPNKXR-----LFU",
+   "loop": 0,
+   "uses": [
+    59
+   ],
+   "new": 5,
+   "left": 9
+  },
+  {
+   "mask": "WOB.EI..TAGE.M..DUNG.....",
+   "sub": "ZIXAGNQRKOHBPNKXRLFU-----",
+   "loop": 0,
+   "uses": [
+    62
+   ],
+   "new": 5,
+   "left": 5
+  },
+  {
+   "mask": "WOBLE.B.TAG.SM.LDU.......",
+   "sub": "ZIXAGNQRKOHBPNKXRL-----FU",
+   "loop": 0,
+   "uses": [
+    60,
+    61,
+    62
+   ],
+   "new": 2,
+   "left": 3
+  },
+  {
+   "mask": ".OBLEI..ZA.LE.ME..UNG",
+   "sub": "ZIXAGN-QRKOHBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    6,
+    7
+   ],
+   "new": 2,
+   "left": 0
+  },
+  {
+   "mask": "WOBL..BTZA.L.NM.LD..G",
+   "sub": "ZIXA-GNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    4,
+    5
+   ],
+   "new": 3,
+   "left": 4
+  },
+  {
+   "mask": ".OBLEI.T..HL.NMELD.N.",
+   "sub": "ZIXAGNQR-KOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    8,
+    9
+   ],
+   "new": 3,
+   "left": 2
+  },
+  {
+   "mask": "WOBL.IBTTA..S.E.D.....A.E",
+   "sub": "ZIXAGNQRKOHBPNKXR-----LFU",
+   "loop": 2,
+   "uses": [
+    59
+   ],
+   "new": 3,
+   "left": 6
+  },
+  {
+   "mask": "WO.LEIBT.A.LEN.E.D..G",
+   "sub": "ZI-XAGNQRKOHBPNKXRLFU",
+   "loop": 3,
+   "uses": [
+    2
+   ],
+   "new": 2,
+   "left": 0
+  },
+  {
+   "mask": ".OBL.IBT...ESM.LDUN.....E",
+   "sub": "ZIXAGNQRKOHBPNKXRLF-----U",
+   "loop": 5,
+   "uses": [
+    61
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "WOBLE.B..A...NME.DUNG",
+   "sub": "ZIXAG-NQRKOHBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    5
+   ],
+   "new": 1,
+   "left": 1
+  },
+  {
+   "mask": "..BLEIB.Z.HLENM.L.U.G",
+   "sub": "ZIXAGNQ-RKOHBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    7
+   ],
+   "new": 3,
+   "left": 2
+  },
+  {
+   "mask": "WOBLEI...A.LE..ELDU.G",
+   "sub": "ZIXAGNQRKO-HBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    10
+   ],
+   "new": 3,
+   "left": 6
+  },
+  {
+   "mask": ".OB.EIB.TAGE...LDUNG.....",
+   "sub": "ZIXAGNQRKOHBPNKXRLFU-----",
+   "loop": 6,
+   "uses": [
+    62
+   ],
+   "new": 2,
+   "left": 3
+  },
+  {
+   "mask": ".OBL.IBTZAH.EN.E.D..G",
+   "sub": "-ZIXAGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    0
+   ],
+   "new": 7,
+   "left": 26
+  },
+  {
+   "mask": "W.BL.I.TZ.HLENME.D..G",
+   "sub": "Z-IXAGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    1
+   ],
+   "new": 3,
+   "left": 2
+  },
+  {
+   "mask": "WO..EIBTZ.H.E.MELD.N.",
+   "sub": "ZIX-AGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    3
+   ],
+   "new": 3,
+   "left": 2
+  },
+  {
+   "mask": ".OBLEIBTZ.H..NM..D.NG",
+   "sub": "ZIXAGNQRK-OHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    9
+   ],
+   "new": 3,
+   "left": 4
+  },
+  {
+   "mask": ".OBLE..TZ.H.ENM.LDU.G",
+   "sub": "-ZIXAGNQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    0
+   ],
+   "new": 5,
+   "left": 21
+  },
+  {
+   "mask": "WOBLE.B.T..ES.ELD.....A.E",
+   "sub": "ZIXAGNQRKOHBPNKXR-----LFU",
+   "loop": 2,
+   "uses": [
+    59
+   ],
+   "new": 2,
+   "left": 4
+  },
+  {
+   "mask": "WOB.EIBTZA.L.NMEL....",
+   "sub": "ZIX-AGNQRKOHBPNKXRLFU",
+   "loop": 3,
+   "uses": [
+    3
+   ],
+   "new": 2,
+   "left": 0
+  },
+  {
+   "mask": "WOBL.IBT.AH.ENMEL....",
+   "sub": "ZIXA-GNQRKOHBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    4
+   ],
+   "new": 3,
+   "left": 1
+  },
+  {
+   "mask": "W.BLEIBT.A.LE..EL.U.G",
+   "sub": "ZIXAGNQR-KOHBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    8
+   ],
+   "new": 2,
+   "left": 0
+  },
+  {
+   "mask": "WOBLEI.TZ.H.E..EL.U.G",
+   "sub": "ZIXAGNQRK-OHBPNKXRLFU",
+   "loop": 6,
+   "uses": [
+    9
+   ],
+   "new": 2,
+   "left": 2
+  },
+  {
+   "mask": ".OB.EIBT.A.ESMEL.U.G.....",
+   "sub": "ZIXAGNQRKOHBPNKXRLFU-----",
+   "loop": 6,
+   "uses": [
+    62
+   ],
+   "new": 2,
+   "left": 1
+  },
+  {
+   "mask": "W.BL.IBTZA..EN.E.DU.G",
+   "sub": "Z-IXAGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    1
+   ],
+   "new": 2,
+   "left": 0
+  },
+  {
+   "mask": "WO.L..BTZ.HLENME...NG",
+   "sub": "ZIXAG-NQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    5
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": ".OBLEI..ZAHL..MEL..NG",
+   "sub": "ZIXAGNQ-RKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    7
+   ],
+   "new": 2,
+   "left": 0
+  },
+  {
+   "mask": "WOBL.I.TZA.LEN.E.DU..",
+   "sub": "ZIXAGNQRKO-HBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    10
+   ],
+   "new": 3,
+   "left": 3
+  },
+  {
+   "mask": "WOBLE.BT..G.SM.L.U.....GE",
+   "sub": "ZIXAGNQRKOHBPNKXRL-----FU",
+   "loop": 0,
+   "uses": [
+    60
+   ],
+   "new": 3,
+   "left": 0
+  },
+  {
+   "mask": "WOBLEIBTT....MELD......G.",
+   "sub": "ZIXAGNQRKOHBPNKXR-----LFU",
+   "loop": 0,
+   "uses": [
+    59,
+    60
+   ],
+   "new": 3,
+   "left": 1
+  },
+  {
+   "mask": ".OBLE.BT.A.LENMELD...",
+   "sub": "-ZIXAGNQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    0
+   ],
+   "new": 5,
+   "left": 16
+  },
+  {
+   "mask": "WOB..IB..AHLENME..UN.",
+   "sub": "ZIXA-GNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    4
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "WOBLEI.TZ.HL..M.LD..G",
+   "sub": "ZIXAGNQRK-OHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    9
+   ],
+   "new": 2,
+   "left": 0
+  },
+  {
+   "mask": "WOBL.IBT...LEN.ELD..G",
+   "sub": "ZIXAGNQRKO-HBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    10
+   ],
+   "new": 2,
+   "left": 1
+  },
+  {
+   "mask": "WOB.E.B.TAG.SMELD..G.....",
+   "sub": "ZIXAGNQRKOHBPNKXRLFU-----",
+   "loop": 0,
+   "uses": [
+    62
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": ".OBLE...ZA..E.MELDUNG",
+   "sub": "-ZIXAGNQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    0
+   ],
+   "new": 5,
+   "left": 11
+  },
+  {
+   "mask": ".O.LEIBT.AG.SM.LD.....A.E",
+   "sub": "ZIXAGNQRKOHBPNKXR-----LFU",
+   "loop": 2,
+   "uses": [
+    59
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": "WOBLE..T.A.LENM.LD.N.",
+   "sub": "ZIXAGNQRKO-HBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    10
+   ],
+   "new": 1,
+   "left": 0
+  },
+  {
+   "mask": ".OBLEI..Z.HL.N.E.DUNG",
+   "sub": "-ZIXAGNQRKOHBPNKXRLFU",
+   "loop": 0,
+   "uses": [
+    0
+   ],
+   "new": 4,
+   "left": 7
+  },
+  {
+   "mask": ".OBLEIBTZA.LEN.E..U..",
+   "sub": "-ZIXAGNQRKOHBPNKXRLFU",
+   "loop": 3,
+   "uses": [
+    0
+   ],
+   "new": 2,
+   "left": 5
+  },
+  {
+   "mask": "..BLEIBTZAH.E.M.L.U.G",
+   "sub": "-ZIXAGNQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    0,
+    1
+   ],
+   "new": 3,
+   "left": 2
+  },
+  {
+   "mask": ".OBLEIB.ZAH..NME..UN.",
+   "sub": "-ZIXAGNQRKOHBPNKXRLFU",
+   "loop": 3,
+   "uses": [
+    0
+   ],
+   "new": 1,
+   "left": 1
+  },
+  {
+   "mask": ".OBLEIBTZAH...M.L.U.G",
+   "sub": "-ZIXAGNQRKOHBPNKXRLFU",
+   "loop": 2,
+   "uses": [
+    0
+   ],
+   "new": 1,
+   "left": 0
+  }
+ ],
+ "hypotheses": [
+  {
+   "full": "WOBLEIBTZAHLENMELDUNG",
+   "sub": "-ZIXAGNQRKOHBPNKXRLFU",
+   "at": 1,
+   "lost": 1,
+   "errors": 2,
+   "forced": 0,
+   "cases": 190,
+   "menus": 23,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNG",
+   "sub": "Z-IXAGNQRKOHBPNKXRLFU",
+   "at": 2,
+   "lost": 1,
+   "errors": 2,
+   "forced": 0,
+   "cases": 190,
+   "menus": 22,
+   "reused": 6
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNG",
+   "sub": "ZI-XAGNQRKOHBPNKXRLFU",
+   "at": 3,
+   "lost": 1,
+   "errors": 2,
+   "forced": 0,
+   "cases": 190,
+   "menus": 22,
+   "reused": 7
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNG",
+   "sub": "ZIX-AGNQRKOHBPNKXRLFU",
+   "at": 4,
+   "lost": 1,
+   "errors": 2,
+   "forced": 0,
+   "cases": 190,
+   "menus": 23,
+   "reused": 7
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNG",
+   "sub": "ZIXA-GNQRKOHBPNKXRLFU",
+   "at": 5,
+   "lost": 1,
+   "errors": 2,
+   "forced": 0,
+   "cases": 190,
+   "menus": 24,
+   "reused": 7
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNG",
+   "sub": "ZIXAG-NQRKOHBPNKXRLFU",
+   "at": 6,
+   "lost": 1,
+   "errors": 2,
+   "forced": 0,
+   "cases": 190,
+   "menus": 25,
+   "reused": 9
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNG",
+   "sub": "ZIXAGN-QRKOHBPNKXRLFU",
+   "at": 7,
+   "lost": 1,
+   "errors": 2,
+   "forced": 0,
+   "cases": 190,
+   "menus": 22,
+   "reused": 7
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNG",
+   "sub": "ZIXAGNQ-RKOHBPNKXRLFU",
+   "at": 8,
+   "lost": 1,
+   "errors": 2,
+   "forced": 0,
+   "cases": 190,
+   "menus": 23,
+   "reused": 7
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNG",
+   "sub": "ZIXAGNQR-KOHBPNKXRLFU",
+   "at": 9,
+   "lost": 1,
+   "errors": 2,
+   "forced": 0,
+   "cases": 190,
+   "menus": 22,
+   "reused": 6
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNG",
+   "sub": "ZIXAGNQRK-OHBPNKXRLFU",
+   "at": 10,
+   "lost": 1,
+   "errors": 2,
+   "forced": 0,
+   "cases": 190,
+   "menus": 23,
+   "reused": 6
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNG",
+   "sub": "ZIXAGNQRKO-HBPNKXRLFU",
+   "at": 11,
+   "lost": 1,
+   "errors": 2,
+   "forced": 0,
+   "cases": 190,
+   "menus": 24,
+   "reused": 6
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNG",
+   "sub": "ZIXAGNQRKOH-BPNKXRLFU",
+   "at": 12,
+   "lost": 1,
+   "errors": 2,
+   "forced": 1,
+   "cases": 19,
+   "menus": 7,
+   "reused": 7
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNG",
+   "sub": "ZIXAGNQRKOHB-PNKXRLFU",
+   "at": 13,
+   "lost": 1,
+   "errors": 2,
+   "forced": 1,
+   "cases": 19,
+   "menus": 5,
+   "reused": 2
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNG",
+   "sub": "ZIXAGNQRKOHBP-NKXRLFU",
+   "at": 14,
+   "lost": 1,
+   "errors": 2,
+   "forced": 1,
+   "cases": 19,
+   "menus": 5,
+   "reused": 1
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNG",
+   "sub": "ZIXAGNQRKOHBPN-KXRLFU",
+   "at": 15,
+   "lost": 1,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 2,
+   "reused": 2
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNG",
+   "sub": "ZIXAGNQRKOHBPNK-XRLFU",
+   "at": 16,
+   "lost": 1,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNG",
+   "sub": "ZIXAGNQRKOHBPNKX-RLFU",
+   "at": 17,
+   "lost": 1,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNG",
+   "sub": "ZIXAGNQRKOHBPNKXR-LFU",
+   "at": 18,
+   "lost": 1,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNG",
+   "sub": "ZIXAGNQRKOHBPNKXRL-FU",
+   "at": 19,
+   "lost": 1,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNG",
+   "sub": "ZIXAGNQRKOHBPNKXRLF-U",
+   "at": 20,
+   "lost": 1,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNG",
+   "sub": "ZIXAGNQRKOHBPNKXRLFU-",
+   "at": 21,
+   "lost": 1,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 1
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTA",
+   "sub": "-ZIXAGNQRKOHBPNKXRLFU",
+   "at": 1,
+   "lost": 1,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTA",
+   "sub": "Z-IXAGNQRKOHBPNKXRLFU",
+   "at": 2,
+   "lost": 1,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTA",
+   "sub": "ZI-XAGNQRKOHBPNKXRLFU",
+   "at": 3,
+   "lost": 1,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 1
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTA",
+   "sub": "ZIX-AGNQRKOHBPNKXRLFU",
+   "at": 4,
+   "lost": 1,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTA",
+   "sub": "ZIXA-GNQRKOHBPNKXRLFU",
+   "at": 5,
+   "lost": 1,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTA",
+   "sub": "ZIXAG-NQRKOHBPNKXRLFU",
+   "at": 6,
+   "lost": 1,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTA",
+   "sub": "ZIXAGN-QRKOHBPNKXRLFU",
+   "at": 7,
+   "lost": 1,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTA",
+   "sub": "ZIXAGNQ-RKOHBPNKXRLFU",
+   "at": 8,
+   "lost": 1,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTA",
+   "sub": "ZIXAGNQR-KOHBPNKXRLFU",
+   "at": 9,
+   "lost": 1,
+   "errors": 2,
+   "forced": 1,
+   "cases": 19,
+   "menus": 5,
+   "reused": 1
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTA",
+   "sub": "ZIXAGNQRK-OHBPNKXRLFU",
+   "at": 10,
+   "lost": 1,
+   "errors": 2,
+   "forced": 1,
+   "cases": 19,
+   "menus": 6,
+   "reused": 2
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTA",
+   "sub": "ZIXAGNQRKO-HBPNKXRLFU",
+   "at": 11,
+   "lost": 1,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 3,
+   "reused": 3
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTA",
+   "sub": "ZIXAGNQRKOH-BPNKXRLFU",
+   "at": 12,
+   "lost": 1,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 1
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTA",
+   "sub": "ZIXAGNQRKOHB-PNKXRLFU",
+   "at": 13,
+   "lost": 1,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTA",
+   "sub": "ZIXAGNQRKOHBP-NKXRLFU",
+   "at": 14,
+   "lost": 1,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTA",
+   "sub": "ZIXAGNQRKOHBPN-KXRLFU",
+   "at": 15,
+   "lost": 1,
+   "errors": 2,
+   "forced": 1,
+   "cases": 19,
+   "menus": 5,
+   "reused": 1
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTA",
+   "sub": "ZIXAGNQRKOHBPNK-XRLFU",
+   "at": 16,
+   "lost": 1,
+   "errors": 2,
+   "forced": 1,
+   "cases": 19,
+   "menus": 5,
+   "reused": 3
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTA",
+   "sub": "ZIXAGNQRKOHBPNKX-RLFU",
+   "at": 17,
+   "lost": 1,
+   "errors": 2,
+   "forced": 1,
+   "cases": 19,
+   "menus": 5,
+   "reused": 2
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTA",
+   "sub": "ZIXAGNQRKOHBPNKXR-LFU",
+   "at": 18,
+   "lost": 1,
+   "errors": 2,
+   "forced": 1,
+   "cases": 19,
+   "menus": 5,
+   "reused": 1
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTA",
+   "sub": "ZIXAGNQRKOHBPNKXRL-FU",
+   "at": 19,
+   "lost": 1,
+   "errors": 2,
+   "forced": 1,
+   "cases": 19,
+   "menus": 5,
+   "reused": 1
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTA",
+   "sub": "ZIXAGNQRKOHBPNKXRLF-U",
+   "at": 20,
+   "lost": 1,
+   "errors": 2,
+   "forced": 1,
+   "cases": 19,
+   "menus": 5,
+   "reused": 2
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTA",
+   "sub": "ZIXAGNQRKOHBPNKXRLFU-",
+   "at": 21,
+   "lost": 1,
+   "errors": 2,
+   "forced": 1,
+   "cases": 19,
+   "menus": 5,
+   "reused": 2
+  },
+  {
+   "full": "WOBLEIBTTAGESMELDUNGFRAGE",
+   "sub": "-----ZIXAGNQRKOHBPNKXRLFU",
+   "at": 1,
+   "lost": 5,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTTAGESMELDUNGFRAGE",
+   "sub": "Z-----IXAGNQRKOHBPNKXRLFU",
+   "at": 2,
+   "lost": 5,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTTAGESMELDUNGFRAGE",
+   "sub": "ZI-----XAGNQRKOHBPNKXRLFU",
+   "at": 3,
+   "lost": 5,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTTAGESMELDUNGFRAGE",
+   "sub": "ZIX-----AGNQRKOHBPNKXRLFU",
+   "at": 4,
+   "lost": 5,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTTAGESMELDUNGFRAGE",
+   "sub": "ZIXA-----GNQRKOHBPNKXRLFU",
+   "at": 5,
+   "lost": 5,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTTAGESMELDUNGFRAGE",
+   "sub": "ZIXAG-----NQRKOHBPNKXRLFU",
+   "at": 6,
+   "lost": 5,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 1
+  },
+  {
+   "full": "WOBLEIBTTAGESMELDUNGFRAGE",
+   "sub": "ZIXAGN-----QRKOHBPNKXRLFU",
+   "at": 7,
+   "lost": 5,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTTAGESMELDUNGFRAGE",
+   "sub": "ZIXAGNQ-----RKOHBPNKXRLFU",
+   "at": 8,
+   "lost": 5,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTTAGESMELDUNGFRAGE",
+   "sub": "ZIXAGNQR-----KOHBPNKXRLFU",
+   "at": 9,
+   "lost": 5,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTTAGESMELDUNGFRAGE",
+   "sub": "ZIXAGNQRK-----OHBPNKXRLFU",
+   "at": 10,
+   "lost": 5,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTTAGESMELDUNGFRAGE",
+   "sub": "ZIXAGNQRKO-----HBPNKXRLFU",
+   "at": 11,
+   "lost": 5,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 1
+  },
+  {
+   "full": "WOBLEIBTTAGESMELDUNGFRAGE",
+   "sub": "ZIXAGNQRKOH-----BPNKXRLFU",
+   "at": 12,
+   "lost": 5,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTTAGESMELDUNGFRAGE",
+   "sub": "ZIXAGNQRKOHB-----PNKXRLFU",
+   "at": 13,
+   "lost": 5,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 1
+  },
+  {
+   "full": "WOBLEIBTTAGESMELDUNGFRAGE",
+   "sub": "ZIXAGNQRKOHBP-----NKXRLFU",
+   "at": 14,
+   "lost": 5,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 1
+  },
+  {
+   "full": "WOBLEIBTTAGESMELDUNGFRAGE",
+   "sub": "ZIXAGNQRKOHBPN-----KXRLFU",
+   "at": 15,
+   "lost": 5,
+   "errors": 2,
+   "forced": 1,
+   "cases": 19,
+   "menus": 5,
+   "reused": 1
+  },
+  {
+   "full": "WOBLEIBTTAGESMELDUNGFRAGE",
+   "sub": "ZIXAGNQRKOHBPNK-----XRLFU",
+   "at": 16,
+   "lost": 5,
+   "errors": 2,
+   "forced": 1,
+   "cases": 19,
+   "menus": 5,
+   "reused": 1
+  },
+  {
+   "full": "WOBLEIBTTAGESMELDUNGFRAGE",
+   "sub": "ZIXAGNQRKOHBPNKX-----RLFU",
+   "at": 17,
+   "lost": 5,
+   "errors": 2,
+   "forced": 1,
+   "cases": 19,
+   "menus": 5,
+   "reused": 1
+  },
+  {
+   "full": "WOBLEIBTTAGESMELDUNGFRAGE",
+   "sub": "ZIXAGNQRKOHBPNKXR-----LFU",
+   "at": 18,
+   "lost": 5,
+   "errors": 2,
+   "forced": 0,
+   "cases": 190,
+   "menus": 23,
+   "reused": 5
+  },
+  {
+   "full": "WOBLEIBTTAGESMELDUNGFRAGE",
+   "sub": "ZIXAGNQRKOHBPNKXRL-----FU",
+   "at": 19,
+   "lost": 5,
+   "errors": 2,
+   "forced": 0,
+   "cases": 190,
+   "menus": 22,
+   "reused": 6
+  },
+  {
+   "full": "WOBLEIBTTAGESMELDUNGFRAGE",
+   "sub": "ZIXAGNQRKOHBPNKXRLF-----U",
+   "at": 20,
+   "lost": 5,
+   "errors": 2,
+   "forced": 0,
+   "cases": 190,
+   "menus": 23,
+   "reused": 8
+  },
+  {
+   "full": "WOBLEIBTTAGESMELDUNGFRAGE",
+   "sub": "ZIXAGNQRKOHBPNKXRLFU-----",
+   "at": 21,
+   "lost": 5,
+   "errors": 2,
+   "forced": 0,
+   "cases": 190,
+   "menus": 23,
+   "reused": 6
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNGFRAGE",
+   "sub": "------ZIXAGNQRKOHBPNKXRLFU",
+   "at": 1,
+   "lost": 6,
+   "errors": 2,
+   "forced": 3,
+   "cases": 0,
+   "menus": 0
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNGFRAGE",
+   "sub": "Z------IXAGNQRKOHBPNKXRLFU",
+   "at": 2,
+   "lost": 6,
+   "errors": 2,
+   "forced": 3,
+   "cases": 0,
+   "menus": 0
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNGFRAGE",
+   "sub": "ZI------XAGNQRKOHBPNKXRLFU",
+   "at": 3,
+   "lost": 6,
+   "errors": 2,
+   "forced": 3,
+   "cases": 0,
+   "menus": 0
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNGFRAGE",
+   "sub": "ZIX------AGNQRKOHBPNKXRLFU",
+   "at": 4,
+   "lost": 6,
+   "errors": 2,
+   "forced": 3,
+   "cases": 0,
+   "menus": 0
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNGFRAGE",
+   "sub": "ZIXA------GNQRKOHBPNKXRLFU",
+   "at": 5,
+   "lost": 6,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNGFRAGE",
+   "sub": "ZIXAG------NQRKOHBPNKXRLFU",
+   "at": 6,
+   "lost": 6,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNGFRAGE",
+   "sub": "ZIXAGN------QRKOHBPNKXRLFU",
+   "at": 7,
+   "lost": 6,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNGFRAGE",
+   "sub": "ZIXAGNQ------RKOHBPNKXRLFU",
+   "at": 8,
+   "lost": 6,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNGFRAGE",
+   "sub": "ZIXAGNQR------KOHBPNKXRLFU",
+   "at": 9,
+   "lost": 6,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 1
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNGFRAGE",
+   "sub": "ZIXAGNQRK------OHBPNKXRLFU",
+   "at": 10,
+   "lost": 6,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNGFRAGE",
+   "sub": "ZIXAGNQRKO------HBPNKXRLFU",
+   "at": 11,
+   "lost": 6,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNGFRAGE",
+   "sub": "ZIXAGNQRKOH------BPNKXRLFU",
+   "at": 12,
+   "lost": 6,
+   "errors": 2,
+   "forced": 3,
+   "cases": 0,
+   "menus": 0
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNGFRAGE",
+   "sub": "ZIXAGNQRKOHB------PNKXRLFU",
+   "at": 13,
+   "lost": 6,
+   "errors": 2,
+   "forced": 3,
+   "cases": 0,
+   "menus": 0
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNGFRAGE",
+   "sub": "ZIXAGNQRKOHBP------NKXRLFU",
+   "at": 14,
+   "lost": 6,
+   "errors": 2,
+   "forced": 3,
+   "cases": 0,
+   "menus": 0
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNGFRAGE",
+   "sub": "ZIXAGNQRKOHBPN------KXRLFU",
+   "at": 15,
+   "lost": 6,
+   "errors": 2,
+   "forced": 3,
+   "cases": 0,
+   "menus": 0
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNGFRAGE",
+   "sub": "ZIXAGNQRKOHBPNK------XRLFU",
+   "at": 16,
+   "lost": 6,
+   "errors": 2,
+   "forced": 3,
+   "cases": 0,
+   "menus": 0
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNGFRAGE",
+   "sub": "ZIXAGNQRKOHBPNKX------RLFU",
+   "at": 17,
+   "lost": 6,
+   "errors": 2,
+   "forced": 3,
+   "cases": 0,
+   "menus": 0
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNGFRAGE",
+   "sub": "ZIXAGNQRKOHBPNKXR------LFU",
+   "at": 18,
+   "lost": 6,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNGFRAGE",
+   "sub": "ZIXAGNQRKOHBPNKXRL------FU",
+   "at": 19,
+   "lost": 6,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNGFRAGE",
+   "sub": "ZIXAGNQRKOHBPNKXRLF------U",
+   "at": 20,
+   "lost": 6,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 1
+  },
+  {
+   "full": "WOBLEIBTZAHLENMELDUNGFRAGE",
+   "sub": "ZIXAGNQRKOHBPNKXRLFU------",
+   "at": 21,
+   "lost": 6,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTAFRAGE",
+   "sub": "------ZIXAGNQRKOHBPNKXRLFU",
+   "at": 1,
+   "lost": 6,
+   "errors": 2,
+   "forced": 1,
+   "cases": 19,
+   "menus": 5,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTAFRAGE",
+   "sub": "Z------IXAGNQRKOHBPNKXRLFU",
+   "at": 2,
+   "lost": 6,
+   "errors": 2,
+   "forced": 1,
+   "cases": 19,
+   "menus": 5,
+   "reused": 2
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTAFRAGE",
+   "sub": "ZI------XAGNQRKOHBPNKXRLFU",
+   "at": 3,
+   "lost": 6,
+   "errors": 2,
+   "forced": 1,
+   "cases": 19,
+   "menus": 5,
+   "reused": 1
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTAFRAGE",
+   "sub": "ZIX------AGNQRKOHBPNKXRLFU",
+   "at": 4,
+   "lost": 6,
+   "errors": 2,
+   "forced": 1,
+   "cases": 19,
+   "menus": 5,
+   "reused": 1
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTAFRAGE",
+   "sub": "ZIXA------GNQRKOHBPNKXRLFU",
+   "at": 5,
+   "lost": 6,
+   "errors": 2,
+   "forced": 1,
+   "cases": 19,
+   "menus": 5,
+   "reused": 2
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTAFRAGE",
+   "sub": "ZIXAG------NQRKOHBPNKXRLFU",
+   "at": 6,
+   "lost": 6,
+   "errors": 2,
+   "forced": 1,
+   "cases": 19,
+   "menus": 5,
+   "reused": 1
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTAFRAGE",
+   "sub": "ZIXAGN------QRKOHBPNKXRLFU",
+   "at": 7,
+   "lost": 6,
+   "errors": 2,
+   "forced": 1,
+   "cases": 19,
+   "menus": 5,
+   "reused": 1
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTAFRAGE",
+   "sub": "ZIXAGNQ------RKOHBPNKXRLFU",
+   "at": 8,
+   "lost": 6,
+   "errors": 2,
+   "forced": 1,
+   "cases": 19,
+   "menus": 5,
+   "reused": 1
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTAFRAGE",
+   "sub": "ZIXAGNQR------KOHBPNKXRLFU",
+   "at": 9,
+   "lost": 6,
+   "errors": 2,
+   "forced": 1,
+   "cases": 19,
+   "menus": 5,
+   "reused": 2
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTAFRAGE",
+   "sub": "ZIXAGNQRK------OHBPNKXRLFU",
+   "at": 10,
+   "lost": 6,
+   "errors": 2,
+   "forced": 1,
+   "cases": 19,
+   "menus": 5,
+   "reused": 2
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTAFRAGE",
+   "sub": "ZIXAGNQRKO------HBPNKXRLFU",
+   "at": 11,
+   "lost": 6,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 2,
+   "reused": 2
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTAFRAGE",
+   "sub": "ZIXAGNQRKOH------BPNKXRLFU",
+   "at": 12,
+   "lost": 6,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 1
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTAFRAGE",
+   "sub": "ZIXAGNQRKOHB------PNKXRLFU",
+   "at": 13,
+   "lost": 6,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTAFRAGE",
+   "sub": "ZIXAGNQRKOHBP------NKXRLFU",
+   "at": 14,
+   "lost": 6,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTAFRAGE",
+   "sub": "ZIXAGNQRKOHBPN------KXRLFU",
+   "at": 15,
+   "lost": 6,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTAFRAGE",
+   "sub": "ZIXAGNQRKOHBPNK------XRLFU",
+   "at": 16,
+   "lost": 6,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTAFRAGE",
+   "sub": "ZIXAGNQRKOHBPNKX------RLFU",
+   "at": 17,
+   "lost": 6,
+   "errors": 2,
+   "forced": 2,
+   "cases": 1,
+   "menus": 1,
+   "reused": 0
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTAFRAGE",
+   "sub": "ZIXAGNQRKOHBPNKXR------LFU",
+   "at": 18,
+   "lost": 6,
+   "errors": 2,
+   "forced": 1,
+   "cases": 19,
+   "menus": 5,
+   "reused": 1
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTAFRAGE",
+   "sub": "ZIXAGNQRKOHBPNKXRL------FU",
+   "at": 19,
+   "lost": 6,
+   "errors": 2,
+   "forced": 1,
+   "cases": 19,
+   "menus": 5,
+   "reused": 1
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTAFRAGE",
+   "sub": "ZIXAGNQRKOHBPNKXRLF------U",
+   "at": 20,
+   "lost": 6,
+   "errors": 2,
+   "forced": 1,
+   "cases": 19,
+   "menus": 5,
+   "reused": 1
+  },
+  {
+   "full": "WOBLEIBTROEMEINSBERTAFRAGE",
+   "sub": "ZIXAGNQRKOHBPNKXRLFU------",
+   "at": 21,
+   "lost": 6,
+   "errors": 2,
+   "forced": 1,
+   "cases": 19,
+   "menus": 5,
+   "reused": 1
+  }
+ ]
+}

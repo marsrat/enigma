@@ -1,0 +1,6218 @@
+{
+ "target": "EHSTQ",
+ "ref": "B",
+ "blocked": 901,
+ "thin": 49,
+ "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+ "ind": "EFT BEU",
+ "tasks": [
+  {
+   "crib": "WOBLEIBTROEMEINSBERTA",
+   "at": 5,
+   "k": 21,
+   "ct": "YGERSYFZJSIABYQEKGZMG",
+   "edges": 21,
+   "loop": 2
+  },
+  {
+   "crib": "WOBLEIBTROEMEINSBERTA",
+   "at": 6,
+   "k": 21,
+   "ct": "GERSYFZJSIABYQEKGZMGR",
+   "edges": 21,
+   "loop": 2
+  },
+  {
+   "crib": "WOBLEIBTROEMEINSBERTA",
+   "at": 9,
+   "k": 21,
+   "ct": "SYFZJSIABYQEKGZMGRNLZ",
+   "edges": 21,
+   "loop": 2
+  },
+  {
+   "crib": "WOBLEIBTROEMEINSBERTA",
+   "at": 19,
+   "k": 21,
+   "ct": "QEKGZMGRNLZCLRDEEFTCU",
+   "edges": 21,
+   "loop": 2
+  },
+  {
+   "crib": "WOBLEIBTROEMEINSBERTA",
+   "at": 27,
+   "k": 21,
+   "ct": "NLZCLRDEEFTCUNFGVQYNK",
+   "edges": 21,
+   "loop": 2
+  },
+  {
+   "crib": "WOBLEIBTROEMEINSBERTA",
+   "at": 29,
+   "k": 21,
+   "ct": "ZCLRDEEFTCUNFGVQYNKIY",
+   "edges": 21,
+   "loop": 2
+  },
+  {
+   "crib": "WOBLEIBTZAHLENMELDUNG",
+   "at": 6,
+   "k": 21,
+   "ct": "GERSYFZJSIABYQEKGZMGR",
+   "edges": 21,
+   "loop": 2
+  },
+  {
+   "crib": "WOBLEIBTZAHLENMELDUNG",
+   "at": 13,
+   "k": 21,
+   "ct": "JSIABYQEKGZMGRNLZCLRD",
+   "edges": 21,
+   "loop": 2
+  },
+  {
+   "crib": "WOBLEIBTZAHLENMELDUNG",
+   "at": 18,
+   "k": 21,
+   "ct": "YQEKGZMGRNLZCLRDEEFTC",
+   "edges": 21,
+   "loop": 2
+  },
+  {
+   "crib": "WOBLEIBTZAHLENMELDUNG",
+   "at": 24,
+   "k": 21,
+   "ct": "MGRNLZCLRDEEFTCUNFGVQ",
+   "edges": 21,
+   "loop": 2
+  },
+  {
+   "crib": "WOBLEIBTZAHLENMELDUNG",
+   "at": 26,
+   "k": 21,
+   "ct": "RNLZCLRDEEFTCUNFGVQYN",
+   "edges": 21,
+   "loop": 2
+  },
+  {
+   "crib": "ANXSIEGFRIEDSIEGFRIED",
+   "at": 5,
+   "k": 21,
+   "ct": "YGERSYFZJSIABYQEKGZMG",
+   "edges": 21,
+   "loop": 2
+  },
+  {
+   "crib": "ANXSIEGFRIEDSIEGFRIED",
+   "at": 8,
+   "k": 21,
+   "ct": "RSYFZJSIABYQEKGZMGRNL",
+   "edges": 21,
+   "loop": 2
+  },
+  {
+   "crib": "ANXSIEGFRIEDSIEGFRIED",
+   "at": 12,
+   "k": 21,
+   "ct": "ZJSIABYQEKGZMGRNLZCLR",
+   "edges": 21,
+   "loop": 2
+  },
+  {
+   "crib": "ANXSIEGFRIEDSIEGFRIED",
+   "at": 14,
+   "k": 21,
+   "ct": "SIABYQEKGZMGRNLZCLRDE",
+   "edges": 21,
+   "loop": 2
+  },
+  {
+   "crib": "ANXSIEGFRIEDSIEGFRIED",
+   "at": 17,
+   "k": 21,
+   "ct": "BYQEKGZMGRNLZCLRDEEFT",
+   "edges": 21,
+   "loop": 2
+  },
+  {
+   "crib": "ANXSIEGFRIEDSIEGFRIED",
+   "at": 23,
+   "k": 21,
+   "ct": "ZMGRNLZCLRDEEFTCUNFGV",
+   "edges": 21,
+   "loop": 2
+  },
+  {
+   "crib": "ANXSIEGFRIEDSIEGFRIED",
+   "at": 28,
+   "k": 21,
+   "ct": "LZCLRDEEFTCUNFGVQYNKI",
+   "edges": 21,
+   "loop": 2
+  },
+  {
+   "crib": "ANXSIEGFRIEDSIEGFRIED",
+   "at": 31,
+   "k": 21,
+   "ct": "LRDEEFTCUNFGVQYNKIYPI",
+   "edges": 21,
+   "loop": 2
+  },
+  {
+   "crib": "ANXSIEGFRIEDSIEGFRIED",
+   "at": 32,
+   "k": 21,
+   "ct": "RDEEFTCUNFGVQYNKIYPIP",
+   "edges": 21,
+   "loop": 2
+  },
+  {
+   "crib": "WOBLEIBTTAGESMELDUNG",
+   "at": 18,
+   "k": 20,
+   "ct": "YQEKGZMGRNLZCLRDEEFT",
+   "edges": 20,
+   "loop": 2
+  },
+  {
+   "crib": "WOBLEIBTTAGESMELDUNG",
+   "at": 19,
+   "k": 20,
+   "ct": "QEKGZMGRNLZCLRDEEFTC",
+   "edges": 20,
+   "loop": 2
+  },
+  {
+   "crib": "WOBLEIBTTAGESMELDUNG",
+   "at": 26,
+   "k": 20,
+   "ct": "RNLZCLRDEEFTCUNFGVQY",
+   "edges": 20,
+   "loop": 2
+  },
+  {
+   "crib": "WOBLEIBTTAGESMELDUNG",
+   "at": 27,
+   "k": 20,
+   "ct": "NLZCLRDEEFTCUNFGVQYN",
+   "edges": 20,
+   "loop": 2
+  },
+  {
+   "crib": "FERNSPREQVERBINDUNG",
+   "at": 1,
+   "k": 19,
+   "ct": "JJAPYGERSYFZJSIABYQ",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "FERNSPREQVERBINDUNG",
+   "at": 3,
+   "k": 19,
+   "ct": "APYGERSYFZJSIABYQEK",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "FERNSPREQVERBINDUNG",
+   "at": 8,
+   "k": 19,
+   "ct": "RSYFZJSIABYQEKGZMGR",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "FERNSPREQVERBINDUNG",
+   "at": 9,
+   "k": 19,
+   "ct": "SYFZJSIABYQEKGZMGRN",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "FERNSPREQVERBINDUNG",
+   "at": 12,
+   "k": 19,
+   "ct": "ZJSIABYQEKGZMGRNLZC",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "FERNSPREQVERBINDUNG",
+   "at": 14,
+   "k": 19,
+   "ct": "SIABYQEKGZMGRNLZCLR",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "FERNSPREQVERBINDUNG",
+   "at": 17,
+   "k": 19,
+   "ct": "BYQEKGZMGRNLZCLRDEE",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "FERNSPREQVERBINDUNG",
+   "at": 22,
+   "k": 19,
+   "ct": "GZMGRNLZCLRDEEFTCUN",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "VERBINDUNGAUFNEHMEN",
+   "at": 1,
+   "k": 19,
+   "ct": "JJAPYGERSYFZJSIABYQ",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "VERBINDUNGAUFNEHMEN",
+   "at": 2,
+   "k": 19,
+   "ct": "JAPYGERSYFZJSIABYQE",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "VERBINDUNGAUFNEHMEN",
+   "at": 4,
+   "k": 19,
+   "ct": "PYGERSYFZJSIABYQEKG",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "VERBINDUNGAUFNEHMEN",
+   "at": 5,
+   "k": 19,
+   "ct": "YGERSYFZJSIABYQEKGZ",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "VERBINDUNGAUFNEHMEN",
+   "at": 23,
+   "k": 19,
+   "ct": "ZMGRNLZCLRDEEFTCUNF",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "VERBINDUNGAUFNEHMEN",
+   "at": 25,
+   "k": 19,
+   "ct": "GRNLZCLRDEEFTCUNFGV",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "VERBINDUNGAUFNEHMEN",
+   "at": 26,
+   "k": 19,
+   "ct": "RNLZCLRDEEFTCUNFGVQ",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "VERBINDUNGAUFNEHMEN",
+   "at": 31,
+   "k": 19,
+   "ct": "LRDEEFTCUNFGVQYNKIY",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "DRINGENDERFORDERLIQ",
+   "at": 3,
+   "k": 19,
+   "ct": "APYGERSYFZJSIABYQEK",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "DRINGENDERFORDERLIQ",
+   "at": 5,
+   "k": 19,
+   "ct": "YGERSYFZJSIABYQEKGZ",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "DRINGENDERFORDERLIQ",
+   "at": 9,
+   "k": 19,
+   "ct": "SYFZJSIABYQEKGZMGRN",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "DRINGENDERFORDERLIQ",
+   "at": 10,
+   "k": 19,
+   "ct": "YFZJSIABYQEKGZMGRNL",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "DRINGENDERFORDERLIQ",
+   "at": 16,
+   "k": 19,
+   "ct": "ABYQEKGZMGRNLZCLRDE",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "DRINGENDERFORDERLIQ",
+   "at": 19,
+   "k": 19,
+   "ct": "QEKGZMGRNLZCLRDEEFT",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "DRINGENDERFORDERLIQ",
+   "at": 28,
+   "k": 19,
+   "ct": "LZCLRDEEFTCUNFGVQYN",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "DRINGENDERFORDERLIQ",
+   "at": 32,
+   "k": 19,
+   "ct": "RDEEFTCUNFGVQYNKIYP",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "TAUROGGENQTAUROGGEN",
+   "at": 11,
+   "k": 19,
+   "ct": "FZJSIABYQEKGZMGRNLZ",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "TAUROGGENQTAUROGGEN",
+   "at": 14,
+   "k": 19,
+   "ct": "SIABYQEKGZMGRNLZCLR",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "TAUROGGENQTAUROGGEN",
+   "at": 24,
+   "k": 19,
+   "ct": "MGRNLZCLRDEEFTCUNFG",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "TAUROGGENQTAUROGGEN",
+   "at": 34,
+   "k": 19,
+   "ct": "EEFTCUNFGVQYNKIYPIP",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "DRINGENDANGEFORDERT",
+   "at": 3,
+   "k": 19,
+   "ct": "APYGERSYFZJSIABYQEK",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "DRINGENDANGEFORDERT",
+   "at": 5,
+   "k": 19,
+   "ct": "YGERSYFZJSIABYQEKGZ",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "DRINGENDANGEFORDERT",
+   "at": 6,
+   "k": 19,
+   "ct": "GERSYFZJSIABYQEKGZM",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "DRINGENDANGEFORDERT",
+   "at": 11,
+   "k": 19,
+   "ct": "FZJSIABYQEKGZMGRNLZ",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "DRINGENDANGEFORDERT",
+   "at": 14,
+   "k": 19,
+   "ct": "SIABYQEKGZMGRNLZCLR",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "DRINGENDANGEFORDERT",
+   "at": 16,
+   "k": 19,
+   "ct": "ABYQEKGZMGRNLZCLRDE",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "DRINGENDANGEFORDERT",
+   "at": 20,
+   "k": 19,
+   "ct": "EKGZMGRNLZCLRDEEFTC",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "DRINGENDANGEFORDERT",
+   "at": 22,
+   "k": 19,
+   "ct": "GZMGRNLZCLRDEEFTCUN",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "DRINGENDANGEFORDERT",
+   "at": 27,
+   "k": 19,
+   "ct": "NLZCLRDEEFTCUNFGVQY",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "DRINGENDANGEFORDERT",
+   "at": 28,
+   "k": 19,
+   "ct": "LZCLRDEEFTCUNFGVQYN",
+   "edges": 19,
+   "loop": 2
+  },
+  {
+   "crib": "NOQNIQTEINGEGANGEN",
+   "at": 1,
+   "k": 18,
+   "ct": "JJAPYGERSYFZJSIABY",
+   "edges": 18,
+   "loop": 2
+  },
+  {
+   "crib": "NOQNIQTEINGEGANGEN",
+   "at": 8,
+   "k": 18,
+   "ct": "RSYFZJSIABYQEKGZMG",
+   "edges": 18,
+   "loop": 2
+  },
+  {
+   "crib": "NOQNIQTEINGEGANGEN",
+   "at": 16,
+   "k": 18,
+   "ct": "ABYQEKGZMGRNLZCLRD",
+   "edges": 18,
+   "loop": 2
+  },
+  {
+   "crib": "NOQNIQTEINGEGANGEN",
+   "at": 20,
+   "k": 18,
+   "ct": "EKGZMGRNLZCLRDEEFT",
+   "edges": 18,
+   "loop": 2
+  },
+  {
+   "crib": "NOQNIQTEINGEGANGEN",
+   "at": 21,
+   "k": 18,
+   "ct": "KGZMGRNLZCLRDEEFTC",
+   "edges": 18,
+   "loop": 2
+  },
+  {
+   "crib": "NOQNIQTEINGEGANGEN",
+   "at": 22,
+   "k": 18,
+   "ct": "GZMGRNLZCLRDEEFTCU",
+   "edges": 18,
+   "loop": 2
+  },
+  {
+   "crib": "NOQNIQTEINGEGANGEN",
+   "at": 25,
+   "k": 18,
+   "ct": "GRNLZCLRDEEFTCUNFG",
+   "edges": 18,
+   "loop": 2
+  },
+  {
+   "crib": "NOQNIQTEINGEGANGEN",
+   "at": 33,
+   "k": 18,
+   "ct": "DEEFTCUNFGVQYNKIYP",
+   "edges": 18,
+   "loop": 2
+  },
+  {
+   "crib": "NOQNIQTEINGEGANGEN",
+   "at": 34,
+   "k": 18,
+   "ct": "EEFTCUNFGVQYNKIYPI",
+   "edges": 18,
+   "loop": 2
+  },
+  {
+   "crib": "NOQNIQTEINGEGANGEN",
+   "at": 35,
+   "k": 18,
+   "ct": "EFTCUNFGVQYNKIYPIP",
+   "edges": 18,
+   "loop": 2
+  },
+  {
+   "crib": "TAUROGGENXTAUROGEN",
+   "at": 3,
+   "k": 18,
+   "ct": "APYGERSYFZJSIABYQE",
+   "edges": 18,
+   "loop": 2
+  },
+  {
+   "crib": "TAUROGGENXTAUROGEN",
+   "at": 9,
+   "k": 18,
+   "ct": "SYFZJSIABYQEKGZMGR",
+   "edges": 18,
+   "loop": 2
+  },
+  {
+   "crib": "TAUROGGENXTAUROGEN",
+   "at": 11,
+   "k": 18,
+   "ct": "FZJSIABYQEKGZMGRNL",
+   "edges": 18,
+   "loop": 2
+  },
+  {
+   "crib": "TAUROGGENXTAUROGEN",
+   "at": 22,
+   "k": 18,
+   "ct": "GZMGRNLZCLRDEEFTCU",
+   "edges": 18,
+   "loop": 2
+  },
+  {
+   "crib": "TAUROGGENXTAUROGEN",
+   "at": 24,
+   "k": 18,
+   "ct": "MGRNLZCLRDEEFTCUNF",
+   "edges": 18,
+   "loop": 2
+  },
+  {
+   "crib": "TAUROGGENXTAUROGEN",
+   "at": 25,
+   "k": 18,
+   "ct": "GRNLZCLRDEEFTCUNFG",
+   "edges": 18,
+   "loop": 2
+  },
+  {
+   "crib": "TAUROGGENXTAUROGEN",
+   "at": 34,
+   "k": 18,
+   "ct": "EEFTCUNFGVQYNKIYPI",
+   "edges": 18,
+   "loop": 2
+  },
+  {
+   "crib": "TAUROGENXTAUROGGEN",
+   "at": 3,
+   "k": 18,
+   "ct": "APYGERSYFZJSIABYQE",
+   "edges": 18,
+   "loop": 2
+  },
+  {
+   "crib": "TAUROGENXTAUROGGEN",
+   "at": 22,
+   "k": 18,
+   "ct": "GZMGRNLZCLRDEEFTCU",
+   "edges": 18,
+   "loop": 2
+  },
+  {
+   "crib": "TAUROGENXTAUROGGEN",
+   "at": 25,
+   "k": 18,
+   "ct": "GRNLZCLRDEEFTCUNFG",
+   "edges": 18,
+   "loop": 2
+  },
+  {
+   "crib": "TAUROGENXTAUROGGEN",
+   "at": 35,
+   "k": 18,
+   "ct": "EFTCUNFGVQYNKIYPIP",
+   "edges": 18,
+   "loop": 2
+  },
+  {
+   "crib": "SIEGFRIEDXTHEODOR",
+   "at": 2,
+   "k": 17,
+   "ct": "JAPYGERSYFZJSIABY",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "SIEGFRIEDXTHEODOR",
+   "at": 4,
+   "k": 17,
+   "ct": "PYGERSYFZJSIABYQE",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "SIEGFRIEDXTHEODOR",
+   "at": 6,
+   "k": 17,
+   "ct": "GERSYFZJSIABYQEKG",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "SIEGFRIEDXTHEODOR",
+   "at": 15,
+   "k": 17,
+   "ct": "IABYQEKGZMGRNLZCL",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "SIEGFRIEDXTHEODOR",
+   "at": 26,
+   "k": 17,
+   "ct": "RNLZCLRDEEFTCUNFG",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "SIEGFRIEDXTHEODOR",
+   "at": 29,
+   "k": 17,
+   "ct": "ZCLRDEEFTCUNFGVQY",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "SIEGFRIEDXTHEODOR",
+   "at": 30,
+   "k": 17,
+   "ct": "CLRDEEFTCUNFGVQYN",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "SIEGFRIEDXTHEODOR",
+   "at": 34,
+   "k": 17,
+   "ct": "EEFTCUNFGVQYNKIYP",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "SIEGFRIEDXTHEODOR",
+   "at": 35,
+   "k": 17,
+   "ct": "EFTCUNFGVQYNKIYPI",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "SOFORTFUNKANTWORT",
+   "at": 1,
+   "k": 17,
+   "ct": "JJAPYGERSYFZJSIAB",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "SOFORTFUNKANTWORT",
+   "at": 2,
+   "k": 17,
+   "ct": "JAPYGERSYFZJSIABY",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "SOFORTFUNKANTWORT",
+   "at": 7,
+   "k": 17,
+   "ct": "ERSYFZJSIABYQEKGZ",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "SOFORTFUNKANTWORT",
+   "at": 8,
+   "k": 17,
+   "ct": "RSYFZJSIABYQEKGZM",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "SOFORTFUNKANTWORT",
+   "at": 20,
+   "k": 17,
+   "ct": "EKGZMGRNLZCLRDEEF",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "SOFORTFUNKANTWORT",
+   "at": 26,
+   "k": 17,
+   "ct": "RNLZCLRDEEFTCUNFG",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "SOFORTFUNKANTWORT",
+   "at": 31,
+   "k": 17,
+   "ct": "LRDEEFTCUNFGVQYNK",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "SOFORTFUNKANTWORT",
+   "at": 33,
+   "k": 17,
+   "ct": "DEEFTCUNFGVQYNKIY",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "TAUROGENXTAUROGEN",
+   "at": 3,
+   "k": 17,
+   "ct": "APYGERSYFZJSIABYQ",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "TAUROGENXTAUROGEN",
+   "at": 10,
+   "k": 17,
+   "ct": "YFZJSIABYQEKGZMGR",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "TAUROGENXTAUROGEN",
+   "at": 26,
+   "k": 17,
+   "ct": "RNLZCLRDEEFTCUNFG",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "TAUROGENXTAUROGEN",
+   "at": 35,
+   "k": 17,
+   "ct": "EFTCUNFGVQYNKIYPI",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "VERFUEGUNGSTRUPPE",
+   "at": 1,
+   "k": 17,
+   "ct": "JJAPYGERSYFZJSIAB",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "VERFUEGUNGSTRUPPE",
+   "at": 7,
+   "k": 17,
+   "ct": "ERSYFZJSIABYQEKGZ",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "VERFUEGUNGSTRUPPE",
+   "at": 22,
+   "k": 17,
+   "ct": "GZMGRNLZCLRDEEFTC",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "VERFUEGUNGSTRUPPE",
+   "at": 23,
+   "k": 17,
+   "ct": "ZMGRNLZCLRDEEFTCU",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "VERFUEGUNGSTRUPPE",
+   "at": 31,
+   "k": 17,
+   "ct": "LRDEEFTCUNFGVQYNK",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "SICHERHEITSDIENST",
+   "at": 1,
+   "k": 17,
+   "ct": "JJAPYGERSYFZJSIAB",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "SICHERHEITSDIENST",
+   "at": 5,
+   "k": 17,
+   "ct": "YGERSYFZJSIABYQEK",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "SICHERHEITSDIENST",
+   "at": 8,
+   "k": 17,
+   "ct": "RSYFZJSIABYQEKGZM",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "SICHERHEITSDIENST",
+   "at": 10,
+   "k": 17,
+   "ct": "YFZJSIABYQEKGZMGR",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "SICHERHEITSDIENST",
+   "at": 11,
+   "k": 17,
+   "ct": "FZJSIABYQEKGZMGRN",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "SICHERHEITSDIENST",
+   "at": 18,
+   "k": 17,
+   "ct": "YQEKGZMGRNLZCLRDE",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "SICHERHEITSDIENST",
+   "at": 19,
+   "k": 17,
+   "ct": "QEKGZMGRNLZCLRDEE",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "SICHERHEITSDIENST",
+   "at": 20,
+   "k": 17,
+   "ct": "EKGZMGRNLZCLRDEEF",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "SICHERHEITSDIENST",
+   "at": 24,
+   "k": 17,
+   "ct": "MGRNLZCLRDEEFTCUN",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "SICHERHEITSDIENST",
+   "at": 25,
+   "k": 17,
+   "ct": "GRNLZCLRDEEFTCUNF",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "SICHERHEITSDIENST",
+   "at": 33,
+   "k": 17,
+   "ct": "DEEFTCUNFGVQYNKIY",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "SICHERHEITSDIENST",
+   "at": 34,
+   "k": 17,
+   "ct": "EEFTCUNFGVQYNKIYP",
+   "edges": 17,
+   "loop": 2
+  },
+  {
+   "crib": "SIEGFRIEDTHEODOR",
+   "at": 1,
+   "k": 16,
+   "ct": "JJAPYGERSYFZJSIA",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "SIEGFRIEDTHEODOR",
+   "at": 4,
+   "k": 16,
+   "ct": "PYGERSYFZJSIABYQ",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "SIEGFRIEDTHEODOR",
+   "at": 6,
+   "k": 16,
+   "ct": "GERSYFZJSIABYQEK",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "SIEGFRIEDTHEODOR",
+   "at": 8,
+   "k": 16,
+   "ct": "RSYFZJSIABYQEKGZ",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "SIEGFRIEDTHEODOR",
+   "at": 15,
+   "k": 16,
+   "ct": "IABYQEKGZMGRNLZC",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "SIEGFRIEDTHEODOR",
+   "at": 26,
+   "k": 16,
+   "ct": "RNLZCLRDEEFTCUNF",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "SIEGFRIEDTHEODOR",
+   "at": 30,
+   "k": 16,
+   "ct": "CLRDEEFTCUNFGVQY",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "SIEGFRIEDTHEODOR",
+   "at": 31,
+   "k": 16,
+   "ct": "LRDEEFTCUNFGVQYN",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "SIEGFRIEDTHEODOR",
+   "at": 34,
+   "k": 16,
+   "ct": "EEFTCUNFGVQYNKIY",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "SIEGFRIEDTHEODOR",
+   "at": 35,
+   "k": 16,
+   "ct": "EFTCUNFGVQYNKIYP",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "FUEHRUNGSSTAFFEL",
+   "at": 2,
+   "k": 16,
+   "ct": "JAPYGERSYFZJSIAB",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "FUEHRUNGSSTAFFEL",
+   "at": 3,
+   "k": 16,
+   "ct": "APYGERSYFZJSIABY",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "FUEHRUNGSSTAFFEL",
+   "at": 7,
+   "k": 16,
+   "ct": "ERSYFZJSIABYQEKG",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "FUEHRUNGSSTAFFEL",
+   "at": 12,
+   "k": 16,
+   "ct": "ZJSIABYQEKGZMGRN",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "FUEHRUNGSSTAFFEL",
+   "at": 25,
+   "k": 16,
+   "ct": "GRNLZCLRDEEFTCUN",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "FUEHRUNGSSTAFFEL",
+   "at": 26,
+   "k": 16,
+   "ct": "RNLZCLRDEEFTCUNF",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "FUEHRUNGSSTAFFEL",
+   "at": 30,
+   "k": 16,
+   "ct": "CLRDEEFTCUNFGVQY",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "TAPLAKENTAPLAKEN",
+   "at": 3,
+   "k": 16,
+   "ct": "APYGERSYFZJSIABY",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "TAPLAKENTAPLAKEN",
+   "at": 5,
+   "k": 16,
+   "ct": "YGERSYFZJSIABYQE",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "TAPLAKENTAPLAKEN",
+   "at": 9,
+   "k": 16,
+   "ct": "SYFZJSIABYQEKGZM",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "TAPLAKENTAPLAKEN",
+   "at": 10,
+   "k": 16,
+   "ct": "YFZJSIABYQEKGZMG",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "TAPLAKENTAPLAKEN",
+   "at": 11,
+   "k": 16,
+   "ct": "FZJSIABYQEKGZMGR",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "TAPLAKENTAPLAKEN",
+   "at": 13,
+   "k": 16,
+   "ct": "JSIABYQEKGZMGRNL",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "TAPLAKENTAPLAKEN",
+   "at": 18,
+   "k": 16,
+   "ct": "YQEKGZMGRNLZCLRD",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "TAPLAKENTAPLAKEN",
+   "at": 19,
+   "k": 16,
+   "ct": "QEKGZMGRNLZCLRDE",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "TAPLAKENTAPLAKEN",
+   "at": 23,
+   "k": 16,
+   "ct": "ZMGRNLZCLRDEEFTC",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "TAPLAKENTAPLAKEN",
+   "at": 24,
+   "k": 16,
+   "ct": "MGRNLZCLRDEEFTCU",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "TAPLAKENTAPLAKEN",
+   "at": 26,
+   "k": 16,
+   "ct": "RNLZCLRDEEFTCUNF",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "TAPLAKENTAPLAKEN",
+   "at": 27,
+   "k": 16,
+   "ct": "NLZCLRDEEFTCUNFG",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "TAPLAKENTAPLAKEN",
+   "at": 30,
+   "k": 16,
+   "ct": "CLRDEEFTCUNFGVQY",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "TAPLAKENTAPLAKEN",
+   "at": 32,
+   "k": 16,
+   "ct": "RDEEFTCUNFGVQYNK",
+   "edges": 16,
+   "loop": 2
+  },
+  {
+   "crib": "ANROEMEINSBERTA",
+   "at": 22,
+   "k": 15,
+   "ct": "GZMGRNLZCLRDEEF",
+   "edges": 15,
+   "loop": 2
+  },
+  {
+   "crib": "ANROEMEINSBERTA",
+   "at": 25,
+   "k": 15,
+   "ct": "GRNLZCLRDEEFTCU",
+   "edges": 15,
+   "loop": 2
+  },
+  {
+   "crib": "ANROEMEINSBERTA",
+   "at": 34,
+   "k": 15,
+   "ct": "EEFTCUNFGVQYNKI",
+   "edges": 15,
+   "loop": 2
+  },
+  {
+   "crib": "VERPFLEGUNGSAMT",
+   "at": 8,
+   "k": 15,
+   "ct": "RSYFZJSIABYQEKG",
+   "edges": 15,
+   "loop": 2
+  },
+  {
+   "crib": "VERPFLEGUNGSAMT",
+   "at": 21,
+   "k": 15,
+   "ct": "KGZMGRNLZCLRDEE",
+   "edges": 15,
+   "loop": 2
+  },
+  {
+   "crib": "VERPFLEGUNGSAMT",
+   "at": 22,
+   "k": 15,
+   "ct": "GZMGRNLZCLRDEEF",
+   "edges": 15,
+   "loop": 2
+  },
+  {
+   "crib": "STANDORTXQUELLE",
+   "at": 5,
+   "k": 15,
+   "ct": "YGERSYFZJSIABYQ",
+   "edges": 15,
+   "loop": 2
+  },
+  {
+   "crib": "STANDORTXQUELLE",
+   "at": 8,
+   "k": 15,
+   "ct": "RSYFZJSIABYQEKG",
+   "edges": 15,
+   "loop": 2
+  },
+  {
+   "crib": "STANDORTXQUELLE",
+   "at": 11,
+   "k": 15,
+   "ct": "FZJSIABYQEKGZMG",
+   "edges": 15,
+   "loop": 2
+  },
+  {
+   "crib": "STANDORTXQUELLE",
+   "at": 17,
+   "k": 15,
+   "ct": "BYQEKGZMGRNLZCL",
+   "edges": 15,
+   "loop": 2
+  },
+  {
+   "crib": "STANDORTXQUELLE",
+   "at": 22,
+   "k": 15,
+   "ct": "GZMGRNLZCLRDEEF",
+   "edges": 15,
+   "loop": 2
+  },
+  {
+   "crib": "STANDORTXQUELLE",
+   "at": 25,
+   "k": 15,
+   "ct": "GRNLZCLRDEEFTCU",
+   "edges": 15,
+   "loop": 2
+  },
+  {
+   "crib": "STANDORTXQUELLE",
+   "at": 28,
+   "k": 15,
+   "ct": "LZCLRDEEFTCUNFG",
+   "edges": 15,
+   "loop": 2
+  },
+  {
+   "crib": "STANDORTXQUELLE",
+   "at": 31,
+   "k": 15,
+   "ct": "LRDEEFTCUNFGVQY",
+   "edges": 15,
+   "loop": 2
+  },
+  {
+   "crib": "STANDORTXQUELLE",
+   "at": 32,
+   "k": 15,
+   "ct": "RDEEFTCUNFGVQYN",
+   "edges": 15,
+   "loop": 2
+  },
+  {
+   "crib": "GEFEQTSSTANDDER",
+   "at": 1,
+   "k": 15,
+   "ct": "JJAPYGERSYFZJSI",
+   "edges": 15,
+   "loop": 2
+  },
+  {
+   "crib": "GEFEQTSSTANDDER",
+   "at": 13,
+   "k": 15,
+   "ct": "JSIABYQEKGZMGRN",
+   "edges": 15,
+   "loop": 2
+  },
+  {
+   "crib": "GEFEQTSSTANDDER",
+   "at": 16,
+   "k": 15,
+   "ct": "ABYQEKGZMGRNLZC",
+   "edges": 15,
+   "loop": 2
+  },
+  {
+   "crib": "GEFEQTSSTANDDER",
+   "at": 23,
+   "k": 15,
+   "ct": "ZMGRNLZCLRDEEFT",
+   "edges": 15,
+   "loop": 2
+  },
+  {
+   "crib": "GEFEQTSSTANDDER",
+   "at": 24,
+   "k": 15,
+   "ct": "MGRNLZCLRDEEFTC",
+   "edges": 15,
+   "loop": 2
+  },
+  {
+   "crib": "GEFEQTSSTANDDER",
+   "at": 28,
+   "k": 15,
+   "ct": "LZCLRDEEFTCUNFG",
+   "edges": 15,
+   "loop": 2
+  },
+  {
+   "crib": "GEFEQTSSTANDDER",
+   "at": 37,
+   "k": 15,
+   "ct": "TCUNFGVQYNKIYPI",
+   "edges": 15,
+   "loop": 2
+  },
+  {
+   "crib": "FUNKVERBINDUNG",
+   "at": 13,
+   "k": 14,
+   "ct": "JSIABYQEKGZMGR",
+   "edges": 14,
+   "loop": 2
+  },
+  {
+   "crib": "FUNKVERBINDUNG",
+   "at": 14,
+   "k": 14,
+   "ct": "SIABYQEKGZMGRN",
+   "edges": 14,
+   "loop": 2
+  },
+  {
+   "crib": "FUNKVERBINDUNG",
+   "at": 19,
+   "k": 14,
+   "ct": "QEKGZMGRNLZCLR",
+   "edges": 14,
+   "loop": 2
+  },
+  {
+   "crib": "FUNKVERBINDUNG",
+   "at": 22,
+   "k": 14,
+   "ct": "GZMGRNLZCLRDEE",
+   "edges": 14,
+   "loop": 2
+  },
+  {
+   "crib": "FUNKVERBINDUNG",
+   "at": 27,
+   "k": 14,
+   "ct": "NLZCLRDEEFTCUN",
+   "edges": 14,
+   "loop": 2
+  },
+  {
+   "crib": "FUNKVERBINDUNG",
+   "at": 33,
+   "k": 14,
+   "ct": "DEEFTCUNFGVQYN",
+   "edges": 14,
+   "loop": 2
+  },
+  {
+   "crib": "NAQSQUBSTRASZE",
+   "at": 5,
+   "k": 14,
+   "ct": "YGERSYFZJSIABY",
+   "edges": 14,
+   "loop": 2
+  },
+  {
+   "crib": "NAQSQUBSTRASZE",
+   "at": 12,
+   "k": 14,
+   "ct": "ZJSIABYQEKGZMG",
+   "edges": 14,
+   "loop": 2
+  },
+  {
+   "crib": "NAQSQUBSTRASZE",
+   "at": 13,
+   "k": 14,
+   "ct": "JSIABYQEKGZMGR",
+   "edges": 14,
+   "loop": 2
+  },
+  {
+   "crib": "NAQSQUBSTRASZE",
+   "at": 14,
+   "k": 14,
+   "ct": "SIABYQEKGZMGRN",
+   "edges": 14,
+   "loop": 2
+  },
+  {
+   "crib": "NAQSQUBSTRASZE",
+   "at": 20,
+   "k": 14,
+   "ct": "EKGZMGRNLZCLRD",
+   "edges": 14,
+   "loop": 2
+  },
+  {
+   "crib": "NAQSQUBSTRASZE",
+   "at": 31,
+   "k": 14,
+   "ct": "LRDEEFTCUNFGVQ",
+   "edges": 14,
+   "loop": 2
+  },
+  {
+   "crib": "NAQSQUBSTRASZE",
+   "at": 38,
+   "k": 14,
+   "ct": "CUNFGVQYNKIYPI",
+   "edges": 14,
+   "loop": 2
+  },
+  {
+   "crib": "AUFNAHMEBEREIT",
+   "at": 7,
+   "k": 14,
+   "ct": "ERSYFZJSIABYQE",
+   "edges": 14,
+   "loop": 2
+  },
+  {
+   "crib": "AUFNAHMEBEREIT",
+   "at": 8,
+   "k": 14,
+   "ct": "RSYFZJSIABYQEK",
+   "edges": 14,
+   "loop": 2
+  },
+  {
+   "crib": "AUFNAHMEBEREIT",
+   "at": 21,
+   "k": 14,
+   "ct": "KGZMGRNLZCLRDE",
+   "edges": 14,
+   "loop": 2
+  },
+  {
+   "crib": "AUFNAHMEBEREIT",
+   "at": 31,
+   "k": 14,
+   "ct": "LRDEEFTCUNFGVQ",
+   "edges": 14,
+   "loop": 2
+  },
+  {
+   "crib": "AUFNAHMEBEREIT",
+   "at": 32,
+   "k": 14,
+   "ct": "RDEEFTCUNFGVQY",
+   "edges": 14,
+   "loop": 2
+  },
+  {
+   "crib": "VERBINDUNGMIT",
+   "at": 15,
+   "k": 13,
+   "ct": "IABYQEKGZMGRN",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "VERBINDUNGMIT",
+   "at": 17,
+   "k": 13,
+   "ct": "BYQEKGZMGRNLZ",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "VERBINDUNGMIT",
+   "at": 23,
+   "k": 13,
+   "ct": "ZMGRNLZCLRDEE",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "VERBINDUNGMIT",
+   "at": 26,
+   "k": 13,
+   "ct": "RNLZCLRDEEFTC",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "VERBINDUNGZUM",
+   "at": 17,
+   "k": 13,
+   "ct": "BYQEKGZMGRNLZ",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "VERBINDUNGZUM",
+   "at": 23,
+   "k": 13,
+   "ct": "ZMGRNLZCLRDEE",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "VERBINDUNGZUM",
+   "at": 26,
+   "k": 13,
+   "ct": "RNLZCLRDEEFTC",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "VERBINDUNGZUM",
+   "at": 37,
+   "k": 13,
+   "ct": "TCUNFGVQYNKIY",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "VERBINDUNGIST",
+   "at": 4,
+   "k": 13,
+   "ct": "PYGERSYFZJSIA",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "VERBINDUNGIST",
+   "at": 17,
+   "k": 13,
+   "ct": "BYQEKGZMGRNLZ",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "VERBINDUNGIST",
+   "at": 23,
+   "k": 13,
+   "ct": "ZMGRNLZCLRDEE",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "VERBINDUNGIST",
+   "at": 26,
+   "k": 13,
+   "ct": "RNLZCLRDEEFTC",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "VERBINDUNGIST",
+   "at": 36,
+   "k": 13,
+   "ct": "FTCUNFGVQYNKI",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "VERBINDUNGIST",
+   "at": 37,
+   "k": 13,
+   "ct": "TCUNFGVQYNKIY",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "BEFINDEMIQINX",
+   "at": 2,
+   "k": 13,
+   "ct": "JAPYGERSYFZJS",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "BEFINDEMIQINX",
+   "at": 4,
+   "k": 13,
+   "ct": "PYGERSYFZJSIA",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "BEFINDEMIQINX",
+   "at": 8,
+   "k": 13,
+   "ct": "RSYFZJSIABYQE",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "BEFINDEMIQINX",
+   "at": 20,
+   "k": 13,
+   "ct": "EKGZMGRNLZCLR",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "BEFINDEMIQINX",
+   "at": 22,
+   "k": 13,
+   "ct": "GZMGRNLZCLRDE",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "BEFINDEMIQINX",
+   "at": 25,
+   "k": 13,
+   "ct": "GRNLZCLRDEEFT",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "BEFINDEMIQINX",
+   "at": 31,
+   "k": 13,
+   "ct": "LRDEEFTCUNFGV",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "BEFINDEMIQINX",
+   "at": 37,
+   "k": 13,
+   "ct": "TCUNFGVQYNKIY",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "FELDLAZARETTX",
+   "at": 2,
+   "k": 13,
+   "ct": "JAPYGERSYFZJS",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "FELDLAZARETTX",
+   "at": 14,
+   "k": 13,
+   "ct": "SIABYQEKGZMGR",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "FELDLAZARETTX",
+   "at": 15,
+   "k": 13,
+   "ct": "IABYQEKGZMGRN",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "FELDLAZARETTX",
+   "at": 28,
+   "k": 13,
+   "ct": "LZCLRDEEFTCUN",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "FELDLAZARETTX",
+   "at": 32,
+   "k": 13,
+   "ct": "RDEEFTCUNFGVQ",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "FELDLAZARETTX",
+   "at": 35,
+   "k": 13,
+   "ct": "EFTCUNFGVQYNK",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "NEUERSTANDORT",
+   "at": 3,
+   "k": 13,
+   "ct": "APYGERSYFZJSI",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "NEUERSTANDORT",
+   "at": 10,
+   "k": 13,
+   "ct": "YFZJSIABYQEKG",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "NEUERSTANDORT",
+   "at": 13,
+   "k": 13,
+   "ct": "JSIABYQEKGZMG",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "NEUERSTANDORT",
+   "at": 20,
+   "k": 13,
+   "ct": "EKGZMGRNLZCLR",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "NEUERSTANDORT",
+   "at": 23,
+   "k": 13,
+   "ct": "ZMGRNLZCLRDEE",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "NEUERSTANDORT",
+   "at": 26,
+   "k": 13,
+   "ct": "RNLZCLRDEEFTC",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "NEUERSTANDORT",
+   "at": 30,
+   "k": 13,
+   "ct": "CLRDEEFTCUNFG",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "WOISTSTANDORT",
+   "at": 3,
+   "k": 13,
+   "ct": "APYGERSYFZJSI",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "WOISTSTANDORT",
+   "at": 12,
+   "k": 13,
+   "ct": "ZJSIABYQEKGZM",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "WOISTSTANDORT",
+   "at": 17,
+   "k": 13,
+   "ct": "BYQEKGZMGRNLZ",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "WOISTSTANDORT",
+   "at": 20,
+   "k": 13,
+   "ct": "EKGZMGRNLZCLR",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "WOISTSTANDORT",
+   "at": 26,
+   "k": 13,
+   "ct": "RNLZCLRDEEFTC",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "WOISTSTANDORT",
+   "at": 34,
+   "k": 13,
+   "ct": "EEFTCUNFGVQYN",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TILSITXTILSIT",
+   "at": 1,
+   "k": 13,
+   "ct": "JJAPYGERSYFZJ",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TILSITXTILSIT",
+   "at": 2,
+   "k": 13,
+   "ct": "JAPYGERSYFZJS",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TILSITXTILSIT",
+   "at": 5,
+   "k": 13,
+   "ct": "YGERSYFZJSIAB",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TILSITXTILSIT",
+   "at": 9,
+   "k": 13,
+   "ct": "SYFZJSIABYQEK",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TILSITXTILSIT",
+   "at": 20,
+   "k": 13,
+   "ct": "EKGZMGRNLZCLR",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TILSITXTILSIT",
+   "at": 21,
+   "k": 13,
+   "ct": "KGZMGRNLZCLRD",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TILSITXTILSIT",
+   "at": 27,
+   "k": 13,
+   "ct": "NLZCLRDEEFTCU",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TILSITXTILSIT",
+   "at": 28,
+   "k": 13,
+   "ct": "LZCLRDEEFTCUN",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TILSITXTILSIT",
+   "at": 36,
+   "k": 13,
+   "ct": "FTCUNFGVQYNKI",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TILSITTILSITX",
+   "at": 2,
+   "k": 13,
+   "ct": "JAPYGERSYFZJS",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TILSITTILSITX",
+   "at": 3,
+   "k": 13,
+   "ct": "APYGERSYFZJSI",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TILSITTILSITX",
+   "at": 9,
+   "k": 13,
+   "ct": "SYFZJSIABYQEK",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TILSITTILSITX",
+   "at": 12,
+   "k": 13,
+   "ct": "ZJSIABYQEKGZM",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TILSITTILSITX",
+   "at": 15,
+   "k": 13,
+   "ct": "IABYQEKGZMGRN",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TILSITTILSITX",
+   "at": 18,
+   "k": 13,
+   "ct": "YQEKGZMGRNLZC",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TILSITTILSITX",
+   "at": 19,
+   "k": 13,
+   "ct": "QEKGZMGRNLZCL",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TILSITTILSITX",
+   "at": 21,
+   "k": 13,
+   "ct": "KGZMGRNLZCLRD",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TILSITTILSITX",
+   "at": 22,
+   "k": 13,
+   "ct": "GZMGRNLZCLRDE",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TILSITTILSITX",
+   "at": 24,
+   "k": 13,
+   "ct": "MGRNLZCLRDEEF",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TILSITTILSITX",
+   "at": 25,
+   "k": 13,
+   "ct": "GRNLZCLRDEEFT",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TILSITTILSITX",
+   "at": 27,
+   "k": 13,
+   "ct": "NLZCLRDEEFTCU",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TILSITTILSITX",
+   "at": 30,
+   "k": 13,
+   "ct": "CLRDEEFTCUNFG",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TILSITTILSITX",
+   "at": 35,
+   "k": 13,
+   "ct": "EFTCUNFGVQYNK",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TILSITTILSITX",
+   "at": 36,
+   "k": 13,
+   "ct": "FTCUNFGVQYNKI",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TILSITTILSITX",
+   "at": 39,
+   "k": 13,
+   "ct": "UNFGVQYNKIYPI",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TILSITTILSITX",
+   "at": 40,
+   "k": 13,
+   "ct": "NFGVQYNKIYPIP",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "STRASZENKREUZ",
+   "at": 2,
+   "k": 13,
+   "ct": "JAPYGERSYFZJS",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "STRASZENKREUZ",
+   "at": 3,
+   "k": 13,
+   "ct": "APYGERSYFZJSI",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "STRASZENKREUZ",
+   "at": 21,
+   "k": 13,
+   "ct": "KGZMGRNLZCLRD",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "STRASZENKREUZ",
+   "at": 22,
+   "k": 13,
+   "ct": "GZMGRNLZCLRDE",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "STRASZENKREUZ",
+   "at": 26,
+   "k": 13,
+   "ct": "RNLZCLRDEEFTC",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "STRASZENKREUZ",
+   "at": 27,
+   "k": 13,
+   "ct": "NLZCLRDEEFTCU",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "RAGNITXRAGNIT",
+   "at": 6,
+   "k": 13,
+   "ct": "GERSYFZJSIABY",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "RAGNITXRAGNIT",
+   "at": 14,
+   "k": 13,
+   "ct": "SIABYQEKGZMGR",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "RAGNITXRAGNIT",
+   "at": 34,
+   "k": 13,
+   "ct": "EEFTCUNFGVQYN",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TAPIAUXTAPIAU",
+   "at": 14,
+   "k": 13,
+   "ct": "SIABYQEKGZMGR",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TAPIAUXTAPIAU",
+   "at": 20,
+   "k": 13,
+   "ct": "EKGZMGRNLZCLR",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TAPIAUXTAPIAU",
+   "at": 21,
+   "k": 13,
+   "ct": "KGZMGRNLZCLRD",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TAPIAUXTAPIAU",
+   "at": 32,
+   "k": 13,
+   "ct": "RDEEFTCUNFGVQ",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TAPIAUXTAPIAU",
+   "at": 36,
+   "k": 13,
+   "ct": "FTCUNFGVQYNKI",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "TAPIAUXTAPIAU",
+   "at": 40,
+   "k": 13,
+   "ct": "NFGVQYNKIYPIP",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "IRGENDEINEVER",
+   "at": 3,
+   "k": 13,
+   "ct": "APYGERSYFZJSI",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "IRGENDEINEVER",
+   "at": 16,
+   "k": 13,
+   "ct": "ABYQEKGZMGRNL",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "IRGENDEINEVER",
+   "at": 21,
+   "k": 13,
+   "ct": "KGZMGRNLZCLRD",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "IRGENDEINEVER",
+   "at": 22,
+   "k": 13,
+   "ct": "GZMGRNLZCLRDE",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "IRGENDEINEVER",
+   "at": 27,
+   "k": 13,
+   "ct": "NLZCLRDEEFTCU",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "IRGENDEINEVER",
+   "at": 30,
+   "k": 13,
+   "ct": "CLRDEEFTCUNFG",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "IRGENDEINEVER",
+   "at": 37,
+   "k": 13,
+   "ct": "TCUNFGVQYNKIY",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "ANGRIFFSZIELX",
+   "at": 1,
+   "k": 13,
+   "ct": "JJAPYGERSYFZJ",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "ANGRIFFSZIELX",
+   "at": 9,
+   "k": 13,
+   "ct": "SYFZJSIABYQEK",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "ANGRIFFSZIELX",
+   "at": 13,
+   "k": 13,
+   "ct": "JSIABYQEKGZMG",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "ANGRIFFSZIELX",
+   "at": 32,
+   "k": 13,
+   "ct": "RDEEFTCUNFGVQ",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "ERBITTESOFORT",
+   "at": 6,
+   "k": 13,
+   "ct": "GERSYFZJSIABY",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "ERBITTESOFORT",
+   "at": 11,
+   "k": 13,
+   "ct": "FZJSIABYQEKGZ",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "ERBITTESOFORT",
+   "at": 23,
+   "k": 13,
+   "ct": "ZMGRNLZCLRDEE",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "ERBITTESOFORT",
+   "at": 26,
+   "k": 13,
+   "ct": "RNLZCLRDEEFTC",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "ERBITTESOFORT",
+   "at": 30,
+   "k": 13,
+   "ct": "CLRDEEFTCUNFG",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "ERBITTESOFORT",
+   "at": 40,
+   "k": 13,
+   "ct": "NFGVQYNKIYPIP",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "UEBERSQREITEN",
+   "at": 2,
+   "k": 13,
+   "ct": "JAPYGERSYFZJS",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "UEBERSQREITEN",
+   "at": 7,
+   "k": 13,
+   "ct": "ERSYFZJSIABYQ",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "UEBERSQREITEN",
+   "at": 14,
+   "k": 13,
+   "ct": "SIABYQEKGZMGR",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "UEBERSQREITEN",
+   "at": 18,
+   "k": 13,
+   "ct": "YQEKGZMGRNLZC",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "UEBERSQREITEN",
+   "at": 20,
+   "k": 13,
+   "ct": "EKGZMGRNLZCLR",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "UEBERSQREITEN",
+   "at": 40,
+   "k": 13,
+   "ct": "NFGVQYNKIYPIP",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "ZUUEBERNEHMEN",
+   "at": 6,
+   "k": 13,
+   "ct": "GERSYFZJSIABY",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "ZUUEBERNEHMEN",
+   "at": 7,
+   "k": 13,
+   "ct": "ERSYFZJSIABYQ",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "ZUUEBERNEHMEN",
+   "at": 18,
+   "k": 13,
+   "ct": "YQEKGZMGRNLZC",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "ZUUEBERNEHMEN",
+   "at": 21,
+   "k": 13,
+   "ct": "KGZMGRNLZCLRD",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "ZUUEBERNEHMEN",
+   "at": 22,
+   "k": 13,
+   "ct": "GZMGRNLZCLRDE",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "ZUUEBERNEHMEN",
+   "at": 35,
+   "k": 13,
+   "ct": "EFTCUNFGVQYNK",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "ZUUEBERNEHMEN",
+   "at": 40,
+   "k": 13,
+   "ct": "NFGVQYNKIYPIP",
+   "edges": 13,
+   "loop": 2
+  },
+  {
+   "crib": "WOBLEIBTROEMEINSBERTA",
+   "at": 12,
+   "k": 21,
+   "ct": "ZJSIABYQEKGZMGRNLZCLR",
+   "edges": 21,
+   "loop": 3
+  },
+  {
+   "crib": "WOBLEIBTROEMEINSBERTA",
+   "at": 20,
+   "k": 21,
+   "ct": "EKGZMGRNLZCLRDEEFTCUN",
+   "edges": 21,
+   "loop": 3
+  },
+  {
+   "crib": "WOBLEIBTROEMEINSBERTA",
+   "at": 21,
+   "k": 21,
+   "ct": "KGZMGRNLZCLRDEEFTCUNF",
+   "edges": 21,
+   "loop": 3
+  },
+  {
+   "crib": "WOBLEIBTZAHLENMELDUNG",
+   "at": 1,
+   "k": 21,
+   "ct": "JJAPYGERSYFZJSIABYQEK",
+   "edges": 21,
+   "loop": 3
+  },
+  {
+   "crib": "WOBLEIBTZAHLENMELDUNG",
+   "at": 9,
+   "k": 21,
+   "ct": "SYFZJSIABYQEKGZMGRNLZ",
+   "edges": 21,
+   "loop": 3
+  },
+  {
+   "crib": "WOBLEIBTTAGESMELDUNG",
+   "at": 1,
+   "k": 20,
+   "ct": "JJAPYGERSYFZJSIABYQE",
+   "edges": 20,
+   "loop": 3
+  },
+  {
+   "crib": "WOBLEIBTTAGESMELDUNG",
+   "at": 5,
+   "k": 20,
+   "ct": "YGERSYFZJSIABYQEKGZM",
+   "edges": 20,
+   "loop": 3
+  },
+  {
+   "crib": "WOBLEIBTTAGESMELDUNG",
+   "at": 14,
+   "k": 20,
+   "ct": "SIABYQEKGZMGRNLZCLRD",
+   "edges": 20,
+   "loop": 3
+  },
+  {
+   "crib": "FERNSPREQVERBINDUNG",
+   "at": 16,
+   "k": 19,
+   "ct": "ABYQEKGZMGRNLZCLRDE",
+   "edges": 19,
+   "loop": 3
+  },
+  {
+   "crib": "VERBINDUNGAUFNEHMEN",
+   "at": 15,
+   "k": 19,
+   "ct": "IABYQEKGZMGRNLZCLRD",
+   "edges": 19,
+   "loop": 3
+  },
+  {
+   "crib": "DRINGENDERFORDERLIQ",
+   "at": 4,
+   "k": 19,
+   "ct": "PYGERSYFZJSIABYQEKG",
+   "edges": 19,
+   "loop": 3
+  },
+  {
+   "crib": "DRINGENDERFORDERLIQ",
+   "at": 22,
+   "k": 19,
+   "ct": "GZMGRNLZCLRDEEFTCUN",
+   "edges": 19,
+   "loop": 3
+  },
+  {
+   "crib": "TAUROGGENQTAUROGGEN",
+   "at": 8,
+   "k": 19,
+   "ct": "RSYFZJSIABYQEKGZMGR",
+   "edges": 19,
+   "loop": 3
+  },
+  {
+   "crib": "TAUROGGENQTAUROGGEN",
+   "at": 21,
+   "k": 19,
+   "ct": "KGZMGRNLZCLRDEEFTCU",
+   "edges": 19,
+   "loop": 3
+  },
+  {
+   "crib": "TAUROGGENQTAUROGGEN",
+   "at": 25,
+   "k": 19,
+   "ct": "GRNLZCLRDEEFTCUNFGV",
+   "edges": 19,
+   "loop": 3
+  },
+  {
+   "crib": "TAUROGGENQTAUROGGEN",
+   "at": 30,
+   "k": 19,
+   "ct": "CLRDEEFTCUNFGVQYNKI",
+   "edges": 19,
+   "loop": 3
+  },
+  {
+   "crib": "TAUROGGENQTAUROGGEN",
+   "at": 31,
+   "k": 19,
+   "ct": "LRDEEFTCUNFGVQYNKIY",
+   "edges": 19,
+   "loop": 3
+  },
+  {
+   "crib": "TAUROGGENQTAUROGGEN",
+   "at": 33,
+   "k": 19,
+   "ct": "DEEFTCUNFGVQYNKIYPI",
+   "edges": 19,
+   "loop": 3
+  },
+  {
+   "crib": "DRINGENDANGEFORDERT",
+   "at": 1,
+   "k": 19,
+   "ct": "JJAPYGERSYFZJSIABYQ",
+   "edges": 19,
+   "loop": 3
+  },
+  {
+   "crib": "DRINGENDANGEFORDERT",
+   "at": 17,
+   "k": 19,
+   "ct": "BYQEKGZMGRNLZCLRDEE",
+   "edges": 19,
+   "loop": 3
+  },
+  {
+   "crib": "NOQNIQTEINGEGANGEN",
+   "at": 5,
+   "k": 18,
+   "ct": "YGERSYFZJSIABYQEKG",
+   "edges": 18,
+   "loop": 3
+  },
+  {
+   "crib": "NOQNIQTEINGEGANGEN",
+   "at": 6,
+   "k": 18,
+   "ct": "GERSYFZJSIABYQEKGZ",
+   "edges": 18,
+   "loop": 3
+  },
+  {
+   "crib": "TAUROGGENXTAUROGEN",
+   "at": 8,
+   "k": 18,
+   "ct": "RSYFZJSIABYQEKGZMG",
+   "edges": 18,
+   "loop": 3
+  },
+  {
+   "crib": "TAUROGGENXTAUROGEN",
+   "at": 21,
+   "k": 18,
+   "ct": "KGZMGRNLZCLRDEEFTC",
+   "edges": 18,
+   "loop": 3
+  },
+  {
+   "crib": "TAUROGGENXTAUROGEN",
+   "at": 30,
+   "k": 18,
+   "ct": "CLRDEEFTCUNFGVQYNK",
+   "edges": 18,
+   "loop": 3
+  },
+  {
+   "crib": "TAUROGGENXTAUROGEN",
+   "at": 31,
+   "k": 18,
+   "ct": "LRDEEFTCUNFGVQYNKI",
+   "edges": 18,
+   "loop": 3
+  },
+  {
+   "crib": "TAUROGGENXTAUROGEN",
+   "at": 33,
+   "k": 18,
+   "ct": "DEEFTCUNFGVQYNKIYP",
+   "edges": 18,
+   "loop": 3
+  },
+  {
+   "crib": "TAUROGGENXTAUROGEN",
+   "at": 35,
+   "k": 18,
+   "ct": "EFTCUNFGVQYNKIYPIP",
+   "edges": 18,
+   "loop": 3
+  },
+  {
+   "crib": "TAUROGENXTAUROGGEN",
+   "at": 12,
+   "k": 18,
+   "ct": "ZJSIABYQEKGZMGRNLZ",
+   "edges": 18,
+   "loop": 3
+  },
+  {
+   "crib": "TAUROGENXTAUROGGEN",
+   "at": 21,
+   "k": 18,
+   "ct": "KGZMGRNLZCLRDEEFTC",
+   "edges": 18,
+   "loop": 3
+  },
+  {
+   "crib": "TAUROGENXTAUROGGEN",
+   "at": 24,
+   "k": 18,
+   "ct": "MGRNLZCLRDEEFTCUNF",
+   "edges": 18,
+   "loop": 3
+  },
+  {
+   "crib": "TAUROGENXTAUROGGEN",
+   "at": 26,
+   "k": 18,
+   "ct": "RNLZCLRDEEFTCUNFGV",
+   "edges": 18,
+   "loop": 3
+  },
+  {
+   "crib": "TAUROGENXTAUROGGEN",
+   "at": 34,
+   "k": 18,
+   "ct": "EEFTCUNFGVQYNKIYPI",
+   "edges": 18,
+   "loop": 3
+  },
+  {
+   "crib": "SIEGFRIEDXTHEODOR",
+   "at": 1,
+   "k": 17,
+   "ct": "JJAPYGERSYFZJSIAB",
+   "edges": 17,
+   "loop": 3
+  },
+  {
+   "crib": "SIEGFRIEDXTHEODOR",
+   "at": 17,
+   "k": 17,
+   "ct": "BYQEKGZMGRNLZCLRD",
+   "edges": 17,
+   "loop": 3
+  },
+  {
+   "crib": "SIEGFRIEDXTHEODOR",
+   "at": 20,
+   "k": 17,
+   "ct": "EKGZMGRNLZCLRDEEF",
+   "edges": 17,
+   "loop": 3
+  },
+  {
+   "crib": "SIEGFRIEDXTHEODOR",
+   "at": 24,
+   "k": 17,
+   "ct": "MGRNLZCLRDEEFTCUN",
+   "edges": 17,
+   "loop": 3
+  },
+  {
+   "crib": "SOFORTFUNKANTWORT",
+   "at": 3,
+   "k": 17,
+   "ct": "APYGERSYFZJSIABYQ",
+   "edges": 17,
+   "loop": 3
+  },
+  {
+   "crib": "SOFORTFUNKANTWORT",
+   "at": 10,
+   "k": 17,
+   "ct": "YFZJSIABYQEKGZMGR",
+   "edges": 17,
+   "loop": 3
+  },
+  {
+   "crib": "SOFORTFUNKANTWORT",
+   "at": 24,
+   "k": 17,
+   "ct": "MGRNLZCLRDEEFTCUN",
+   "edges": 17,
+   "loop": 3
+  },
+  {
+   "crib": "SOFORTFUNKANTWORT",
+   "at": 36,
+   "k": 17,
+   "ct": "FTCUNFGVQYNKIYPIP",
+   "edges": 17,
+   "loop": 3
+  },
+  {
+   "crib": "TAUROGENXTAUROGEN",
+   "at": 12,
+   "k": 17,
+   "ct": "ZJSIABYQEKGZMGRNL",
+   "edges": 17,
+   "loop": 3
+  },
+  {
+   "crib": "TAUROGENXTAUROGEN",
+   "at": 21,
+   "k": 17,
+   "ct": "KGZMGRNLZCLRDEEFT",
+   "edges": 17,
+   "loop": 3
+  },
+  {
+   "crib": "TAUROGENXTAUROGEN",
+   "at": 22,
+   "k": 17,
+   "ct": "GZMGRNLZCLRDEEFTC",
+   "edges": 17,
+   "loop": 3
+  },
+  {
+   "crib": "TAUROGENXTAUROGEN",
+   "at": 25,
+   "k": 17,
+   "ct": "GRNLZCLRDEEFTCUNF",
+   "edges": 17,
+   "loop": 3
+  },
+  {
+   "crib": "TAUROGENXTAUROGEN",
+   "at": 27,
+   "k": 17,
+   "ct": "NLZCLRDEEFTCUNFGV",
+   "edges": 17,
+   "loop": 3
+  },
+  {
+   "crib": "TAUROGENXTAUROGEN",
+   "at": 31,
+   "k": 17,
+   "ct": "LRDEEFTCUNFGVQYNK",
+   "edges": 17,
+   "loop": 3
+  },
+  {
+   "crib": "VERFUEGUNGSTRUPPE",
+   "at": 9,
+   "k": 17,
+   "ct": "SYFZJSIABYQEKGZMG",
+   "edges": 17,
+   "loop": 3
+  },
+  {
+   "crib": "VERFUEGUNGSTRUPPE",
+   "at": 17,
+   "k": 17,
+   "ct": "BYQEKGZMGRNLZCLRD",
+   "edges": 17,
+   "loop": 3
+  },
+  {
+   "crib": "VERFUEGUNGSTRUPPE",
+   "at": 21,
+   "k": 17,
+   "ct": "KGZMGRNLZCLRDEEFT",
+   "edges": 17,
+   "loop": 3
+  },
+  {
+   "crib": "VERFUEGUNGSTRUPPE",
+   "at": 27,
+   "k": 17,
+   "ct": "NLZCLRDEEFTCUNFGV",
+   "edges": 17,
+   "loop": 3
+  },
+  {
+   "crib": "SICHERHEITSDIENST",
+   "at": 2,
+   "k": 17,
+   "ct": "JAPYGERSYFZJSIABY",
+   "edges": 17,
+   "loop": 3
+  },
+  {
+   "crib": "SICHERHEITSDIENST",
+   "at": 6,
+   "k": 17,
+   "ct": "GERSYFZJSIABYQEKG",
+   "edges": 17,
+   "loop": 3
+  },
+  {
+   "crib": "SICHERHEITSDIENST",
+   "at": 15,
+   "k": 17,
+   "ct": "IABYQEKGZMGRNLZCL",
+   "edges": 17,
+   "loop": 3
+  },
+  {
+   "crib": "SICHERHEITSDIENST",
+   "at": 29,
+   "k": 17,
+   "ct": "ZCLRDEEFTCUNFGVQY",
+   "edges": 17,
+   "loop": 3
+  },
+  {
+   "crib": "SIEGFRIEDTHEODOR",
+   "at": 2,
+   "k": 16,
+   "ct": "JAPYGERSYFZJSIAB",
+   "edges": 16,
+   "loop": 3
+  },
+  {
+   "crib": "SIEGFRIEDTHEODOR",
+   "at": 12,
+   "k": 16,
+   "ct": "ZJSIABYQEKGZMGRN",
+   "edges": 16,
+   "loop": 3
+  },
+  {
+   "crib": "FUEHRUNGSSTAFFEL",
+   "at": 9,
+   "k": 16,
+   "ct": "SYFZJSIABYQEKGZM",
+   "edges": 16,
+   "loop": 3
+  },
+  {
+   "crib": "TAPLAKENTAPLAKEN",
+   "at": 22,
+   "k": 16,
+   "ct": "GZMGRNLZCLRDEEFT",
+   "edges": 16,
+   "loop": 3
+  },
+  {
+   "crib": "TAPLAKENTAPLAKEN",
+   "at": 36,
+   "k": 16,
+   "ct": "FTCUNFGVQYNKIYPI",
+   "edges": 16,
+   "loop": 3
+  },
+  {
+   "crib": "ANROEMEINSBERTA",
+   "at": 12,
+   "k": 15,
+   "ct": "ZJSIABYQEKGZMGR",
+   "edges": 15,
+   "loop": 3
+  },
+  {
+   "crib": "ANROEMEINSBERTA",
+   "at": 15,
+   "k": 15,
+   "ct": "IABYQEKGZMGRNLZ",
+   "edges": 15,
+   "loop": 3
+  },
+  {
+   "crib": "ANROEMEINSBERTA",
+   "at": 18,
+   "k": 15,
+   "ct": "YQEKGZMGRNLZCLR",
+   "edges": 15,
+   "loop": 3
+  },
+  {
+   "crib": "ANROEMEINSBERTA",
+   "at": 21,
+   "k": 15,
+   "ct": "KGZMGRNLZCLRDEE",
+   "edges": 15,
+   "loop": 3
+  },
+  {
+   "crib": "ANROEMEINSBERTA",
+   "at": 27,
+   "k": 15,
+   "ct": "NLZCLRDEEFTCUNF",
+   "edges": 15,
+   "loop": 3
+  },
+  {
+   "crib": "ANROEMEINSBERTA",
+   "at": 33,
+   "k": 15,
+   "ct": "DEEFTCUNFGVQYNK",
+   "edges": 15,
+   "loop": 3
+  },
+  {
+   "crib": "ANROEMEINSBERTA",
+   "at": 35,
+   "k": 15,
+   "ct": "EFTCUNFGVQYNKIY",
+   "edges": 15,
+   "loop": 3
+  },
+  {
+   "crib": "VERPFLEGUNGSAMT",
+   "at": 10,
+   "k": 15,
+   "ct": "YFZJSIABYQEKGZM",
+   "edges": 15,
+   "loop": 3
+  },
+  {
+   "crib": "VERPFLEGUNGSAMT",
+   "at": 25,
+   "k": 15,
+   "ct": "GRNLZCLRDEEFTCU",
+   "edges": 15,
+   "loop": 3
+  },
+  {
+   "crib": "STANDORTXQUELLE",
+   "at": 27,
+   "k": 15,
+   "ct": "NLZCLRDEEFTCUNF",
+   "edges": 15,
+   "loop": 3
+  },
+  {
+   "crib": "GEFEQTSSTANDDER",
+   "at": 5,
+   "k": 15,
+   "ct": "YGERSYFZJSIABYQ",
+   "edges": 15,
+   "loop": 3
+  },
+  {
+   "crib": "GEFEQTSSTANDDER",
+   "at": 10,
+   "k": 15,
+   "ct": "YFZJSIABYQEKGZM",
+   "edges": 15,
+   "loop": 3
+  },
+  {
+   "crib": "GEFEQTSSTANDDER",
+   "at": 20,
+   "k": 15,
+   "ct": "EKGZMGRNLZCLRDE",
+   "edges": 15,
+   "loop": 3
+  },
+  {
+   "crib": "GEFEQTSSTANDDER",
+   "at": 27,
+   "k": 15,
+   "ct": "NLZCLRDEEFTCUNF",
+   "edges": 15,
+   "loop": 3
+  },
+  {
+   "crib": "FUNKVERBINDUNG",
+   "at": 17,
+   "k": 14,
+   "ct": "BYQEKGZMGRNLZC",
+   "edges": 14,
+   "loop": 3
+  },
+  {
+   "crib": "NAQSQUBSTRASZE",
+   "at": 25,
+   "k": 14,
+   "ct": "GRNLZCLRDEEFTC",
+   "edges": 14,
+   "loop": 3
+  },
+  {
+   "crib": "AUFNAHMEBEREIT",
+   "at": 5,
+   "k": 14,
+   "ct": "YGERSYFZJSIABY",
+   "edges": 14,
+   "loop": 3
+  },
+  {
+   "crib": "AUFNAHMEBEREIT",
+   "at": 15,
+   "k": 14,
+   "ct": "IABYQEKGZMGRNL",
+   "edges": 14,
+   "loop": 3
+  },
+  {
+   "crib": "AUFNAHMEBEREIT",
+   "at": 17,
+   "k": 14,
+   "ct": "BYQEKGZMGRNLZC",
+   "edges": 14,
+   "loop": 3
+  },
+  {
+   "crib": "AUFNAHMEBEREIT",
+   "at": 20,
+   "k": 14,
+   "ct": "EKGZMGRNLZCLRD",
+   "edges": 14,
+   "loop": 3
+  },
+  {
+   "crib": "AUFNAHMEBEREIT",
+   "at": 33,
+   "k": 14,
+   "ct": "DEEFTCUNFGVQYN",
+   "edges": 14,
+   "loop": 3
+  },
+  {
+   "crib": "VERBINDUNGMIT",
+   "at": 21,
+   "k": 13,
+   "ct": "KGZMGRNLZCLRD",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "VERBINDUNGZUM",
+   "at": 4,
+   "k": 13,
+   "ct": "PYGERSYFZJSIA",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "VERBINDUNGZUM",
+   "at": 20,
+   "k": 13,
+   "ct": "EKGZMGRNLZCLR",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "VERBINDUNGZUM",
+   "at": 21,
+   "k": 13,
+   "ct": "KGZMGRNLZCLRD",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "VERBINDUNGZUM",
+   "at": 31,
+   "k": 13,
+   "ct": "LRDEEFTCUNFGV",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "VERBINDUNGIST",
+   "at": 21,
+   "k": 13,
+   "ct": "KGZMGRNLZCLRD",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "VERBINDUNGIST",
+   "at": 28,
+   "k": 13,
+   "ct": "LZCLRDEEFTCUN",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "BEFINDEMIQINX",
+   "at": 3,
+   "k": 13,
+   "ct": "APYGERSYFZJSI",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "BEFINDEMIQINX",
+   "at": 21,
+   "k": 13,
+   "ct": "KGZMGRNLZCLRD",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "BEFINDEMIQINX",
+   "at": 24,
+   "k": 13,
+   "ct": "MGRNLZCLRDEEF",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "BEFINDEMIQINX",
+   "at": 30,
+   "k": 13,
+   "ct": "CLRDEEFTCUNFG",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "FELDLAZARETTX",
+   "at": 3,
+   "k": 13,
+   "ct": "APYGERSYFZJSI",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "FELDLAZARETTX",
+   "at": 5,
+   "k": 13,
+   "ct": "YGERSYFZJSIAB",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "FELDLAZARETTX",
+   "at": 22,
+   "k": 13,
+   "ct": "GZMGRNLZCLRDE",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "FELDLAZARETTX",
+   "at": 31,
+   "k": 13,
+   "ct": "LRDEEFTCUNFGV",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "NEUERSTANDORT",
+   "at": 1,
+   "k": 13,
+   "ct": "JJAPYGERSYFZJ",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "NEUERSTANDORT",
+   "at": 2,
+   "k": 13,
+   "ct": "JAPYGERSYFZJS",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "NEUERSTANDORT",
+   "at": 7,
+   "k": 13,
+   "ct": "ERSYFZJSIABYQ",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "NEUERSTANDORT",
+   "at": 8,
+   "k": 13,
+   "ct": "RSYFZJSIABYQE",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "WOISTSTANDORT",
+   "at": 27,
+   "k": 13,
+   "ct": "NLZCLRDEEFTCU",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "WOISTSTANDORT",
+   "at": 36,
+   "k": 13,
+   "ct": "FTCUNFGVQYNKI",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "TILSITXTILSIT",
+   "at": 10,
+   "k": 13,
+   "ct": "YFZJSIABYQEKG",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "TILSITXTILSIT",
+   "at": 24,
+   "k": 13,
+   "ct": "MGRNLZCLRDEEF",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "TILSITXTILSIT",
+   "at": 39,
+   "k": 13,
+   "ct": "UNFGVQYNKIYPI",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "TILSITTILSITX",
+   "at": 4,
+   "k": 13,
+   "ct": "PYGERSYFZJSIA",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "TILSITTILSITX",
+   "at": 7,
+   "k": 13,
+   "ct": "ERSYFZJSIABYQ",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "TILSITTILSITX",
+   "at": 17,
+   "k": 13,
+   "ct": "BYQEKGZMGRNLZ",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "TILSITTILSITX",
+   "at": 28,
+   "k": 13,
+   "ct": "LZCLRDEEFTCUN",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "STRASZENKREUZ",
+   "at": 8,
+   "k": 13,
+   "ct": "RSYFZJSIABYQE",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "STRASZENKREUZ",
+   "at": 15,
+   "k": 13,
+   "ct": "IABYQEKGZMGRN",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "STRASZENKREUZ",
+   "at": 16,
+   "k": 13,
+   "ct": "ABYQEKGZMGRNL",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "STRASZENKREUZ",
+   "at": 19,
+   "k": 13,
+   "ct": "QEKGZMGRNLZCL",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "STRASZENKREUZ",
+   "at": 32,
+   "k": 13,
+   "ct": "RDEEFTCUNFGVQ",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "STRASZENKREUZ",
+   "at": 38,
+   "k": 13,
+   "ct": "CUNFGVQYNKIYP",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "RAGNITXRAGNIT",
+   "at": 21,
+   "k": 13,
+   "ct": "KGZMGRNLZCLRD",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "RAGNITXRAGNIT",
+   "at": 22,
+   "k": 13,
+   "ct": "GZMGRNLZCLRDE",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "RAGNITXRAGNIT",
+   "at": 27,
+   "k": 13,
+   "ct": "NLZCLRDEEFTCU",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "RAGNITXRAGNIT",
+   "at": 38,
+   "k": 13,
+   "ct": "CUNFGVQYNKIYP",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "TAPIAUXTAPIAU",
+   "at": 1,
+   "k": 13,
+   "ct": "JJAPYGERSYFZJ",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "TAPIAUXTAPIAU",
+   "at": 6,
+   "k": 13,
+   "ct": "GERSYFZJSIABY",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "TAPIAUXTAPIAU",
+   "at": 7,
+   "k": 13,
+   "ct": "ERSYFZJSIABYQ",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "TAPIAUXTAPIAU",
+   "at": 11,
+   "k": 13,
+   "ct": "FZJSIABYQEKGZ",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "TAPIAUXTAPIAU",
+   "at": 35,
+   "k": 13,
+   "ct": "EFTCUNFGVQYNK",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "IRGENDEINEVER",
+   "at": 5,
+   "k": 13,
+   "ct": "YGERSYFZJSIAB",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "IRGENDEINEVER",
+   "at": 12,
+   "k": 13,
+   "ct": "ZJSIABYQEKGZM",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "IRGENDEINEVER",
+   "at": 13,
+   "k": 13,
+   "ct": "JSIABYQEKGZMG",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "IRGENDEINEVER",
+   "at": 18,
+   "k": 13,
+   "ct": "YQEKGZMGRNLZC",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "IRGENDEINEVER",
+   "at": 34,
+   "k": 13,
+   "ct": "EEFTCUNFGVQYN",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "IRGENDEINEVER",
+   "at": 39,
+   "k": 13,
+   "ct": "UNFGVQYNKIYPI",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "ANGRIFFSZIELX",
+   "at": 19,
+   "k": 13,
+   "ct": "QEKGZMGRNLZCL",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "ERBITTESOFORT",
+   "at": 8,
+   "k": 13,
+   "ct": "RSYFZJSIABYQE",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "ERBITTESOFORT",
+   "at": 10,
+   "k": 13,
+   "ct": "YFZJSIABYQEKG",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "ERBITTESOFORT",
+   "at": 24,
+   "k": 13,
+   "ct": "MGRNLZCLRDEEF",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "UEBERSQREITEN",
+   "at": 3,
+   "k": 13,
+   "ct": "APYGERSYFZJSI",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "UEBERSQREITEN",
+   "at": 8,
+   "k": 13,
+   "ct": "RSYFZJSIABYQE",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "UEBERSQREITEN",
+   "at": 21,
+   "k": 13,
+   "ct": "KGZMGRNLZCLRD",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "UEBERSQREITEN",
+   "at": 37,
+   "k": 13,
+   "ct": "TCUNFGVQYNKIY",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "ZUUEBERNEHMEN",
+   "at": 3,
+   "k": 13,
+   "ct": "APYGERSYFZJSI",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "ZUUEBERNEHMEN",
+   "at": 25,
+   "k": 13,
+   "ct": "GRNLZCLRDEEFT",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "WOBLEIBTROEMEINSBERTA",
+   "at": 4,
+   "k": 21,
+   "ct": "PYGERSYFZJSIABYQEKGZM",
+   "edges": 21,
+   "loop": 4
+  },
+  {
+   "crib": "WOBLEIBTROEMEINSBERTA",
+   "at": 7,
+   "k": 21,
+   "ct": "ERSYFZJSIABYQEKGZMGRN",
+   "edges": 21,
+   "loop": 4
+  },
+  {
+   "crib": "WOBLEIBTZAHLENMELDUNG",
+   "at": 29,
+   "k": 21,
+   "ct": "ZCLRDEEFTCUNFGVQYNKIY",
+   "edges": 21,
+   "loop": 4
+  },
+  {
+   "crib": "FERNSPREQVERBINDUNG",
+   "at": 31,
+   "k": 19,
+   "ct": "LRDEEFTCUNFGVQYNKIY",
+   "edges": 19,
+   "loop": 4
+  },
+  {
+   "crib": "VERBINDUNGAUFNEHMEN",
+   "at": 7,
+   "k": 19,
+   "ct": "ERSYFZJSIABYQEKGZMG",
+   "edges": 19,
+   "loop": 4
+  },
+  {
+   "crib": "DRINGENDERFORDERLIQ",
+   "at": 8,
+   "k": 19,
+   "ct": "RSYFZJSIABYQEKGZMGR",
+   "edges": 19,
+   "loop": 4
+  },
+  {
+   "crib": "TAUROGGENQTAUROGGEN",
+   "at": 4,
+   "k": 19,
+   "ct": "PYGERSYFZJSIABYQEKG",
+   "edges": 19,
+   "loop": 4
+  },
+  {
+   "crib": "DRINGENDANGEFORDERT",
+   "at": 10,
+   "k": 19,
+   "ct": "YFZJSIABYQEKGZMGRNL",
+   "edges": 19,
+   "loop": 4
+  },
+  {
+   "crib": "NOQNIQTEINGEGANGEN",
+   "at": 2,
+   "k": 18,
+   "ct": "JAPYGERSYFZJSIABYQ",
+   "edges": 18,
+   "loop": 4
+  },
+  {
+   "crib": "TAUROGGENXTAUROGEN",
+   "at": 6,
+   "k": 18,
+   "ct": "GERSYFZJSIABYQEKGZ",
+   "edges": 18,
+   "loop": 4
+  },
+  {
+   "crib": "TAUROGGENXTAUROGEN",
+   "at": 12,
+   "k": 18,
+   "ct": "ZJSIABYQEKGZMGRNLZ",
+   "edges": 18,
+   "loop": 4
+  },
+  {
+   "crib": "TAUROGGENXTAUROGEN",
+   "at": 26,
+   "k": 18,
+   "ct": "RNLZCLRDEEFTCUNFGV",
+   "edges": 18,
+   "loop": 4
+  },
+  {
+   "crib": "TAUROGENXTAUROGGEN",
+   "at": 16,
+   "k": 18,
+   "ct": "ABYQEKGZMGRNLZCLRD",
+   "edges": 18,
+   "loop": 4
+  },
+  {
+   "crib": "SIEGFRIEDXTHEODOR",
+   "at": 31,
+   "k": 17,
+   "ct": "LRDEEFTCUNFGVQYNK",
+   "edges": 17,
+   "loop": 4
+  },
+  {
+   "crib": "SOFORTFUNKANTWORT",
+   "at": 18,
+   "k": 17,
+   "ct": "YQEKGZMGRNLZCLRDE",
+   "edges": 17,
+   "loop": 4
+  },
+  {
+   "crib": "SOFORTFUNKANTWORT",
+   "at": 23,
+   "k": 17,
+   "ct": "ZMGRNLZCLRDEEFTCU",
+   "edges": 17,
+   "loop": 4
+  },
+  {
+   "crib": "TAUROGENXTAUROGEN",
+   "at": 4,
+   "k": 17,
+   "ct": "PYGERSYFZJSIABYQE",
+   "edges": 17,
+   "loop": 4
+  },
+  {
+   "crib": "TAUROGENXTAUROGEN",
+   "at": 34,
+   "k": 17,
+   "ct": "EEFTCUNFGVQYNKIYP",
+   "edges": 17,
+   "loop": 4
+  },
+  {
+   "crib": "VERFUEGUNGSTRUPPE",
+   "at": 3,
+   "k": 17,
+   "ct": "APYGERSYFZJSIABYQ",
+   "edges": 17,
+   "loop": 4
+  },
+  {
+   "crib": "VERFUEGUNGSTRUPPE",
+   "at": 5,
+   "k": 17,
+   "ct": "YGERSYFZJSIABYQEK",
+   "edges": 17,
+   "loop": 4
+  },
+  {
+   "crib": "VERFUEGUNGSTRUPPE",
+   "at": 25,
+   "k": 17,
+   "ct": "GRNLZCLRDEEFTCUNF",
+   "edges": 17,
+   "loop": 4
+  },
+  {
+   "crib": "VERFUEGUNGSTRUPPE",
+   "at": 28,
+   "k": 17,
+   "ct": "LZCLRDEEFTCUNFGVQ",
+   "edges": 17,
+   "loop": 4
+  },
+  {
+   "crib": "SICHERHEITSDIENST",
+   "at": 23,
+   "k": 17,
+   "ct": "ZMGRNLZCLRDEEFTCU",
+   "edges": 17,
+   "loop": 4
+  },
+  {
+   "crib": "FUEHRUNGSSTAFFEL",
+   "at": 31,
+   "k": 16,
+   "ct": "LRDEEFTCUNFGVQYN",
+   "edges": 16,
+   "loop": 4
+  },
+  {
+   "crib": "TAPLAKENTAPLAKEN",
+   "at": 35,
+   "k": 16,
+   "ct": "EFTCUNFGVQYNKIYP",
+   "edges": 16,
+   "loop": 4
+  },
+  {
+   "crib": "ANROEMEINSBERTA",
+   "at": 4,
+   "k": 15,
+   "ct": "PYGERSYFZJSIABY",
+   "edges": 15,
+   "loop": 4
+  },
+  {
+   "crib": "VERPFLEGUNGSAMT",
+   "at": 36,
+   "k": 15,
+   "ct": "FTCUNFGVQYNKIYP",
+   "edges": 15,
+   "loop": 4
+  },
+  {
+   "crib": "STANDORTXQUELLE",
+   "at": 13,
+   "k": 15,
+   "ct": "JSIABYQEKGZMGRN",
+   "edges": 15,
+   "loop": 4
+  },
+  {
+   "crib": "GEFEQTSSTANDDER",
+   "at": 35,
+   "k": 15,
+   "ct": "EFTCUNFGVQYNKIY",
+   "edges": 15,
+   "loop": 4
+  },
+  {
+   "crib": "GEFEQTSSTANDDER",
+   "at": 38,
+   "k": 15,
+   "ct": "CUNFGVQYNKIYPIP",
+   "edges": 15,
+   "loop": 4
+  },
+  {
+   "crib": "FUNKVERBINDUNG",
+   "at": 21,
+   "k": 14,
+   "ct": "KGZMGRNLZCLRDE",
+   "edges": 14,
+   "loop": 4
+  },
+  {
+   "crib": "FUNKVERBINDUNG",
+   "at": 35,
+   "k": 14,
+   "ct": "EFTCUNFGVQYNKI",
+   "edges": 14,
+   "loop": 4
+  },
+  {
+   "crib": "NAQSQUBSTRASZE",
+   "at": 8,
+   "k": 14,
+   "ct": "RSYFZJSIABYQEK",
+   "edges": 14,
+   "loop": 4
+  },
+  {
+   "crib": "NAQSQUBSTRASZE",
+   "at": 16,
+   "k": 14,
+   "ct": "ABYQEKGZMGRNLZ",
+   "edges": 14,
+   "loop": 4
+  },
+  {
+   "crib": "NAQSQUBSTRASZE",
+   "at": 18,
+   "k": 14,
+   "ct": "YQEKGZMGRNLZCL",
+   "edges": 14,
+   "loop": 4
+  },
+  {
+   "crib": "NAQSQUBSTRASZE",
+   "at": 30,
+   "k": 14,
+   "ct": "CLRDEEFTCUNFGV",
+   "edges": 14,
+   "loop": 4
+  },
+  {
+   "crib": "NAQSQUBSTRASZE",
+   "at": 33,
+   "k": 14,
+   "ct": "DEEFTCUNFGVQYN",
+   "edges": 14,
+   "loop": 4
+  },
+  {
+   "crib": "NAQSQUBSTRASZE",
+   "at": 36,
+   "k": 14,
+   "ct": "FTCUNFGVQYNKIY",
+   "edges": 14,
+   "loop": 4
+  },
+  {
+   "crib": "VERBINDUNGMIT",
+   "at": 18,
+   "k": 13,
+   "ct": "YQEKGZMGRNLZC",
+   "edges": 13,
+   "loop": 4
+  },
+  {
+   "crib": "VERBINDUNGMIT",
+   "at": 29,
+   "k": 13,
+   "ct": "ZCLRDEEFTCUNF",
+   "edges": 13,
+   "loop": 4
+  },
+  {
+   "crib": "VERBINDUNGZUM",
+   "at": 15,
+   "k": 13,
+   "ct": "IABYQEKGZMGRN",
+   "edges": 13,
+   "loop": 4
+  },
+  {
+   "crib": "VERBINDUNGZUM",
+   "at": 18,
+   "k": 13,
+   "ct": "YQEKGZMGRNLZC",
+   "edges": 13,
+   "loop": 4
+  },
+  {
+   "crib": "BEFINDEMIQINX",
+   "at": 32,
+   "k": 13,
+   "ct": "RDEEFTCUNFGVQ",
+   "edges": 13,
+   "loop": 4
+  },
+  {
+   "crib": "FELDLAZARETTX",
+   "at": 21,
+   "k": 13,
+   "ct": "KGZMGRNLZCLRD",
+   "edges": 13,
+   "loop": 4
+  },
+  {
+   "crib": "NEUERSTANDORT",
+   "at": 29,
+   "k": 13,
+   "ct": "ZCLRDEEFTCUNF",
+   "edges": 13,
+   "loop": 4
+  },
+  {
+   "crib": "WOISTSTANDORT",
+   "at": 22,
+   "k": 13,
+   "ct": "GZMGRNLZCLRDE",
+   "edges": 13,
+   "loop": 4
+  },
+  {
+   "crib": "TILSITXTILSIT",
+   "at": 18,
+   "k": 13,
+   "ct": "YQEKGZMGRNLZC",
+   "edges": 13,
+   "loop": 4
+  },
+  {
+   "crib": "TILSITXTILSIT",
+   "at": 23,
+   "k": 13,
+   "ct": "ZMGRNLZCLRDEE",
+   "edges": 13,
+   "loop": 4
+  },
+  {
+   "crib": "STRASZENKREUZ",
+   "at": 4,
+   "k": 13,
+   "ct": "PYGERSYFZJSIA",
+   "edges": 13,
+   "loop": 4
+  },
+  {
+   "crib": "RAGNITXRAGNIT",
+   "at": 5,
+   "k": 13,
+   "ct": "YGERSYFZJSIAB",
+   "edges": 13,
+   "loop": 4
+  },
+  {
+   "crib": "RAGNITXRAGNIT",
+   "at": 7,
+   "k": 13,
+   "ct": "ERSYFZJSIABYQ",
+   "edges": 13,
+   "loop": 4
+  },
+  {
+   "crib": "RAGNITXRAGNIT",
+   "at": 28,
+   "k": 13,
+   "ct": "LZCLRDEEFTCUN",
+   "edges": 13,
+   "loop": 4
+  },
+  {
+   "crib": "RAGNITXRAGNIT",
+   "at": 31,
+   "k": 13,
+   "ct": "LRDEEFTCUNFGV",
+   "edges": 13,
+   "loop": 4
+  },
+  {
+   "crib": "TAPIAUXTAPIAU",
+   "at": 3,
+   "k": 13,
+   "ct": "APYGERSYFZJSI",
+   "edges": 13,
+   "loop": 4
+  },
+  {
+   "crib": "TAPIAUXTAPIAU",
+   "at": 4,
+   "k": 13,
+   "ct": "PYGERSYFZJSIA",
+   "edges": 13,
+   "loop": 4
+  },
+  {
+   "crib": "TAPIAUXTAPIAU",
+   "at": 23,
+   "k": 13,
+   "ct": "ZMGRNLZCLRDEE",
+   "edges": 13,
+   "loop": 4
+  },
+  {
+   "crib": "IRGENDEINEVER",
+   "at": 6,
+   "k": 13,
+   "ct": "GERSYFZJSIABY",
+   "edges": 13,
+   "loop": 4
+  },
+  {
+   "crib": "ERBITTESOFORT",
+   "at": 3,
+   "k": 13,
+   "ct": "APYGERSYFZJSI",
+   "edges": 13,
+   "loop": 4
+  },
+  {
+   "crib": "ERBITTESOFORT",
+   "at": 4,
+   "k": 13,
+   "ct": "PYGERSYFZJSIA",
+   "edges": 13,
+   "loop": 4
+  },
+  {
+   "crib": "ERBITTESOFORT",
+   "at": 5,
+   "k": 13,
+   "ct": "YGERSYFZJSIAB",
+   "edges": 13,
+   "loop": 4
+  },
+  {
+   "crib": "UEBERSQREITEN",
+   "at": 29,
+   "k": 13,
+   "ct": "ZCLRDEEFTCUNF",
+   "edges": 13,
+   "loop": 4
+  },
+  {
+   "crib": "ZUUEBERNEHMEN",
+   "at": 19,
+   "k": 13,
+   "ct": "QEKGZMGRNLZCL",
+   "edges": 13,
+   "loop": 4
+  },
+  {
+   "crib": "WOBLEIBTTAGESMELDUNG",
+   "at": 8,
+   "k": 20,
+   "ct": "RSYFZJSIABYQEKGZMGRN",
+   "edges": 20,
+   "loop": 5
+  },
+  {
+   "crib": "WOBLEIBTTAGESMELDUNG",
+   "at": 33,
+   "k": 20,
+   "ct": "DEEFTCUNFGVQYNKIYPIP",
+   "edges": 20,
+   "loop": 5
+  },
+  {
+   "crib": "VERBINDUNGAUFNEHMEN",
+   "at": 10,
+   "k": 19,
+   "ct": "YFZJSIABYQEKGZMGRNL",
+   "edges": 19,
+   "loop": 5
+  },
+  {
+   "crib": "VERBINDUNGAUFNEHMEN",
+   "at": 12,
+   "k": 19,
+   "ct": "ZJSIABYQEKGZMGRNLZC",
+   "edges": 19,
+   "loop": 5
+  },
+  {
+   "crib": "TAUROGGENQTAUROGGEN",
+   "at": 12,
+   "k": 19,
+   "ct": "ZJSIABYQEKGZMGRNLZC",
+   "edges": 19,
+   "loop": 5
+  },
+  {
+   "crib": "TAUROGGENXTAUROGEN",
+   "at": 14,
+   "k": 18,
+   "ct": "SIABYQEKGZMGRNLZCL",
+   "edges": 18,
+   "loop": 5
+  },
+  {
+   "crib": "TAUROGENXTAUROGGEN",
+   "at": 30,
+   "k": 18,
+   "ct": "CLRDEEFTCUNFGVQYNK",
+   "edges": 18,
+   "loop": 5
+  },
+  {
+   "crib": "TAUROGENXTAUROGEN",
+   "at": 13,
+   "k": 17,
+   "ct": "JSIABYQEKGZMGRNLZ",
+   "edges": 17,
+   "loop": 5
+  },
+  {
+   "crib": "TAUROGENXTAUROGEN",
+   "at": 18,
+   "k": 17,
+   "ct": "YQEKGZMGRNLZCLRDE",
+   "edges": 17,
+   "loop": 5
+  },
+  {
+   "crib": "TAUROGENXTAUROGEN",
+   "at": 36,
+   "k": 17,
+   "ct": "FTCUNFGVQYNKIYPIP",
+   "edges": 17,
+   "loop": 5
+  },
+  {
+   "crib": "VERFUEGUNGSTRUPPE",
+   "at": 10,
+   "k": 17,
+   "ct": "YFZJSIABYQEKGZMGR",
+   "edges": 17,
+   "loop": 5
+  },
+  {
+   "crib": "VERFUEGUNGSTRUPPE",
+   "at": 11,
+   "k": 17,
+   "ct": "FZJSIABYQEKGZMGRN",
+   "edges": 17,
+   "loop": 5
+  },
+  {
+   "crib": "SICHERHEITSDIENST",
+   "at": 35,
+   "k": 17,
+   "ct": "EFTCUNFGVQYNKIYPI",
+   "edges": 17,
+   "loop": 5
+  },
+  {
+   "crib": "SIEGFRIEDTHEODOR",
+   "at": 29,
+   "k": 16,
+   "ct": "ZCLRDEEFTCUNFGVQ",
+   "edges": 16,
+   "loop": 5
+  },
+  {
+   "crib": "ANROEMEINSBERTA",
+   "at": 10,
+   "k": 15,
+   "ct": "YFZJSIABYQEKGZM",
+   "edges": 15,
+   "loop": 5
+  },
+  {
+   "crib": "VERPFLEGUNGSAMT",
+   "at": 27,
+   "k": 15,
+   "ct": "NLZCLRDEEFTCUNF",
+   "edges": 15,
+   "loop": 5
+  },
+  {
+   "crib": "STANDORTXQUELLE",
+   "at": 7,
+   "k": 15,
+   "ct": "ERSYFZJSIABYQEK",
+   "edges": 15,
+   "loop": 5
+  },
+  {
+   "crib": "GEFEQTSSTANDDER",
+   "at": 26,
+   "k": 15,
+   "ct": "RNLZCLRDEEFTCUN",
+   "edges": 15,
+   "loop": 5
+  },
+  {
+   "crib": "FUNKVERBINDUNG",
+   "at": 16,
+   "k": 14,
+   "ct": "ABYQEKGZMGRNLZ",
+   "edges": 14,
+   "loop": 5
+  },
+  {
+   "crib": "NAQSQUBSTRASZE",
+   "at": 4,
+   "k": 14,
+   "ct": "PYGERSYFZJSIAB",
+   "edges": 14,
+   "loop": 5
+  },
+  {
+   "crib": "NAQSQUBSTRASZE",
+   "at": 19,
+   "k": 14,
+   "ct": "QEKGZMGRNLZCLR",
+   "edges": 14,
+   "loop": 5
+  },
+  {
+   "crib": "AUFNAHMEBEREIT",
+   "at": 1,
+   "k": 14,
+   "ct": "JJAPYGERSYFZJS",
+   "edges": 14,
+   "loop": 5
+  },
+  {
+   "crib": "AUFNAHMEBEREIT",
+   "at": 29,
+   "k": 14,
+   "ct": "ZCLRDEEFTCUNFG",
+   "edges": 14,
+   "loop": 5
+  },
+  {
+   "crib": "BEFINDEMIQINX",
+   "at": 18,
+   "k": 13,
+   "ct": "YQEKGZMGRNLZC",
+   "edges": 13,
+   "loop": 5
+  },
+  {
+   "crib": "BEFINDEMIQINX",
+   "at": 27,
+   "k": 13,
+   "ct": "NLZCLRDEEFTCU",
+   "edges": 13,
+   "loop": 5
+  },
+  {
+   "crib": "FELDLAZARETTX",
+   "at": 1,
+   "k": 13,
+   "ct": "JJAPYGERSYFZJ",
+   "edges": 13,
+   "loop": 5
+  },
+  {
+   "crib": "FELDLAZARETTX",
+   "at": 7,
+   "k": 13,
+   "ct": "ERSYFZJSIABYQ",
+   "edges": 13,
+   "loop": 5
+  },
+  {
+   "crib": "WOISTSTANDORT",
+   "at": 29,
+   "k": 13,
+   "ct": "ZCLRDEEFTCUNF",
+   "edges": 13,
+   "loop": 5
+  },
+  {
+   "crib": "TAPIAUXTAPIAU",
+   "at": 28,
+   "k": 13,
+   "ct": "LZCLRDEEFTCUN",
+   "edges": 13,
+   "loop": 5
+  },
+  {
+   "crib": "TAPIAUXTAPIAU",
+   "at": 31,
+   "k": 13,
+   "ct": "LRDEEFTCUNFGV",
+   "edges": 13,
+   "loop": 5
+  },
+  {
+   "crib": "IRGENDEINEVER",
+   "at": 2,
+   "k": 13,
+   "ct": "JAPYGERSYFZJS",
+   "edges": 13,
+   "loop": 5
+  },
+  {
+   "crib": "ANGRIFFSZIELX",
+   "at": 27,
+   "k": 13,
+   "ct": "NLZCLRDEEFTCU",
+   "edges": 13,
+   "loop": 5
+  },
+  {
+   "crib": "ZUUEBERNEHMEN",
+   "at": 1,
+   "k": 13,
+   "ct": "JJAPYGERSYFZJ",
+   "edges": 13,
+   "loop": 5
+  },
+  {
+   "crib": "WOBLEIBTTAGESMELDUNG",
+   "at": 4,
+   "k": 20,
+   "ct": "PYGERSYFZJSIABYQEKGZ",
+   "edges": 20,
+   "loop": 6
+  },
+  {
+   "crib": "TAUROGENXTAUROGGEN",
+   "at": 13,
+   "k": 18,
+   "ct": "JSIABYQEKGZMGRNLZC",
+   "edges": 18,
+   "loop": 6
+  },
+  {
+   "crib": "TAUROGENXTAUROGGEN",
+   "at": 32,
+   "k": 18,
+   "ct": "RDEEFTCUNFGVQYNKIY",
+   "edges": 18,
+   "loop": 6
+  },
+  {
+   "crib": "TAUROGENXTAUROGEN",
+   "at": 9,
+   "k": 17,
+   "ct": "SYFZJSIABYQEKGZMG",
+   "edges": 17,
+   "loop": 6
+  },
+  {
+   "crib": "TAUROGENXTAUROGEN",
+   "at": 16,
+   "k": 17,
+   "ct": "ABYQEKGZMGRNLZCLR",
+   "edges": 17,
+   "loop": 6
+  },
+  {
+   "crib": "TAUROGENXTAUROGEN",
+   "at": 32,
+   "k": 17,
+   "ct": "RDEEFTCUNFGVQYNKI",
+   "edges": 17,
+   "loop": 6
+  },
+  {
+   "crib": "SICHERHEITSDIENST",
+   "at": 17,
+   "k": 17,
+   "ct": "BYQEKGZMGRNLZCLRD",
+   "edges": 17,
+   "loop": 6
+  },
+  {
+   "crib": "FUEHRUNGSSTAFFEL",
+   "at": 14,
+   "k": 16,
+   "ct": "SIABYQEKGZMGRNLZ",
+   "edges": 16,
+   "loop": 6
+  },
+  {
+   "crib": "FUEHRUNGSSTAFFEL",
+   "at": 19,
+   "k": 16,
+   "ct": "QEKGZMGRNLZCLRDE",
+   "edges": 16,
+   "loop": 6
+  },
+  {
+   "crib": "NAQSQUBSTRASZE",
+   "at": 10,
+   "k": 14,
+   "ct": "YFZJSIABYQEKGZ",
+   "edges": 14,
+   "loop": 6
+  },
+  {
+   "crib": "NAQSQUBSTRASZE",
+   "at": 24,
+   "k": 14,
+   "ct": "MGRNLZCLRDEEFT",
+   "edges": 14,
+   "loop": 6
+  },
+  {
+   "crib": "NEUERSTANDORT",
+   "at": 35,
+   "k": 13,
+   "ct": "EFTCUNFGVQYNK",
+   "edges": 13,
+   "loop": 6
+  },
+  {
+   "crib": "WOISTSTANDORT",
+   "at": 23,
+   "k": 13,
+   "ct": "ZMGRNLZCLRDEE",
+   "edges": 13,
+   "loop": 6
+  },
+  {
+   "crib": "TAPIAUXTAPIAU",
+   "at": 22,
+   "k": 13,
+   "ct": "GZMGRNLZCLRDE",
+   "edges": 13,
+   "loop": 6
+  },
+  {
+   "crib": "TAPIAUXTAPIAU",
+   "at": 26,
+   "k": 13,
+   "ct": "RNLZCLRDEEFTC",
+   "edges": 13,
+   "loop": 6
+  },
+  {
+   "crib": "TAPIAUXTAPIAU",
+   "at": 39,
+   "k": 13,
+   "ct": "UNFGVQYNKIYPI",
+   "edges": 13,
+   "loop": 6
+  },
+  {
+   "crib": "ANGRIFFSZIELX",
+   "at": 8,
+   "k": 13,
+   "ct": "RSYFZJSIABYQE",
+   "edges": 13,
+   "loop": 6
+  },
+  {
+   "crib": "TAUROGENXTAUROGGEN",
+   "at": 31,
+   "k": 18,
+   "ct": "LRDEEFTCUNFGVQYNKI",
+   "edges": 18,
+   "loop": 7
+  },
+  {
+   "crib": "SOFORTFUNKANTWORT",
+   "at": 13,
+   "k": 17,
+   "ct": "JSIABYQEKGZMGRNLZ",
+   "edges": 17,
+   "loop": 7
+  },
+  {
+   "crib": "STANDORTXQUELLE",
+   "at": 38,
+   "k": 15,
+   "ct": "CUNFGVQYNKIYPIP",
+   "edges": 15,
+   "loop": 7
+  },
+  {
+   "crib": "NAQSQUBSTRASZE",
+   "at": 1,
+   "k": 14,
+   "ct": "JJAPYGERSYFZJS",
+   "edges": 14,
+   "loop": 7
+  },
+  {
+   "crib": "VERBINDUNGIST",
+   "at": 29,
+   "k": 13,
+   "ct": "ZCLRDEEFTCUNF",
+   "edges": 13,
+   "loop": 7
+  },
+  {
+   "crib": "TAUROGENXTAUROGGEN",
+   "at": 9,
+   "k": 18,
+   "ct": "SYFZJSIABYQEKGZMGR",
+   "edges": 18,
+   "loop": 8
+  },
+  {
+   "crib": "SOFORTFUNKANTWORT",
+   "at": 27,
+   "k": 17,
+   "ct": "NLZCLRDEEFTCUNFGV",
+   "edges": 17,
+   "loop": 8
+  },
+  {
+   "crib": "NAQSQUBSTRASZE",
+   "at": 26,
+   "k": 14,
+   "ct": "RNLZCLRDEEFTCU",
+   "edges": 14,
+   "loop": 8
+  },
+  {
+   "crib": "NAQSQUBSTRASZE",
+   "at": 32,
+   "k": 14,
+   "ct": "RDEEFTCUNFGVQY",
+   "edges": 14,
+   "loop": 8
+  },
+  {
+   "crib": "TAUROGENXTAUROGEN",
+   "at": 7,
+   "k": 17,
+   "ct": "ERSYFZJSIABYQEKGZ",
+   "edges": 17,
+   "loop": 10
+  },
+  {
+   "crib": "NAQSQUBSTRASZE",
+   "at": 28,
+   "k": 14,
+   "ct": "LZCLRDEEFTCUNF",
+   "edges": 14,
+   "loop": 11
+  },
+  {
+   "crib": "WOBLEIBTZAHLENMELDUNG",
+   "at": 32,
+   "k": 21,
+   "ct": "RDEEFTCUNFGVQYNKIYPIP",
+   "edges": 21,
+   "loop": 0
+  },
+  {
+   "crib": "SIEGFRIEDXTHEODOR",
+   "at": 11,
+   "k": 17,
+   "ct": "FZJSIABYQEKGZMGRN",
+   "edges": 17,
+   "loop": 0
+  },
+  {
+   "crib": "SIEGFRIEDXTHEODOR",
+   "at": 12,
+   "k": 17,
+   "ct": "ZJSIABYQEKGZMGRNL",
+   "edges": 17,
+   "loop": 0
+  },
+  {
+   "crib": "SIEGFRIEDXTHEODOR",
+   "at": 36,
+   "k": 17,
+   "ct": "FTCUNFGVQYNKIYPIP",
+   "edges": 17,
+   "loop": 0
+  },
+  {
+   "crib": "SOFORTFUNKANTWORT",
+   "at": 15,
+   "k": 17,
+   "ct": "IABYQEKGZMGRNLZCL",
+   "edges": 17,
+   "loop": 0
+  },
+  {
+   "crib": "VERFUEGUNGSTRUPPE",
+   "at": 12,
+   "k": 17,
+   "ct": "ZJSIABYQEKGZMGRNL",
+   "edges": 17,
+   "loop": 0
+  },
+  {
+   "crib": "SICHERHEITSDIENST",
+   "at": 12,
+   "k": 17,
+   "ct": "ZJSIABYQEKGZMGRNL",
+   "edges": 17,
+   "loop": 0
+  },
+  {
+   "crib": "SIEGFRIEDTHEODOR",
+   "at": 10,
+   "k": 16,
+   "ct": "YFZJSIABYQEKGZMG",
+   "edges": 16,
+   "loop": 0
+  },
+  {
+   "crib": "SIEGFRIEDTHEODOR",
+   "at": 16,
+   "k": 16,
+   "ct": "ABYQEKGZMGRNLZCL",
+   "edges": 16,
+   "loop": 0
+  },
+  {
+   "crib": "SIEGFRIEDTHEODOR",
+   "at": 36,
+   "k": 16,
+   "ct": "FTCUNFGVQYNKIYPI",
+   "edges": 16,
+   "loop": 0
+  },
+  {
+   "crib": "FUEHRUNGSSTAFFEL",
+   "at": 8,
+   "k": 16,
+   "ct": "RSYFZJSIABYQEKGZ",
+   "edges": 16,
+   "loop": 0
+  },
+  {
+   "crib": "FUEHRUNGSSTAFFEL",
+   "at": 10,
+   "k": 16,
+   "ct": "YFZJSIABYQEKGZMG",
+   "edges": 16,
+   "loop": 0
+  },
+  {
+   "crib": "FUEHRUNGSSTAFFEL",
+   "at": 17,
+   "k": 16,
+   "ct": "BYQEKGZMGRNLZCLR",
+   "edges": 16,
+   "loop": 0
+  },
+  {
+   "crib": "FUEHRUNGSSTAFFEL",
+   "at": 37,
+   "k": 16,
+   "ct": "TCUNFGVQYNKIYPIP",
+   "edges": 16,
+   "loop": 0
+  },
+  {
+   "crib": "ANROEMEINSBERTA",
+   "at": 11,
+   "k": 15,
+   "ct": "FZJSIABYQEKGZMG",
+   "edges": 15,
+   "loop": 0
+  },
+  {
+   "crib": "ANROEMEINSBERTA",
+   "at": 13,
+   "k": 15,
+   "ct": "JSIABYQEKGZMGRN",
+   "edges": 15,
+   "loop": 0
+  },
+  {
+   "crib": "ANROEMEINSBERTA",
+   "at": 17,
+   "k": 15,
+   "ct": "BYQEKGZMGRNLZCL",
+   "edges": 15,
+   "loop": 0
+  },
+  {
+   "crib": "ANROEMEINSBERTA",
+   "at": 36,
+   "k": 15,
+   "ct": "FTCUNFGVQYNKIYP",
+   "edges": 15,
+   "loop": 0
+  },
+  {
+   "crib": "ANROEMEINSBERTA",
+   "at": 37,
+   "k": 15,
+   "ct": "TCUNFGVQYNKIYPI",
+   "edges": 15,
+   "loop": 0
+  },
+  {
+   "crib": "VERPFLEGUNGSAMT",
+   "at": 2,
+   "k": 15,
+   "ct": "JAPYGERSYFZJSIA",
+   "edges": 15,
+   "loop": 0
+  },
+  {
+   "crib": "VERPFLEGUNGSAMT",
+   "at": 5,
+   "k": 15,
+   "ct": "YGERSYFZJSIABYQ",
+   "edges": 15,
+   "loop": 0
+  },
+  {
+   "crib": "VERPFLEGUNGSAMT",
+   "at": 9,
+   "k": 15,
+   "ct": "SYFZJSIABYQEKGZ",
+   "edges": 15,
+   "loop": 0
+  },
+  {
+   "crib": "VERPFLEGUNGSAMT",
+   "at": 13,
+   "k": 15,
+   "ct": "JSIABYQEKGZMGRN",
+   "edges": 15,
+   "loop": 0
+  },
+  {
+   "crib": "VERPFLEGUNGSAMT",
+   "at": 16,
+   "k": 15,
+   "ct": "ABYQEKGZMGRNLZC",
+   "edges": 15,
+   "loop": 0
+  },
+  {
+   "crib": "VERPFLEGUNGSAMT",
+   "at": 17,
+   "k": 15,
+   "ct": "BYQEKGZMGRNLZCL",
+   "edges": 15,
+   "loop": 0
+  },
+  {
+   "crib": "VERPFLEGUNGSAMT",
+   "at": 20,
+   "k": 15,
+   "ct": "EKGZMGRNLZCLRDE",
+   "edges": 15,
+   "loop": 0
+  },
+  {
+   "crib": "VERPFLEGUNGSAMT",
+   "at": 38,
+   "k": 15,
+   "ct": "CUNFGVQYNKIYPIP",
+   "edges": 15,
+   "loop": 0
+  },
+  {
+   "crib": "STANDORTXQUELLE",
+   "at": 3,
+   "k": 15,
+   "ct": "APYGERSYFZJSIAB",
+   "edges": 15,
+   "loop": 0
+  },
+  {
+   "crib": "STANDORTXQUELLE",
+   "at": 4,
+   "k": 15,
+   "ct": "PYGERSYFZJSIABY",
+   "edges": 15,
+   "loop": 0
+  },
+  {
+   "crib": "STANDORTXQUELLE",
+   "at": 12,
+   "k": 15,
+   "ct": "ZJSIABYQEKGZMGR",
+   "edges": 15,
+   "loop": 0
+  },
+  {
+   "crib": "STANDORTXQUELLE",
+   "at": 33,
+   "k": 15,
+   "ct": "DEEFTCUNFGVQYNK",
+   "edges": 15,
+   "loop": 0
+  },
+  {
+   "crib": "STANDORTXQUELLE",
+   "at": 34,
+   "k": 15,
+   "ct": "EEFTCUNFGVQYNKI",
+   "edges": 15,
+   "loop": 0
+  },
+  {
+   "crib": "GEFEQTSSTANDDER",
+   "at": 11,
+   "k": 15,
+   "ct": "FZJSIABYQEKGZMG",
+   "edges": 15,
+   "loop": 0
+  },
+  {
+   "crib": "GEFEQTSSTANDDER",
+   "at": 14,
+   "k": 15,
+   "ct": "SIABYQEKGZMGRNL",
+   "edges": 15,
+   "loop": 0
+  },
+  {
+   "crib": "FUNKVERBINDUNG",
+   "at": 1,
+   "k": 14,
+   "ct": "JJAPYGERSYFZJS",
+   "edges": 14,
+   "loop": 0
+  },
+  {
+   "crib": "FUNKVERBINDUNG",
+   "at": 3,
+   "k": 14,
+   "ct": "APYGERSYFZJSIA",
+   "edges": 14,
+   "loop": 0
+  },
+  {
+   "crib": "FUNKVERBINDUNG",
+   "at": 4,
+   "k": 14,
+   "ct": "PYGERSYFZJSIAB",
+   "edges": 14,
+   "loop": 0
+  },
+  {
+   "crib": "FUNKVERBINDUNG",
+   "at": 5,
+   "k": 14,
+   "ct": "YGERSYFZJSIABY",
+   "edges": 14,
+   "loop": 0
+  },
+  {
+   "crib": "FUNKVERBINDUNG",
+   "at": 6,
+   "k": 14,
+   "ct": "GERSYFZJSIABYQ",
+   "edges": 14,
+   "loop": 0
+  },
+  {
+   "crib": "FUNKVERBINDUNG",
+   "at": 8,
+   "k": 14,
+   "ct": "RSYFZJSIABYQEK",
+   "edges": 14,
+   "loop": 0
+  },
+  {
+   "crib": "FUNKVERBINDUNG",
+   "at": 24,
+   "k": 14,
+   "ct": "MGRNLZCLRDEEFT",
+   "edges": 14,
+   "loop": 0
+  },
+  {
+   "crib": "FUNKVERBINDUNG",
+   "at": 32,
+   "k": 14,
+   "ct": "RDEEFTCUNFGVQY",
+   "edges": 14,
+   "loop": 0
+  },
+  {
+   "crib": "NAQSQUBSTRASZE",
+   "at": 9,
+   "k": 14,
+   "ct": "SYFZJSIABYQEKG",
+   "edges": 14,
+   "loop": 0
+  },
+  {
+   "crib": "NAQSQUBSTRASZE",
+   "at": 35,
+   "k": 14,
+   "ct": "EFTCUNFGVQYNKI",
+   "edges": 14,
+   "loop": 0
+  },
+  {
+   "crib": "NAQSQUBSTRASZE",
+   "at": 37,
+   "k": 14,
+   "ct": "TCUNFGVQYNKIYP",
+   "edges": 14,
+   "loop": 0
+  },
+  {
+   "crib": "NAQSQUBSTRASZE",
+   "at": 39,
+   "k": 14,
+   "ct": "UNFGVQYNKIYPIP",
+   "edges": 14,
+   "loop": 0
+  },
+  {
+   "crib": "AUFNAHMEBEREIT",
+   "at": 2,
+   "k": 14,
+   "ct": "JAPYGERSYFZJSI",
+   "edges": 14,
+   "loop": 0
+  },
+  {
+   "crib": "AUFNAHMEBEREIT",
+   "at": 4,
+   "k": 14,
+   "ct": "PYGERSYFZJSIAB",
+   "edges": 14,
+   "loop": 0
+  },
+  {
+   "crib": "AUFNAHMEBEREIT",
+   "at": 6,
+   "k": 14,
+   "ct": "GERSYFZJSIABYQ",
+   "edges": 14,
+   "loop": 0
+  },
+  {
+   "crib": "AUFNAHMEBEREIT",
+   "at": 10,
+   "k": 14,
+   "ct": "YFZJSIABYQEKGZ",
+   "edges": 14,
+   "loop": 0
+  },
+  {
+   "crib": "AUFNAHMEBEREIT",
+   "at": 14,
+   "k": 14,
+   "ct": "SIABYQEKGZMGRN",
+   "edges": 14,
+   "loop": 0
+  },
+  {
+   "crib": "AUFNAHMEBEREIT",
+   "at": 19,
+   "k": 14,
+   "ct": "QEKGZMGRNLZCLR",
+   "edges": 14,
+   "loop": 0
+  },
+  {
+   "crib": "AUFNAHMEBEREIT",
+   "at": 30,
+   "k": 14,
+   "ct": "CLRDEEFTCUNFGV",
+   "edges": 14,
+   "loop": 0
+  },
+  {
+   "crib": "AUFNAHMEBEREIT",
+   "at": 35,
+   "k": 14,
+   "ct": "EFTCUNFGVQYNKI",
+   "edges": 14,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGMIT",
+   "at": 1,
+   "k": 13,
+   "ct": "JJAPYGERSYFZJ",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGMIT",
+   "at": 2,
+   "k": 13,
+   "ct": "JAPYGERSYFZJS",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGMIT",
+   "at": 3,
+   "k": 13,
+   "ct": "APYGERSYFZJSI",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGMIT",
+   "at": 5,
+   "k": 13,
+   "ct": "YGERSYFZJSIAB",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGMIT",
+   "at": 7,
+   "k": 13,
+   "ct": "ERSYFZJSIABYQ",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGMIT",
+   "at": 8,
+   "k": 13,
+   "ct": "RSYFZJSIABYQE",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGMIT",
+   "at": 9,
+   "k": 13,
+   "ct": "SYFZJSIABYQEK",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGMIT",
+   "at": 10,
+   "k": 13,
+   "ct": "YFZJSIABYQEKG",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGMIT",
+   "at": 12,
+   "k": 13,
+   "ct": "ZJSIABYQEKGZM",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGMIT",
+   "at": 20,
+   "k": 13,
+   "ct": "EKGZMGRNLZCLR",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGMIT",
+   "at": 28,
+   "k": 13,
+   "ct": "LZCLRDEEFTCUN",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGMIT",
+   "at": 31,
+   "k": 13,
+   "ct": "LRDEEFTCUNFGV",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGMIT",
+   "at": 36,
+   "k": 13,
+   "ct": "FTCUNFGVQYNKI",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGMIT",
+   "at": 39,
+   "k": 13,
+   "ct": "UNFGVQYNKIYPI",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGZUM",
+   "at": 1,
+   "k": 13,
+   "ct": "JJAPYGERSYFZJ",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGZUM",
+   "at": 3,
+   "k": 13,
+   "ct": "APYGERSYFZJSI",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGZUM",
+   "at": 5,
+   "k": 13,
+   "ct": "YGERSYFZJSIAB",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGZUM",
+   "at": 7,
+   "k": 13,
+   "ct": "ERSYFZJSIABYQ",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGZUM",
+   "at": 8,
+   "k": 13,
+   "ct": "RSYFZJSIABYQE",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGZUM",
+   "at": 9,
+   "k": 13,
+   "ct": "SYFZJSIABYQEK",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGZUM",
+   "at": 10,
+   "k": 13,
+   "ct": "YFZJSIABYQEKG",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGZUM",
+   "at": 25,
+   "k": 13,
+   "ct": "GRNLZCLRDEEFT",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGZUM",
+   "at": 29,
+   "k": 13,
+   "ct": "ZCLRDEEFTCUNF",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGZUM",
+   "at": 36,
+   "k": 13,
+   "ct": "FTCUNFGVQYNKI",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGZUM",
+   "at": 39,
+   "k": 13,
+   "ct": "UNFGVQYNKIYPI",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGZUM",
+   "at": 40,
+   "k": 13,
+   "ct": "NFGVQYNKIYPIP",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGIST",
+   "at": 1,
+   "k": 13,
+   "ct": "JJAPYGERSYFZJ",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGIST",
+   "at": 2,
+   "k": 13,
+   "ct": "JAPYGERSYFZJS",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGIST",
+   "at": 7,
+   "k": 13,
+   "ct": "ERSYFZJSIABYQ",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGIST",
+   "at": 8,
+   "k": 13,
+   "ct": "RSYFZJSIABYQE",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGIST",
+   "at": 9,
+   "k": 13,
+   "ct": "SYFZJSIABYQEK",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGIST",
+   "at": 10,
+   "k": 13,
+   "ct": "YFZJSIABYQEKG",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGIST",
+   "at": 12,
+   "k": 13,
+   "ct": "ZJSIABYQEKGZM",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGIST",
+   "at": 15,
+   "k": 13,
+   "ct": "IABYQEKGZMGRN",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGIST",
+   "at": 18,
+   "k": 13,
+   "ct": "YQEKGZMGRNLZC",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGIST",
+   "at": 20,
+   "k": 13,
+   "ct": "EKGZMGRNLZCLR",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGIST",
+   "at": 31,
+   "k": 13,
+   "ct": "LRDEEFTCUNFGV",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGIST",
+   "at": 39,
+   "k": 13,
+   "ct": "UNFGVQYNKIYPI",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "VERBINDUNGIST",
+   "at": 40,
+   "k": 13,
+   "ct": "NFGVQYNKIYPIP",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "BEFINDEMIQINX",
+   "at": 11,
+   "k": 13,
+   "ct": "FZJSIABYQEKGZ",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "BEFINDEMIQINX",
+   "at": 13,
+   "k": 13,
+   "ct": "JSIABYQEKGZMG",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "BEFINDEMIQINX",
+   "at": 15,
+   "k": 13,
+   "ct": "IABYQEKGZMGRN",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "BEFINDEMIQINX",
+   "at": 26,
+   "k": 13,
+   "ct": "RNLZCLRDEEFTC",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "FELDLAZARETTX",
+   "at": 4,
+   "k": 13,
+   "ct": "PYGERSYFZJSIA",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "FELDLAZARETTX",
+   "at": 8,
+   "k": 13,
+   "ct": "RSYFZJSIABYQE",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "FELDLAZARETTX",
+   "at": 10,
+   "k": 13,
+   "ct": "YFZJSIABYQEKG",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "FELDLAZARETTX",
+   "at": 12,
+   "k": 13,
+   "ct": "ZJSIABYQEKGZM",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "FELDLAZARETTX",
+   "at": 13,
+   "k": 13,
+   "ct": "JSIABYQEKGZMG",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "FELDLAZARETTX",
+   "at": 16,
+   "k": 13,
+   "ct": "ABYQEKGZMGRNL",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "FELDLAZARETTX",
+   "at": 20,
+   "k": 13,
+   "ct": "EKGZMGRNLZCLR",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "FELDLAZARETTX",
+   "at": 37,
+   "k": 13,
+   "ct": "TCUNFGVQYNKIY",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "FELDLAZARETTX",
+   "at": 38,
+   "k": 13,
+   "ct": "CUNFGVQYNKIYP",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "FELDLAZARETTX",
+   "at": 39,
+   "k": 13,
+   "ct": "UNFGVQYNKIYPI",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "FELDLAZARETTX",
+   "at": 40,
+   "k": 13,
+   "ct": "NFGVQYNKIYPIP",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "NEUERSTANDORT",
+   "at": 5,
+   "k": 13,
+   "ct": "YGERSYFZJSIAB",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "NEUERSTANDORT",
+   "at": 11,
+   "k": 13,
+   "ct": "FZJSIABYQEKGZ",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "NEUERSTANDORT",
+   "at": 12,
+   "k": 13,
+   "ct": "ZJSIABYQEKGZM",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "NEUERSTANDORT",
+   "at": 14,
+   "k": 13,
+   "ct": "SIABYQEKGZMGR",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "NEUERSTANDORT",
+   "at": 16,
+   "k": 13,
+   "ct": "ABYQEKGZMGRNL",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "NEUERSTANDORT",
+   "at": 18,
+   "k": 13,
+   "ct": "YQEKGZMGRNLZC",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "NEUERSTANDORT",
+   "at": 36,
+   "k": 13,
+   "ct": "FTCUNFGVQYNKI",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "NEUERSTANDORT",
+   "at": 39,
+   "k": 13,
+   "ct": "UNFGVQYNKIYPI",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "WOISTSTANDORT",
+   "at": 1,
+   "k": 13,
+   "ct": "JJAPYGERSYFZJ",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "WOISTSTANDORT",
+   "at": 2,
+   "k": 13,
+   "ct": "JAPYGERSYFZJS",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "WOISTSTANDORT",
+   "at": 5,
+   "k": 13,
+   "ct": "YGERSYFZJSIAB",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "WOISTSTANDORT",
+   "at": 7,
+   "k": 13,
+   "ct": "ERSYFZJSIABYQ",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "WOISTSTANDORT",
+   "at": 8,
+   "k": 13,
+   "ct": "RSYFZJSIABYQE",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "WOISTSTANDORT",
+   "at": 10,
+   "k": 13,
+   "ct": "YFZJSIABYQEKG",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "WOISTSTANDORT",
+   "at": 14,
+   "k": 13,
+   "ct": "SIABYQEKGZMGR",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "WOISTSTANDORT",
+   "at": 16,
+   "k": 13,
+   "ct": "ABYQEKGZMGRNL",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "WOISTSTANDORT",
+   "at": 18,
+   "k": 13,
+   "ct": "YQEKGZMGRNLZC",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "WOISTSTANDORT",
+   "at": 28,
+   "k": 13,
+   "ct": "LZCLRDEEFTCUN",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "WOISTSTANDORT",
+   "at": 30,
+   "k": 13,
+   "ct": "CLRDEEFTCUNFG",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "WOISTSTANDORT",
+   "at": 35,
+   "k": 13,
+   "ct": "EFTCUNFGVQYNK",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "WOISTSTANDORT",
+   "at": 37,
+   "k": 13,
+   "ct": "TCUNFGVQYNKIY",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "WOISTSTANDORT",
+   "at": 39,
+   "k": 13,
+   "ct": "UNFGVQYNKIYPI",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "WOISTSTANDORT",
+   "at": 40,
+   "k": 13,
+   "ct": "NFGVQYNKIYPIP",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "TILSITXTILSIT",
+   "at": 3,
+   "k": 13,
+   "ct": "APYGERSYFZJSI",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "TILSITXTILSIT",
+   "at": 8,
+   "k": 13,
+   "ct": "RSYFZJSIABYQE",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "TILSITXTILSIT",
+   "at": 12,
+   "k": 13,
+   "ct": "ZJSIABYQEKGZM",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "TILSITXTILSIT",
+   "at": 13,
+   "k": 13,
+   "ct": "JSIABYQEKGZMG",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "TILSITXTILSIT",
+   "at": 15,
+   "k": 13,
+   "ct": "IABYQEKGZMGRN",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "TILSITXTILSIT",
+   "at": 16,
+   "k": 13,
+   "ct": "ABYQEKGZMGRNL",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "TILSITXTILSIT",
+   "at": 17,
+   "k": 13,
+   "ct": "BYQEKGZMGRNLZ",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "TILSITXTILSIT",
+   "at": 31,
+   "k": 13,
+   "ct": "LRDEEFTCUNFGV",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "TILSITXTILSIT",
+   "at": 33,
+   "k": 13,
+   "ct": "DEEFTCUNFGVQY",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "TILSITXTILSIT",
+   "at": 34,
+   "k": 13,
+   "ct": "EEFTCUNFGVQYN",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "TILSITXTILSIT",
+   "at": 35,
+   "k": 13,
+   "ct": "EFTCUNFGVQYNK",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "TILSITXTILSIT",
+   "at": 38,
+   "k": 13,
+   "ct": "CUNFGVQYNKIYP",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "TILSITTILSITX",
+   "at": 1,
+   "k": 13,
+   "ct": "JJAPYGERSYFZJ",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "TILSITTILSITX",
+   "at": 10,
+   "k": 13,
+   "ct": "YFZJSIABYQEKG",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "TILSITTILSITX",
+   "at": 13,
+   "k": 13,
+   "ct": "JSIABYQEKGZMG",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "TILSITTILSITX",
+   "at": 16,
+   "k": 13,
+   "ct": "ABYQEKGZMGRNL",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "TILSITTILSITX",
+   "at": 33,
+   "k": 13,
+   "ct": "DEEFTCUNFGVQY",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "TILSITTILSITX",
+   "at": 34,
+   "k": 13,
+   "ct": "EEFTCUNFGVQYN",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "STRASZENKREUZ",
+   "at": 12,
+   "k": 13,
+   "ct": "ZJSIABYQEKGZM",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "STRASZENKREUZ",
+   "at": 31,
+   "k": 13,
+   "ct": "LRDEEFTCUNFGV",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "STRASZENKREUZ",
+   "at": 34,
+   "k": 13,
+   "ct": "EEFTCUNFGVQYN",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "STRASZENKREUZ",
+   "at": 35,
+   "k": 13,
+   "ct": "EFTCUNFGVQYNK",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "STRASZENKREUZ",
+   "at": 37,
+   "k": 13,
+   "ct": "TCUNFGVQYNKIY",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "STRASZENKREUZ",
+   "at": 40,
+   "k": 13,
+   "ct": "NFGVQYNKIYPIP",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "RAGNITXRAGNIT",
+   "at": 3,
+   "k": 13,
+   "ct": "APYGERSYFZJSI",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "RAGNITXRAGNIT",
+   "at": 9,
+   "k": 13,
+   "ct": "SYFZJSIABYQEK",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "RAGNITXRAGNIT",
+   "at": 10,
+   "k": 13,
+   "ct": "YFZJSIABYQEKG",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "RAGNITXRAGNIT",
+   "at": 12,
+   "k": 13,
+   "ct": "ZJSIABYQEKGZM",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "RAGNITXRAGNIT",
+   "at": 18,
+   "k": 13,
+   "ct": "YQEKGZMGRNLZC",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "RAGNITXRAGNIT",
+   "at": 29,
+   "k": 13,
+   "ct": "ZCLRDEEFTCUNF",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "RAGNITXRAGNIT",
+   "at": 35,
+   "k": 13,
+   "ct": "EFTCUNFGVQYNK",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "RAGNITXRAGNIT",
+   "at": 39,
+   "k": 13,
+   "ct": "UNFGVQYNKIYPI",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "TAPIAUXTAPIAU",
+   "at": 9,
+   "k": 13,
+   "ct": "SYFZJSIABYQEK",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "TAPIAUXTAPIAU",
+   "at": 10,
+   "k": 13,
+   "ct": "YFZJSIABYQEKG",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "TAPIAUXTAPIAU",
+   "at": 13,
+   "k": 13,
+   "ct": "JSIABYQEKGZMG",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "TAPIAUXTAPIAU",
+   "at": 16,
+   "k": 13,
+   "ct": "ABYQEKGZMGRNL",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "TAPIAUXTAPIAU",
+   "at": 17,
+   "k": 13,
+   "ct": "BYQEKGZMGRNLZ",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "TAPIAUXTAPIAU",
+   "at": 18,
+   "k": 13,
+   "ct": "YQEKGZMGRNLZC",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "TAPIAUXTAPIAU",
+   "at": 19,
+   "k": 13,
+   "ct": "QEKGZMGRNLZCL",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "TAPIAUXTAPIAU",
+   "at": 24,
+   "k": 13,
+   "ct": "MGRNLZCLRDEEF",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "TAPIAUXTAPIAU",
+   "at": 25,
+   "k": 13,
+   "ct": "GRNLZCLRDEEFT",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "TAPIAUXTAPIAU",
+   "at": 29,
+   "k": 13,
+   "ct": "ZCLRDEEFTCUNF",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "TAPIAUXTAPIAU",
+   "at": 33,
+   "k": 13,
+   "ct": "DEEFTCUNFGVQY",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "IRGENDEINEVER",
+   "at": 10,
+   "k": 13,
+   "ct": "YFZJSIABYQEKG",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "IRGENDEINEVER",
+   "at": 35,
+   "k": 13,
+   "ct": "EFTCUNFGVQYNK",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "ANGRIFFSZIELX",
+   "at": 12,
+   "k": 13,
+   "ct": "ZJSIABYQEKGZM",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "ANGRIFFSZIELX",
+   "at": 14,
+   "k": 13,
+   "ct": "SIABYQEKGZMGR",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "ANGRIFFSZIELX",
+   "at": 18,
+   "k": 13,
+   "ct": "YQEKGZMGRNLZC",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "ANGRIFFSZIELX",
+   "at": 22,
+   "k": 13,
+   "ct": "GZMGRNLZCLRDE",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "ANGRIFFSZIELX",
+   "at": 28,
+   "k": 13,
+   "ct": "LZCLRDEEFTCUN",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "ANGRIFFSZIELX",
+   "at": 33,
+   "k": 13,
+   "ct": "DEEFTCUNFGVQY",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "ANGRIFFSZIELX",
+   "at": 34,
+   "k": 13,
+   "ct": "EEFTCUNFGVQYN",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "ANGRIFFSZIELX",
+   "at": 37,
+   "k": 13,
+   "ct": "TCUNFGVQYNKIY",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "ANGRIFFSZIELX",
+   "at": 38,
+   "k": 13,
+   "ct": "CUNFGVQYNKIYP",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "ERBITTESOFORT",
+   "at": 9,
+   "k": 13,
+   "ct": "SYFZJSIABYQEK",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "ERBITTESOFORT",
+   "at": 13,
+   "k": 13,
+   "ct": "JSIABYQEKGZMG",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "ERBITTESOFORT",
+   "at": 16,
+   "k": 13,
+   "ct": "ABYQEKGZMGRNL",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "ERBITTESOFORT",
+   "at": 17,
+   "k": 13,
+   "ct": "BYQEKGZMGRNLZ",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "ERBITTESOFORT",
+   "at": 18,
+   "k": 13,
+   "ct": "YQEKGZMGRNLZC",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "ERBITTESOFORT",
+   "at": 19,
+   "k": 13,
+   "ct": "QEKGZMGRNLZCL",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "ERBITTESOFORT",
+   "at": 22,
+   "k": 13,
+   "ct": "GZMGRNLZCLRDE",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "ERBITTESOFORT",
+   "at": 36,
+   "k": 13,
+   "ct": "FTCUNFGVQYNKI",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "ERBITTESOFORT",
+   "at": 37,
+   "k": 13,
+   "ct": "TCUNFGVQYNKIY",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "ERBITTESOFORT",
+   "at": 38,
+   "k": 13,
+   "ct": "CUNFGVQYNKIYP",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "ERBITTESOFORT",
+   "at": 39,
+   "k": 13,
+   "ct": "UNFGVQYNKIYPI",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "UEBERSQREITEN",
+   "at": 5,
+   "k": 13,
+   "ct": "YGERSYFZJSIAB",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "UEBERSQREITEN",
+   "at": 10,
+   "k": 13,
+   "ct": "YFZJSIABYQEKG",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "UEBERSQREITEN",
+   "at": 11,
+   "k": 13,
+   "ct": "FZJSIABYQEKGZ",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "UEBERSQREITEN",
+   "at": 16,
+   "k": 13,
+   "ct": "ABYQEKGZMGRNL",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "UEBERSQREITEN",
+   "at": 30,
+   "k": 13,
+   "ct": "CLRDEEFTCUNFG",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "UEBERSQREITEN",
+   "at": 35,
+   "k": 13,
+   "ct": "EFTCUNFGVQYNK",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "UEBERSQREITEN",
+   "at": 36,
+   "k": 13,
+   "ct": "FTCUNFGVQYNKI",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "ZUUEBERNEHMEN",
+   "at": 5,
+   "k": 13,
+   "ct": "YGERSYFZJSIAB",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "ZUUEBERNEHMEN",
+   "at": 8,
+   "k": 13,
+   "ct": "RSYFZJSIABYQE",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "ZUUEBERNEHMEN",
+   "at": 10,
+   "k": 13,
+   "ct": "YFZJSIABYQEKG",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "ZUUEBERNEHMEN",
+   "at": 11,
+   "k": 13,
+   "ct": "FZJSIABYQEKGZ",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "ZUUEBERNEHMEN",
+   "at": 16,
+   "k": 13,
+   "ct": "ABYQEKGZMGRNL",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "ZUUEBERNEHMEN",
+   "at": 36,
+   "k": 13,
+   "ct": "FTCUNFGVQYNKI",
+   "edges": 13,
+   "loop": 0
+  }
+ ]
+}

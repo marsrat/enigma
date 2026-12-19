@@ -1,0 +1,122 @@
+{
+ "target": "EHSTQ",
+ "ref": "B",
+ "blocked": 5,
+ "thin": 0,
+ "ct": "JJAPYGERSYFZJSIABYQEKGZMGRNLZCLRDEEFTCUNFGVQYNKIYPIP",
+ "ind": "EFT BEU",
+ "tasks": [
+  {
+   "crib": "NACHSCHUBFUEHRER",
+   "at": 30,
+   "k": 16,
+   "ct": "CLRDEEFTCUNFGVQY",
+   "edges": 16,
+   "loop": 5
+  },
+  {
+   "crib": "NACHSCHUBFUHRER",
+   "at": 30,
+   "k": 15,
+   "ct": "CLRDEEFTCUNFGVQ",
+   "edges": 15,
+   "loop": 2
+  },
+  {
+   "crib": "NACHSCHUBFUNK",
+   "at": 30,
+   "k": 13,
+   "ct": "CLRDEEFTCUNFG",
+   "edges": 13,
+   "loop": 3
+  },
+  {
+   "crib": "NACHSCHUBFUNKSTELLE",
+   "at": 30,
+   "k": 19,
+   "ct": "CLRDEEFTCUNFGVQYNKI",
+   "edges": 19,
+   "loop": 3
+  },
+  {
+   "crib": "NACHSCHUBFUEHRERVIER",
+   "at": 30,
+   "k": 20,
+   "ct": "CLRDEEFTCUNFGVQYNKIY",
+   "edges": 20,
+   "loop": 2
+  },
+  {
+   "crib": "NACHSCHUBFUEHRUNG",
+   "at": 30,
+   "k": 17,
+   "ct": "CLRDEEFTCUNFGVQYN",
+   "edges": 17,
+   "loop": 5
+  },
+  {
+   "crib": "NACHSCHUBFUEHRERXFRAGE",
+   "at": 30,
+   "k": 22,
+   "ct": "CLRDEEFTCUNFGVQYNKIYPI",
+   "edges": 22,
+   "loop": 4
+  },
+  {
+   "crib": "NACHSCHUBFUEHREREINS",
+   "at": 30,
+   "k": 20,
+   "ct": "CLRDEEFTCUNFGVQYNKIY",
+   "edges": 20,
+   "loop": 3
+  },
+  {
+   "crib": "NACHSCHUBFUEHRERXABT",
+   "at": 30,
+   "k": 20,
+   "ct": "CLRDEEFTCUNFGVQYNKIY",
+   "edges": 20,
+   "loop": 5
+  },
+  {
+   "crib": "NAQSQUBFUEHRER",
+   "at": 30,
+   "k": 14,
+   "ct": "CLRDEEFTCUNFGV",
+   "edges": 14,
+   "loop": 2
+  },
+  {
+   "crib": "NAQSQUBFUNKSTELLE",
+   "at": 30,
+   "k": 17,
+   "ct": "CLRDEEFTCUNFGVQYN",
+   "edges": 17,
+   "loop": 3
+  },
+  {
+   "crib": "NACHSCHUBFUEH",
+   "at": 30,
+   "k": 13,
+   "ct": "CLRDEEFTCUNFG",
+   "edges": 13,
+   "loop": 5
+  },
+  {
+   "crib": "NACHSCHUBFUXX",
+   "at": 30,
+   "k": 13,
+   "ct": "CLRDEEFTCUNFG",
+   "edges": 13,
+   "loop": 0
+  },
+  {
+   "crib": "NACHSCHUBFUER",
+   "at": 30,
+   "k": 13,
+   "ct": "CLRDEEFTCUNFG",
+   "edges": 13,
+   "loop": 5
+  }
+ ]
+}

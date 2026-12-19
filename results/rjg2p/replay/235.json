@@ -1,0 +1,67 @@
+{
+ "order": "235",
+ "input_digest": "e18c8483c0d6ace5895ff58cb8714158ef3cdb69ceb9811f4e7a46f0e351dc88",
+ "checked": 34330,
+ "top": {
+  "language": {
+   "value": 21.608810424804688,
+   "order": "235",
+   "ring": "MSF",
+   "start": "IDA",
+   "plug": "BN CR DQ FW GS HJ IU KV OZ PX",
+   "gaps": [
+    65,
+    89
+   ],
+   "raw": "GPTIARQOPYXHANDWI-CVKLQFSNUXFIDRICVEHRPNINIAWEGEEIEOTERSORGUNEIEO-AHIERONMCKXAIOBNEIBSAURE-ELUGNDBHQXLGEG-XOR"
+  },
+  "word": {
+   "value": 13.62559986114502,
+   "order": "235",
+   "ring": "JFB",
+   "start": "HNM",
+   "plug": "BV CI EO FS GL JZ KQ MW NX PY",
+   "gaps": [
+    2,
+    5
+   ],
+   "raw": "PU-CEE-MESETPNOUDMG-SIZGUNIQTEXXHEVONLATAQNFZDXSVIVXWDXSUGXDOVXDREIZEHNSDEUMVEPFGXKFPFLEQWXFGEROINOQKLXSG-FDO"
+  },
+  "repeat": {
+   "value": 21.126453399658203,
+   "order": "235",
+   "ring": "AJV",
+   "start": "DAN",
+   "plug": "AQ CF DL GJ HW KS MZ OV TU XY",
+   "gaps": [
+    8,
+    54
+   ],
+   "raw": "VXSMKSEQ-DZAXMDSLO-HDSTXONSKONHIERXEFBTFLUEVAESHFPSERWN-IVGEBHEXSTRAKGXSTRAWEDEISBELRATXTXELOGESEPEARBQSG-PME"
+  },
+  "quad": {
+   "value": 2.0523338317871094,
+   "order": "235",
+   "ring": "AYF",
+   "start": "NHZ",
+   "plug": "AN CD GW HX KV LR MQ OS PU TZ",
+   "gaps": [
+    42,
+    99
+   ],
+   "raw": "XQLHNIQQUEAUSPQAT-MPEEAINXRMHEXGNSCDWTECNK-QBSSTUFXHARVICHETZTNUGPNSQMEISSTAFTGETUECHOFLDUZRNFAQGEBI-TLIC-YKP"
+  },
+  "objective": {
+   "value": 12328.0,
+   "order": "235",
+   "ring": "OVD",
+   "start": "SIL",
+   "plug": "AK BX CU DL ER FM GI OP QT VZ",
+   "gaps": [
+    61,
+    88
+   ],
+   "raw": "DLAZEOXDERMPTESTU-JFWXETDJROEDGARRETZWMNFSETEOXABEKOVCHOUONBH-QJXTEWDETTJALITEILTCAVERTLE-OTELITWAEUNZERS-KYT"
+  }
+ }
+}

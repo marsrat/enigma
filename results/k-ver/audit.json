@@ -1,0 +1,100 @@
+{
+  "target": "KLJBO",
+  "claim": false,
+  "status": "Rejected as evidence for decryption. Four unknown ciphertext slots, no persuasive continuous reading, multiple boards.",
+  "source": {
+    "ind": "RGN KUI",
+    "ct": "YNGZOWCIRESGVEVKFGCNXDTLIKINLBOYL-NTNYBD-NWK-A-UVV",
+    "n": 50,
+    "holes": [
+      34,
+      41,
+      45,
+      47
+    ]
+  },
+  "reflector": "B",
+  "wheels": "231",
+  "same_segment_paths": [
+    21069,
+    38645,
+    56221,
+    73797,
+    91373,
+    108949,
+    126525,
+    144101,
+    161677,
+    179253,
+    196829,
+    214405,
+    512495,
+    530773,
+    547647,
+    565925,
+    582799,
+    601077,
+    617951,
+    636229,
+    653103,
+    671381,
+    688255,
+    706533,
+    723407,
+    741685,
+    758559,
+    776837,
+    793711,
+    811989,
+    828863,
+    847141,
+    864015,
+    882293,
+    917445
+  ],
+  "hypothesis": "HOLT.........VERPFLEGUNGKLAM",
+  "tested": [
+    {
+      "normalized_id": 73797,
+      "ring": "NEC",
+      "start": "SIL",
+      "plugs": "AG BJ CD EO HN KZ LS QW RU VY",
+      "raw": "HOLTMRZAEUESYVERPFLEGUNGELAMIPEKM-UXAQAU-LSA-L-QLL",
+      "mismatches_if_forced": [
+        {
+          "slot": 25,
+          "observed": "I",
+          "required": "G"
+        }
+      ]
+    },
+    {
+      "normalized_id": 73797,
+      "ring": "NEC",
+      "start": "SIL",
+      "plugs": "AG BQ CD EO HN JW KZ LS RU VY",
+      "raw": "HOLTMQZAEUESYVERPFLEGUNGELAMIXEKM-UXAJDU-LVA-L-JLL",
+      "mismatches_if_forced": [
+        {
+          "slot": 25,
+          "observed": "I",
+          "required": "G"
+        }
+      ]
+    },
+    {
+      "normalized_id": 73797,
+      "ring": "NEC",
+      "start": "SIL",
+      "plugs": "AG BW CD EO HN JQ KZ LS RU VY",
+      "raw": "HOLTMQZAEUESYVERPFLEGUNGELAMIKEKM-UXABGU-LNA-L-BLL",
+      "mismatches_if_forced": [
+        {
+          "slot": 25,
+          "observed": "I",
+          "required": "G"
+        }
+      ]
+    }
+  ]
+}

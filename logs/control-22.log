@@ -1,0 +1,120 @@
+Isolated verification folder C:\Users\splei\.t3\scratch\2026-12-18-break-at-least-1-of-16f1a983\tmp\verify-ltjqsedo
+Native builds 26 {'anchor.dll': 'b9e1fa161dd7ab282f7b3db1ed2b98c800f78022592f5368e455882940e52004', 'compact.dll': 'd751b667acf87c24d06b3bb0ebe79a4054981b3081bc06c434c7add9e69e56a0', 'drift.dll': 'f77b2e15741baf4bef200914c2c0e95d9a8688e49f945f45622cd90ba8ae749a', 'dtrial.dll': '5c52928d3d1e18da50ec50ef3ac928d103b390924259b91938dcae46e09b89c1', 'expand.dll': 'd8dc69952e349ef7ea3ca1ac2c80ce08052bf81693cdc7265237e9b2eccfa9c3', 'fuzzy.dll': 'd98b0b4b4f2fa6268e417a694b18ffd6a987f8e70e6ca35843f9ac7a46fe5b73', 'gtrial.dll': '37eaea370e3946c0bd97ca61fb45494a0a55fb6c5fbefc03ca86024797528156', 'htrial.dll': '7327e82e4fff6c8bf116d24660432746d096cb87379b0cd00561c668d7734935', 'jdrift.dll': 'b6cacb151d4d45c4407997a496886480d7da59320df078779fed0c513d3f5236', 'joint.dll': 'f9d8f5d8c9308a12fe1c7afccee77bce621f756a409cbb75375434734835787f', 'lanes.dll': 'd1e2b88107f635b22ebe8b60d50a394d1efd68ab6270b280a31331ea099a838a', 'lex.dll': '945f3d04469eef2c22066e400022d315a23e73aaee21f01b88c9153af1f5973b', 'menu.dll': '8a06bb8497deb68d907b530186f5badb02b61267e62fd80bc164d96620aa3634', 'menu2.dll': 'd26b131a9c283f365fcacde042c001f16db23a67109088ddad6931a127699b1c', 'neighbor.dll': '7c9a9d4feef924d9331b6642aaac88633ab629873ad01778d2cc4e08dd1ba135', 'passage.dll': '3dbe513c61f5f1120bb01ed174cd497f6022e2943e6d24f463c6cef4fdd6498f', 'pattern.dll': '7bf37f092855174faa45a58e88cee107a4513c08f88e01e067a240695350dbe4', 'physical.dll': '92ad7d723e46c1b389e00d64d14eb06a6d6b47966185c1beec624517731afe0f', 'qtrial.dll': 'd4a281d082ab8b9d52368a0150c93469d99ee9c61ae54e79eba03d03ba768557', 'radius.dll': '70e33c458dd7041d5044b59132737c2d556dc76a562f85c50df5665a57412354', 'rank.dll': '0df6e8b887ff074c6b0e7e45ec9e46e8f4c56e497b32f5c1bbbc0ecf923cdb28', 'rex.dll': '39c9e0345bfe6e1708655ec39ae750363141afe0cabe065b464c632857f713c3', 'satrial.dll': '88fbe40f069a27c067f9ab341185c80e8bb3a006136d064f5c1bf628badda7bc', 'terms.dll': '231ddad56c7f0fd9fa02fe84a17d775ed2e359553d7bd28c2498fe292b9f0325', 'twins.dll': 'fb8868554f3fb83c61b3f6f37242f9208c4ff113bb3aae82bb0dd2087d9c58bc', 'wire.dll': 'b46573b3b185305305954e72a7f7a400bdb53bc73b69d0555eabb21fc00abe23'}
+Checking machine.py
+Z 167 [29]
+FKQLZ 107 []
+XFEDT 97 []
+JBIYH 55 []
+HXZKV 38 []
+PLDRV 210 [65, 70, 119, 121, 122, 182]
+DEROP 178 []
+MVUEH 82 []
+QTXMA 155 []
+SZAEJ 51 []
+JBIYH TZU WEGENFXRNVJREQSTOERUNGTABESMELDUNGSOFORTDURQFUNKHQERHER
+DEROP WER BETRIEBSSPRUQXKUPPLUNGSBELAGZERSTOIRTMCESSENWARTENBISIRGENDEINXIDAXTRUPPMITERSATZOEILENKOMMTSTRNDORTXFUSNFXKMXHUFLARSQSTRAHSEVORXRUNDANIXRUNDANIXWEGEGABELNAQXLISOVAXLISOVAXGANAHL
+HXZKV LTA SZANDORIQUARNXABTXROJSIENIEXNOSSIENIEX
+All reference tests passed.
+PASS machine.py 1.19
+Checking paths.py
+, 676 window pairs
+50 75 distinct schedules, 26 no internal slow step, 676 window pairs
+52 77 distinct schedules, 26 no internal slow step, 676 window pairs
+55 80 distinct schedules, 26 no internal slow step, 676 window pairs
+97 122 distinct schedules, 26 no internal slow step, 676 window pairs
+107 132 distinct schedules, 26 no internal slow step, 676 window pairs
+167 192 distinct schedules, 26 no internal slow step, 676 window pairs
+420 paths and indicator inversions passed.
+PASS paths.py 27.81
+Checking replay.py test
+Independent implementations agree on solved control, wrong start, wrong body, self-derived replay, failed LXACA guess, and incomplete KLJBO example.
+PASS replay.py test 0.34
+Checking rank.py
+SHEPNIQGEINGRTROWFTI [55.8, 15.56, 12.0, 94.61, 8.0] 96.227
+ZNLZT EWNSDREIISCETENXZWYTAGESSVYHG-QRMXVERPFLXLAGEROSTROWXOSTROWXEMPFAVGEN [71.37, 15.56, 12.0, 133.42, 28.0] 135.779
+ANERF NEUERGEFEQTSTANDXPORCHOWXPORCHOW [33.91, 15.56, 12.0, 61.66, 32.0] 75.803
+MYFRE VERSORTUNGSMELDUNGANGRUPPE [31.12, 15.56, 12.0, 49.79, 12.0] 55.86
+JBIYH WEGENFXRNVJREQSTOERUNGTABESMELDUNGSOFORTDURQFUNKHQERHER [48.47, 12.12, 8.0, 59.12, 12.0] 74.86
+69 native indicator and plaintext checks passed
+PASS rank.py 5.78
+Checking anchor.py test
+57 published-key controls with intact indicators passed
+160 random restricted ring searches passed 11869 full solutions
+PASS anchor.py test 14.15
+Checking twins.py test
+ANERF 0 NEUERGEFEQTSTANDX@X@ 1 True
+ZNLZT 34 VERPFLXLAGER@X@X 1 True
+HOEPG 48 INX@X@XHOCKX 2 True
+150 random examples passed, loop lengths including trees Counter({2: 40, 1: 34, 0: 31, 3: 24, 4: 12, 6: 4, 5: 3, 10: 1, 8: 1})
+PASS twins.py test 9.37
+Checking fuzzy.py test
+1500 alignment scores, locations and repeated-letter counts independently checked.
+PASS fuzzy.py test 0.62
+Checking lex.py test
+7, 5.0, 32.0, 2.0, -4.800000190734863] WOBLEIBT TAGESMELDUNG FRAGE QUELLE [x] ABT
+ANERF [52.5, 38.599998474121094, 21.399999618530273, 8.5, 4.0, 26.0, 0.0, -0.800000011920929] NEUER GEFEQTS [tandx] PORCHOW [x] PORCHOW
+WRMKX [127.0999984741211, 58.5, 74.80000305175781, 17.399999618530273, 15.0, 87.0, 16.0, -21.5] SIEGFRIED SIEGFRIED THEODOR DIV [zxt] BETRIEBSSTOFF BEI [pjnzgruvibngq] EMPFANGEN [x] FUER [tlm] EMPFANGEN [asr] KOLONNEN VORAUS ZUR MARTA [bex] ROSSENIE [x] ROSSINIE
+PASS lex.py test 2.22
+Checking physical.py test
+2026-12-18T23:37:33+00:00 290 controls with true board or a single edit. All scored at least as well as correct. Exact wins 289
+PASS physical.py test 4.02
+Checking neighbor.py test
+2026-12-18T23:37:34+00:00 38148 candidate boards cross-checked; 513 actual settings. B/C, completions and single exchanges.
+PASS neighbor.py test 1.4
+Checking drift.py test
+NI-RTENBISIRGENDEINXIDAXTRUPPMITERSATZOEILENKOMMTSTRNDORTXFUSNFXKMXHUFLARSQ-TRAHSEVORXRUNDANIXRUNDANIXWEGEGABELNAQXLISOVAXLISOVAXGANAHL
+GLPTL expected 16 43 best [8450, 16, 43] WOKANNDRINGENDXL-DWIGXFRITZAHEINRIQXEINSAQTX-UNITIONEMPFANGENWERDEN
+JBIYH expected 13 35 best [6100, 9, 34] WEGENFXRN-UOPMSTOERUNGTABESMELDUNGS-UORTDURQFUNKHQERHER
+NOEGP expected 24 63 best [12291, 23, 63] ANROEMEINSBERTAXWIRTSQA-YLIQEUNTERSTELLUNOUNTERROEMXZEHNXARMKORP-DAUERTNURXZWOXTAGEXSTUERZBECHERX
+PASS drift.py test 3.19
+Checking lanes.py test
+34560 random board entries with forced duplicates, both reflectors, 637 indicator matches, all counts agree
+PASS lanes.py test 1.72
+Checking pattern.py test
+690 comparisons against direct enumeration passed.
+PASS pattern.py test 0.82
+Checking wire.py test
+OSSINIE [x] ROSSINIE
+SIPVX [146.61  46.75 103.76  20.83  13.    80.     5.   -17.59   3.59  20.83] BITTEUMANGABEDESFARSQQEGESXBEFINDEMIQINXROSENOWROSENOWXSOFORTQUNKQNTWORTXWASCHBUSCHWISCHBUSCHX BITTE UM [an] GABE DES MARSQWEGES [x] BEFINDE MIQ [inx] ROSENOW ROSENOW [x] SOFORT FUNKANTWORT [x] WASCHBUSCH WASCHBUSCH [x]
+HXZKV [49.56 31.89 19.   11.28  5.   29.    5.    1.88  1.69 11.28] SZANDORIQUARNXABTXROJSIENIEXNOSSIENIEX STANDORT QUART [x] ABT [x] ROSSIENIE [x] ROSSIENIE [x]
+PASS wire.py test 2.94
+Checking rolling.py test
+ZNLZT one-error local menu, absolute path, ten leads, raw text match. [{'guess': 'XOSTROWXOSTROWX', 'at': 46, 'n': 15, 'clash': 1, 'menus': 1, 'needed': 14, 'covered': 1}] 1
+Mixed sweep coverage 52 739 6834
+PASS rolling.py test 2.67
+Checking cribs.py test
+pass 0 16 WEGENFXRNVJREQST 2
+pass 3 14 ENFXRNVJREQSTO 4
+pass 16 18 OERUNGTABESMELDUNG 1
+pass 24 17 BESMELDUNGSOFORTD 1
+pass 37 18 ORTDURQFUNKHQERHER 1
+2,500 slice reconstructions passed
+PASS cribs.py test 6.17
+Checking terms.py
+1481060 vector comparisons and 14602 direct letter comparisons, B and C, with and without erasures. All agree.
+PASS terms.py 1.99
+Checking compact.py
+121033 lossless board and indicator count roundtrips on 0..10 pairs.
+PASS compact.py 0.69
+Checking drop.py test
+Control XIVFG 9 1 127 menus, recovered original board, rings, start and observed letters.
+Control XIVFG 10 6 345 menus, recovered original board, rings, start and observed letters.
+Control XIVFG 21 6 352 menus, recovered original board, rings, start and observed letters.
+PASS drop.py test 2.1
+Checking auditfast.py test
+ups': 1451, 'fraction': 0.08255575785161584, 'observed_matches': 0}} expected 0.97
+lx6 checked 7 {3: 7} {'all': {'combinations': 4862, 'distinct_second_groups': 4225, 'fraction': 0.2403846153846154, 'observed_matches': 0}, 'ring': {'combinations': 1470, 'distinct_second_groups': 1416, 'fraction': 0.08056440600819299, 'observed_matches': 0}, 'ring+wheel': {'combinations': 15, 'distinct_second_groups': 15, 'fraction': 0.0008534365043240783, 'observed_matches': 0}} expected 0.28
+PASS auditfast.py test 3.04
+Checking radius.py test
+l and exact expansion checks passed JBIYH
+2026-12-18T23:38:03+00:00 AWTZK 143 EXS ERT r 2 tested 26146 fit 8788 in 0.09
+quad 6368.0 WEBLEIBTROEMEINSBEWXAFRAGEXBISHEPNIQGEINGRTROWFTI AO BF CQ DH EW GJ KX NU PY RT 2 15 6368
+target 1506368.0 WEBLEIBTROEMEINSBEWXAFRAGEXBISHEPNIQGEINGRTROWFTI AO BF CQ DH EW GJ KX NU PY RT 2 15 6368
+joint 135.126 WEBLEIBTROEMEINSBEWXAFRAGEXBISHEPNIQGEINGRTROWFTI AO BF CQ DH EW GJ KX NU PY RT 2 15 6368
+Control and exact expansion checks passed AWTZK
+PASS radius.py test 4.37
+Checking passage.py test
+Checked 2176 direct substring, four-gram and segmentation scores, including two known keys, dashes and reflectors B/C. 122371 states.
+PASS passage.py test 3.11
+Re-extraction of the archived transcriptions matched data/messages.json byte for byte.
+22 of 22 passed in 99.71 seconds. Failed []

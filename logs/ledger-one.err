@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\Users\splei\.t3\scratch\2026-12-18-break-at-least-1-of-16f1a983\src\ledger.py", line 152, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "C:\Users\splei\.t3\scratch\2026-12-18-break-at-least-1-of-16f1a983\src\ledger.py", line 115, in main
+    z=batch(d)
+      ^^^^^^^^
+  File "C:\Users\splei\.t3\scratch\2026-12-18-break-at-least-1-of-16f1a983\src\ledger.py", line 91, in batch
+    for k in ('tried','solvable','parents'):actual[k]+=int(z[k].item())
+                                                           ^^^^^^^^^^^
+ValueError: can only convert an array of size 1 to a Python scalar
