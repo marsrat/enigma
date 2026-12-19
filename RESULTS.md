@@ -1,6 +1,6 @@
 # Seven Army messages from 1941
 
-> **Later update (2026-12-18):** A strong probable key / partial decryption candidate was subsequently surfaced for **KLJBO** (`03.07.1941`, Nr. 87: `UKW B | I IV II | BZ CH EW GT IY JO LX MQ PU RV`, rings `XGE/FSL` or `QVF/YHM` or `PJG/XVN`). It is **not** a verified break (`47–49` unreadable, `XGE/FSL` gives `AUI` vs. `KUI`, no second `03.07` copy). See [KLJBO_FINDINGS.txt](KLJBO_FINDINGS.txt) for full verified details, statistics, and July 1941 precedents (`NEWUY`, `SOFGI`, `MVUEH`). The record below is preserved as written at the end of the original 6-hour run.
+> **Later update (2026-12-18):** A strong **probable key / partial decryption** candidate was subsequently surfaced for **KLJBO** (`03.07.1941`, Nr. 87: `UKW B | I IV II | BZ CH EW GT IY JO LX MQ PU RV`, rings `QVF/YHM` or `PJG/XVN` matching `RGN KUI` exact, or `XGE/FSL` giving `AUI`). The last 3 letters (`47–49`), ring split, and a second `03.07` Enigma copy remain open. See [KLJBO_FINDINGS.txt](KLJBO_FINDINGS.txt) for exact reproduction instructions (keep `-` stepping!), statistics, NARA `T314-1387 p. 391` (`Anlage 23`) context, and July 1941 precedents (`NEWUY`, `SOFGI`, `MVUEH`). The record below is preserved as written at the end of the original 6-hour run.
 
 **No verified decryption so far.** This is a research record. Candidate strings in the logs and arrays include deliberate false-positive controls. None of the settings shown in the examples below is a solution to any of the seven.
 

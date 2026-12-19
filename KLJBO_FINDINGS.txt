@@ -1,26 +1,40 @@
 KLJBO (03.07.1941, Nr. 87) — Current Findings & Status
-Status: PROBABLE KEY / PARTIAL DECRYPTION — NOT A VERIFIED BREAK
-Updated: 2026-12-18 (rev 2: NEWUY/SOFGI shift precedent, empirical mdist stats,
-         plug witness lock, MVUEH comparison, dual-engine replay.py check)
+Status: PROBABLE KEY / PARTIAL DECRYPTION (last 3 letters & ring split open)
+Updated: 2026-12-19 (rev 3: explicit '-' stepping & cryptii reproduction,
+         T314-1387 p. 391 Anlage 23 transcription & NARA link)
 
 ========================================================================
 1. BOTTOM LINE
 ========================================================================
-We have NOT achieved a clean, bit-for-bit verified break of KLJBO.
-However, the candidate key below is overwhelmingly unlikely to be a
-false positive (blind, unscored letter matches give p ~ 4.8e-15 without
-drop41 and p ~ 2.5e-18 with drop41), and it decodes the bulk of the
-message into German that matches the 3 July 1941 archival context.
+This candidate key is overwhelmingly unlikely to be a false positive
+(blind, unscored letter matches give p ~ 4.8e-15 without drop41 and
+p ~ 2.5e-18 with drop41 on q=18; p ~ 2.5e-13 / 4.6e-17 on q=17), and it
+decodes the bulk of the message into German matching the 3 July 1941
+archival context.
 
-Unresolved blockers preventing a claimed break:
-  - Positions 47-49 (orig 48-50: U-bar VV -> NQA on q=16/18, XAO on q=17)
+It is treated as a probable key / partial break because:
+  - Positions 47-49 (orig 48-50: U-bar VV -> XAO on q=17, NQA on q=16/18)
     remain unreadable (not in fieldwords.txt, even at Hamming-1).
-  - The ring choice (PJG / QVF / XGE) and indicator mismatch on XGE
-    (FSL -> AUI instead of KUI; K->A, m=1) are not yet resolved.
-  - No second 03.07.1941 or 57q Enigma message exists in the local
-    archive to cross-verify this key independently.
+  - The ring choice (QVF / PJG / XGE) is still open: QVF/YHM and PJG/XVN
+    match RGN KUI 3/3 exact, while XGE/FSL fixes pos 19 (N) and fits the
+    July gap=2 ring trend but gives FSL -> AUI (K->A, m=1).
+  - No second 03.07.1941 or 57q Enigma intercept exists in the open
+    archive to cross-verify the key independently.
   - Note: Positions 38 (m=3), 41 (inserted dot), and 45 (m=2) DO have
     clear precedents in solved July 1941 traffic (see Section 5b).
+
+IMPORTANT SIMULATOR RULE (avoid the dash-stripping bug):
+  The '-' characters at body slots 34, 41, 45, and 47 are written dots
+  on the original form — each one MUST still consume 1 rotor keypress.
+  Stripping all '-' shifts slots 34-50 left and produces the WRONG
+  string (...XQMDMJLBWCBTQ). In web simulators like cryptii.com that
+  ignore '-', replace the kept '-' slots with a dummy letter (e.g. X):
+    - drop41 input (49 chars, slots 34/44/46 = X):
+        YNGZOWCIRESGVEVKFGCNXDTLIKINLBOYLXNTNYBDNWKXAXUVV
+    - QVF/YHM output (49 chars, verified in machine.py, py-enigma, cryptii):
+        WOBLEIBTABENDMHLDVXGFRVGEROEMFUENNSELOARMKONBKXAO
+        (N, N, K at slots 34, 44, 46 are just the dummy X's encrypting;
+         with '-' preserved: WOBLEIBTABENDMHLDVXGFRVGEROEMFUEN-SELOARMKO-B-XAO)
 
 ========================================================================
 2. SOURCE MESSAGE (verified against facsimile spruch/03071941-087-in.pdf)
@@ -42,11 +56,18 @@ Written dots (1-based body positions): 34, 41, 45, 47
   - All 4 dots are crisp, intentional unread-slot marks in the scan.
   - HTML transcript matches the handwritten facsimile faithfully.
 
-Historical context (RESULTS.md):
-  - LVI. A.K. daily supply report deadline was 21:00.
+Historical context (RESULTS.md & NARA microfilm):
+  - LVI. A.K. daily supply report deadline was 21:00 (T314-1389 p. 351;
+    T314-1387 p. 655).
   - KLJBO was filed 21:50 and received 22:11 (AK -> Ib).
-  - At 23:10 that night (T314-1387 p. 391), corps logged a missing
-    divisional report (handwritten, looks like SS T Div.).
+  - At 23:10 that night, LVI. A.K. Abt. Qu. phoned/sent an unencrypted
+    Tagesmeldung up to Pz. Gruppe 4 Abt. Qu. (NARA T314-1387, frame
+    000387, PDF p. 391, Anlage 23 — NOT a second Enigma intercept):
+      https://catalog.archives.gov/medialz/dc-metro/rg-242/12004195/T314/T314-1387/T314-1387.pdf#page=391
+    Verified text: "Tagesmeldung. Betriebsstoffverbrauch etwa 1 V.S.
+    Versorgungslage gesichert. Munitionsverbrauch normal, bei 8. Pz.
+    Div. groesser. Meldung SS T Div. fehlt." (SS written in twin runes.)
+    This archived report pointed us to the late-report crib family.
 
 ========================================================================
 3. CANDIDATE ENIGMA CONFIGURATION (all py-enigma verified)
@@ -266,8 +287,8 @@ English       : "Where is the evening report? — LVI. Army Corps [...]"
   unit code/signature rather than SEQSARMKORPS (note July 1-15 solved
   messages often end in spelled-out unit/phonetic words rather than
   ARMKORPS + 3-letter code).
-- Do NOT claim a verified break until 47-49 (NQA/XAO) and ring/KUI
-  are cleanly explained or independently corroborated.
+- Keep framing this as a probable key / partial break until 47-49
+  (XAO/NQA) and the QVF/PJG/XGE ring split are resolved or corroborated.
 
 ========================================================================
 8. KEY WORKSPACE FILES
@@ -276,8 +297,10 @@ English       : "Where is the evening report? — LVI. Army Corps [...]"
 - HTML copy : sources/g-army-july-1941.html (lines 124-145)
 - Key table : sources/e-keys-july-1941.html
 - Notes     : RESULTS.md, LABBOOK.md
-- Sweeps    : results/k-pieces/618.npz, results/k-abend/,
-              results/k-c-frage/, results/k-b-dots/, results/k-c-dots/
+- Sweeps    : results/k-pieces/ (plan.json, journal.jsonl; 618.npz is
+              local-only, ignored by *.npz in .gitignore),
+              results/k-abend/, results/k-c-frage/, results/k-b-dots/,
+              results/k-c-dots/
 - Scripts   : tmp/test_tail.py, tmp/test_rgn.py,
               tmp/analyze_july_keys.py, tmp/test_border_msgs.py,
               tmp/audit_tail_deep.py, tmp/audit_key_and_tail.py
