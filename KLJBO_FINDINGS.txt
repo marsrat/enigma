@@ -1,6 +1,7 @@
 KLJBO (03.07.1941, Nr. 87) — Current Findings & Status
-Updated: 2026-12-18
 Status: PROBABLE KEY / PARTIAL DECRYPTION — NOT A VERIFIED BREAK
+Updated: 2026-12-18 (rev 2: NEWUY/SOFGI shift precedent, empirical mdist stats,
+         plug witness lock, MVUEH comparison, dual-engine replay.py check)
 
 ========================================================================
 1. BOTTOM LINE
@@ -12,14 +13,14 @@ drop41 and p ~ 2.5e-18 with drop41), and it decodes the bulk of the
 message into German that matches the 3 July 1941 archival context.
 
 Unresolved blockers preventing a claimed break:
-  - Literal positions 34-50 do not decode cleanly into German.
-  - Even after dropping the dot at position 41 (which turns 42-44 NWK
-    into MKO), positions 44-50 still remain garbled.
-  - Position 38 (Y -> O, expected S) requires 3 Morse edits (T vs Y).
+  - Positions 47-49 (orig 48-50: U-bar VV -> NQA on q=16/18, XAO on q=17)
+    remain unreadable (not in fieldwords.txt, even at Hamming-1).
   - The ring choice (PJG / QVF / XGE) and indicator mismatch on XGE
-    (FSL -> AUI instead of KUI) are not yet resolved.
+    (FSL -> AUI instead of KUI; K->A, m=1) are not yet resolved.
   - No second 03.07.1941 or 57q Enigma message exists in the local
     archive to cross-verify this key independently.
+  - Note: Positions 38 (m=3), 41 (inserted dot), and 45 (m=2) DO have
+    clear precedents in solved July 1941 traffic (see Section 5b).
 
 ========================================================================
 2. SOURCE MESSAGE (verified against facsimile spruch/03071941-087-in.pdf)
@@ -59,49 +60,64 @@ First-press core (after step 1): IMI   (pre-press core: IMH)
 Three ring / message-start candidates (all share the key above):
 
   [q=16]
-    Ring settings   : P J G
+    Ring settings   : P J G  (16 10 07)
     At Grundstellung RGN: KUI -> XVN  (XVN -> KUI, 3/3 exact)
     Message start   : XVN  (middle-wheel steps at keypresses [18, 44])
     Literal (50)    : WOBLEIBTABENDMHLDAXGFRVGEROEMFUEN-SELOAR-YLH-U-LAE
     drop41  (49)    : WOBLEIBTABENDMHLDAXGFRVGEROEMFUEN-SELOARMKO-B-NQA
-    1..40 diffs (6) : 15:H->E (ct V->X, m=1)
+    1..46 d41 (7/43): 15:H->E (ct V->X, m=1)
                       18:A->U (ct G->B, m=2)
                       19:X->N (ct C->L, m=2)
                       23:V->A (ct T->M, m=1)
                       37:L->Q (ct N->M, m=1)
                       38:O->S (ct Y->T, m=3)
+                      45:B->P (ct A->F, m=2)
 
   [q=17]
-    Ring settings   : Q V F
+    Ring settings   : Q V F  (17 22 06)
     At Grundstellung RGN: KUI -> YHM  (YHM -> KUI, 3/3 exact)
     Message start   : YHM  (middle-wheel steps at keypresses [19, 45, 46])
     Literal (50)    : WOBLEIBTABENDMHLDVXGFRVGEROEMFUEN-SELOAR-YLD-M-EOM
     drop41  (49)    : WOBLEIBTABENDMHLDVXGFRVGEROEMFUEN-SELOARMKO-B-XAO
-    1..40 diffs (6) : 15:H->E (ct V->X, m=1)
+    1..46 d41 (7/43): 15:H->E (ct V->X, m=1)
                       18:V->U (ct G->Z, m=1)
                       19:X->N (ct C->L, m=2)
                       23:V->A (ct T->M, m=1)
                       37:L->Q (ct N->M, m=1)
                       38:O->S (ct Y->T, m=3)
+                      45:B->P (ct A->F, m=2)
 
   [q=18]  (best text fit & best July gap=2 ring fit; 1-pulse IND diff)
-    Ring settings   : X G E
+    Ring settings   : X G E  (24 07 05)
     At Grundstellung RGN: KUI -> MSL  (FSL -> AUI, 2/3; K->A, m=1)
     Message start   : FSL  (middle-wheel steps at keypresses [20, 46])
     Literal (50)    : WOBLEIBTABENDMHLDVNGFRVGEROEMFUEN-SELOAR-YLD-U-LAE
     drop41  (49)    : WOBLEIBTABENDMHLDVNGFRVGEROEMFUEN-SELOARMKO-E-NQA
-    1..40 diffs (5) : 15:H->E (ct V->X, m=1)
+    1..46 d41 (6/43): 15:H->E (ct V->X, m=1)
                       18:V->U (ct G->Z, m=1)
                       23:V->A (ct T->M, m=1)
                       37:L->Q (ct N->M, m=1)
                       38:O->S (ct Y->T, m=3)
+                      45:E->P (ct A->G, m=2)
 
 Note: '-' steps the rotor once (unread slot). drop41 deletes body
 slot 41 (ct[:40] + ct[41:]), moving orig 42-44 (NWK) to slots 41-43.
 
-Simulator note: Re-encrypting the raw output above reproduces CT
-identically in py-enigma (expected by Enigma reciprocity — this alone
-does NOT validate a decryption).
+Dual-engine check (src/machine.py + py-enigma 1.0.2):
+  - Both engines agree identically on literal (50) and drop41 (49)
+    outputs and re-encrypt identically (SHA-256 of literal q=18:
+    4d82bfddcb4ef29549cd17adb220089828b7284a7fa7a8e309190fb4baad6549).
+  - src/replay.py exits 1 ("validation": "fails") as expected due to
+    the 4 unknown slots and FSL -> AUI vs form KUI.
+  - Enigma reciprocity means re-encryption alone does NOT validate a
+    decryption.
+
+Standard Enigma I wiring verified (py-enigma 1.0.2):
+  - ETW   : ABCDEFGHIJKLMNOPQRSTUVWXYZ
+  - I     : EKMFLGDQVZNTOWYHXUSPAIBRCJ (notch Q)
+  - IV    : ESOVPZJAYQUIRHXLNFTGKDCMWB (notch J)
+  - II    : AJDKSIRUXBLHWTMCQGZNPYFVOE (notch E)
+  - UKW B : YRUHQSLDPXNGOKMIEBFZCWVJAT
 
 ========================================================================
 4. LIKELY MESSAGE READING (raw vs inferred)
@@ -145,6 +161,37 @@ English       : "Where is the evening report? — LVI. Army Corps [...]"
   slots 41-43, right at the start of group 9: '-NWK-').
 
 ========================================================================
+5b. REAL JULY 1941 PRECEDENTS FOR 38, 41, 45 & ERROR RATE
+========================================================================
+- Slot 41 insertion (nominal count unchanged):
+    * NEWUY (09.07.1941, Nr. 158): preamble still reads 125 (5+120)
+      with no editorial note, yet has an extra 'A' inserted right at
+      group boundary 116 (VOLSA ASHXC). Deleting 116 turns UKPWF into
+      DUNG (py-enigma verified).
+    * SOFGI (09.07.1941, Nr. 153): extra duplicated 'E' (PKEEF PSDKG
+      -> PKEFP SDKG-) shifted the tail right by 1.
+- Empirical Morse edit-distance distribution across 55 verified
+  non-shifted errors in solved June/July 1941 controls (controls.json):
+    * mdist=1 : 27/55 (49.1%)   [uniform random pair: 26.8%]
+    * mdist=2 : 25/55 (45.5%)   [uniform random pair: 48.9%]
+    * mdist=3 :  3/55 ( 5.5%)   [uniform random pair: 23.1%]
+      (examples: JBIYH 7 L->T, LYASO 75 I->Y, WEUWY 37 I->Y; WEUWY 41
+       was also I->Y, m=3.)
+    * KLJBO q=18 (7 errors incl. IND 1): 5x m=1 (71.4%), 1x m=2
+      (14.3%, pos 45), 1x m=3 (14.3%, pos 38).
+    * P(>=1 mdist=3 in 7 errors | real 1941 rate 5.5%) = 32.5%.
+    * Alternative for pos 38: adjacent Enigma key 'A' (next to 'S')
+      encrypts to 'C' (-.-.), mdist=1 from 'Y' (-.--) .
+- Error-rate comparison (two-sided Fisher exact test):
+    * KLJBO q=18 (6/43 = 14.0%) vs MVUEH (9/82 = 11.0%) : p = 0.773
+    * KLJBO q=16/17 (7/43 = 16.3%) vs MVUEH (9/82)      : p = 0.410
+    * KLJBO q=18 (6/43 = 14.0%) vs AWTZK (9/49 = 18.4%) : p = 0.778
+  Note: MVUEH (10.07.1941, Nr. 172) had 9/82 errors (4x m=1, 5x m=2,
+  0x m=3; MARSQ for pos 20) + 1 omitted plaintext 'I' (BTTE), 0 holes,
+  0 shifts, exact indicator (GTA KCI -> RWD), left-wheel turnover at
+  slot 72, and a near-duplicate twin message (SIPVX, Nr. 173).
+
+========================================================================
 6. UNRESTRICTED SWEEPS & NEGATIVE CHECKS ALREADY DONE
 ========================================================================
 1. Full 60-wheel-order unrestricted Bombe sweeps (no old plugboard,
@@ -168,6 +215,19 @@ English       : "Where is the evening report? — LVI. Army Corps [...]"
    - Multi-letter mdist<=1 combos on (46,48,49,50), cost<=3: no MKORPS
      or clean Wehrmacht ending/call sign beyond expected random noise.
    - 38:Y (O) is mdist=3 from T (needed for S in SEQS) in all variants.
+   - All 16 keep/drop subsets of {34, 41, 45, 47} (q=18): only subsets
+     dropping 41 and keeping 34 preserve SE__AR + MKO.
+   - Plugboard witness lock (1..43, drop41): every one of the 10 pairs
+     and all 6 free letters is pinned by exact matches; exhaustive
+     9-pair, 11-pair, 1-move, 1-replace, and 2-swap edits yielded 0
+     boards scoring >= 37/42 on 1..46 (drop41).
+   - Adjacent swaps (35-50), Morse split/merge (36-39, 48-50),
+     independent re-alignment of 46:A / 48-50:UVV, SE??AR lexicon
+     search (0 hits), and dL/dM/dR stepping/pawl anomalies at 44-49
+     (q=16/17/18) yielded no clean RPS + ending (only dR=+2 on q=18
+     hit 48=P, giving -P-LES).
+   - NQA (q=16/18) and XAO (q=17) are absent from data/fieldwords.txt
+     even at Hamming distance 1.
 
 3. Indicator mdist<=1 RGN' test (keeping KUI exact):
    - q=16 (m_step[0]=18): 0 single-letter hits (exact PJG/XVN).
@@ -206,8 +266,8 @@ English       : "Where is the evening report? — LVI. Army Corps [...]"
   unit code/signature rather than SEQSARMKORPS (note July 1-15 solved
   messages often end in spelled-out unit/phonetic words rather than
   ARMKORPS + 3-letter code).
-- Do NOT claim a verified break until 38 and 44-50 (and ring/KUI) are
-  cleanly explained or independently corroborated.
+- Do NOT claim a verified break until 47-49 (NQA/XAO) and ring/KUI
+  are cleanly explained or independently corroborated.
 
 ========================================================================
 8. KEY WORKSPACE FILES
@@ -219,4 +279,5 @@ English       : "Where is the evening report? — LVI. Army Corps [...]"
 - Sweeps    : results/k-pieces/618.npz, results/k-abend/,
               results/k-c-frage/, results/k-b-dots/, results/k-c-dots/
 - Scripts   : tmp/test_tail.py, tmp/test_rgn.py,
-              tmp/analyze_july_keys.py, tmp/test_border_msgs.py
+              tmp/analyze_july_keys.py, tmp/test_border_msgs.py,
+              tmp/audit_tail_deep.py, tmp/audit_key_and_tail.py
